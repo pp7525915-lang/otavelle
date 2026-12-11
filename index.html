@@ -214,11 +214,14 @@ function seasonStats(x,p){
 function renderSeasonPanel(x,p){
   const data=seasonStats(x,p);
   if(!data.seasons.length)return '';
-  return '<section class="season-tracker"><button class="text-btn season-toggle" onclick="toggleSeasonPanel(\''+x.id+'\')">'+(openSeasonPanels.has(x.id)?'Hide seasons ↑':'Seasons & episodes ('+data.seasons.length+') ↓')+'</button><div class="season-list '+(openSeasonPanels.has(x.id)?'':'hidden')+'">'+data.seasons.map((season,index)=>{
+  const relationLabel=type=>({PREQUEL:'Prequel',SEQUEL:'Sequel'}[type]||'Related series');
+  return '<section class="season-tracker"><button class="text-btn season-toggle" onclick="toggleSeasonPanel(\''+x.id+'\')">'+(openSeasonPanels.has(x.id)?'Hide franchise tracker ↑':'Franchise & seasons ('+data.seasons.length+') ↓')+'</button><div class="season-list '+(openSeasonPanels.has(x.id)?'':'hidden')+'"><div class="season-row franchise-summary"><strong>Combined franchise progress</strong><span>'+data.watched+' / '+data.total+' episodes</span></div>'+data.seasons.map((season,index)=>{
     const sp=p.seasonProgress?.[season.id]||{},list=Array.isArray(sp.watchedEpisodes)?sp.watchedEpisodes:(String(season.id)===String(x.id)?Array.from({length:Math.min(p.watched||0,season.episodes||0)},(_,i)=>i+1):[]);
-    const label='Season '+(index+1)+(season.title&&season.title!==x.title?' · '+season.title:'');
+    const title=season.title||('Series '+(index+1));
+    const label=(String(season.id)===String(x.id)?'Main series':relationLabel(season.relationType))+' · '+title;
+    const status=list.length===0?'Not started':Number.isFinite(season.episodes)&&list.length>=season.episodes?'Completed':'In progress';
     if(!Number.isFinite(season.episodes)||season.episodes<=0)return '<div class="season-row"><strong>'+label+'</strong><span class="muted">Episode total unavailable</span></div>';
-    return '<div class="season-block"><div class="season-row"><strong>'+label+'</strong><span>'+list.length+' / '+season.episodes+'</span></div><div class="season-episodes">'+Array.from({length:season.episodes},(_,i)=>{const n=i+1;return '<label class="episode-item"><input type="checkbox" '+(list.includes(n)?'checked':'')+' onchange="toggleSeasonEpisode(\''+x.id+'\',\''+season.id+'\','+n+',this.checked)">Ep '+n+'</label>'}).join('')+'</div></div>';
+    return '<div class="season-block"><div class="season-row"><strong>'+label+'</strong><span>'+list.length+' / '+season.episodes+' · '+status+'</span></div><div class="season-episodes">'+Array.from({length:season.episodes},(_,i)=>{const n=i+1;return '<label class="episode-item"><input type="checkbox" '+(list.includes(n)?'checked':'')+' onchange="toggleSeasonEpisode(\''+x.id+'\',\''+season.id+'\','+n+',this.checked)">Ep '+n+'</label>'}).join('')+'</div></div>';
   }).join('')+'</div></section>';
 }
 function toggleSeasonPanel(id){if(openSeasonPanels.has(id))openSeasonPanels.delete(id);else openSeasonPanels.add(id);renderCurrent()}
@@ -312,7 +315,7 @@ async function searchGlobalTitles(){
       const normalized=title.toLowerCase().replace(/[^a-z0-9]/g,'');
       const seeded=catalogue.find(x=>x.kind===kind&&x.title.toLowerCase().replace(/[^a-z0-9]/g,'')===normalized);
       const target=existing||seeded;
-      const related=(item.relations?.edges||[]).filter(edge=>['PREQUEL','SEQUEL'].includes(edge.relationType)&&edge.node?.type==='ANIME'&&['TV','TV_SHORT','ONA'].includes(edge.node.format)&&Number.isFinite(edge.node.episodes)&&edge.node.episodes>0).map(edge=>({id:String(edge.node.id),title:edge.node.title?.english||edge.node.title?.romaji||'Untitled season',episodes:edge.node.episodes,format:edge.node.format,year:edge.node.startDate?.year||null,month:edge.node.startDate?.month||null,poster:edge.node.coverImage?.large||edge.node.coverImage?.extraLarge||edge.node.coverImage?.medium||''}));
+      const related=(item.relations?.edges||[]).filter(edge=>['PREQUEL','SEQUEL'].includes(edge.relationType)&&edge.node?.type==='ANIME'&&['TV','TV_SHORT','ONA'].includes(edge.node.format)&&Number.isFinite(edge.node.episodes)&&edge.node.episodes>0).map(edge=>({id:String(edge.node.id),title:edge.node.title?.english||edge.node.title?.romaji||'Untitled season',relationType:edge.relationType,episodes:edge.node.episodes,format:edge.node.format,year:edge.node.startDate?.year||null,month:edge.node.startDate?.month||null,poster:edge.node.coverImage?.large||edge.node.coverImage?.extraLarge||edge.node.coverImage?.medium||''}));
       if(target){
         target.searchTerms=Array.from(new Set([...(target.searchTerms||[]),...searchTerms]));
         if(!target.poster)target.poster=item.coverImage?.extraLarge||item.coverImage?.large||item.coverImage?.medium||'';
@@ -388,7 +391,7 @@ async function loadCataloguePage(kind){
       const id='anilist-'+item.id;
       const title=item.title?.english||item.title?.romaji||'Untitled anime';
       const normalizedTitle=title.toLowerCase().replace(/[^a-z0-9]/g,'');
-      const relatedSeasons=(item.relations?.edges||[]).filter(edge=>['PREQUEL','SEQUEL'].includes(edge.relationType)&&edge.node?.type==='ANIME'&&['TV','TV_SHORT','ONA'].includes(edge.node.format)&&Number.isFinite(edge.node.episodes)&&edge.node.episodes>0).map(edge=>({id:String(edge.node.id),title:edge.node.title?.english||edge.node.title?.romaji||'Untitled season',episodes:edge.node.episodes,format:edge.node.format,year:edge.node.startDate?.year||null,month:edge.node.startDate?.month||null,poster:edge.node.coverImage?.large||edge.node.coverImage?.extraLarge||edge.node.coverImage?.medium||''}));
+      const relatedSeasons=(item.relations?.edges||[]).filter(edge=>['PREQUEL','SEQUEL'].includes(edge.relationType)&&edge.node?.type==='ANIME'&&['TV','TV_SHORT','ONA'].includes(edge.node.format)&&Number.isFinite(edge.node.episodes)&&edge.node.episodes>0).map(edge=>({id:String(edge.node.id),title:edge.node.title?.english||edge.node.title?.romaji||'Untitled season',relationType:edge.relationType,episodes:edge.node.episodes,format:edge.node.format,year:edge.node.startDate?.year||null,month:edge.node.startDate?.month||null,poster:edge.node.coverImage?.large||edge.node.coverImage?.extraLarge||edge.node.coverImage?.medium||''}));
       const seededTitle=catalogue.find(x=>x.kind===kind&&x.title.toLowerCase().replace(/[^a-z0-9]/g,'')===normalizedTitle);
       if(seededTitle){
         seededTitle.poster=item.coverImage?.extraLarge||item.coverImage?.large||item.coverImage?.medium||'';
