@@ -348,9 +348,6 @@ async function loadCataloguePage(kind){
     if(current===kind)renderLibrary();
   }
 }
-</script>
-</body>
-</html>
 async function resolveStarterPosters(){
   const starters=catalogue.filter(item=>!String(item.id).startsWith('anilist-'));
   const normalize=value=>String(value||'').toLowerCase().normalize('NFKD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9]/g,'');
@@ -388,3 +385,6 @@ async function resolveStarterPosters(){
   }));
   renderCurrent();
 }
+</script>
+</body>
+</html>
