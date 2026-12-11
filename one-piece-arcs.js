@@ -76,6 +76,10 @@ window.otavelleToggleArcEpisode=function(entryId,arcId,episode,checked){
   const watched=new Set(Array.isArray(row.watchedEpisodes)?row.watchedEpisodes:[]);
   if(checked)watched.add(episode);else watched.delete(episode);
   row.watchedEpisodes=[...watched].sort((a,b)=>a-b);
+  const allWatched=new Set(OP_ARCS.flatMap(item=>opArcWatched(progress,item)));
+  const total=new Set(OP_ARCS.flatMap(item=>Array.from({length:item.end-item.start+1},(_,i)=>item.start+i))).size;
+  state[entry.id].watched=allWatched.size;
+  state[entry.id].status=allWatched.size===0?'planned':allWatched.size>=total?'completed':'watching';
   save();renderCurrent();
 };
 const style=document.createElement('style');
