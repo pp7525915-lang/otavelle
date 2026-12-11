@@ -254,25 +254,26 @@ function episode(id){
 }
 function notify(msg){$('toast').textContent=msg;$('toast').classList.remove('hidden');setTimeout(()=>$('toast').classList.add('hidden'),2100)}
 let current='home';
-function go(view){current=view;['homeView','libraryView','journeyView'].forEach(id=>$(id).classList.add('hidden'));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.view===view));$('crumb').textContent=view==='home'?'Home':view==='anime'?'Anime':view==='movies'?'Anime Movies':'My Journey';if(view==='home'){$('homeView').classList.remove('hidden');$('featuredCards').innerHTML=catalogue.slice(0,4).map(card).join('')}else if(view==='journey'){$('journeyView').classList.remove('hidden');$('journeyCards').innerHTML=catalogue.filter(x=>state[x.id].status!=='planned'||state[x.id].watched>0).map(card).join('')||'<div class="empty">Your journey is waiting. Add a title from Anime or Anime Movies to begin.</div>'}else{$('libraryView').classList.remove('hidden');$('libraryTitle').textContent=view==='anime'?'Anime Library':'Anime Movies';$('librarySubtitle').textContent=view==='anime'?'Explore series and keep track of every episode.':'Explore anime films and keep your movie journey together.';renderLibrary()}}
-let globalSearchTimer=null,globalSearchToken=0,globalSearchLoading=false;
+function go(view){current=view;clearTimeout(globalSearchTimer);globalSearchToken++;['homeView','libraryView','journeyView'].forEach(id=>$(id).classList.add('hidden'));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.view===view));$('crumb').textContent=view==='home'?'Home':view==='anime'?'Anime':view==='movies'?'Anime Movies':'My Journey';if(view==='home'){$('homeView').classList.remove('hidden');$('featuredCards').innerHTML=catalogue.slice(0,4).map(card).join('')}else if(view==='journey'){$('journeyView').classList.remove('hidden');$('journeyCards').innerHTML=catalogue.filter(x=>state[x.id].status!=='planned'||state[x.id].watched>0).map(card).join('')||'<div class="empty">Your journey is waiting. Add a title from Anime or Anime Movies to begin.</div>'}else{$('libraryView').classList.remove('hidden');$('libraryTitle').textContent=view==='anime'?'Anime Library':'Anime Movies';$('librarySubtitle').textContent=view==='anime'?'Explore series and keep track of every episode.':'Explore anime films and keep your movie journey together.';renderLibrary();queueGlobalSearch()}}
+let globalSearchTimer=null,globalSearchToken=0,globalSearchLoading=false,globalSearchMessage='';
 function renderLibrary(){
   const kind=current==='anime'?'anime':'movie',term=$('searchInput').value.trim().toLowerCase(),filter=$('statusFilter').value;
-  const items=catalogue.filter(x=>x.kind===kind&&x.title.toLowerCase().includes(term)&&(filter==='all'||state[x.id]?.status===filter));
-  $('libraryCards').innerHTML=items.map(card).join('')||'<div class="empty">'+(term.length>=2?'Searching AniList…':'No titles match your search. Try another title or status.')+'</div>';
+  const items=catalogue.filter(x=>x.kind===kind&&[x.title,...(x.searchTerms||[])].some(name=>String(name||'').toLowerCase().includes(term))&&(filter==='all'||state[x.id]?.status===filter));
+  const emptyMessage=term.length<2?'No titles match your search. Try another title or status.':globalSearchLoading?'Searching AniList…':globalSearchMessage||'No titles found. Try another title.';
+  $('libraryCards').innerHTML=items.map(card).join('')||'<div class="empty">'+emptyMessage+'</div>';
   const more=$('loadMore');if(more){more.disabled=loading[kind]||!hasMore[kind];more.textContent=loading[kind]?'Loading…':hasMore[kind]?'Load more '+(kind==='anime'?'anime':'anime movies'):'You have reached the end of this catalogue page.'}
 }
 async function searchGlobalTitles(){
   const kind=current==='anime'?'anime':'movie',term=$('searchInput').value.trim();
   const token=++globalSearchToken;
   if(term.length<2){globalSearchLoading=false;renderLibrary();return}
-  globalSearchLoading=true;renderLibrary();
+  globalSearchLoading=true;globalSearchMessage='';renderLibrary();
   const formatFilter=kind==='movie'?'format: MOVIE':'format_in: [TV, TV_SHORT, OVA, ONA, SPECIAL]';
   const query=`query ($search:String!) {
     Page(page:1,perPage:20) {
       media(search:$search,type:ANIME,${formatFilter},isAdult:false,sort:SEARCH_MATCH) {
         id
-        title { romaji english }
+        title { romaji english native }
         format
         episodes
         genres
@@ -305,27 +306,29 @@ async function searchGlobalTitles(){
     const results=payload.data?.Page?.media||[];
     results.forEach(item=>{
       const id='anilist-'+item.id;
-      const title=item.title?.english||item.title?.romaji||'Untitled anime';
+      const title=item.title?.english||item.title?.romaji||item.title?.native||'Untitled anime';
+      const searchTerms=[item.title?.english,item.title?.romaji,item.title?.native].filter(Boolean);
       const existing=catalogue.find(x=>String(x.id)===id);
       const normalized=title.toLowerCase().replace(/[^a-z0-9]/g,'');
       const seeded=catalogue.find(x=>x.kind===kind&&x.title.toLowerCase().replace(/[^a-z0-9]/g,'')===normalized);
       const target=existing||seeded;
       const related=(item.relations?.edges||[]).filter(edge=>['PREQUEL','SEQUEL'].includes(edge.relationType)&&edge.node?.type==='ANIME'&&['TV','TV_SHORT','ONA'].includes(edge.node.format)&&Number.isFinite(edge.node.episodes)&&edge.node.episodes>0).map(edge=>({id:String(edge.node.id),title:edge.node.title?.english||edge.node.title?.romaji||'Untitled season',episodes:edge.node.episodes,format:edge.node.format,year:edge.node.startDate?.year||null,month:edge.node.startDate?.month||null,poster:edge.node.coverImage?.large||edge.node.coverImage?.extraLarge||edge.node.coverImage?.medium||''}));
       if(target){
+        target.searchTerms=Array.from(new Set([...(target.searchTerms||[]),...searchTerms]));
         if(!target.poster)target.poster=item.coverImage?.extraLarge||item.coverImage?.large||item.coverImage?.medium||'';
         target.posterFallback=item.coverImage?.large||item.coverImage?.medium||'';
         target.posterBannerFallback=item.bannerImage||'';
         if(kind==='anime'&&Number.isFinite(item.episodes)&&item.episodes>0){target.episodes=item.episodes;target.seasons=buildSeasonGroup(item,related)}
         return;
       }
-      const entry={id,title,kind,meta:[item.format||'ANIME',(item.genres||[]).slice(0,2).join(' · ')].filter(Boolean).join(' · '),episodes:Number.isFinite(item.episodes)&&item.episodes>0?item.episodes:null,poster:item.coverImage?.extraLarge||item.coverImage?.large||item.coverImage?.medium||'',posterFallback:item.coverImage?.large||item.coverImage?.medium||'',posterBannerFallback:item.bannerImage||'',seasons:kind==='anime'?buildSeasonGroup(item,related):[],emoji:kind==='movie'?'🎬':'✦',tone:''};
+      const entry={id,title,searchTerms,kind,meta:[item.format||'ANIME',(item.genres||[]).slice(0,2).join(' · ')].filter(Boolean).join(' · '),episodes:Number.isFinite(item.episodes)&&item.episodes>0?item.episodes:null,poster:item.coverImage?.extraLarge||item.coverImage?.large||item.coverImage?.medium||'',posterFallback:item.coverImage?.large||item.coverImage?.medium||'',posterBannerFallback:item.bannerImage||'',seasons:kind==='anime'?buildSeasonGroup(item,related):[],emoji:kind==='movie'?'🎬':'✦',tone:''};
       catalogue.push(entry);
       if(!state[id])state[id]={status:'planned',watched:0};
     });
     renderLibrary();renderStats();
   }catch(error){
-    if(token===globalSearchToken){console.warn('Global AniList search failed.',error);$('libraryCards').innerHTML='<div class="empty">Search is temporarily unavailable. Please try again.</div>'}
-  }finally{if(token===globalSearchToken)globalSearchLoading=false}
+    if(token===globalSearchToken){console.warn('Global AniList search failed.',error);globalSearchMessage='Search is temporarily unavailable. Please try again.'}
+  }finally{if(token===globalSearchToken){globalSearchLoading=false;renderLibrary()}}
 }
 function queueGlobalSearch(){clearTimeout(globalSearchTimer);globalSearchToken++;globalSearchTimer=setTimeout(searchGlobalTitles,450)}
 const cataloguePages={anime:1,movie:1};
@@ -345,7 +348,7 @@ async function loadCataloguePage(kind){
       pageInfo { hasNextPage }
       media(type:ANIME,${formatFilter},sort:POPULARITY_DESC,isAdult:false) {
         id
-        title { romaji english }
+        title { romaji english native }
         format
         episodes
         genres
@@ -399,7 +402,7 @@ async function loadCataloguePage(kind){
       if(existing.has(id)||existingTitles.has(normalizedTitle))return;
       existing.add(id);existingTitles.add(normalizedTitle);
       catalogue.push({
-        id,title,kind,meta:[item.format||'ANIME',(item.genres||[]).slice(0,2).join(' · ')].filter(Boolean).join(' · '),
+        id,title,searchTerms:[item.title?.english,item.title?.romaji,item.title?.native].filter(Boolean),kind,meta:[item.format||'ANIME',(item.genres||[]).slice(0,2).join(' · ')].filter(Boolean).join(' · '),
         episodes:Number.isFinite(item.episodes)?item.episodes:null,
         poster:item.coverImage?.extraLarge||item.coverImage?.large||item.coverImage?.medium||'',
         posterFallback:item.coverImage?.large||item.coverImage?.medium||'',
