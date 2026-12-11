@@ -11,7 +11,13 @@ const opOpenSagas=new Set();
 const opOpenArcs=new Set();
 const opGroups=[...new Map(OP_ARCS.map(a=>[a.saga,a])).values()].map(a=>a.saga);
 function onePieceEntry(){
-  return catalogue.find(x=>x.kind==='anime'&&[x.title,...(x.searchTerms||[])].some(n=>String(n||'').toLowerCase().replace(/[^a-z0-9]/g,'')==='onepiece'));
+  let entry=catalogue.find(x=>x.kind==='anime'&&[x.title,...(x.searchTerms||[])].some(n=>String(n||'').toLowerCase().replace(/[^a-z0-9]/g,'')==='onepiece'));
+  if(!entry){
+    entry={id:'one-piece-local',title:'One Piece',searchTerms:['One Piece','ワンピース'],kind:'anime',meta:'TV · Adventure · Fantasy',episodes:1180,localEpisodeCount:true,emoji:'☠️',tone:'blue',essential:true,seasons:[]};
+    catalogue.unshift(entry);
+    if(!state[entry.id])state[entry.id]={status:'planned',watched:0};
+  }
+  return entry;
 }
 function opProgress(entry){
   const p=state[entry.id]||(state[entry.id]={status:'planned',watched:0});
@@ -92,4 +98,6 @@ style.textContent=`
 `;
 document.head.appendChild(style);
 window.OTAVELLE_ONE_PIECE_ARCS=OP_ARCS;
+onePieceEntry();
+renderCurrent();
 })();
