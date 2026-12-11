@@ -36,7 +36,7 @@ function opPanel(entry){
   const watched=watchedEpisodes.size;
   const pct=total?Math.round(watched/total*100):0;
   const groups=[...new Set(OP_ARCS.map(a=>a.saga))];
-  return '<section class="op-arc-tracker"><div class="op-arc-head"><div><strong>One Piece Arc Tracker</strong><small>Otavelle database · '+OP_ARCS.filter(a=>a.type==='canon').length+' story arcs · '+OP_ARCS.filter(a=>a.type==='filler').length+' filler arcs</small></div><span>'+watched+' / '+total+' arc episodes</span></div><div class="op-arc-progress"><i style="width:'+pct+'%"></i></div>'+
+  return '<section class="op-arc-tracker"><div class="op-arc-head"><div><strong>Franchise &amp; Arc Tracker</strong><small>One Piece · 1 series · '+groups.length+' sagas · '+OP_ARCS.filter(a=>a.type==='canon').length+' story arcs · '+OP_ARCS.filter(a=>a.type==='filler').length+' filler arcs</small></div><span>'+watched+' / '+total+' episodes watched</span></div><div class="op-franchise-summary"><div><b>1,180</b><span>Series episodes</span></div><div><b>'+groups.length+'</b><span>Sagas</span></div><div><b>'+OP_ARCS.filter(a=>a.type==='canon').length+'</b><span>Canon arcs</span></div><div><b>'+OP_ARCS.filter(a=>a.type==='filler').length+'</b><span>Filler arcs</span></div></div><div class="op-arc-progress"><i style="width:'+pct+'%"></i></div>
     groups.map((saga,index)=>{
       const list=OP_ARCS.filter(a=>a.saga===saga);
       const groupEpisodes=new Set(list.flatMap(a=>Array.from({length:a.end-a.start+1},(_,i)=>a.start+i)));
@@ -52,7 +52,7 @@ function opPanel(entry){
             '</div>';
         }).join(''):'')+'</div>';
     }).join('')+
-    '<p class="op-arc-note">Arc progress is saved separately from your existing season and episode progress. Episode ranges are a locally stored snapshot and can be updated as the anime continues.</p></section>';
+    '<p class="op-arc-note">One Piece is tracked as one franchise and one series, with progress broken down by saga and arc. Your existing arc checkmarks are preserved. Episode ranges are maintained in Otavelle’s local database and can be updated as new episodes release.</p></section>';
 }
 const previousCard=window.card;
 if(typeof previousCard==='function'){
@@ -87,7 +87,7 @@ style.textContent=`
 .op-arc-head strong{display:block;color:#f7f5ff;font-size:13px}
 .op-arc-head small{display:block;color:#aaa6c3;font-size:10px}
 .op-arc-head>span{color:#c5b4ff;white-space:nowrap;font-size:10px}
-.op-arc-progress{height:5px;background:#302d49;border-radius:8px;overflow:hidden;margin:10px 0}
+.op-franchise-summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:12px 0}.op-franchise-summary>div{padding:9px 7px;border:1px solid #302d49;border-radius:9px;background:#151426}.op-franchise-summary b{display:block;font-size:15px;color:#f7f5ff}.op-franchise-summary span{display:block;color:#aaa6c3;font-size:9px}.op-arc-progress{height:5px;background:#302d49;border-radius:8px;overflow:hidden;margin:10px 0}
 .op-arc-progress i{display:block;height:100%;background:linear-gradient(90deg,#a18aff,#ed91d1)}
 .op-saga{border-top:1px solid #292640}
 .op-saga-toggle,.op-arc-toggle{width:100%;display:flex;justify-content:space-between;align-items:center;gap:8px;text-align:left;border:0;background:transparent;color:#eeeafc;padding:10px 2px;font-size:11px}
@@ -103,7 +103,7 @@ style.textContent=`
 .op-episode input{accent-color:#a18aff;width:12px;height:12px;margin:0}
 .op-arc-note{margin:10px 0 0;color:#817d9b;font-size:9px;line-height:1.5}
 @media(max-width:700px){.cards>.card:has(.op-arc-tracker){display:block}.cards>.card:has(.op-arc-tracker)>.poster{height:clamp(155px,48vw,220px);min-height:0}}
-@media(max-width:390px){.op-episodes{grid-template-columns:repeat(4,minmax(0,1fr))}.op-arc-head{align-items:flex-start;flex-direction:column}}
+@media(max-width:390px){.op-episodes{grid-template-columns:repeat(4,minmax(0,1fr))}.op-arc-head{align-items:flex-start;flex-direction:column}.op-franchise-summary{grid-template-columns:repeat(2,minmax(0,1fr))}}
 `;
 document.head.appendChild(style);
 window.OTAVELLE_ONE_PIECE_ARCS=OP_ARCS;
