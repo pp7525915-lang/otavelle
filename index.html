@@ -127,7 +127,8 @@ async function loadCataloguePage(kind){
       catalogue.push({
         id,title,kind,meta:[item.format||'ANIME',(item.genres||[]).slice(0,2).join(' · ')].filter(Boolean).join(' · '),
         episodes:Number.isFinite(item.episodes)?item.episodes:null,
-        poster:item.coverImage?.large||item.coverImage?.extraLarge||item.coverImage?.medium||'',\n        posterFallback:item.coverImage?.medium||item.coverImage?.large||'',
+        poster:item.coverImage?.large||item.coverImage?.extraLarge||item.coverImage?.medium||'',
+        posterFallback:item.coverImage?.medium||item.coverImage?.large||'',
         emoji:kind==='movie'?'🎬':'✦',tone:''
       });
       if(!state[id])state[id]={status:'planned',watched:0};
