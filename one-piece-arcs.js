@@ -34,11 +34,11 @@ function opPanel(entry){
       const groupTotal=list.reduce((n,a)=>n+a.end-a.start+1,0);
       const groupWatched=list.reduce((n,a)=>n+opArcWatched(progress,a).length,0);
       const open=opOpenSagas.has(saga);
-      return '<div class="op-saga"><button class="op-saga-toggle" onclick="window.otavelleToggleSaga('+JSON.stringify(saga)+')"><span>'+saga+'</span><span>'+groupWatched+' / '+groupTotal+' <b>'+(open?'−':'+')+'</b></span></button>'+
+      return '<div class="op-saga"><button class="op-saga-toggle" onclick=\'window.otavelleToggleSaga('+JSON.stringify(saga)+')\'><span>'+saga+'</span><span>'+groupWatched+' / '+groupTotal+' <b>'+(open?'−':'+')+'</b></span></button>'+
         (open?list.map(arc=>{
           const done=opArcWatched(progress,arc),count=arc.end-arc.start+1,isOpen=opOpenArcs.has(arc.id);
-          return '<div class="op-arc"><button class="op-arc-toggle" onclick="window.otavelleToggleArc('+JSON.stringify(arc.id)+')"><span><i class="'+(arc.type==='filler'?'filler':'canon')+'">'+(arc.type==='filler'?'FILLER':'CANON')+'</i> '+arc.name+(arc.ongoing?' · Ongoing':'')+'</span><span>'+done.length+' / '+count+' <b>'+(isOpen?'−':'+')+'</b></span></button>'+
-            (isOpen?'<div class="op-episodes">'+Array.from({length:count},(_,i)=>{const ep=arc.start+i;return '<label class="op-episode"><input type="checkbox" '+(done.includes(ep)?'checked':'')+' onchange="window.otavelleToggleArcEpisode('+JSON.stringify(entry.id)+','+JSON.stringify(arc.id)+','+ep+',this.checked)"> '+ep+'</label>'}).join('')+'</div>':'')+
+          return '<div class="op-arc"><button class="op-arc-toggle" onclick=\'window.otavelleToggleArc('+JSON.stringify(arc.id)+')\'><span><i class="'+(arc.type==='filler'?'filler':'canon')+'">'+(arc.type==='filler'?'FILLER':'CANON')+'</i> '+arc.name+(arc.ongoing?' · Ongoing':'')+'</span><span>'+done.length+' / '+count+' <b>'+(isOpen?'−':'+')+'</b></span></button>'+
+            (isOpen?'<div class="op-episodes">'+Array.from({length:count},(_,i)=>{const ep=arc.start+i;return '<label class="op-episode"><input type="checkbox" '+(done.includes(ep)?'checked':'')+' onchange=\'window.otavelleToggleArcEpisode('+JSON.stringify(entry.id)+','+JSON.stringify(arc.id)+','+ep+',this.checked)\'> '+ep+'</label>'}).join('')+'</div>':'')+
             '</div>';
         }).join(''):'')+'</div>';
     }).join('')+
