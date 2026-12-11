@@ -318,7 +318,7 @@ async function searchGlobalTitles(){
         if(!target.poster)target.poster=item.coverImage?.extraLarge||item.coverImage?.large||item.coverImage?.medium||'';
         target.posterFallback=item.coverImage?.large||item.coverImage?.medium||'';
         target.posterBannerFallback=item.bannerImage||'';
-        if(kind==='anime'&&Number.isFinite(item.episodes)&&item.episodes>0){target.episodes=item.episodes;target.seasons=buildSeasonGroup(item,related)}
+        if(kind==='anime'&&Number.isFinite(item.episodes)&&item.episodes>0&&!target.localEpisodeCount){target.episodes=item.episodes;target.seasons=buildSeasonGroup(item,related)}
         return;
       }
       const entry={id,title,searchTerms,kind,meta:[item.format||'ANIME',(item.genres||[]).slice(0,2).join(' · ')].filter(Boolean).join(' · '),episodes:Number.isFinite(item.episodes)&&item.episodes>0?item.episodes:null,poster:item.coverImage?.extraLarge||item.coverImage?.large||item.coverImage?.medium||'',posterFallback:item.coverImage?.large||item.coverImage?.medium||'',posterBannerFallback:item.bannerImage||'',seasons:kind==='anime'?buildSeasonGroup(item,related):[],emoji:kind==='movie'?'🎬':'✦',tone:''};
@@ -394,7 +394,7 @@ async function loadCataloguePage(kind){
         seededTitle.poster=item.coverImage?.extraLarge||item.coverImage?.large||item.coverImage?.medium||'';
         seededTitle.posterFallback=item.coverImage?.large||item.coverImage?.medium||'';
         seededTitle.posterBannerFallback=item.bannerImage||'';
-        if(Number.isFinite(item.episodes)&&seededTitle.kind==='anime')seededTitle.episodes=item.episodes;
+        if(Number.isFinite(item.episodes)&&seededTitle.kind==='anime'&&!seededTitle.localEpisodeCount)seededTitle.episodes=item.episodes;
         if(seededTitle.kind==='anime')seededTitle.seasons=buildSeasonGroup(item,relatedSeasons);
         existing.add(id);existingTitles.add(normalizedTitle);
         return;
@@ -467,7 +467,7 @@ async function loadEssentialAnime(){
         target.poster=target.poster||item.coverImage?.extraLarge||item.coverImage?.large||item.coverImage?.medium||'';
         target.posterFallback=item.coverImage?.large||item.coverImage?.medium||'';
         target.posterBannerFallback=item.bannerImage||'';
-        if(Number.isFinite(item.episodes)&&item.episodes>0)target.episodes=item.episodes;
+        if(Number.isFinite(item.episodes)&&item.episodes>0&&!target.localEpisodeCount)target.episodes=item.episodes;
         target.seasons=buildSeasonGroup(item,related);
         return;
       }
