@@ -440,7 +440,7 @@ async function loadEssentialAnime(){
     coverImage { extraLarge large medium } bannerImage startDate { year month }
     relations { edges { relationType node { id type format episodes title { romaji english } coverImage { extraLarge large medium } startDate { year month } } } }
   }`;
-  const aliases=essentialAnimeTitles.map((title,index)=>`essential${index}: Page(page:1,perPage:5){ ${fields.replace('media(type:',`media(search:${JSON.stringify(title)},type:`)} }`).join('\\n');
+  const aliases=essentialAnimeTitles.map((title,index)=>`essential${index}: Page(page:1,perPage:5){ ${fields.replace('media(type:',`media(search:${JSON.stringify(title)},type:`)} }`).join(String.fromCharCode(10));
   const query=`query { ${aliases} }`;
   try{
     const response=await fetch('https://graphql.anilist.co',{
