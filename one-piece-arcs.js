@@ -1,0 +1,103 @@
+/* Otavelle-owned One Piece arc tracker data.
+ * Episode ranges are stored locally and are independent of AniList.
+ * Source reference: One Piece API /api/arcs (MIT-licensed fan database).
+ * Elbaph range is a snapshot through episode 1180; update this local dataset
+ * when new episodes are released. Arc boundary episodes can be shared by arcs.
+ */
+(function(){
+'use strict';
+const OP_ARCS=[{"id":"romance-dawn","name":"Romance Dawn","saga":"East Blue Saga","type":"canon","start":1,"end":4,"ongoing":false},{"id":"orange-town","name":"Orange Town","saga":"East Blue Saga","type":"canon","start":4,"end":8,"ongoing":false},{"id":"syrup-village","name":"Syrup Village","saga":"East Blue Saga","type":"canon","start":9,"end":18,"ongoing":false},{"id":"baratie","name":"Baratie","saga":"East Blue Saga","type":"canon","start":19,"end":30,"ongoing":false},{"id":"arlong-park","name":"Arlong Park","saga":"East Blue Saga","type":"canon","start":31,"end":44,"ongoing":false},{"id":"loguetown","name":"Loguetown","saga":"East Blue Saga","type":"canon","start":45,"end":53,"ongoing":false},{"id":"warship-island","name":"Warship Island","saga":"Anime-only filler","type":"filler","start":54,"end":61,"ongoing":false},{"id":"reverse-mountain","name":"Reverse Mountain","saga":"Arabasta Saga","type":"canon","start":62,"end":63,"ongoing":false},{"id":"whisky-peak","name":"Whisky Peak","saga":"Arabasta Saga","type":"canon","start":64,"end":67,"ongoing":false},{"id":"little-garden","name":"Little Garden","saga":"Arabasta Saga","type":"canon","start":70,"end":77,"ongoing":false},{"id":"drum-island","name":"Drum Island","saga":"Arabasta Saga","type":"canon","start":78,"end":91,"ongoing":false},{"id":"arabasta-arc","name":"Arabasta","saga":"Arabasta Saga","type":"canon","start":92,"end":130,"ongoing":false},{"id":"post-arabasta","name":"Post-Arabasta","saga":"Anime-only filler","type":"filler","start":131,"end":135,"ongoing":false},{"id":"goat-island","name":"Goat Island","saga":"Anime-only filler","type":"filler","start":136,"end":138,"ongoing":false},{"id":"ruluka-island","name":"Ruluka Island","saga":"Anime-only filler","type":"filler","start":139,"end":143,"ongoing":false},{"id":"jaya","name":"Jaya","saga":"Sky Island Saga","type":"canon","start":144,"end":152,"ongoing":false},{"id":"skypiea","name":"Skypiea","saga":"Sky Island Saga","type":"canon","start":153,"end":195,"ongoing":false},{"id":"g8","name":"G-8","saga":"Anime-only filler","type":"filler","start":196,"end":206,"ongoing":false},{"id":"long-ring-long-land","name":"Long Ring Long Land","saga":"Water 7 Saga","type":"canon","start":207,"end":219,"ongoing":false},{"id":"water-seven-arc","name":"Water 7","saga":"Water 7 Saga","type":"canon","start":229,"end":263,"ongoing":false},{"id":"enies-lobby","name":"Enies Lobby","saga":"Water 7 Saga","type":"canon","start":264,"end":312,"ongoing":false},{"id":"post-enies-lobby","name":"Post-Enies Lobby","saga":"Water 7 Saga","type":"canon","start":313,"end":325,"ongoing":false},{"id":"oceans-dream","name":"Ocean's Dream","saga":"Anime-only filler","type":"filler","start":220,"end":224,"ongoing":false},{"id":"foxys-return","name":"Foxy's Return","saga":"Anime-only filler","type":"filler","start":225,"end":226,"ongoing":false},{"id":"ice-hunter","name":"Ice Hunter","saga":"Anime-only filler","type":"filler","start":326,"end":336,"ongoing":false},{"id":"thriller-bark-arc","name":"Thriller Bark","saga":"Thriller Bark Saga","type":"canon","start":337,"end":381,"ongoing":false},{"id":"spa-island","name":"Spa Island","saga":"Anime-only filler","type":"filler","start":382,"end":384,"ongoing":false},{"id":"sabaody","name":"Sabaody Archipelago","saga":"Summit War Saga","type":"canon","start":385,"end":405,"ongoing":false},{"id":"amazon-lily","name":"Amazon Lily","saga":"Summit War Saga","type":"canon","start":408,"end":421,"ongoing":false},{"id":"impel-down","name":"Impel Down","saga":"Summit War Saga","type":"canon","start":422,"end":452,"ongoing":false},{"id":"marineford","name":"Marineford","saga":"Summit War Saga","type":"canon","start":457,"end":489,"ongoing":false},{"id":"post-war","name":"Post-War","saga":"Summit War Saga","type":"canon","start":490,"end":516,"ongoing":false},{"id":"little-east-blue","name":"Little East Blue","saga":"Anime-only filler","type":"filler","start":426,"end":429,"ongoing":false},{"id":"return-sabaody","name":"Return to Sabaody","saga":"Fish-Man Island Saga","type":"canon","start":517,"end":522,"ongoing":false},{"id":"fishman-island-arc","name":"Fish-Man Island","saga":"Fish-Man Island Saga","type":"canon","start":523,"end":574,"ongoing":false},{"id":"zs-ambition","name":"Z's Ambition","saga":"Anime-only filler","type":"filler","start":575,"end":578,"ongoing":false},{"id":"punk-hazard","name":"Punk Hazard","saga":"Dressrosa Saga","type":"canon","start":579,"end":625,"ongoing":false},{"id":"dressrosa-arc","name":"Dressrosa","saga":"Dressrosa Saga","type":"canon","start":629,"end":746,"ongoing":false},{"id":"caesar-retrieval","name":"Caesar Retrieval","saga":"Anime-only filler","type":"filler","start":626,"end":628,"ongoing":false},{"id":"zou","name":"Zou","saga":"Whole Cake Island Saga","type":"canon","start":751,"end":779,"ongoing":false},{"id":"whole-cake-island","name":"Whole Cake Island","saga":"Whole Cake Island Saga","type":"canon","start":783,"end":877,"ongoing":false},{"id":"levely","name":"Levely / Reverie","saga":"Whole Cake Island Saga","type":"canon","start":878,"end":889,"ongoing":false},{"id":"silver-mine","name":"Silver Mine","saga":"Anime-only filler","type":"filler","start":747,"end":750,"ongoing":false},{"id":"marine-rookie","name":"Marine Rookie","saga":"Anime-only filler","type":"filler","start":780,"end":782,"ongoing":false},{"id":"wano-country","name":"Wano Country","saga":"Wano Country Saga","type":"canon","start":890,"end":1085,"ongoing":false},{"id":"cidre-guild","name":"Cidre Guild","saga":"Anime-only filler","type":"filler","start":895,"end":896,"ongoing":false},{"id":"utas-past","name":"Uta's Past","saga":"Anime-only filler","type":"filler","start":1029,"end":1030,"ongoing":false},{"id":"egghead","name":"Egghead","saga":"Final Saga","type":"canon","start":1086,"end":1155,"ongoing":false},{"id":"elbaph","name":"Elbaph","saga":"Final Saga","type":"canon","start":1156,"end":1180,"ongoing":true}];
+const opOpenSagas=new Set();
+const opOpenArcs=new Set();
+const opGroups=[...new Map(OP_ARCS.map(a=>[a.saga,a])).values()].map(a=>a.saga);
+function onePieceEntry(){
+  let entry=catalogue.find(x=>x.kind==='anime'&&[x.title,...(x.searchTerms||[])].some(n=>String(n||'').toLowerCase().replace(/[^a-z0-9]/g,'')==='onepiece'));
+  if(!entry){
+    entry={id:'one-piece-local',title:'One Piece',searchTerms:['One Piece','ワンピース'],kind:'anime',meta:'TV · Adventure · Fantasy',episodes:1180,localEpisodeCount:true,emoji:'☠️',tone:'blue',essential:true,seasons:[]};
+    catalogue.unshift(entry);
+    if(!state[entry.id])state[entry.id]={status:'planned',watched:0};
+  }
+  return entry;
+}
+function opProgress(entry){
+  const p=state[entry.id]||(state[entry.id]={status:'planned',watched:0});
+  p.arcProgress=p.arcProgress||{};
+  return p.arcProgress;
+}
+function opArcWatched(progress,arc){
+  const row=progress[arc.id];
+  return Array.isArray(row?.watchedEpisodes)?row.watchedEpisodes.filter(n=>Number.isInteger(n)&&n>=arc.start&&n<=arc.end):[];
+}
+function opPanel(entry){
+  const progress=opProgress(entry);
+  const total=OP_ARCS.reduce((n,a)=>n+a.end-a.start+1,0);
+  const watched=OP_ARCS.reduce((n,a)=>n+opArcWatched(progress,a).length,0);
+  const pct=total?Math.round(watched/total*100):0;
+  const groups=[...new Set(OP_ARCS.map(a=>a.saga))];
+  return '<section class="op-arc-tracker"><div class="op-arc-head"><div><strong>One Piece Arc Tracker</strong><small>Otavelle database · '+OP_ARCS.filter(a=>a.type==='canon').length+' story arcs · '+OP_ARCS.filter(a=>a.type==='filler').length+' filler arcs</small></div><span>'+watched+' / '+total+' arc episodes</span></div><div class="op-arc-progress"><i style="width:'+pct+'%"></i></div>'+
+    groups.map((saga,index)=>{
+      const list=OP_ARCS.filter(a=>a.saga===saga);
+      const groupTotal=list.reduce((n,a)=>n+a.end-a.start+1,0);
+      const groupWatched=list.reduce((n,a)=>n+opArcWatched(progress,a).length,0);
+      const open=opOpenSagas.has(saga);
+      return '<div class="op-saga"><button class="op-saga-toggle" onclick=\'window.otavelleToggleSaga('+JSON.stringify(saga)+')\'><span>'+saga+'</span><span>'+groupWatched+' / '+groupTotal+' <b>'+(open?'−':'+')+'</b></span></button>'+
+        (open?list.map(arc=>{
+          const done=opArcWatched(progress,arc),count=arc.end-arc.start+1,isOpen=opOpenArcs.has(arc.id);
+          return '<div class="op-arc"><button class="op-arc-toggle" onclick=\'window.otavelleToggleArc('+JSON.stringify(arc.id)+')\'><span><i class="'+(arc.type==='filler'?'filler':'canon')+'">'+(arc.type==='filler'?'FILLER':'CANON')+'</i> '+arc.name+(arc.ongoing?' · Ongoing':'')+'</span><span>'+done.length+' / '+count+' <b>'+(isOpen?'−':'+')+'</b></span></button>'+
+            (isOpen?'<div class="op-episodes">'+Array.from({length:count},(_,i)=>{const ep=arc.start+i;return '<label class="op-episode"><input type="checkbox" '+(done.includes(ep)?'checked':'')+' onchange=\'window.otavelleToggleArcEpisode('+JSON.stringify(entry.id)+','+JSON.stringify(arc.id)+','+ep+',this.checked)\'> '+ep+'</label>'}).join('')+'</div>':'')+
+            '</div>';
+        }).join(''):'')+'</div>';
+    }).join('')+
+    '<p class="op-arc-note">Arc progress is saved separately from your existing season and episode progress. Episode ranges are a locally stored snapshot and can be updated as the anime continues.</p></section>';
+}
+const previousCard=window.card;
+if(typeof previousCard==='function'){
+  window.card=function(x){
+    const html=previousCard(x);
+    const isOnePiece=x.kind==='anime'&&[x.title,...(x.searchTerms||[])].some(n=>String(n||'').toLowerCase().replace(/[^a-z0-9]/g,'')==='onepiece');
+    if(!isOnePiece)return html;
+    const marker='</div></article>',at=html.lastIndexOf(marker);
+    return at<0?html:html.slice(0,at)+opPanel(x)+html.slice(at);
+  };
+}
+window.otavelleToggleSaga=function(saga){if(opOpenSagas.has(saga))opOpenSagas.delete(saga);else opOpenSagas.add(saga);renderCurrent()};
+window.otavelleToggleArc=function(id){if(opOpenArcs.has(id))opOpenArcs.delete(id);else opOpenArcs.add(id);renderCurrent()};
+window.otavelleToggleArcEpisode=function(entryId,arcId,episode,checked){
+  const entry=catalogue.find(x=>String(x.id)===String(entryId));
+  const arc=OP_ARCS.find(x=>x.id===arcId);
+  if(!entry||!arc||!Number.isInteger(episode)||episode<arc.start||episode>arc.end)return;
+  const progress=opProgress(entry);
+  const row=progress[arcId]||(progress[arcId]={watchedEpisodes:[]});
+  const watched=new Set(Array.isArray(row.watchedEpisodes)?row.watchedEpisodes:[]);
+  if(checked)watched.add(episode);else watched.delete(episode);
+  row.watchedEpisodes=[...watched].sort((a,b)=>a-b);
+  save();renderCurrent();
+};
+const style=document.createElement('style');
+style.textContent=`
+.op-arc-tracker{margin-top:14px;padding:12px;border:1px solid #383250;border-radius:12px;background:#0d0d1b}
+.op-arc-head{display:flex;justify-content:space-between;gap:8px;align-items:center;font-size:11px}
+.op-arc-head strong{display:block;color:#f7f5ff;font-size:13px}
+.op-arc-head small{display:block;color:#aaa6c3;font-size:10px}
+.op-arc-head>span{color:#c5b4ff;white-space:nowrap;font-size:10px}
+.op-arc-progress{height:5px;background:#302d49;border-radius:8px;overflow:hidden;margin:10px 0}
+.op-arc-progress i{display:block;height:100%;background:linear-gradient(90deg,#a18aff,#ed91d1)}
+.op-saga{border-top:1px solid #292640}
+.op-saga-toggle,.op-arc-toggle{width:100%;display:flex;justify-content:space-between;align-items:center;gap:8px;text-align:left;border:0;background:transparent;color:#eeeafc;padding:10px 2px;font-size:11px}
+.op-saga-toggle{font-weight:700}.op-saga-toggle span:last-child,.op-arc-toggle span:last-child{color:#aaa6c3;white-space:nowrap;font-weight:400}
+.op-saga-toggle b,.op-arc-toggle b{color:#c3adff;margin-left:5px}
+.op-arc{padding-left:9px;border-left:2px solid #39324f}
+.op-arc-toggle{padding:8px 2px;font-size:10px}
+.op-arc-toggle i{font-style:normal;font-size:8px;letter-spacing:.06em;padding:2px 5px;border-radius:5px;margin-right:4px}
+.op-arc-toggle i.canon{background:#283d50;color:#9bcaff}.op-arc-toggle i.filler{background:#493344;color:#ffb8df}
+.op-episodes{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;padding:5px 0 10px}
+.op-episode{display:flex;align-items:center;gap:4px;padding:6px 3px;border-radius:6px;background:#19182a;color:#d8d3ee;font-size:9px}
+.op-episode input{accent-color:#a18aff;width:12px;height:12px;margin:0}
+.op-arc-note{margin:10px 0 0;color:#817d9b;font-size:9px;line-height:1.5}
+@media(max-width:390px){.op-episodes{grid-template-columns:repeat(4,minmax(0,1fr))}.op-arc-head{align-items:flex-start;flex-direction:column}}
+`;
+document.head.appendChild(style);
+window.OTAVELLE_ONE_PIECE_ARCS=OP_ARCS;
+onePieceEntry();
+renderCurrent();
+})();
