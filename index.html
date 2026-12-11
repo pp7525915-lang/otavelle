@@ -257,10 +257,10 @@ function episode(id){
 }
 function notify(msg){$('toast').textContent=msg;$('toast').classList.remove('hidden');setTimeout(()=>$('toast').classList.add('hidden'),2100)}
 let current='home';
-function go(view){current=view;clearTimeout(globalSearchTimer);globalSearchToken++;['homeView','libraryView','journeyView'].forEach(id=>$(id).classList.add('hidden'));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.view===view));$('crumb').textContent=view==='home'?'Home':view==='anime'?'Anime':view==='movies'?'Anime Movies':'My Journey';if(view==='home'){$('homeView').classList.remove('hidden');$('featuredCards').innerHTML=catalogue.slice(0,4).map(card).join('')}else if(view==='journey'){$('journeyView').classList.remove('hidden');$('journeyCards').innerHTML=catalogue.filter(x=>state[x.id].status!=='planned'||state[x.id].watched>0).map(card).join('')||'<div class="empty">Your journey is waiting. Add a title from Anime or Anime Movies to begin.</div>'}else{$('libraryView').classList.remove('hidden');$('libraryTitle').textContent=view==='anime'?'Anime Library':'Anime Movies';$('librarySubtitle').textContent=view==='anime'?'Explore series and keep track of every episode.':'Explore anime films and keep your movie journey together.';renderLibrary();queueGlobalSearch()}}
+function go(view){if(!['home','anime','movies','journey'].includes(view))return;current=view;clearTimeout(globalSearchTimer);globalSearchToken++;globalSearchLoading=false;globalSearchMessage='';['homeView','libraryView','journeyView'].forEach(id=>$(id).classList.add('hidden'));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.view===view));$('crumb').textContent=view==='home'?'Home':view==='anime'?'Anime':view==='movies'?'Anime Movies':'My Journey';if(view==='home'){$('homeView').classList.remove('hidden');$('featuredCards').innerHTML=catalogue.slice(0,4).map(card).join('')}else if(view==='journey'){$('journeyView').classList.remove('hidden');$('journeyCards').innerHTML=catalogue.filter(x=>state[x.id].status!=='planned'||state[x.id].watched>0).map(card).join('')||'<div class="empty">Your journey is waiting. Add a title from Anime or Anime Movies to begin.</div>'}else{$('libraryView').classList.remove('hidden');$('libraryTitle').textContent=view==='anime'?'Anime Library':'Anime Movies';$('librarySubtitle').textContent=view==='anime'?'Explore series and keep track of every episode.':'Explore anime films and keep your movie journey together.';$('searchInput').value='';$('statusFilter').value='all';renderLibrary(view==='anime'?'anime':'movie');queueGlobalSearch()}}
 let globalSearchTimer=null,globalSearchToken=0,globalSearchLoading=false,globalSearchMessage='';
-function renderLibrary(){
-  const kind=current==='anime'?'anime':current==='movies'?'movie':null,term=$('searchInput').value.trim().toLowerCase(),filter=$('statusFilter').value;
+function renderLibrary(kindOverride){
+  const kind=kindOverride||(current==='anime'?'anime':current==='movies'?'movie':null),term=$('searchInput').value.trim().toLowerCase(),filter=$('statusFilter').value;
   if(!kind)return;
   const items=catalogue.filter(x=>x.kind===kind&&[x.title,...(x.searchTerms||[])].some(name=>String(name||'').toLowerCase().includes(term))&&(filter==='all'||state[x.id]?.status===filter)).sort((a,b)=>Number(Boolean(b.essential))-Number(Boolean(a.essential)));
   const emptyMessage=term.length<2?'No titles match your search. Try another title or status.':globalSearchLoading?'Searching Otavelle and AniList…':globalSearchMessage||'No titles found. Try another title.';
@@ -270,8 +270,8 @@ function renderLibrary(){
 async function searchGlobalTitles(){
   const kind=current==='anime'?'anime':'movie',term=$('searchInput').value.trim();
   const token=++globalSearchToken;
-  if(term.length<2){globalSearchLoading=false;renderLibrary();return}
-  globalSearchLoading=true;globalSearchMessage='';renderLibrary();
+  if(term.length<2){globalSearchLoading=false;renderLibrary(kind);return}
+  globalSearchLoading=true;globalSearchMessage='';renderLibrary(kind);
   const formatFilter=kind==='movie'?'format: MOVIE':'format_in: [TV, TV_SHORT, OVA, ONA, SPECIAL]';
   const query=`query ($search:String!) {
     Page(page:1,perPage:20) {
@@ -331,21 +331,21 @@ async function searchGlobalTitles(){
       catalogue.push(entry);
       if(!state[id])state[id]={status:'planned',watched:0};
     });
-    renderLibrary();renderStats();
+    renderLibrary(kind);renderStats();
   }catch(error){
     if(token===globalSearchToken){console.warn('Global AniList search failed.',error);globalSearchMessage='Search is temporarily unavailable. Please try again.'}
-  }finally{if(token===globalSearchToken){globalSearchLoading=false;renderLibrary()}}
+  }finally{if(token===globalSearchToken){globalSearchLoading=false;renderLibrary(kind)}}
 }
 function queueGlobalSearch(){clearTimeout(globalSearchTimer);globalSearchToken++;globalSearchTimer=setTimeout(searchGlobalTitles,450)}
 const cataloguePages={anime:1,movie:1};
 const hasMore={anime:true,movie:true};
 const loading={anime:false,movie:false};
-function renderCurrent(){if(current==='home')$('featuredCards').innerHTML=catalogue.slice(0,4).map(card).join('');if(current==='anime'||current==='movies')renderLibrary();if(current==='journey')go('journey')}
+function renderCurrent(){if(current==='home')$('featuredCards').innerHTML=catalogue.slice(0,4).map(card).join('');if(current==='anime'||current==='movies')renderLibrary(current==='anime'?'anime':'movie');if(current==='journey')go('journey')}
 document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>go(b.dataset.view)));$('loadMore').addEventListener('click',()=>loadCataloguePage(current==='anime'?'anime':'movie'));document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));$('searchInput').addEventListener('input',()=>{renderLibrary();queueGlobalSearch()});$('statusFilter').addEventListener('change',renderLibrary);
 
 async function loadCataloguePage(kind){
   if(loading[kind]||!hasMore[kind])return;
-  loading[kind]=true;renderLibrary();
+  loading[kind]=true;if(current===(kind==='anime'?'anime':'movies'))renderLibrary(kind);
   const page=cataloguePages[kind];
   const formatFilter=kind==='movie'?'format: MOVIE':'format_in: [TV, TV_SHORT, OVA, ONA, SPECIAL]';
   const query=`query ($page:Int!) {
@@ -427,7 +427,7 @@ async function loadCataloguePage(kind){
     notify('Could not load titles. Please try again.');
   }finally{
     loading[kind]=false;
-    if(current===kind)renderLibrary();
+    if(current===(kind==='anime'?'anime':'movies'))renderLibrary(kind);
   }
 }
 
