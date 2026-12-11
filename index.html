@@ -435,6 +435,43 @@ const essentialAnimeTitles=[
   'Jujutsu Kaisen','Haikyu!!','Fullmetal Alchemist: Brotherhood',
   'Sword Art Online','One-Punch Man','Tokyo Ghoul','Re:ZERO -Starting Life in Another World-'
 ];
+
+// Built-in catalogue keeps the library usable when AniList is slow or offline.
+// Episode totals are intentionally left unknown until verified metadata arrives.
+function ensureLocalCatalogueFallback(){
+  const animeTitles=[
+    'One Piece','Naruto','Naruto Shippuden','Boruto: Naruto Next Generations',
+    'Detective Conan','Bleach','Bleach: Thousand-Year Blood War',
+    'Dragon Ball','Dragon Ball Z','Dragon Ball Super','Pokémon',
+    'Fairy Tail','Black Clover','Hunter x Hunter','JoJo\'s Bizarre Adventure',
+    'Gintama','My Hero Academia','Attack on Titan','Demon Slayer: Kimetsu no Yaiba',
+    'Jujutsu Kaisen','Haikyu!!','Fullmetal Alchemist: Brotherhood',
+    'Sword Art Online','One-Punch Man','Tokyo Ghoul','Re:ZERO -Starting Life in Another World-',
+    'Death Note','Steins;Gate','Code Geass','Your Lie in April',
+    'Mob Psycho 100','Chainsaw Man','Vinland Saga','Dr. STONE',
+    'The Apothecary Diaries','Frieren: Beyond Journey’s End','Solo Leveling',
+    'SPY x FAMILY','Violet Evergarden'
+  ];
+  const movieTitles=[
+    'A Whisker Away','Weathering With You','The Boy and the Heron',
+    'Princess Mononoke','Howl’s Moving Castle','My Neighbor Totoro',
+    'The Garden of Words','The Girl Who Leapt Through Time',
+    'I Want to Eat Your Pancreas','Josee, the Tiger and the Fish'
+  ];
+  const add=(title,kind,index)=>{
+    const key=title.toLowerCase().replace(/[^a-z0-9]/g,'');
+    if(catalogue.some(item=>item.kind===kind&&[item.title,...(item.searchTerms||[])].some(name=>String(name||'').toLowerCase().replace(/[^a-z0-9]/g,'')===key)))return;
+    const id='local-'+kind+'-'+key;
+    catalogue.push({
+      id,title,kind,searchTerms:[title],essential:true,
+      meta:kind==='movie'?'Anime Film · Details loading':'Anime · Details loading',
+      episodes:null,emoji:kind==='movie'?'🎬':'✦',tone:index%3===0?'blue':index%3===1?'pink':''
+    });
+    if(!state[id])state[id]={status:'planned',watched:0};
+  };
+  animeTitles.forEach((title,index)=>add(title,'anime',index));
+  movieTitles.forEach((title,index)=>add(title,'movie',index));
+}
 async function loadEssentialAnime(){
   const normalize=value=>String(value||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
   const fields=`media(type:ANIME,isAdult:false,sort:SEARCH_MATCH){
@@ -537,7 +574,8 @@ async function resolveStarterPosters(){
   renderCurrent();
 }
 
-// Initialise only after catalogue data and loading state have been declared.
+// Render a usable local catalogue immediately; network metadata is an enhancement.
+ensureLocalCatalogueFallback();
 renderStats();
 go('home');
 loadCataloguePage('anime');
