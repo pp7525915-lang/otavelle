@@ -75,6 +75,63 @@
       .card h3{font-size:15px;min-height:0}
     }
 
+  
+    /* Episode checklist repair: prevent checkbox/number wrapping */
+    .episode-grid{
+      display:grid!important;
+      grid-template-columns:repeat(auto-fill,minmax(76px,1fr));
+      gap:7px;
+      max-height:190px;
+      overflow-y:auto;
+      overflow-x:hidden;
+      padding:3px 4px 4px 0;
+      margin-top:10px;
+      align-content:start;
+      scrollbar-width:thin;
+      scrollbar-color:#62528e #171629;
+    }
+    .episode-item{
+      box-sizing:border-box;
+      display:flex!important;
+      flex-direction:row!important;
+      align-items:center!important;
+      justify-content:flex-start!important;
+      gap:8px!important;
+      width:100%;
+      min-width:0;
+      min-height:39px;
+      padding:8px 10px!important;
+      white-space:nowrap!important;
+      overflow:hidden;
+      border:1px solid #393451!important;
+      border-radius:10px!important;
+      background:#171629!important;
+      color:var(--text);
+      font-size:12px!important;
+      line-height:1!important;
+      cursor:pointer;
+    }
+    .episode-item input{
+      appearance:auto;
+      display:block;
+      flex:0 0 16px;
+      width:16px!important;
+      height:16px!important;
+      margin:0!important;
+      accent-color:#a18aff;
+    }
+    .episode-item:has(input:checked){
+      background:#30264d!important;
+      border-color:#9b83e5!important;
+    }
+    .episode-grid.hidden{display:none!important}
+    .card{min-width:0}
+    .card-body{min-width:0}
+    @media(max-width:700px){
+      .episode-grid{grid-template-columns:repeat(auto-fill,minmax(70px,1fr));gap:6px;max-height:170px}
+      .episode-item{min-height:38px;padding:8px!important;font-size:11px!important}
+    }
+
   </style>
 </head>
 <body>
