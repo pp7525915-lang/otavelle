@@ -37,7 +37,7 @@ function opPanel(entry){
   const watched=watchedEpisodes.size;
   const pct=total?Math.round(watched/total*100):0;
   const groups=[...new Set(OP_ARCS.map(a=>a.saga))];
-  return '<section class="op-arc-tracker"><div class="op-arc-head"><div><strong>Franchise &amp; Arc Tracker</strong><small>One Piece · 1 series · '+groups.length+' sagas · '+OP_ARCS.filter(a=>a.type==='canon').length+' story arcs · '+OP_ARCS.filter(a=>a.type==='filler').length+' filler arcs</small></div><span>'+watched+' / '+total+' episodes watched</span></div><div class="op-franchise-summary"><div><b>1,180</b><span>Series episodes</span></div><div><b>'+groups.length+'</b><span>Sagas</span></div><div><b>'+OP_ARCS.filter(a=>a.type==='canon').length+'</b><span>Canon arcs</span></div><div><b>'+OP_ARCS.filter(a=>a.type==='filler').length+'</b><span>Filler arcs</span></div></div><div class="op-arc-progress"><i style="width:'+pct+'%"></i></div>'+
+  return '<section class="op-arc-tracker"><div class="op-arc-head"><div><strong>One Piece — Arc Seasons</strong><small>One Piece · 1 series · '+groups.length+' sagas · '+OP_ARCS.filter(a=>a.type==='canon').length+' story arcs · '+OP_ARCS.filter(a=>a.type==='filler').length+' filler arcs</small></div><span>'+watched+' / '+total+' episodes watched</span></div><div class="op-franchise-summary"><div><b>1,180</b><span>Series episodes</span></div><div><b>'+groups.length+'</b><span>Sagas</span></div><div><b>'+OP_ARCS.filter(a=>a.type==='canon').length+'</b><span>Canon arcs</span></div><div><b>'+OP_ARCS.filter(a=>a.type==='filler').length+'</b><span>Filler arcs</span></div></div><div class="op-arc-progress"><i style="width:'+pct+'%"></i></div>'+
     groups.map((saga,index)=>{
       const list=OP_ARCS.filter(a=>a.saga===saga);
       const groupEpisodes=new Set(list.flatMap(a=>Array.from({length:a.end-a.start+1},(_,i)=>a.start+i)));
@@ -53,7 +53,7 @@ function opPanel(entry){
             '</div>';
         }).join(''):'')+'</div>';
     }).join('')+
-    '<p class="op-arc-note">One Piece is tracked as one franchise and one series, with progress broken down by saga and arc. Your existing arc checkmarks are preserved. Episode ranges are maintained in Otavelle’s local database and can be updated as new episodes release.</p></section>';
+    '<p class="op-arc-note">Every arc is listed as its own named season. Open a season to mark episodes watched. Your existing arc checkmarks are preserved.</p></section>';
 }
 const previousCard=window.card;
 if(typeof previousCard==='function'){
