@@ -252,7 +252,7 @@ function episode(id){
 }
 function notify(msg){$('toast').textContent=msg;$('toast').classList.remove('hidden');setTimeout(()=>$('toast').classList.add('hidden'),2100)}
 let current='home';
-function go(view){if(!['home','anime','movies','journey'].includes(view))return;current=view;['homeView','libraryView','journeyView'].forEach(id=>$(id).classList.add('hidden'));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.view===view));$('crumb').textContent=view==='home'?'Home':view==='anime'?'Anime':view==='movies'?'Anime Movies':'My Journey';if(view==='home'){$('homeView').classList.remove('hidden');$('featuredCards').innerHTML=catalogue.slice(0,4).map(card).join('')}else if(view==='journey'){$('journeyView').classList.remove('hidden');$('journeyCards').innerHTML=catalogue.filter(x=>state[x.id].status!=='planned'||state[x.id].watched>0).map(card).join('')||'<div class="empty">Your journey is waiting. Add a title from Anime or Anime Movies to begin.</div>'}else{$('libraryView').classList.remove('hidden');$('libraryTitle').textContent=view==='anime'?'Anime Library':'Anime Movies';$('librarySubtitle').textContent=view==='anime'?'Explore series and keep track of every episode.':'Explore anime films and keep your movie journey together.';$('searchInput').value='';$('statusFilter').value='all';renderLibrary(view==='anime'?'anime':'movie');queueGlobalSearch()}}
+function go(view){if(!['home','anime','movies','journey'].includes(view))return;current=view;['homeView','libraryView','journeyView'].forEach(id=>$(id).classList.add('hidden'));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.view===view));$('crumb').textContent=view==='home'?'Home':view==='anime'?'Anime':view==='movies'?'Anime Movies':'My Journey';if(view==='home'){$('homeView').classList.remove('hidden');$('featuredCards').innerHTML=catalogue.slice(0,4).map(card).join('')}else if(view==='journey'){$('journeyView').classList.remove('hidden');$('journeyCards').innerHTML=catalogue.filter(x=>state[x.id].status!=='planned'||state[x.id].watched>0).map(card).join('')||'<div class="empty">Your journey is waiting. Add a title from Anime or Anime Movies to begin.</div>'}else{$('libraryView').classList.remove('hidden');$('libraryTitle').textContent=view==='anime'?'Anime Library':'Anime Movies';$('librarySubtitle').textContent=view==='anime'?'Explore series and keep track of every episode.':'Explore anime films and keep your movie journey together.';$('searchInput').value='';$('statusFilter').value='all';renderLibrary(view==='anime'?'anime':'movie')}}
 
 function renderLibrary(kindOverride){
   const kind=kindOverride||(current==='anime'?'anime':current==='movies'?'movie':null),term=$('searchInput').value.trim().toLowerCase(),filter=$('statusFilter').value;
@@ -260,18 +260,12 @@ function renderLibrary(kindOverride){
   const items=catalogue.filter(x=>x.kind===kind&&[x.title,...(x.searchTerms||[])].some(name=>String(name||'').toLowerCase().includes(term))&&(filter==='all'||state[x.id]?.status===filter)).sort((a,b)=>Number(Boolean(b.essential))-Number(Boolean(a.essential)));
   const emptyMessage='No titles match your search. Try another title or status.';
   $('libraryCards').innerHTML=items.map(card).join('')||'<div class="empty">'+emptyMessage+'</div>';
-  const more=$('loadMore');if(more){more.disabled=loading[kind]||!hasMore[kind];more.textContent=loading[kind]?'Loading…':hasMore[kind]?'Load more '+(kind==='anime'?'anime':'anime movies'):'You have reached the end of this catalogue page.'}
+  const more=$('loadMore');if(more){more.hidden=true;more.disabled=true}
 }
-function queueGlobalSearch(){}
-const cataloguePages={anime:1,movie:1};
 const hasMore={anime:false,movie:false};
 const loading={anime:false,movie:false};
 function renderCurrent(){if(current==='home')$('featuredCards').innerHTML=catalogue.slice(0,4).map(card).join('');if(current==='anime'||current==='movies')renderLibrary(current==='anime'?'anime':'movie');if(current==='journey')go('journey')}
-document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>go(b.dataset.view)));$('loadMore').addEventListener('click',()=>loadCataloguePage(current==='anime'?'anime':'movie'));document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));$('searchInput').addEventListener('input',()=>{renderLibrary();queueGlobalSearch()});$('statusFilter').addEventListener('change',renderLibrary);
-
-function loadCataloguePage(kind){
-  notify('More titles will be added to Otavelle’s own catalogue.');
-}
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>go(b.dataset.view)));document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));$('searchInput').addEventListener('input',renderLibrary);$('statusFilter').addEventListener('change',renderLibrary);
 
 // Otavelle-owned local catalogue; no external catalogue provider.
 // Built-in catalogue keeps the library usable while Otavelle's own catalogue grows.
@@ -310,7 +304,7 @@ function ensureLocalCatalogueFallback(){
   animeTitles.forEach((title,index)=>add(title,'anime',index));
   movieTitles.forEach((title,index)=>add(title,'movie',index));
 }
-// Render the local catalogue immediately. Remote requests only enrich it; they never decide whether it appears.
+// Render the Otavelle-owned local catalogue immediately.
 ensureLocalCatalogueFallback();
 renderStats();
 go('home');
