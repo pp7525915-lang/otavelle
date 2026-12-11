@@ -129,7 +129,7 @@ async function loadCataloguePage(kind){
         poster:item.coverImage?.extraLarge||item.coverImage?.large||'',
         emoji:kind==='movie'?'🎬':'✦',tone:''
       });
-      state[id]={status:'planned',watched:0};
+      if(!state[id])state[id]={status:'planned',watched:0};
     });
     cataloguePages[kind]=page+1;
     hasMore[kind]=Boolean(pageData?.pageInfo?.hasNextPage);
