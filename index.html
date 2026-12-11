@@ -438,7 +438,7 @@ async function loadEssentialAnime(){
   const fields=`media(type:ANIME,isAdult:false,sort:SEARCH_MATCH){
     id title { romaji english native } format episodes genres
     coverImage { extraLarge large medium } bannerImage startDate { year month }
-    relations { edges { relationType node { id type format episodes title { romaji english } coverImage { extraLarge large medium } startDate { year month } } } }
+
   }`;
   const aliases=essentialAnimeTitles.map((title,index)=>`essential${index}: Page(page:1,perPage:5){ ${fields.replace('media(type:',`media(search:${JSON.stringify(title)},type:`)} }`).join(String.fromCharCode(10));
   const query=`query { ${aliases} }`;
@@ -458,9 +458,7 @@ async function loadEssentialAnime(){
       const id='anilist-'+item.id;
       const title=item.title?.english||item.title?.romaji||item.title?.native||wanted;
       const names=[item.title?.english,item.title?.romaji,item.title?.native].filter(Boolean);
-      const related=(item.relations?.edges||[])
-        .filter(edge=>['PREQUEL','SEQUEL'].includes(edge.relationType)&&edge.node?.type==='ANIME'&&['TV','TV_SHORT','ONA'].includes(edge.node.format))
-        .map(edge=>({id:String(edge.node.id),title:edge.node.title?.english||edge.node.title?.romaji||'Related series',episodes:Number.isFinite(edge.node.episodes)&&edge.node.episodes>0?edge.node.episodes:null,format:edge.node.format,year:edge.node.startDate?.year||null,month:edge.node.startDate?.month||null,poster:edge.node.coverImage?.large||edge.node.coverImage?.extraLarge||edge.node.coverImage?.medium||''}));
+      const related=[];
       let target=catalogue.find(entry=>entry.kind==='anime'&&(String(entry.id)===id||normalize(entry.title)===normalize(title)||(entry.searchTerms||[]).some(name=>normalize(name)===normalize(title))));
       if(!target)target=catalogue.find(entry=>entry.kind==='anime'&&names.some(name=>normalize(entry.title)===normalize(name)||(entry.searchTerms||[]).some(existing=>normalize(existing)===normalize(name))));
       if(target){
