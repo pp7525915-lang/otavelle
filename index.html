@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090914">
+  <meta name="description" content="Otavelle — Your Journey. Your Worlds. Your Story. Track your anime and anime movie journey.">
+  <title>Otavelle — Your Journey, Your Worlds, Your Story</title>
+  <style>
+    :root{color-scheme:dark;--bg:#090914;--panel:#111122;--panel2:#17172c;--line:#292943;--text:#f5f3ff;--muted:#a6a3bd;--purple:#9a7bff;--pink:#ec83c9;--blue:#72a8ff}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% -15%,#302052 0,transparent 42%),radial-gradient(ellipse at 0 35%,#151c3c 0,transparent 35%),var(--bg);color:var(--text);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+    button,input{font:inherit}button{cursor:pointer}.shell{display:grid;grid-template-columns:240px minmax(0,1fr);min-height:100vh}.sidebar{border-right:1px solid var(--line);padding:28px 18px;background:#0b0b18d9;position:sticky;top:0;height:100vh;display:flex;flex-direction:column}.brand{display:flex;align-items:center;gap:12px;padding:0 10px 35px}.mark{width:38px;height:38px;border-radius:13px;background:linear-gradient(135deg,#8c6bff,#e27cc9 65%,#6caaff);display:grid;place-items:center;font-size:21px;box-shadow:0 0 28px #9b76ff55}.brand strong{font-size:20px;letter-spacing:.04em}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.19em;text-transform:uppercase}
+    .nav-label{color:#77748f;font-size:10px;letter-spacing:.18em;text-transform:uppercase;padding:0 12px;margin:5px 0 10px}.nav{display:grid;gap:6px}.nav button{border:0;background:transparent;color:var(--muted);text-align:left;padding:11px 13px;border-radius:11px;display:flex;align-items:center;gap:12px}.nav button:hover,.nav button.active{background:#24213d;color:white}.nav button.active{box-shadow:inset 3px 0 var(--purple)}.nav .ico{width:20px;text-align:center;font-size:17px}.sidebar-note{margin-top:auto;border:1px solid var(--line);background:linear-gradient(145deg,#211b3b,#111326);border-radius:15px;padding:15px;color:var(--muted);font-size:12px}.sidebar-note b{color:#fff;display:block;margin-bottom:5px}
+    main{min-width:0;padding:28px clamp(18px,4vw,56px) 60px;max-width:1600px;width:100%;margin:auto}.topbar{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:34px}.crumb{color:var(--muted);font-size:13px}.crumb b{color:#fff}.profile{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:13px}.avatar{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#7757db,#e58bc6);color:white;font-weight:700}
+    .hero{position:relative;overflow:hidden;border:1px solid #4b3d70;border-radius:23px;padding:clamp(24px,4vw,44px);background:linear-gradient(112deg,#211b3d 0%,#171a36 55%,#18213b 100%);margin-bottom:26px}.hero:after{content:"✦";position:absolute;right:8%;top:-48px;font-size:220px;line-height:1;color:#b9a0ff13;text-shadow:0 0 50px #a58aff55}.eyebrow{color:#c2adff;font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:700}.hero h1{font-size:clamp(30px,4.5vw,49px);line-height:1.12;max-width:650px;margin:12px 0}.hero p{color:#c2bfd8;max-width:560px;margin:0 0 23px}.actions{display:flex;flex-wrap:wrap;gap:10px}.btn{border:1px solid #ffffff28;border-radius:10px;padding:10px 16px;color:white;background:#ffffff0d}.btn.primary{background:linear-gradient(100deg,#8869f3,#bd76d8);border:0;font-weight:700}.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin:28px 0 15px}.section-head h2{margin:0;font-size:19px}.section-head p{margin:3px 0 0;color:var(--muted);font-size:12px}.text-btn{border:0;background:none;color:#c3aaff;font-size:13px}
+    .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}.stat{background:#111122d9;border:1px solid var(--line);border-radius:15px;padding:17px}.stat span{color:var(--muted);font-size:12px}.stat strong{display:block;font-size:26px;margin-top:4px}.stat em{font-style:normal;color:#bba7ff;font-size:11px}
+    .cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}.card{min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:15px;overflow:hidden;transition:transform .18s,border-color .18s}.card:hover{transform:translateY(-3px);border-color:#6e5b9c}.poster{height:155px;display:grid;place-items:center;font-size:43px;position:relative;background:linear-gradient(145deg,#34305c,#1b294b)}.poster.pink{background:linear-gradient(145deg,#553354,#30294f)}.poster.blue{background:linear-gradient(145deg,#25476a,#28274f)}.poster.gold{background:linear-gradient(145deg,#66513a,#342a50)}.poster small{position:absolute;top:10px;left:10px;border:1px solid #ffffff35;background:#080817aa;padding:4px 8px;border-radius:20px;font-size:10px;color:#eee}.card-body{padding:12px}.card h3{margin:0 0 4px;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.card p{margin:0;color:var(--muted);font-size:11px}.progress{height:5px;background:#292840;border-radius:8px;margin:12px 0 6px;overflow:hidden}.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--purple),var(--pink));border-radius:8px}.card-foot{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:10px}.empty{border:1px dashed #48425f;border-radius:15px;padding:28px;text-align:center;color:var(--muted);grid-column:1/-1}.hidden{display:none!important}.library-tools{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0}.search{background:var(--panel);border:1px solid var(--line);border-radius:10px;color:white;padding:10px 13px;min-width:min(100%,260px);outline:none}.search:focus{border-color:var(--purple)}.filter{border:1px solid var(--line);border-radius:10px;padding:9px 12px;color:var(--muted);background:var(--panel)}
+    .footer{color:#77748f;font-size:11px;text-align:center;margin-top:45px}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#292344;border:1px solid #65548c;color:#fff;padding:10px 16px;border-radius:12px;box-shadow:0 10px 35px #0008;z-index:5}
+    @media(max-width:1000px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:700px){.shell{display:block}.sidebar{height:auto;position:sticky;z-index:3;top:0;padding:10px 14px;border-right:0;border-bottom:1px solid var(--line);display:block}.brand{padding:0 5px 9px}.brand .mark{width:31px;height:31px}.brand strong{font-size:17px}.nav-label,.sidebar-note{display:none}.nav{display:flex;overflow:auto;gap:4px}.nav button{white-space:nowrap;padding:8px 10px;font-size:12px}.nav .ico{display:none}main{padding:19px 15px 45px}.topbar{margin-bottom:18px}.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.poster{height:130px}.hero{border-radius:17px}.profile span{display:none}}
+    @media(max-width:380px){.stats{gap:8px}.stat{padding:12px}.stat strong{font-size:22px}.cards{grid-template-columns:1fr 1fr}.poster{height:110px}}
+  </style>
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="mark">✦</div><div><strong>OTAVELLE</strong><small>Your story, in worlds</small></div></div>
+    <div class="nav-label">Your space</div>
+    <nav class="nav" aria-label="Main navigation">
+      <button class="active" data-view="home"><span class="ico">⌂</span>Home</button>
+      <button data-view="anime"><span class="ico">✧</span>Anime</button>
+      <button data-view="movies"><span class="ico">▣</span>Anime Movies</button>
+      <button data-view="journey"><span class="ico">◷</span>My Journey</button>
+    </nav>
+    <div class="sidebar-note"><b>Every story leaves a mark.</b>Keep your watch journey together, one episode and one film at a time.</div>
+  </aside>
+  <main>
+    <div class="topbar"><div class="crumb">Your space&nbsp; / &nbsp;<b id="crumb">Home</b></div><div class="profile"><span>Welcome to your universe</span><div class="avatar">✦</div></div></div>
+    <section id="homeView">
+      <div class="hero"><div class="eyebrow">A universe of stories</div><h1>Your journey.<br>Your worlds. Your story.</h1><p>One home for the anime you watch, the films you love, and every moment along the way.</p><div class="actions"><button class="btn primary" data-go="anime">Explore anime&nbsp; ↗</button><button class="btn" data-go="movies">Explore anime movies</button></div></div>
+      <div class="section-head"><div><h2>Your journey at a glance</h2><p>Your personal watch universe starts here.</p></div></div>
+      <div class="stats"><div class="stat"><span>Anime in your list</span><strong id="animeCount">0</strong><em>Build your collection</em></div><div class="stat"><span>Episodes watched</span><strong id="episodeCount">0</strong><em>Your progress adds up</em></div><div class="stat"><span>Anime movies watched</span><strong id="movieCount">0</strong><em>Stories on the big screen</em></div><div class="stat"><span>Completed anime</span><strong id="completedCount">0</strong><em>Worlds you've finished</em></div></div>
+      <div class="section-head"><div><h2>Start exploring</h2><p>A few worlds to begin your journey.</p></div><button class="text-btn" data-go="anime">View anime →</button></div>
+      <div class="cards" id="featuredCards"></div>
+    </section>
+    <section id="libraryView" class="hidden">
+      <div class="section-head"><div><h2 id="libraryTitle">Anime</h2><p id="librarySubtitle">Find your next world to explore.</p></div></div>
+      <div class="library-tools"><input class="search" id="searchInput" type="search" placeholder="Search titles…" aria-label="Search titles"><select class="filter" id="statusFilter" aria-label="Filter by status"><option value="all">All statuses</option><option value="watching">Watching</option><option value="completed">Completed / Watched</option><option value="planned">Plan to watch</option></select></div>
+      <div class="cards" id="libraryCards"></div>
+    </section>
+    <section id="journeyView" class="hidden">
+      <div class="section-head"><div><h2>My Journey</h2><p>Your personal anime and movie watch record.</p></div></div>
+      <div class="stats"><div class="stat"><span>Anime in your list</span><strong id="jAnime">0</strong></div><div class="stat"><span>Episodes watched</span><strong id="jEpisodes">0</strong></div><div class="stat"><span>Movies watched</span><strong id="jMovies">0</strong></div><div class="stat"><span>Completed anime</span><strong id="jCompleted">0</strong></div></div>
+      <div class="section-head"><div><h2>Your library</h2><p>Progress saved in this browser for this prototype.</p></div></div><div class="cards" id="journeyCards"></div>
+    </section>
+    <div class="footer">OTAVELLE · YOUR JOURNEY. YOUR WORLDS. YOUR STORY.</div>
+  </main>
+</div>
+<div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+<script>
+const catalogue = [
+ {id:'frieren',title:'Frieren: Beyond Journey’s End',kind:'anime',meta:'TV · Fantasy · Adventure',episodes:28,emoji:'🌌',tone:'blue'},
+ {id:'solo-leveling',title:'Solo Leveling',kind:'anime',meta:'TV · Action · Fantasy',episodes:25,emoji:'⚔️',tone:'pink'},
+ {id:'spy-family',title:'SPY x FAMILY',kind:'anime',meta:'TV · Comedy · Action',episodes:37,emoji:'🕵️',tone:'gold'},
+ {id:'violet',title:'Violet Evergarden',kind:'anime',meta:'TV · Drama · Fantasy',episodes:13,emoji:'💌',tone:''},
+ {id:'your-name',title:'Your Name',kind:'movie',meta:'Anime Film · Romance · Fantasy',episodes:0,emoji:'☄️',tone:'blue'},
+ {id:'silent-voice',title:'A Silent Voice',kind:'movie',meta:'Anime Film · Drama',episodes:0,emoji:'🌸',tone:'pink'},
+ {id:'spirited-away',title:'Spirited Away',kind:'movie',meta:'Anime Film · Adventure · Fantasy',episodes:0,emoji:'🏮',tone:'gold'},
+ {id:'suzume',title:'Suzume',kind:'movie',meta:'Anime Film · Adventure · Fantasy',episodes:0,emoji:'🚪',tone:''}
+];
+const defaults = Object.fromEntries(catalogue.map(x=>[x.id,{status:'planned',watched:0}]));
+let state;try{state={...defaults,...JSON.parse(localStorage.getItem('otavelle-library')||'{}')}}catch{state={...defaults}}
+const $=id=>document.getElementById(id);
+function save(){localStorage.setItem('otavelle-library',JSON.stringify(state));renderStats()}
+function stats(){const anime=catalogue.filter(x=>x.kind==='anime'),movies=catalogue.filter(x=>x.kind==='movie');return {anime:anime.filter(x=>state[x.id].status!=='planned').length,episodes:anime.reduce((n,x)=>n+state[x.id].watched,0),movies:movies.filter(x=>state[x.id].status==='completed').length,completed:anime.filter(x=>state[x.id].status==='completed').length}}
+function renderStats(){const s=stats();[['animeCount',s.anime],['episodeCount',s.episodes],['movieCount',s.movies],['completedCount',s.completed],['jAnime',s.anime],['jEpisodes',s.episodes],['jMovies',s.movies],['jCompleted',s.completed]].forEach(([id,v])=>$(id).textContent=v)}
+function card(x){const p=state[x.id],pct=x.kind==='anime'?Math.round(p.watched/x.episodes*100):0;return `<article class="card"><div class="poster ${x.tone}"><small>${x.kind==='anime'?'ANIME':'ANIME MOVIE'}</small><span aria-hidden="true">${x.emoji}</span></div><div class="card-body"><h3 title="${x.title}">${x.title}</h3><p>${x.meta}</p>${x.kind==='anime'?'<div class="progress"><i style="width:'+pct+'%"></i></div><div class="card-foot"><span>'+p.watched+' / '+x.episodes+' episodes</span><span>'+pct+'%</span></div>':'<div class="progress"><i style="width:'+(p.status==='completed'?100:0)+'%"></i></div><div class="card-foot"><span>'+ (p.status==='completed'?'Watched':'Not watched yet')+'</span><span>Film</span></div>'}<div style="margin-top:10px"><select class="filter" style="width:100%" aria-label="Update ${x.title} status" onchange="setStatus('${x.id}',this.value)"><option value="planned" ${p.status==='planned'?'selected':''}>Plan to watch</option><option value="watching" ${p.status==='watching'?'selected':''} ${x.kind==='movie'?'disabled':''}>Watching</option><option value="completed" ${p.status==='completed'?'selected':''}>${x.kind==='anime'?'Completed':'Watched'}</option></select></div>${x.kind==='anime'?'<button class="text-btn" style="padding:9px 0 0" onclick="episode(\''+x.id+'\')">Mark next episode watched +</button>':''}</div></article>`}
+function setStatus(id,status){state[id].status=status;if(status==='completed'&&catalogue.find(x=>x.id===id).kind==='anime')state[id].watched=catalogue.find(x=>x.id===id).episodes;save();renderCurrent();notify('Your journey has been updated.')}
+function episode(id){const x=catalogue.find(a=>a.id===id);if(state[id].watched<x.episodes){state[id].watched++;state[id].status=state[id].watched===x.episodes?'completed':'watching';save();renderCurrent();notify('Episode '+state[id].watched+' marked watched.')}else notify('All listed episodes are already watched.')}
+function notify(msg){$('toast').textContent=msg;$('toast').classList.remove('hidden');setTimeout(()=>$('toast').classList.add('hidden'),2100)}
+let current='home';
+function go(view){current=view;['homeView','libraryView','journeyView'].forEach(id=>$(id).classList.add('hidden'));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.view===view));$('crumb').textContent=view==='home'?'Home':view==='anime'?'Anime':view==='movies'?'Anime Movies':'My Journey';if(view==='home'){$('homeView').classList.remove('hidden');$('featuredCards').innerHTML=catalogue.slice(0,4).map(card).join('')}else if(view==='journey'){$('journeyView').classList.remove('hidden');$('journeyCards').innerHTML=catalogue.filter(x=>state[x.id].status!=='planned'||state[x.id].watched>0).map(card).join('')||'<div class="empty">Your journey is waiting. Add a title from Anime or Anime Movies to begin.</div>'}else{$('libraryView').classList.remove('hidden');$('libraryTitle').textContent=view==='anime'?'Anime Library':'Anime Movies';$('librarySubtitle').textContent=view==='anime'?'Explore series and keep track of every episode.':'Explore anime films and keep your movie journey together.';renderLibrary()}}
+function renderLibrary(){const kind=current==='anime'?'anime':'movie',term=$('searchInput').value.toLowerCase(),filter=$('statusFilter').value;const items=catalogue.filter(x=>x.kind===kind&&x.title.toLowerCase().includes(term)&&(filter==='all'||state[x.id].status===filter));$('libraryCards').innerHTML=items.map(card).join('')||'<div class="empty">No titles match your search. Try another title or status.</div>'}
+function renderCurrent(){if(current==='home')$('featuredCards').innerHTML=catalogue.slice(0,4).map(card).join('');if(current==='anime'||current==='movies')renderLibrary();if(current==='journey')go('journey')}
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>go(b.dataset.view)));document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));$('searchInput').addEventListener('input',renderLibrary);$('statusFilter').addEventListener('change',renderLibrary);renderStats();go('home');
+</script>
+</body>
+</html>
