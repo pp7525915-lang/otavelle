@@ -260,7 +260,8 @@ let current='home';
 function go(view){current=view;clearTimeout(globalSearchTimer);globalSearchToken++;['homeView','libraryView','journeyView'].forEach(id=>$(id).classList.add('hidden'));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.view===view));$('crumb').textContent=view==='home'?'Home':view==='anime'?'Anime':view==='movies'?'Anime Movies':'My Journey';if(view==='home'){$('homeView').classList.remove('hidden');$('featuredCards').innerHTML=catalogue.slice(0,4).map(card).join('')}else if(view==='journey'){$('journeyView').classList.remove('hidden');$('journeyCards').innerHTML=catalogue.filter(x=>state[x.id].status!=='planned'||state[x.id].watched>0).map(card).join('')||'<div class="empty">Your journey is waiting. Add a title from Anime or Anime Movies to begin.</div>'}else{$('libraryView').classList.remove('hidden');$('libraryTitle').textContent=view==='anime'?'Anime Library':'Anime Movies';$('librarySubtitle').textContent=view==='anime'?'Explore series and keep track of every episode.':'Explore anime films and keep your movie journey together.';renderLibrary();queueGlobalSearch()}}
 let globalSearchTimer=null,globalSearchToken=0,globalSearchLoading=false,globalSearchMessage='';
 function renderLibrary(){
-  const kind=current==='anime'?'anime':'movie',term=$('searchInput').value.trim().toLowerCase(),filter=$('statusFilter').value;
+  const kind=current==='anime'?'anime':current==='movies'?'movie':null,term=$('searchInput').value.trim().toLowerCase(),filter=$('statusFilter').value;
+  if(!kind)return;
   const items=catalogue.filter(x=>x.kind===kind&&[x.title,...(x.searchTerms||[])].some(name=>String(name||'').toLowerCase().includes(term))&&(filter==='all'||state[x.id]?.status===filter)).sort((a,b)=>Number(Boolean(b.essential))-Number(Boolean(a.essential)));
   const emptyMessage=term.length<2?'No titles match your search. Try another title or status.':globalSearchLoading?'Searching Otavelle and AniList…':globalSearchMessage||'No titles found. Try another title.';
   $('libraryCards').innerHTML=items.map(card).join('')||'<div class="empty">'+emptyMessage+'</div>';
@@ -308,10 +309,12 @@ async function searchGlobalTitles(){
     if(token!==globalSearchToken||current!==(kind==='anime'?'anime':'movies')||$('searchInput').value.trim()!==term)return;
     const results=payload.data?.Page?.media||[];
     results.forEach(item=>{
+      const actualKind=item.format==='MOVIE'?'movie':'anime';
+      if(actualKind!==kind)return;
       const id='anilist-'+item.id;
       const title=item.title?.english||item.title?.romaji||item.title?.native||'Untitled anime';
       const searchTerms=[item.title?.english,item.title?.romaji,item.title?.native].filter(Boolean);
-      const existing=catalogue.find(x=>String(x.id)===id);
+      const existing=catalogue.find(x=>x.kind===kind&&String(x.id)===id);
       const normalized=title.toLowerCase().replace(/[^a-z0-9]/g,'');
       const seeded=catalogue.find(x=>x.kind===kind&&x.title.toLowerCase().replace(/[^a-z0-9]/g,'')===normalized);
       const target=existing||seeded;
@@ -385,8 +388,10 @@ async function loadCataloguePage(kind){
     if(payload.errors?.length)throw new Error(payload.errors[0].message);
     const pageData=payload.data?.Page;
     const existing=new Set(catalogue.map(x=>x.id));
-    const existingTitles=new Set(catalogue.map(x=>x.title.toLowerCase().replace(/[^a-z0-9]/g,'')));
+    const existingTitles=new Set(catalogue.filter(x=>x.kind===kind).map(x=>x.title.toLowerCase().replace(/[^a-z0-9]/g,'')));
     (pageData?.media||[]).forEach(item=>{
+      const actualKind=item.format==='MOVIE'?'movie':'anime';
+      if(actualKind!==kind)return;
       const id='anilist-'+item.id;
       const title=item.title?.english||item.title?.romaji||'Untitled anime';
       const normalizedTitle=title.toLowerCase().replace(/[^a-z0-9]/g,'');
@@ -574,14 +579,15 @@ async function resolveStarterPosters(){
   renderCurrent();
 }
 
-// Render a usable local catalogue immediately; network metadata is an enhancement.
+// Render the local catalogue immediately. Remote requests only enrich it; they never decide whether it appears.
 ensureLocalCatalogueFallback();
 renderStats();
 go('home');
 loadCataloguePage('anime');
 loadCataloguePage('movie');
 loadEssentialAnime();
-resolveStarterPosters();
+// Poster resolution used to issue one sequential request for every local title on startup.
+// Catalogue page results already supply posters, so avoid that request storm.
 </script>
 <script src="one-piece-arcs.js"></script>
 </body>
