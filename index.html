@@ -261,6 +261,7 @@ const hasMore={anime:true,movie:true};
 const loading={anime:false,movie:false};
 function renderCurrent(){if(current==='home')$('featuredCards').innerHTML=catalogue.slice(0,4).map(card).join('');if(current==='anime'||current==='movies')renderLibrary();if(current==='journey')go('journey')}
 document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>go(b.dataset.view)));$('loadMore').addEventListener('click',()=>loadCataloguePage(current==='anime'?'anime':'movie'));document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));$('searchInput').addEventListener('input',renderLibrary);$('statusFilter').addEventListener('change',renderLibrary);renderStats();go('home');loadCataloguePage('anime');loadCataloguePage('movie');
+resolveStarterPosters();
 
 async function loadCataloguePage(kind){
   if(loading[kind]||!hasMore[kind])return;
@@ -315,8 +316,8 @@ async function loadCataloguePage(kind){
       const relatedSeasons=(item.relations?.edges||[]).filter(edge=>['PREQUEL','SEQUEL'].includes(edge.relationType)&&edge.node?.type==='ANIME'&&['TV','TV_SHORT','ONA'].includes(edge.node.format)&&Number.isFinite(edge.node.episodes)&&edge.node.episodes>0).map(edge=>({id:String(edge.node.id),title:edge.node.title?.english||edge.node.title?.romaji||'Untitled season',episodes:edge.node.episodes,format:edge.node.format,year:edge.node.startDate?.year||null,month:edge.node.startDate?.month||null,poster:edge.node.coverImage?.large||edge.node.coverImage?.extraLarge||edge.node.coverImage?.medium||''}));
       const seededTitle=catalogue.find(x=>x.kind===kind&&x.title.toLowerCase().replace(/[^a-z0-9]/g,'')===normalizedTitle);
       if(seededTitle){
-        seededTitle.poster=item.coverImage?.large||item.coverImage?.extraLarge||item.coverImage?.medium||'';
-        seededTitle.posterFallback=item.coverImage?.medium||item.coverImage?.large||'';
+        seededTitle.poster=item.coverImage?.extraLarge||item.coverImage?.large||item.coverImage?.medium||'';
+        seededTitle.posterFallback=item.coverImage?.large||item.coverImage?.medium||'';
         seededTitle.posterBannerFallback=item.bannerImage||'';
         if(Number.isFinite(item.episodes)&&seededTitle.kind==='anime')seededTitle.episodes=item.episodes;
         if(seededTitle.kind==='anime')seededTitle.seasons=buildSeasonGroup(item,relatedSeasons);
@@ -328,8 +329,8 @@ async function loadCataloguePage(kind){
       catalogue.push({
         id,title,kind,meta:[item.format||'ANIME',(item.genres||[]).slice(0,2).join(' · ')].filter(Boolean).join(' · '),
         episodes:Number.isFinite(item.episodes)?item.episodes:null,
-        poster:item.coverImage?.large||item.coverImage?.extraLarge||item.coverImage?.medium||'',
-        posterFallback:item.coverImage?.medium||item.coverImage?.large||'',
+        poster:item.coverImage?.extraLarge||item.coverImage?.large||item.coverImage?.medium||'',
+        posterFallback:item.coverImage?.large||item.coverImage?.medium||'',
         posterBannerFallback:item.bannerImage||'',
         seasons:kind==='anime'?buildSeasonGroup(item,relatedSeasons):[],
         emoji:kind==='movie'?'🎬':'✦',tone:''
@@ -346,6 +347,43 @@ async function loadCataloguePage(kind){
     loading[kind]=false;
     if(current===kind)renderLibrary();
   }
+}
+async function resolveStarterPosters(){
+  const starters=catalogue.filter(item=>!String(item.id).startsWith('anilist-'));
+  const normalize=value=>String(value||'').toLowerCase().normalize('NFKD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9]/g,'');
+  await Promise.all(starters.map(async item=>{
+    try{
+      const query=`query ($search:String!) {
+        Media(search:$search,type:ANIME,isAdult:false,sort:SEARCH_MATCH) {
+          id
+          title { romaji english }
+          coverImage { extraLarge large medium }
+          bannerImage
+        }
+      }`;
+      const response=await fetch('https://graphql.anilist.co',{
+        method:'POST',
+        headers:{'Content-Type':'application/json','Accept':'application/json'},
+        body:JSON.stringify({query,variables:{search:item.title}})
+      });
+      if(!response.ok)return;
+      const payload=await response.json();
+      const matches=payload.data?.Media||[];
+      const exact=matches.find(media=>{
+        const names=[media.title?.english,media.title?.romaji].filter(Boolean);
+        return names.some(name=>normalize(name)===normalize(item.title));
+      });
+      const match=exact||matches.find(media=>{
+        const names=[media.title?.english,media.title?.romaji].filter(Boolean);
+        return names.some(name=>normalize(name).includes(normalize(item.title))||normalize(item.title).includes(normalize(name)));
+      });
+      if(!match)return;
+      item.poster=match.coverImage?.extraLarge||match.coverImage?.large||match.coverImage?.medium||'';
+      item.posterFallback=match.coverImage?.large||match.coverImage?.medium||'';
+      item.posterBannerFallback=match.bannerImage||'';
+    }catch(error){console.warn('Could not resolve starter poster for '+item.title,error)}
+  }));
+  renderCurrent();
 }
 </script>
 </body>
