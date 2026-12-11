@@ -1,5 +1,5 @@
 /* Otavelle-owned One Piece arc tracker data.
- * Episode ranges are stored locally and are independent of AniList.
+ * Episode ranges are stored locally as Otavelle-owned data.
  * Source reference: One Piece API /api/arcs (MIT-licensed fan database).
  * Elbaf range is a snapshot through episode 1180; update this local dataset
  * when new episodes are released. Arc boundary episodes can be shared by arcs.
