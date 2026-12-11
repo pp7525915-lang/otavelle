@@ -262,8 +262,6 @@ function renderLibrary(kindOverride){
   $('libraryCards').innerHTML=items.map(card).join('')||'<div class="empty">'+emptyMessage+'</div>';
   const more=$('loadMore');if(more){more.hidden=true;more.disabled=true}
 }
-const hasMore={anime:false,movie:false};
-const loading={anime:false,movie:false};
 function renderCurrent(){if(current==='home')$('featuredCards').innerHTML=catalogue.slice(0,4).map(card).join('');if(current==='anime'||current==='movies')renderLibrary(current==='anime'?'anime':'movie');if(current==='journey')go('journey')}
 document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>go(b.dataset.view)));document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));$('searchInput').addEventListener('input',renderLibrary);$('statusFilter').addEventListener('change',renderLibrary);
 
@@ -296,7 +294,7 @@ function ensureLocalCatalogueFallback(){
     const id='local-'+kind+'-'+key;
     catalogue.push({
       id,title,kind,searchTerms:[title],essential:true,
-      meta:kind==='movie'?'Anime Film · Details loading':'Anime · Details loading',
+      meta:kind==='movie'?'Anime Film':'Anime Series',
       episodes:null,emoji:kind==='movie'?'🎬':'✦',tone:index%3===0?'blue':index%3===1?'pink':''
     });
     if(!state[id])state[id]={status:'planned',watched:0};
