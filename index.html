@@ -351,7 +351,7 @@ async function loadCataloguePage(kind){
 </body>
 </html>
 async function resolveStarterPosters(){
-  const starters=catalogue.filter(item=>!item.poster);
+  const starters=catalogue.filter(item=>!String(item.id).startsWith('anilist-'));
   const normalize=value=>String(value||'').toLowerCase().normalize('NFKD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9]/g,'');
   await Promise.all(starters.map(async item=>{
     try{
