@@ -338,8 +338,7 @@ const cataloguePages={anime:1,movie:1};
 const hasMore={anime:true,movie:true};
 const loading={anime:false,movie:false};
 function renderCurrent(){if(current==='home')$('featuredCards').innerHTML=catalogue.slice(0,4).map(card).join('');if(current==='anime'||current==='movies')renderLibrary();if(current==='journey')go('journey')}
-document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>go(b.dataset.view)));$('loadMore').addEventListener('click',()=>loadCataloguePage(current==='anime'?'anime':'movie'));document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));$('searchInput').addEventListener('input',()=>{renderLibrary();queueGlobalSearch()});$('statusFilter').addEventListener('change',renderLibrary);renderStats();go('home');loadCataloguePage('anime');loadCataloguePage('movie');loadEssentialAnime();
-resolveStarterPosters();
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>go(b.dataset.view)));$('loadMore').addEventListener('click',()=>loadCataloguePage(current==='anime'?'anime':'movie'));document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));$('searchInput').addEventListener('input',()=>{renderLibrary();queueGlobalSearch()});$('statusFilter').addEventListener('change',renderLibrary);
 
 async function loadCataloguePage(kind){
   if(loading[kind]||!hasMore[kind])return;
@@ -537,6 +536,14 @@ async function resolveStarterPosters(){
   save();
   renderCurrent();
 }
+
+// Initialise only after catalogue data and loading state have been declared.
+renderStats();
+go('home');
+loadCataloguePage('anime');
+loadCataloguePage('movie');
+loadEssentialAnime();
+resolveStarterPosters();
 </script>
 <script src="one-piece-arcs.js"></script>
 </body>
