@@ -116,10 +116,13 @@ async function loadCataloguePage(kind){
     if(payload.errors?.length)throw new Error(payload.errors[0].message);
     const pageData=payload.data?.Page;
     const existing=new Set(catalogue.map(x=>x.id));
+    const existingTitles=new Set(catalogue.map(x=>x.title.toLowerCase().replace(/[^a-z0-9]/g,'')));
     (pageData?.media||[]).forEach(item=>{
       const id='anilist-'+item.id;
-      if(existing.has(id))return;
       const title=item.title?.english||item.title?.romaji||'Untitled anime';
+      const normalizedTitle=title.toLowerCase().replace(/[^a-z0-9]/g,'');
+      if(existing.has(id)||existingTitles.has(normalizedTitle))return;
+      existing.add(id);existingTitles.add(normalizedTitle);
       catalogue.push({
         id,title,kind,meta:[item.format||'ANIME',(item.genres||[]).slice(0,2).join(' · ')].filter(Boolean).join(' · '),
         episodes:Number.isFinite(item.episodes)?item.episodes:null,
