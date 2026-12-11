@@ -259,7 +259,7 @@ let globalSearchTimer=null,globalSearchToken=0,globalSearchLoading=false,globalS
 function renderLibrary(){
   const kind=current==='anime'?'anime':'movie',term=$('searchInput').value.trim().toLowerCase(),filter=$('statusFilter').value;
   const items=catalogue.filter(x=>x.kind===kind&&[x.title,...(x.searchTerms||[])].some(name=>String(name||'').toLowerCase().includes(term))&&(filter==='all'||state[x.id]?.status===filter)).sort((a,b)=>Number(Boolean(b.essential))-Number(Boolean(a.essential)));
-  const emptyMessage=term.length<2?'No titles match your search. Try another title or status.':globalSearchLoading?'Searching AniList…':globalSearchMessage||'No titles found. Try another title.';
+  const emptyMessage=term.length<2?'No titles match your search. Try another title or status.':globalSearchLoading?'Searching Otavelle and AniList…':globalSearchMessage||'No titles found. Try another title.';
   $('libraryCards').innerHTML=items.map(card).join('')||'<div class="empty">'+emptyMessage+'</div>';
   const more=$('loadMore');if(more){more.disabled=loading[kind]||!hasMore[kind];more.textContent=loading[kind]?'Loading…':hasMore[kind]?'Load more '+(kind==='anime'?'anime':'anime movies'):'You have reached the end of this catalogue page.'}
 }
@@ -535,5 +535,6 @@ async function resolveStarterPosters(){
   renderCurrent();
 }
 </script>
+<script src="one-piece-arcs.js"></script>
 </body>
 </html>
