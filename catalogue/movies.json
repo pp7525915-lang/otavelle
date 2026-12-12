@@ -2004,6 +2004,250 @@
         "Fantasy"
       ],
       "posterUrl": "https://posters.onesheet.org/posters/modern/2015/boruto-naruto-the-movie-2015-us-theatrical.jpg"
+    },
+    {
+      "id": "bleach-memories-of-nobody",
+      "title": "Bleach the Movie: Memories of Nobody",
+      "kind": "movie",
+      "searchTerms": [
+        "Bleach the Movie: Memories of Nobody",
+        "Bleach",
+        "Bleach movies",
+        "2006"
+      ],
+      "year": 2006,
+      "meta": "Anime Film · 2006",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-bleach",
+      "franchiseTitle": "Bleach",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.viz.com/anime/movie/bleach-movie-video/video-unit/223",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://bleach-anime.com/news/?id=61696",
+          "fields": [
+            "title",
+            "year",
+            "theatrical_release"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.viz.com/anime/movie/bleach-movie-video/video-unit/223",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://static.zerochan.net/BLEACH.1024.4246996.webp",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "When mysterious spirits known as Blanks appear in the Human World, Ichigo and Rukia meet Senna, a Soul Reaper whose past may hold the key to a threat against both worlds.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://static.zerochan.net/BLEACH.1024.4246996.webp"
+    },
+    {
+      "id": "bleach-diamonddust-rebellion",
+      "title": "Bleach the Movie 2: The DiamondDust Rebellion",
+      "kind": "movie",
+      "searchTerms": [
+        "Bleach the Movie 2: The DiamondDust Rebellion",
+        "Bleach",
+        "Bleach movies",
+        "2007"
+      ],
+      "year": 2007,
+      "meta": "Anime Film · 2007",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-bleach",
+      "franchiseTitle": "Bleach",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://online.aniplex.co.jp/itemxcrnCTAA03.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://bleach-anime.com/news/?id=61696",
+          "fields": [
+            "title",
+            "year",
+            "theatrical_release"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.viz.com/anime/movie/bleach-movie-video/video-unit/227",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://online.aniplex.co.jp/itemxcrnCTAA03.html",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "After a treasured Soul Society artifact is stolen, Tōshirō Hitsugaya disappears and is accused of treason. Ichigo sets out to uncover the truth and clear his ally's name.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://online.aniplex.co.jp/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw641c5734/items/title-H/bleach/PKG/gekijyouban4/600_bleach_hyourinmaru.jpg"
+    },
+    {
+      "id": "bleach-fade-to-black",
+      "title": "Bleach the Movie 3: Fade to Black",
+      "kind": "movie",
+      "searchTerms": [
+        "Bleach the Movie 3: Fade to Black",
+        "Bleach",
+        "Bleach movies",
+        "2008"
+      ],
+      "year": 2008,
+      "meta": "Anime Film · 2008",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-bleach",
+      "franchiseTitle": "Bleach",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://onesheet.org/movie/bleach-the-movie-fade-to-black-2008/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://bleach-anime.com/news/?id=61696",
+          "fields": [
+            "title",
+            "year",
+            "theatrical_release"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.viz.com/anime/movie/bleach-movie-video/video-unit/227",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://onesheet.org/movie/bleach-the-movie-fade-to-black-2008/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A mysterious explosion devastates the Soul Society and causes Rukia to disappear from everyone's memories. Ichigo must find her and uncover who is behind the disturbance.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "posterUrl": "https://posters.onesheet.org/posters/modern/2008/bleach-the-movie-fade-to-black-2008-us-theatrical.jpg"
+    },
+    {
+      "id": "bleach-hell-verse",
+      "title": "Bleach the Movie: Hell Verse",
+      "kind": "movie",
+      "searchTerms": [
+        "Bleach the Movie: Hell Verse",
+        "Bleach",
+        "Bleach movies",
+        "2010"
+      ],
+      "year": 2010,
+      "meta": "Anime Film · 2010",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-bleach",
+      "franchiseTitle": "Bleach",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://onesheet.org/movie/bleach-the-movie-hell-verse-2010/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://bleach-anime.com/news/?id=61696",
+          "fields": [
+            "title",
+            "year",
+            "theatrical_release"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.viz.com/anime/movie/bleach-movie-video/video-unit/229",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://onesheet.org/movie/bleach-the-movie-hell-verse-2010/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "When a group of Sinners kidnaps Ichigo's younger sister and takes her to Hell, Ichigo and his friends venture into the forbidden realm to rescue her.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://posters.onesheet.org/posters/modern/2010/bleach-the-movie-hell-verse-2010-us-theatrical.jpg"
     }
   ]
 }
