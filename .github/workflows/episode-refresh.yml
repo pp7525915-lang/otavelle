@@ -1,4 +1,4 @@
-name: Automatic episode catalogue refresh
+name: Automatic ongoing anime episode refresh
 
 on:
   schedule:
@@ -28,7 +28,7 @@ jobs:
       - name: Check official episode listings
         run: python3 scripts/update_ongoing_anime_episodes.py
 
-      - name: Commit catalogue changes when episodes are added
+      - name: Commit catalogue changes when new episodes are confirmed
         id: commit
         run: |
           git config user.name "github-actions[bot]"
@@ -38,7 +38,7 @@ jobs:
             echo "No new confirmed episodes."
           else
             git add catalogue/anime.json
-            git commit -m "chore: refresh confirmed Black Clover episodes"
+            git commit -m "chore: refresh confirmed ongoing anime episodes"
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
