@@ -3811,12 +3811,12 @@
           "title": "Tanjiro Kamado, Unwavering Resolve Arc",
           "episodeCount": 26,
           "episodeStart": 1,
-          "posterUrl": "https://demonslayer-anime.com/risshihen/assets/img/top/img_main_pc.jpg",
+          "posterUrl": "https://image.tmdb.org/t/p/original/4oy1X4QDgwxmUycIxU7T2VrQkIr.jpg",
           "artwork": {
-            "status": "official_site_image_link",
+            "status": "third_party_poster_reference",
             "creator": null,
             "license": null,
-            "sourceUrl": "https://demonslayer-anime.com/risshihen/",
+            "sourceUrl": "https://www.themoviedb.org/tv/85937/images/posters",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -3826,12 +3826,12 @@
           "title": "Mugen Train Arc (TV)",
           "episodeCount": 7,
           "episodeStart": 27,
-          "posterUrl": "https://demonslayer-anime.com/mugentrainarc/assets/img/kv.jpg",
+          "posterUrl": "https://static.animecorner.me/2021/09/demon-slayer-mugen-train-arc-tv-anime-scaled.jpg",
           "artwork": {
-            "status": "official_site_image_link",
+            "status": "third_party_poster_reference",
             "creator": null,
             "license": null,
-            "sourceUrl": "https://demonslayer-anime.com/mugentrainarc/",
+            "sourceUrl": "https://animecorner.me/crunchyroll-fall-2021-anime-lineup/4/",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -3841,12 +3841,12 @@
           "title": "Entertainment District Arc",
           "episodeCount": 11,
           "episodeStart": 34,
-          "posterUrl": "https://demonslayer-anime.com/eda/assets/img/top/img_main_pc.jpg",
+          "posterUrl": "https://imgc.eximg.jp/i%3Dhttps%253A%252F%252Fs.eximg.jp%252Fexnews%252Ffeed%252FCinemasPlus%252F57%252FCinemasPlus_048455%252FCinemasPlus_048455_1.jpg%2Czoom%3D1200%2Cquality%3D70%2Ctype%3Djpg",
           "artwork": {
-            "status": "official_site_image_link",
+            "status": "third_party_poster_reference",
             "creator": null,
             "license": null,
-            "sourceUrl": "https://demonslayer-anime.com/eda/",
+            "sourceUrl": "https://www.excite.co.jp/news/article/CinemasPlus_048455/",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -3856,12 +3856,12 @@
           "title": "Swordsmith Village Arc",
           "episodeCount": 11,
           "episodeStart": 45,
-          "posterUrl": "https://demonslayer-anime.com/sva/assets/img/top/kv.jpg",
+          "posterUrl": "https://times-abema.ismcdn.jp/mwimgs/1/3/1200w/img_13683e724ea3252080bfe3f0ab764d74392193.jpg",
           "artwork": {
-            "status": "official_site_image_link",
+            "status": "third_party_poster_reference",
             "creator": null,
             "license": null,
-            "sourceUrl": "https://demonslayer-anime.com/sva/",
+            "sourceUrl": "https://times.abema.tv/articles/-/10215227",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -3871,12 +3871,12 @@
           "title": "Hashira Training Arc",
           "episodeCount": 8,
           "episodeStart": 56,
-          "posterUrl": "https://demonslayer-anime.com/hta/assets/img/img_kv.jpg",
+          "posterUrl": "https://times-abema.ismcdn.jp/mwimgs/c/7/1448w/img_c7884c49583df28b1ed645707a452a2a641900.jpg",
           "artwork": {
-            "status": "official_site_image_link",
+            "status": "third_party_poster_reference",
             "creator": null,
             "license": null,
-            "sourceUrl": "https://demonslayer-anime.com/hta/",
+            "sourceUrl": "https://times.abema.tv/en/articles/-/10200047",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
