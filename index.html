@@ -104,6 +104,7 @@
             <h2 id="account-display-name">Guest profile</h2>
             <p id="account-bio">Your personal space in the Otavelle universe.</p>
             <div id="account-equipped-titles" class="account-equipped-titles" aria-label="Equipped anime titles"></div>
+            <div id="account-favourite-anime" class="account-favourite-anime" aria-live="polite"><span>✧ FAVOURITE ANIME</span><strong>No favourite selected yet</strong></div>
             <span class="account-mode"><i></i> LOCAL PROFILE · THIS DEVICE</span>
           </div>
         </div>
@@ -113,6 +114,7 @@
             <label>Display name<input name="displayName" type="text" maxlength="24" placeholder="Your name" autocomplete="nickname" required></label>
             <label>Short bio<textarea name="bio" maxlength="100" rows="2" placeholder="A little about your anime journey..."></textarea></label>
             <label>Profile icon<select name="avatar"><option value="✦">✦ Star</option><option value="🌙">🌙 Moon</option><option value="⚡">⚡ Lightning</option><option value="🌸">🌸 Blossom</option><option value="🔥">🔥 Flame</option><option value="🐉">🐉 Dragon</option><option value="🎧">🎧 Music</option><option value="✨">✨ Sparkles</option></select></label>
+            <label>Favourite anime<select name="favoriteAnimeId"><option value="">Choose your favourite anime...</option></select></label>
             <button class="primary-button" type="submit">Save profile <span>→</span></button>
           </form>
           <p class="account-profile-note">Your profile is saved on this device. Your watch progress and equipped titles stay unchanged.</p>
