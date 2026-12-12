@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "catalogueType": "anime_saga_guide",
+  "seriesId": "local-anime-onepiece",
+  "seriesTitle": "One Piece",
+  "episodeNumbering": "original_tv_episode",
+  "sagas": [
+    { "id": "east-blue-saga", "title": "East Blue Saga", "episodeRange": [1, 61], "status": "complete" },
+    { "id": "alabasta-saga", "title": "Alabasta Saga", "episodeRange": [62, 143], "status": "complete" },
+    { "id": "sky-island-saga", "title": "Sky Island Saga", "episodeRange": [144, 206], "status": "complete" },
+    { "id": "water-seven-saga", "title": "Water 7 Saga", "episodeRange": [207, 325], "status": "complete" },
+    { "id": "thriller-bark-saga", "title": "Thriller Bark Saga", "episodeRange": [326, 384], "status": "complete" },
+    { "id": "summit-war-saga", "title": "Summit War Saga", "episodeRange": [385, 516], "status": "complete" },
+    { "id": "fish-man-island-saga", "title": "Fish-Man Island Saga", "episodeRange": [517, 574], "status": "complete" },
+    { "id": "dressrosa-saga", "title": "Dressrosa Saga", "episodeRange": [575, 750], "status": "complete" },
+    { "id": "four-emperors-saga", "title": "Four Emperors Saga", "episodeRange": [751, 1085], "status": "complete" },
+    { "id": "final-saga", "title": "Final Saga", "episodeRange": [1086, 1180], "status": "airing", "lastVerifiedEpisode": 1180 }
+  ],
+  "coverageNotes": [
+    "The tracker intentionally displays only saga names. It does not expose individual story-arc, filler-arc, or special names.",
+    "Episode ranges are broad saga-level ranges and include episodes within those saga boundaries; they are not a canon-only episode filter.",
+    "The Final Saga range is current through episode 1180 as checked on 12 December 2026 and must be updated as new episodes air."
+  ],
+  "sources": [
+    { "name": "ONE PIECE.com — Official story guide", "url": "https://one-piece.com/story/index.html", "supports": "Official story structure and saga context." },
+    { "name": "ONE PIECE.com — Official TV anime episode guide", "url": "https://one-piece.com/anime/", "supports": "Episode listing and current episode verification." }
+  ]
+}
