@@ -3891,7 +3891,7 @@
         "status": "third_party_poster_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://discover.hubpages.com/entertainment/Film-Review-Sword-Art-Online-Ordinal-Scale",
+        "sourceUrl": "https://www.fandango.com/sword-art-online-the-movie-ordinal-scale--200323/movie-photos-posters",
         "permissionEvidence": null
       },
       "verificationStatus": "partially_verified",
@@ -3908,7 +3908,7 @@
         },
         {
           "type": "third_party",
-          "url": "https://discover.hubpages.com/entertainment/Film-Review-Sword-Art-Online-Ordinal-Scale",
+          "url": "https://www.fandango.com/sword-art-online-the-movie-ordinal-scale--200323/movie-photos-posters",
           "fields": [
             "poster"
           ]
@@ -3920,7 +3920,7 @@
         "Action",
         "Adventure"
       ],
-      "posterUrl": "https://images.saymedia-content.com/.image/t_share/MTc1MTEwOTYzMzcwOTkyNzM1/film-review-sword-art-online-ordinal-scale.png"
+      "posterUrl": "https://images.fandango.com/ImageRenderer/820/0/redesign/static/img/default_poster.png/0/images/masterrepository/fandango/200323/SAO.jpg"
     },
     {
       "id": "sword-art-online-progressive-aria",
@@ -3943,7 +3943,7 @@
         "status": "third_party_poster_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_the_Movie_-Progressive-_Aria_of_a_Starless_Night",
+        "sourceUrl": "https://www.fandango.com/sword-art-online-progressive-aria-of-a-starless-night-2021-226229/movie-photos-posters",
         "permissionEvidence": null
       },
       "verificationStatus": "partially_verified",
@@ -3960,7 +3960,7 @@
         },
         {
           "type": "third_party",
-          "url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_the_Movie_-Progressive-_Aria_of_a_Starless_Night",
+          "url": "https://www.fandango.com/sword-art-online-progressive-aria-of-a-starless-night-2021-226229/movie-photos-posters",
           "fields": [
             "poster"
           ]
@@ -3972,7 +3972,7 @@
         "Action",
         "Adventure"
       ],
-      "posterUrl": "https://static.wikia.nocookie.net/swordartonline/images/f/f3/Aria_of_a_Starless_Night_Poster_Main_Visual.png/revision/latest/scale-to-width-down/1200?cb=20250504095508"
+      "posterUrl": "https://images.fandango.com/ImageRenderer/200/0/redesign/static/img/default_poster.png/0/images/masterrepository/fandango/226229/SF_SAOProgressive_400x600_B_V3.jpg"
     },
     {
       "id": "sword-art-online-progressive-scherzo",
@@ -3995,7 +3995,7 @@
         "status": "third_party_poster_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://www.hoyts.co.nz/movies/sword-art-online-progressive-scherzo-of-deep-night",
+        "sourceUrl": "https://www.fandango.com/sword-art-online-the-movie-progressive-scherzo-of-deep-night-2023-230690/movie-photos-posters",
         "permissionEvidence": null
       },
       "verificationStatus": "partially_verified",
@@ -4012,7 +4012,7 @@
         },
         {
           "type": "third_party",
-          "url": "https://www.hoyts.co.nz/movies/sword-art-online-progressive-scherzo-of-deep-night",
+          "url": "https://www.fandango.com/sword-art-online-the-movie-progressive-scherzo-of-deep-night-2023-230690/movie-photos-posters",
           "fields": [
             "poster"
           ]
@@ -4024,7 +4024,219 @@
         "Action",
         "Adventure"
       ],
-      "posterUrl": "https://imgix.hoyts.com.au/mx/posters/nz/sword-art-online-progressive---scherzo-of-deep-night-fec509a0.jpg"
+      "posterUrl": "https://images.fandango.com/ImageRenderer/820/0/redesign/static/img/default_poster.png/0/images/masterrepository/fandango/230690/SAOProgressive-ScherzoOfDeepNight_TheatricalPoster_US_400x600.jpg"
+    },
+    {
+      "id": "gintama-the-movie-benizakura",
+      "title": "Gintama: The Movie – Shinyaku Benizakura-hen",
+      "kind": "movie",
+      "searchTerms": [
+        "Gintama: The Movie – Shinyaku Benizakura-hen",
+        "Gintama",
+        "2010"
+      ],
+      "year": 2010,
+      "meta": "Gintama Film · 2010",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-gintama",
+      "franchiseTitle": "Gintama",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.primevideo.com/detail/0IZ8HSQT11AQQUZ1O1SP1TX5CW/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.bn-pictures.co.jp/gintama/",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.primevideo.com/detail/0IZ8HSQT11AQQUZ1O1SP1TX5CW/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A new theatrical retelling of the Benizakura arc brings Gintoki and the Yorozuya into a conflict involving a deadly experimental sword and the returning Kiheitai.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Comedy",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://m.media-amazon.com/images/S/pv-target-images/eadba6d241f7d82c776f720d623fbf3d6dc854fcaa647dcc36eba58d4fce8914.jpg"
+    },
+    {
+      "id": "gintama-be-forever-yorozuya",
+      "title": "Gintama: The Final Chapter – Be Forever Yorozuya",
+      "kind": "movie",
+      "searchTerms": [
+        "Gintama: The Final Chapter – Be Forever Yorozuya",
+        "Gintama",
+        "2013"
+      ],
+      "year": 2013,
+      "meta": "Gintama Film · 2013",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-gintama",
+      "franchiseTitle": "Gintama",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://press.moviewalker.jp/mv51475/gallery/2/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.bn-pictures.co.jp/gintama/",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://press.moviewalker.jp/mv51475/gallery/2/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Gintoki is thrown into a future where Edo has changed beyond recognition, and must uncover what happened to his friends and prevent a catastrophe.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Comedy",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://press.moviewalker.jp/api/resizeimage/flyer/poster/mv51475_9077417e618270c98da83dce7b9ee74cb0a0c.jpg?w=750"
+    },
+    {
+      "id": "gintama-the-very-final",
+      "title": "Gintama: The Very Final",
+      "kind": "movie",
+      "searchTerms": [
+        "Gintama: The Very Final",
+        "Gintama",
+        "2021"
+      ],
+      "year": 2021,
+      "meta": "Gintama Film · 2021",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-gintama",
+      "franchiseTitle": "Gintama",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.themoviedb.org/movie/732203-the-final/images/posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.bn-pictures.co.jp/gintama/",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.themoviedb.org/movie/732203-the-final/images/posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "As the final battle against Utsuro threatens the Earth, Gintoki reunites with his friends and former rivals for the climactic conclusion to the Gintama story.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Comedy",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/zSSK27titlngBXrCpUPx1XbyXCM.jpg"
+    },
+    {
+      "id": "gintama-yoshiwara-in-flames",
+      "title": "New Gintama the Movie: Yoshiwara in Flames",
+      "kind": "movie",
+      "searchTerms": [
+        "New Gintama the Movie: Yoshiwara in Flames",
+        "Gintama",
+        "2026"
+      ],
+      "year": 2026,
+      "meta": "Gintama Film · 2026",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-gintama",
+      "franchiseTitle": "Gintama",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.justwatch.com/us/movie/gintama-the-movie-2026-yoshiwara-in-flames",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.netflix.com/title/82968180",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.justwatch.com/us/movie/gintama-the-movie-2026-yoshiwara-in-flames",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Gintoki and his friends enter the underground district of Yoshiwara to help a young boy reunite with his mother and challenge the district's ruthless ruler, Hosen.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Comedy",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://images.justwatch.com/poster/342788891/s718/gintama-the-movie-2026-yoshiwara-in-flames.jpg"
     }
   ]
 }
