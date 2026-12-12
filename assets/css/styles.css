@@ -5,7 +5,7 @@
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
 
 /* Title detail and episode tracking */
-.card-open{display:block;width:100%;padding:0;border:0;background:transparent;color:inherit;text-align:left}
+.card-open{display:block;width:100%;padding:0;border:0;background:transparent;color:inherit;text-align:left;text-decoration:none}
 .card-open:focus-visible,.text-button:focus-visible,.episode-chip button:focus-visible{outline:2px solid var(--purple);outline-offset:3px}
 .card-progress{display:block;color:#a99bcf;font-size:9px;margin-top:-7px;margin-bottom:8px}
 .card-status{padding:0 12px 12px}
