@@ -51,7 +51,7 @@
     .card h3{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.7em}
     .poster{height:245px;display:flex;align-items:center;justify-content:center;overflow:hidden}
     .poster img{width:100%;height:100%;object-fit:cover;object-position:center 25%}
-    .poster>span{font-size:42px;opacity:.78}
+    .poster>span{font-size:42px;opacity:.78}.poster-placeholder{display:flex;align-items:center;justify-content:center;width:100%;height:100%;font-size:42px;opacity:.78}.poster-artwork-pending:before{content:'OTAVELLE · ARTWORK PENDING';position:absolute;z-index:2;bottom:12px;left:12px;font-size:9px;letter-spacing:.12em;color:#fff;background:#080817aa;padding:5px 8px;border-radius:12px}
     .card-body{padding:16px}
     .card .progress{margin:11px 0 7px}
     .card-foot{flex-wrap:wrap}
@@ -181,18 +181,8 @@
 </div>
 <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 <script>
-let catalogue = [
- {id:'frieren',title:'Frieren: Beyond Journey’s End',kind:'anime',meta:'TV · Fantasy · Adventure',episodes:28,emoji:'🌌',tone:'blue'},
- {id:'solo-leveling',title:'Solo Leveling',kind:'anime',meta:'TV · Action · Fantasy',episodes:25,emoji:'⚔️',tone:'pink'},
- {id:'spy-family',title:'SPY x FAMILY',kind:'anime',meta:'TV · Comedy · Action',episodes:37,emoji:'🕵️',tone:'gold'},
- {id:'violet',title:'Violet Evergarden',kind:'anime',meta:'TV · Drama · Fantasy',episodes:13,emoji:'💌',tone:''},
- {id:'your-name',title:'Your Name',kind:'movie',meta:'Anime Film · Romance · Fantasy',episodes:0,emoji:'☄️',tone:'blue'},
- {id:'silent-voice',title:'A Silent Voice',kind:'movie',meta:'Anime Film · Drama',episodes:0,emoji:'🌸',tone:'pink'},
- {id:'spirited-away',title:'Spirited Away',kind:'movie',meta:'Anime Film · Adventure · Fantasy',episodes:0,emoji:'🏮',tone:'gold'},
- {id:'suzume',title:'Suzume',kind:'movie',meta:'Anime Film · Adventure · Fantasy',episodes:0,emoji:'🚪',tone:''}
-];
-const defaults = Object.fromEntries(catalogue.map(x=>[x.id,{status:'planned',watched:0}]));
-let state;try{state={...defaults,...JSON.parse(localStorage.getItem('otavelle-library')||'{}')}}catch{state={...defaults}}
+let catalogue = [];
+let state;try{state=JSON.parse(localStorage.getItem('otavelle-library')||'{}')||{}}catch{state={}}
 const $=id=>document.getElementById(id);
 function save(){localStorage.setItem('otavelle-library',JSON.stringify(state));renderStats()}
 function stats(){const anime=catalogue.filter(x=>x.kind==='anime'),movies=catalogue.filter(x=>x.kind==='movie');return {anime:anime.filter(x=>state[x.id]?.status!=='planned').length,episodes:anime.reduce((n,x)=>n+(state[x.id]?.watched||0),0),movies:movies.filter(x=>state[x.id]?.status==='completed').length,completed:anime.filter(x=>state[x.id]?.status==='completed').length}}
@@ -233,7 +223,7 @@ function toggleSeasonEpisode(parentId,seasonId,number,checked){
 }
 
 const openEpisodeLists=new Set();
-function card(x){const p=state[x.id]||{status:'planned',watched:0,watchedEpisodes:[]},hasEpisodes=x.kind==='anime'&&Number.isFinite(x.episodes)&&x.episodes>0,watchedList=Array.isArray(p.watchedEpisodes)?p.watchedEpisodes:Array.from({length:Math.min(p.watched||0,hasEpisodes?x.episodes:0)},(_,i)=>i+1),seasonSummary=hasEpisodes?seasonStats(x,p):null,watchedCount=hasEpisodes?seasonSummary.watched:(p.watched||0),episodeTotal=hasEpisodes?seasonSummary.total:x.episodes,pct=hasEpisodes&&episodeTotal?Math.round(watchedCount/episodeTotal*100):0,episodePanel=hasEpisodes?renderSeasonPanel(x,p):'';const isOnePiece=x.kind==='anime'&&String(x.title||'').toLowerCase().replace(/[^a-z0-9]/g,'')==='onepiece';if(isOnePiece)episodePanel='';return `<article class="card"><div class="poster ${x.tone||''}"><small>${x.kind==='anime'?'ANIME':'ANIME MOVIE'}</small><span aria-hidden="true">${x.emoji||'✦'}</span>${x.poster?`<img src="${x.poster}" data-fallback="${x.posterFallback||''}" data-banner-fallback="${x.posterBannerFallback||''}" alt="${x.title} poster" loading="lazy" onerror="if(this.dataset.fallback&&!this.dataset.fallbackUsed){this.dataset.fallbackUsed='1';this.src=this.dataset.fallback}else if(this.dataset.bannerFallback&&!this.dataset.bannerFallbackUsed){this.dataset.bannerFallbackUsed='1';this.src=this.dataset.bannerFallback}else{this.remove()}" referrerpolicy="no-referrer">`:''}</div><div class="card-body"><h3 title="${x.title}">${x.title}</h3><p>${x.meta||''}</p>${hasEpisodes?'<div class="progress"><i style="width:'+pct+'%"></i></div><div class="card-foot"><span>'+watchedCount+' / '+x.episodes+' episodes watched</span><span>'+pct+'%</span></div>':x.kind==='anime'?'<div class="card-foot"><span>Episode count not available</span></div>':'<div class="progress"><i style="width:'+(p.status==='completed'?100:0)+'%"></i></div><div class="card-foot"><span>'+(p.status==='completed'?'Watched':'Not watched yet')+'</span><span>Film</span></div>'}<div style="margin-top:10px"><select class="filter" style="width:100%" aria-label="Update ${x.title} status" onchange="setStatus('${x.id}',this.value)"><option value="planned" ${p.status==='planned'?'selected':''}>Plan to watch</option><option value="watching" ${p.status==='watching'?'selected':''} ${x.kind==='movie'?'disabled':''}>Watching</option><option value="completed" ${p.status==='completed'?'selected':''}>${x.kind==='anime'?'Completed':'Watched'}</option></select></div>${x.kind==='anime'?'<div style="display:flex;gap:7px;align-items:center;margin-top:10px"><label for="eps-'+x.id+'" style="font-size:11px;color:var(--muted);white-space:nowrap">Watched eps.</label><input id="eps-'+x.id+'" class="search" type="number" inputmode="numeric" min="0" '+(hasEpisodes?'max="'+x.episodes+'"':'')+' value="'+Math.max(0,p.watched||0)+'" style="width:82px;min-width:0;padding:7px" aria-label="Episodes watched for '+x.title+'"><button class="btn" style="padding:7px 10px;font-size:11px" onclick="setEpisodes(\''+x.id+'\',document.getElementById(\'eps-'+x.id+'\').value)">Save</button></div>'+(hasEpisodes?(isOnePiece?'':episodePanel+'<button class="text-btn" style="padding:7px 0 0" onclick="episode(&quot;'+x.id+'&quot;)">＋ Mark next episode</button>'):'<div class="card-foot" style="margin-top:6px"><span>Episode count unavailable; use manual progress</span></div>'):''}</div></article>`}
+function card(x){const p=state[x.id]||{status:'planned',watched:0,watchedEpisodes:[]},hasEpisodes=x.kind==='anime'&&Number.isFinite(x.episodes)&&x.episodes>0,watchedList=Array.isArray(p.watchedEpisodes)?p.watchedEpisodes:Array.from({length:Math.min(p.watched||0,hasEpisodes?x.episodes:0)},(_,i)=>i+1),seasonSummary=hasEpisodes?seasonStats(x,p):null,watchedCount=hasEpisodes?seasonSummary.watched:(p.watched||0),episodeTotal=hasEpisodes?seasonSummary.total:x.episodes,pct=hasEpisodes&&episodeTotal?Math.round(watchedCount/episodeTotal*100):0,episodePanel=hasEpisodes?renderSeasonPanel(x,p):'';const isOnePiece=x.kind==='anime'&&String(x.title||'').toLowerCase().replace(/[^a-z0-9]/g,'')==='onepiece';if(isOnePiece)episodePanel='';return `<article class="card"><div class="poster ${x.tone||''}"><small>${x.kind==='anime'?'ANIME':'ANIME MOVIE'}</small><span aria-hidden="true" class="poster-placeholder">${x.poster?'':(x.emoji||'✦')}</span>${x.poster?`<img src="${x.poster}" alt="${x.title} poster" loading="lazy" onerror="this.remove();this.parentElement.classList.add('poster-artwork-pending')" referrerpolicy="no-referrer">`:''}</div><div class="card-body"><h3 title="${x.title}">${x.title}</h3><p>${x.meta||''}</p>${hasEpisodes?'<div class="progress"><i style="width:'+pct+'%"></i></div><div class="card-foot"><span>'+watchedCount+' / '+x.episodes+' episodes watched</span><span>'+pct+'%</span></div>':x.kind==='anime'?'<div class="card-foot"><span>Episode count not available</span></div>':'<div class="progress"><i style="width:'+(p.status==='completed'?100:0)+'%"></i></div><div class="card-foot"><span>'+(p.status==='completed'?'Watched':'Not watched yet')+'</span><span>Film</span></div>'}<div style="margin-top:10px"><select class="filter" style="width:100%" aria-label="Update ${x.title} status" onchange="setStatus('${x.id}',this.value)"><option value="planned" ${p.status==='planned'?'selected':''}>Plan to watch</option><option value="watching" ${p.status==='watching'?'selected':''} ${x.kind==='movie'?'disabled':''}>Watching</option><option value="completed" ${p.status==='completed'?'selected':''}>${x.kind==='anime'?'Completed':'Watched'}</option></select></div>${x.kind==='anime'?'<div style="display:flex;gap:7px;align-items:center;margin-top:10px"><label for="eps-'+x.id+'" style="font-size:11px;color:var(--muted);white-space:nowrap">Watched eps.</label><input id="eps-'+x.id+'" class="search" type="number" inputmode="numeric" min="0" '+(hasEpisodes?'max="'+x.episodes+'"':'')+' value="'+Math.max(0,p.watched||0)+'" style="width:82px;min-width:0;padding:7px" aria-label="Episodes watched for '+x.title+'"><button class="btn" style="padding:7px 10px;font-size:11px" onclick="setEpisodes(\''+x.id+'\',document.getElementById(\'eps-'+x.id+'\').value)">Save</button></div>'+(hasEpisodes?(isOnePiece?'':episodePanel+'<button class="text-btn" style="padding:7px 0 0" onclick="episode(&quot;'+x.id+'&quot;)">＋ Mark next episode</button>'):'<div class="card-foot" style="margin-top:6px"><span>Episode count unavailable; use manual progress</span></div>'):''}</div></article>`}
 function setStatus(id,status){const item=catalogue.find(x=>x.id===id);state[id]=state[id]||{status:'planned',watched:0};state[id].status=status;if(status==='completed'&&item.kind==='anime'&&Number.isFinite(item.episodes)){state[id].watched=item.episodes;state[id].watchedEpisodes=Array.from({length:item.episodes},(_,i)=>i+1);if(item.seasons?.length){state[id].seasonProgress={};item.seasons.forEach(season=>{if(Number.isFinite(season.episodes)&&season.episodes>0)state[id].seasonProgress[season.id]={watchedEpisodes:Array.from({length:season.episodes},(_,i)=>i+1)}});state[id].watched=item.seasons.reduce((n,season)=>n+(season.episodes||0),0);}}save();renderCurrent();notify('Your journey has been updated.')}
 function toggleEpisodeList(id){if(openEpisodeLists.has(id))openEpisodeLists.delete(id);else openEpisodeLists.add(id);renderCurrent()}
 function toggleEpisode(id,number,checked){const x=catalogue.find(a=>a.id===id);if(!x||!Number.isFinite(x.episodes)||number<1||number>x.episodes)return;state[id]=state[id]||{status:'planned',watched:0,watchedEpisodes:[]};const list=new Set(Array.isArray(state[id].watchedEpisodes)?state[id].watchedEpisodes:[]);if(checked)list.add(number);else list.delete(number);state[id].watchedEpisodes=Array.from(list).sort((a,b)=>a-b);state[id].watched=state[id].watchedEpisodes.length;state[id].status=state[id].watched===0?'planned':state[id].watched>=x.episodes?'completed':'watching';save();renderCurrent()}
@@ -265,47 +255,36 @@ function renderLibrary(kindOverride){
 function renderCurrent(){if(current==='home')$('featuredCards').innerHTML=catalogue.slice(0,4).map(card).join('');if(current==='anime'||current==='movies')renderLibrary(current==='anime'?'anime':'movie');if(current==='journey')go('journey')}
 document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>go(b.dataset.view)));document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));$('searchInput').addEventListener('input',renderLibrary);$('statusFilter').addEventListener('change',renderLibrary);
 
-// Otavelle-owned local catalogue; no external catalogue provider.
-// Built-in catalogue keeps the library usable while Otavelle's own catalogue grows.
-// Episode totals are intentionally left unknown until verified metadata arrives.
-function ensureLocalCatalogueFallback(){
-  const animeTitles=[
-    'One Piece','Naruto','Naruto Shippuden','Boruto: Naruto Next Generations',
-    'Detective Conan','Bleach','Bleach: Thousand-Year Blood War',
-    'Dragon Ball','Dragon Ball Z','Dragon Ball Super','Pokémon',
-    'Fairy Tail','Black Clover','Hunter x Hunter','JoJo\'s Bizarre Adventure',
-    'Gintama','My Hero Academia','Attack on Titan','Demon Slayer: Kimetsu no Yaiba',
-    'Jujutsu Kaisen','Haikyu!!','Fullmetal Alchemist: Brotherhood',
-    'Sword Art Online','One-Punch Man','Tokyo Ghoul','Re:ZERO -Starting Life in Another World-',
-    'Death Note','Steins;Gate','Code Geass','Your Lie in April',
-    'Mob Psycho 100','Chainsaw Man','Vinland Saga','Dr. STONE',
-    'The Apothecary Diaries','Frieren: Beyond Journey’s End','Solo Leveling',
-    'SPY x FAMILY','Violet Evergarden'
-  ];
-  const movieTitles=[
-    'A Whisker Away','Weathering With You','The Boy and the Heron',
-    'Princess Mononoke','Howl’s Moving Castle','My Neighbor Totoro',
-    'The Garden of Words','The Girl Who Leapt Through Time',
-    'I Want to Eat Your Pancreas','Josee, the Tiger and the Fish'
-  ];
-  const add=(title,kind,index)=>{
-    const key=title.toLowerCase().replace(/[^a-z0-9]/g,'');
-    if(catalogue.some(item=>item.kind===kind&&[item.title,...(item.searchTerms||[])].some(name=>String(name||'').toLowerCase().replace(/[^a-z0-9]/g,'')===key)))return;
-    const id='local-'+kind+'-'+key;
-    catalogue.push({
-      id,title,kind,searchTerms:[title],essential:true,
-      meta:kind==='movie'?'Anime Film':'Anime Series',
-      episodes:null,emoji:kind==='movie'?'🎬':'✦',tone:index%3===0?'blue':index%3===1?'pink':''
-    });
-    if(!state[id])state[id]={status:'planned',watched:0};
+// Load only Otavelle-owned static JSON files. No third-party catalogue API is used.
+async function loadOtavelleCatalogue(){
+  const [animeResponse,movieResponse]=await Promise.all([
+    fetch('./catalogue/anime.json',{cache:'no-store'}),
+    fetch('./catalogue/movies.json',{cache:'no-store'})
+  ]);
+  if(!animeResponse.ok||!movieResponse.ok)throw new Error('Catalogue files could not be loaded.');
+  const [animeData,movieData]=await Promise.all([animeResponse.json(),movieResponse.json()]);
+  if(animeData.catalogueType!=='anime'||movieData.catalogueType!=='movie'||!Array.isArray(animeData.entries)||!Array.isArray(movieData.entries))throw new Error('Catalogue file format is invalid.');
+  const toCard=(entry,kind)=>{
+    if(!entry||typeof entry.id!=='string'||typeof entry.title!=='string')return null;
+    const poster=entry.artwork?.status==='licensed'&&entry.artwork?.url?entry.artwork.url:
+      entry.artwork?.status==='permission_granted'&&entry.artwork?.url?entry.artwork.url:
+      entry.artwork?.status==='original'&&entry.artwork?.url?entry.artwork.url:null;
+    const episodes=kind==='anime'&&Number.isInteger(entry.episodes)&&entry.episodes>0?entry.episodes:null;
+    return {id:entry.id,title:entry.title,kind,meta:entry.meta||(kind==='movie'?'Anime Film':'Anime Series'),episodes,emoji:kind==='movie'?'🎬':'✦',tone:entry.tone||'',essential:entry.essential!==false,searchTerms:Array.isArray(entry.alternateTitles)?entry.alternateTitles:[],seasons:Array.isArray(entry.seasons)?entry.seasons:[],poster,artwork:entry.artwork||null};
   };
-  animeTitles.forEach((title,index)=>add(title,'anime',index));
-  movieTitles.forEach((title,index)=>add(title,'movie',index));
+  const anime=animeData.entries.map(x=>toCard(x,'anime')).filter(Boolean);
+  const movies=movieData.entries.map(x=>toCard(x,'movie')).filter(Boolean);
+  const ids=new Set();
+  catalogue=[...anime,...movies].filter(item=>{if(ids.has(item.id))return false;ids.add(item.id);return true;});
+  catalogue.forEach(item=>{if(!state[item.id])state[item.id]={status:'planned',watched:0};});
+  localStorage.setItem('otavelle-library',JSON.stringify(state));
+  renderStats();go('home');
 }
-// Render the Otavelle-owned local catalogue immediately.
-ensureLocalCatalogueFallback();
-renderStats();
-go('home');
+function showCatalogueError(){
+  const message='<div class="empty">Otavelle could not load its own catalogue. Please refresh the page. Your saved watch progress has not been deleted.</div>';
+  $('featuredCards').innerHTML=message;$('libraryCards').innerHTML=message;
+}
+loadOtavelleCatalogue().catch(error=>{console.error('Otavelle catalogue load failed:',error);showCatalogueError();});
 </script>
 <script src="one-piece-arcs.js"></script>
 </body>
