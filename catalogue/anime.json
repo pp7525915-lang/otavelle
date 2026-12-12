@@ -15,15 +15,32 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://frieren-anime.jp/special/gallery/",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://frieren-anime.jp/special/gallery/",
+          "fields": [
+            "description",
+            "genres",
+            "poster"
+          ]
+        }
+      ],
+      "description": "After the hero party defeats the Demon King, the long-lived mage Frieren begins a new journey to understand the people and memories left behind.",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "posterUrl": "https://frieren-anime.jp/wp-content/uploads/2023/08/g2-725x1024.jpg"
     },
     {
       "id": "solo-leveling",
@@ -61,15 +78,32 @@
       "tone": "gold",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://spy-family.net/tvseries/",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://spy-family.net/tvseries/",
+          "fields": [
+            "description",
+            "genres",
+            "poster"
+          ]
+        }
+      ],
+      "description": "A spy, an assassin and a telepath form an unlikely family while hiding their true identities during a mission to protect world peace.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Spy"
+      ],
+      "posterUrl": "https://spy-family.net/tvseries/assets/img/top/mv_p_s4.jpg"
     },
     {
       "id": "violet",
@@ -84,15 +118,32 @@
       "tone": "",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://tv.violet-evergarden.jp/",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://tv.violet-evergarden.jp/",
+          "fields": [
+            "description",
+            "genres",
+            "poster"
+          ]
+        }
+      ],
+      "description": "A former child soldier becomes an Auto Memory Doll, writing letters for others while learning to understand emotions and the meaning of love.",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "posterUrl": "https://tv.violet-evergarden.jp/img/top/keyvisual_slide01.jpg"
     },
     {
       "id": "local-anime-onepiece",
