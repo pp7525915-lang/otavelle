@@ -2304,10 +2304,10 @@
           "episodeCount": 34,
           "episodeStart": 1,
           "status": "complete",
-          "posterUrl": "https://artworks.thetvdb.com/banners/v4/season/1853474/posters/622b6e2a6e1a5.jpg",
+          "posterUrl": "https://images.justwatch.com/poster/305393149/s718/season-13.jpg",
           "artwork": {
-            "url": "https://artworks.thetvdb.com/banners/v4/season/1853474/posters/622b6e2a6e1a5.jpg",
-            "sourceUrl": "https://www.thetvdb.com/series/pokemon/seasons/dvd/13",
+            "url": "https://images.justwatch.com/poster/305393149/s718/season-13.jpg",
+            "sourceUrl": "https://www.justwatch.com/in/tv-show/pokemon/season-13",
             "status": "third_party_catalogue_or_release_artwork",
             "license": null
           }
