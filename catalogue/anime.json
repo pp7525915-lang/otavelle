@@ -10,7 +10,7 @@
         "Frieren: Beyond Journey’s End"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 38,
       "emoji": "✦",
       "tone": "blue",
       "essential": true,
@@ -21,8 +21,21 @@
         "sourceUrl": "https://frieren-anime.jp/special/gallery/",
         "permissionEvidence": null
       },
-      "verificationStatus": "partially_verified",
-      "seasons": [],
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "frieren-season-1",
+          "title": "Season 1",
+          "episodeCount": 28,
+          "episodeStart": 1
+        },
+        {
+          "id": "frieren-season-2",
+          "title": "Season 2",
+          "episodeCount": 10,
+          "episodeStart": 29
+        }
+      ],
       "sources": [
         {
           "type": "official",
@@ -31,6 +44,13 @@
             "description",
             "genres",
             "poster"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://frieren-anime.jp/story/",
+          "fields": [
+            "season_episode_ranges"
           ]
         }
       ],
@@ -50,7 +70,7 @@
         "Solo Leveling"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 25,
       "emoji": "✦",
       "tone": "pink",
       "essential": true,
@@ -61,8 +81,21 @@
         "sourceUrl": "https://sololeveling-anime.net/1st/news/?id=62709",
         "permissionEvidence": null
       },
-      "verificationStatus": "partially_verified",
-      "seasons": [],
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "solo-leveling-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1
+        },
+        {
+          "id": "solo-leveling-season-2",
+          "title": "Season 2",
+          "episodeCount": 13,
+          "episodeStart": 13
+        }
+      ],
       "sources": [
         {
           "type": "official",
@@ -71,6 +104,13 @@
             "description",
             "genres",
             "poster"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://sololeveling-anime.net/story/",
+          "fields": [
+            "season_episode_ranges"
           ]
         }
       ],
@@ -90,7 +130,7 @@
         "SPY x FAMILY"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 50,
       "emoji": "✦",
       "tone": "gold",
       "essential": true,
@@ -101,8 +141,27 @@
         "sourceUrl": "https://spy-family.net/tvseries/",
         "permissionEvidence": null
       },
-      "verificationStatus": "partially_verified",
-      "seasons": [],
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "spy-family-season-1",
+          "title": "Season 1",
+          "episodeCount": 25,
+          "episodeStart": 1
+        },
+        {
+          "id": "spy-family-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 26
+        },
+        {
+          "id": "spy-family-season-3",
+          "title": "Season 3",
+          "episodeCount": 13,
+          "episodeStart": 38
+        }
+      ],
       "sources": [
         {
           "type": "official",
@@ -111,6 +170,13 @@
             "description",
             "genres",
             "poster"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://spy-family.net/tvseries/episodes/",
+          "fields": [
+            "season_episode_ranges"
           ]
         }
       ],
