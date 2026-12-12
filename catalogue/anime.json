@@ -332,7 +332,7 @@
         "Naruto"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 220,
       "emoji": "✦",
       "tone": "pink",
       "essential": true,
@@ -344,7 +344,78 @@
         "permissionEvidence": null
       },
       "verificationStatus": "partially_verified",
-      "seasons": [],
+      "seasons": [
+        {
+          "id": "naruto-season-1",
+          "title": "Season 1",
+          "episodeCount": 35,
+          "episodeStart": 1,
+          "posterUrl": "https://ww5.leafninja.com/images/dvd/dvd-1-01.jpg",
+          "artwork": {
+            "status": "third_party_archive_of_original_japanese_dvd_cover",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://ww5.leafninja.com/dvd-jpn-1.php",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "naruto-season-2",
+          "title": "Season 2",
+          "episodeCount": 48,
+          "episodeStart": 36,
+          "posterUrl": "https://ww5.leafninja.com/images/dvd/dvd-2-01.jpg",
+          "artwork": {
+            "status": "third_party_archive_of_original_japanese_dvd_cover",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://ww5.leafninja.com/dvd-jpn-2.php",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "naruto-season-3",
+          "title": "Season 3",
+          "episodeCount": 48,
+          "episodeStart": 84,
+          "posterUrl": "https://ww5.leafninja.com/images/dvd/dvd-3-01.jpg",
+          "artwork": {
+            "status": "third_party_archive_of_original_japanese_dvd_cover",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://ww5.leafninja.com/dvd-jpn-3.php",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "naruto-season-4",
+          "title": "Season 4",
+          "episodeCount": 48,
+          "episodeStart": 132,
+          "posterUrl": "https://ww5.leafninja.com/images/dvd/dvd-4-01.jpg",
+          "artwork": {
+            "status": "third_party_archive_of_original_japanese_dvd_cover",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://ww5.leafninja.com/dvd-jpn-4.php",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "naruto-season-5",
+          "title": "Season 5",
+          "episodeCount": 41,
+          "episodeStart": 180,
+          "posterUrl": "https://ww5.leafninja.com/images/dvd/dvd-5-01.jpg",
+          "artwork": {
+            "status": "third_party_archive_of_original_japanese_dvd_cover",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://ww5.leafninja.com/dvd-jpn-5.php",
+            "permissionEvidence": null
+          }
+        }
+      ],
       "sources": [
         {
           "type": "official",
@@ -353,6 +424,53 @@
             "description",
             "genres",
             "poster"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://naruto-official.com/en/special/anime-gallery",
+          "fields": [
+            "main_series_visual"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://ww5.leafninja.com/dvd-jpn-1.php",
+          "fields": [
+            "japanese_dvd_stage_cover",
+            "season_episode_range"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://ww5.leafninja.com/dvd-jpn-2.php",
+          "fields": [
+            "japanese_dvd_stage_cover",
+            "season_episode_range"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://ww5.leafninja.com/dvd-jpn-3.php",
+          "fields": [
+            "japanese_dvd_stage_cover",
+            "season_episode_range"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://ww5.leafninja.com/dvd-jpn-4.php",
+          "fields": [
+            "japanese_dvd_stage_cover",
+            "season_episode_range"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://ww5.leafninja.com/dvd-jpn-5.php",
+          "fields": [
+            "japanese_dvd_stage_cover",
+            "season_episode_range"
           ]
         }
       ],
