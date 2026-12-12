@@ -2567,7 +2567,7 @@
         "Fairy Tail"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 328,
       "emoji": "✦",
       "tone": "",
       "essential": true,
@@ -2578,8 +2578,129 @@
         "sourceUrl": "https://www.fairytail-tv.com/",
         "permissionEvidence": null
       },
-      "verificationStatus": "partially_verified",
-      "seasons": [],
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "fairy-tail-season-1",
+          "title": "Season 1",
+          "episodeCount": 48,
+          "episodeStart": 1,
+          "releaseStatus": "completed",
+          "posterUrl": "https://licensing.kodansha.com/img/title/FairyTail/modal/FairyTail_AnimeAdaptation_1.jpg",
+          "artwork": {
+            "status": "official_licensing_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://licensing.kodansha.com/title/fairy-tail/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "fairy-tail-season-2",
+          "title": "Season 2",
+          "episodeCount": 48,
+          "episodeStart": 49,
+          "releaseStatus": "completed",
+          "posterUrl": "https://licensing.kodansha.com/img/title/FairyTail/modal/FairyTail_AnimeAdaptation_2.jpg",
+          "artwork": {
+            "status": "official_licensing_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://licensing.kodansha.com/title/fairy-tail/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "fairy-tail-season-3",
+          "title": "Season 3",
+          "episodeCount": 54,
+          "episodeStart": 97,
+          "releaseStatus": "completed",
+          "posterUrl": "https://licensing.kodansha.com/img/title/FairyTail/modal/FairyTail_AnimeAdaptation_3.jpg",
+          "artwork": {
+            "status": "official_licensing_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://licensing.kodansha.com/title/fairy-tail/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "fairy-tail-season-4",
+          "title": "Season 4",
+          "episodeCount": 25,
+          "episodeStart": 151,
+          "releaseStatus": "completed",
+          "posterUrl": "https://licensing.kodansha.com/img/title/FairyTail/modal/FairyTail_AnimeAdaptation_4.jpg",
+          "artwork": {
+            "status": "official_licensing_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://licensing.kodansha.com/title/fairy-tail/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "fairy-tail-season-5",
+          "title": "Season 5",
+          "episodeCount": 51,
+          "episodeStart": 176,
+          "releaseStatus": "completed",
+          "posterUrl": "https://licensing.kodansha.com/img/title/FairyTail/modal/FairyTail_AnimeAdaptation_5.jpg",
+          "artwork": {
+            "status": "official_licensing_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://licensing.kodansha.com/title/fairy-tail/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "fairy-tail-season-6",
+          "title": "Season 6",
+          "episodeCount": 39,
+          "episodeStart": 227,
+          "releaseStatus": "completed",
+          "posterUrl": "https://licensing.kodansha.com/img/title/FairyTail/modal/FairyTail_AnimeAdaptation_6.jpg",
+          "artwork": {
+            "status": "official_licensing_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://licensing.kodansha.com/title/fairy-tail/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "fairy-tail-season-7",
+          "title": "Season 7",
+          "episodeCount": 12,
+          "episodeStart": 266,
+          "releaseStatus": "completed",
+          "posterUrl": "https://licensing.kodansha.com/img/title/FairyTail/modal/FairyTail_AnimeAdaptation_7.jpg",
+          "artwork": {
+            "status": "official_licensing_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://licensing.kodansha.com/title/fairy-tail/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "fairy-tail-season-8",
+          "title": "Season 8",
+          "episodeCount": 51,
+          "episodeStart": 278,
+          "releaseStatus": "completed",
+          "posterUrl": "https://licensing.kodansha.com/img/title/FairyTail/modal/FairyTail_AnimeAdaptation_8.jpg",
+          "artwork": {
+            "status": "official_licensing_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://licensing.kodansha.com/title/fairy-tail/",
+            "permissionEvidence": null
+          }
+        }
+      ],
       "sources": [
         {
           "type": "official",
@@ -2588,6 +2709,22 @@
             "description",
             "genres",
             "poster"
+          ]
+        },
+        {
+          "type": "official_licensing_catalogue",
+          "url": "https://licensing.kodansha.com/title/fairy-tail/",
+          "fields": [
+            "season_posters",
+            "series_episode_total"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://thetvdb.com/series/fairy-tail",
+          "fields": [
+            "season_episode_ranges",
+            "season_episode_counts"
           ]
         }
       ],
@@ -2598,7 +2735,8 @@
         "Comedy",
         "Fantasy"
       ],
-      "posterUrl": "https://www.fairytail-tv.com/assets/img/top/main/main_pc_190905.jpg"
+      "posterUrl": "https://www.fairytail-tv.com/assets/img/top/main/main_pc_190905.jpg",
+      "releaseStatus": "completed"
     },
     {
       "id": "local-anime-blackclover",
@@ -2696,7 +2834,7 @@
         "Hunter x Hunter"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 148,
       "emoji": "✦",
       "tone": "pink",
       "essential": true,
@@ -2707,8 +2845,24 @@
         "sourceUrl": "https://www.themoviedb.org/tv/46298-hunter-x-hunter/images/posters",
         "permissionEvidence": null
       },
-      "verificationStatus": "partially_verified",
-      "seasons": [],
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "hunter-x-hunter-season-1",
+          "title": "Season 1",
+          "episodeCount": 148,
+          "episodeStart": 1,
+          "releaseStatus": "completed",
+          "posterUrl": "https://image.tmdb.org/t/p/original/sLhFGkzsiTt5fHX0Z8DxbxPaF1A.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.themoviedb.org/tv/46298-hunter-x-hunter/images/posters",
+            "permissionEvidence": null
+          }
+        }
+      ],
       "sources": [
         {
           "type": "official",
@@ -2718,6 +2872,14 @@
             "genres",
             "poster"
           ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.nipponbroadcastinggroup.com/hunterxhunter.jsp",
+          "fields": [
+            "episode_total",
+            "series_description"
+          ]
         }
       ],
       "description": "Young Gon Freecss sets out to become a Hunter and find his father, meeting loyal friends and facing dangerous challenges along the way.",
@@ -2726,7 +2888,8 @@
         "Adventure",
         "Fantasy"
       ],
-      "posterUrl": "https://image.tmdb.org/t/p/original/gOJt3Z00E0DTGE60ta1MH4XIhSK.jpg"
+      "posterUrl": "https://image.tmdb.org/t/p/original/gOJt3Z00E0DTGE60ta1MH4XIhSK.jpg",
+      "releaseStatus": "completed"
     },
     {
       "id": "local-anime-jojosbizarreadventure",
@@ -2736,7 +2899,7 @@
         "JoJo's Bizarre Adventure"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 202,
       "emoji": "✦",
       "tone": "gold",
       "essential": true,
@@ -2747,8 +2910,99 @@
         "sourceUrl": "https://jojo-portal.com/anime/gw/",
         "permissionEvidence": null
       },
-      "verificationStatus": "partially_verified",
-      "seasons": [],
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "jojo-season-1",
+          "title": "Season 1 — Phantom Blood & Battle Tendency",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "releaseStatus": "completed",
+          "posterUrl": "https://jojo-portal.com/wp-content/themes/jojo-portal/assets/images/en/common/anime/img_thumb_anime_1st.jpg?5765721=",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://jojo-portal.com/en/anime/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "jojo-season-2",
+          "title": "Season 2 — Stardust Crusaders",
+          "episodeCount": 48,
+          "episodeStart": 27,
+          "releaseStatus": "completed",
+          "posterUrl": "https://jojo-portal.com/wp-content/themes/jojo-portal/2nd/assets/images/common/index/img_kv.png?4303416=",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://jojo-portal.com/en/anime/sc/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "jojo-season-3",
+          "title": "Season 3 — Diamond Is Unbreakable",
+          "episodeCount": 39,
+          "episodeStart": 75,
+          "releaseStatus": "completed",
+          "posterUrl": "https://jojo-portal.com/wp-content/themes/jojo-portal/3rd/assets/images/common/index/img_kv.jpg?1494360=",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://jojo-portal.com/en/anime/du/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "jojo-season-4",
+          "title": "Season 4 — Golden Wind",
+          "episodeCount": 39,
+          "episodeStart": 114,
+          "releaseStatus": "completed",
+          "posterUrl": "https://jojo-portal.com/wp-content/themes/jojo-portal/4th/assets/images/common/index/img_kv.jpg?5752453=",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://jojo-portal.com/en/anime/gw/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "jojo-season-5",
+          "title": "Season 5 — Stone Ocean",
+          "episodeCount": 38,
+          "episodeStart": 153,
+          "releaseStatus": "completed",
+          "posterUrl": "https://jojo-portal.com/wp-content/themes/jojo-portal/assets/images/en/common/anime/img_thumb_anime_5th.jpg?5765721=",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://jojo-portal.com/anime/so/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "jojo-season-6",
+          "title": "Season 6 — Steel Ball Run",
+          "episodeCount": 12,
+          "episodeStart": 191,
+          "releaseStatus": "upcoming",
+          "posterUrl": "https://jojo-portal.com/wp-content/themes/jojo-portal/sbr/assets/images/pc/index/img_hero-visual_red-3.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://jojo-portal.com/en/anime/sbr/",
+            "permissionEvidence": null
+          }
+        }
+      ],
       "sources": [
         {
           "type": "official",
@@ -2758,6 +3012,22 @@
             "genres",
             "poster"
           ]
+        },
+        {
+          "type": "official",
+          "url": "https://jojo-portal.com/en/anime/",
+          "fields": [
+            "season_titles",
+            "season_order",
+            "series_episode_counts"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://jojo-portal.com/en/anime/sbr/story/",
+          "fields": [
+            "steel_ball_run_episode_listing"
+          ]
         }
       ],
       "description": "Across generations, members of the Joestar family confront supernatural threats and powerful enemies through courage, strategy and extraordinary abilities.",
@@ -2766,7 +3036,8 @@
         "Adventure",
         "Supernatural"
       ],
-      "posterUrl": "https://jojo-portal.com/wp-content/themes/jojo-portal/4th/assets/images/common/index/img_kv.jpg?5752453="
+      "posterUrl": "https://jojo-portal.com/wp-content/themes/jojo-portal/4th/assets/images/common/index/img_kv.jpg?5752453=",
+      "releaseStatus": "upcoming"
     },
     {
       "id": "local-anime-gintama",
