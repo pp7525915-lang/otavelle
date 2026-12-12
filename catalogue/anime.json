@@ -4922,7 +4922,7 @@
         "Code Geass"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 67,
       "emoji": "✦",
       "tone": "blue",
       "essential": true,
@@ -4933,16 +4933,103 @@
         "sourceUrl": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=256",
         "permissionEvidence": null
       },
-      "verificationStatus": "partially_verified",
-      "seasons": [],
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "code-geass-r1",
+          "title": "Lelouch of the Rebellion",
+          "episodeCount": 25,
+          "episodeStart": 1,
+          "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/256_main.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=256",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "code-geass-r2",
+          "title": "Lelouch of the Rebellion R2",
+          "episodeCount": 25,
+          "episodeStart": 26,
+          "posterUrl": "https://a.storyblok.com/f/178900/1064x1596/4e8a5f2553/code-geass-lelouch-of-the-rebellion-r2-2x3.png/m/filters%3Aquality%2895%29format%28webp%29",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=257",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "code-geass-akito",
+          "title": "Akito the Exiled (OVA)",
+          "episodeCount": 5,
+          "episodeStart": 51,
+          "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/256_main.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://animedb.jp/en/2026/05/21692?range=2",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "code-geass-roze",
+          "title": "Rozé of the Recapture",
+          "episodeCount": 12,
+          "episodeStart": 56,
+          "posterUrl": "https://www.hakuhodody-map.jp/animejapan/img/lineup/lineup-geass-anime.jpg",
+          "artwork": {
+            "status": "third_party_image_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://geass.jp/roze/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
       "sources": [
         {
           "type": "official",
           "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=256",
           "fields": [
+            "season_1_episode_count",
             "description",
-            "genres",
             "poster"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=257",
+          "fields": [
+            "season_2_episode_count",
+            "description",
+            "poster"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://geass.jp/roze/",
+          "fields": [
+            "roze_episode_count",
+            "release_status",
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://animedb.jp/en/2026/05/21692?range=2",
+          "fields": [
+            "akito_the_exiled_episode_count",
+            "series_scope"
           ]
         }
       ],
@@ -4964,7 +5051,7 @@
         "Your Lie in April"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 23,
       "emoji": "✦",
       "tone": "pink",
       "essential": true,
@@ -4975,22 +5062,60 @@
         "sourceUrl": "https://prtimes.jp/main/html/rd/p/000006118.000001719.html",
         "permissionEvidence": null
       },
-      "verificationStatus": "partially_verified",
-      "seasons": [],
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "your-lie-in-april-season-1",
+          "title": "Season 1",
+          "episodeCount": 22,
+          "episodeStart": 1,
+          "posterUrl": "https://prcdn.freetls.fastly.net/release_image/1719/6118/1719-6118-7df2a890176d5f365599e0d160f4bf96-1080x1521.jpg?auto=webp&fit=bounds&format=jpeg&height=1260&width=2400",
+          "artwork": {
+            "status": "official_press_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://prtimes.jp/main/html/rd/p/000006118.000001719.html",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "your-lie-in-april-moments",
+          "title": "Moments (OVA)",
+          "episodeCount": 1,
+          "episodeStart": 23,
+          "posterUrl": "https://prcdn.freetls.fastly.net/release_image/1719/8178/1719-8178-d1dc646503ea1ae3a381646a600e3384-1910x2690.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+          "artwork": {
+            "status": "official_press_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://prtimes.jp/main/html/rd/p/000006118.000001719.html",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
       "sources": [
         {
           "type": "official",
-          "url": "https://a1p.jp/works/kimiuso/",
+          "url": "https://aniplexusa.com/pdf/PR_100920_YLiA.pdf",
           "fields": [
-            "description",
-            "genres"
+            "episode_count",
+            "series_information"
           ]
         },
         {
           "type": "official",
           "url": "https://prtimes.jp/main/html/rd/p/000006118.000001719.html",
           "fields": [
-            "poster"
+            "season_poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://en.wikipedia.org/wiki/Your_Lie_in_April",
+          "fields": [
+            "moments_ova_episode_count"
           ]
         }
       ],
@@ -5012,7 +5137,7 @@
         "Mob Psycho 100"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 39,
       "emoji": "✦",
       "tone": "gold",
       "essential": true,
@@ -5023,16 +5148,107 @@
         "sourceUrl": "https://mobpsycho100.com/news/post-39",
         "permissionEvidence": null
       },
-      "verificationStatus": "partially_verified",
-      "seasons": [],
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "mob-psycho-100-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://mobpsycho100.com/wp-content/uploads/2026/05/img_kv_10thanniv.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://mobpsycho100.com/news/post-39",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "mob-psycho-100-season-2",
+          "title": "Season 2",
+          "episodeCount": 13,
+          "episodeStart": 13,
+          "posterUrl": "https://resize.cdn.otakumode.com/full/u/ce8f68c839294fbbb362fcd5cdebfe32.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://otakumode.com/news/5aaf7ccbb55b3a347d58d13f/Mob-Psycho-100-Returns-For-Season-2%21",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "mob-psycho-100-company-trip",
+          "title": "The Spirits and Such Company Trip (OVA)",
+          "episodeCount": 1,
+          "episodeStart": 26,
+          "posterUrl": "https://resize.cdn.otakumode.com/full/u/ce8f68c839294fbbb362fcd5cdebfe32.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://orderofanime.com/guide/mob-psycho-100",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "mob-psycho-100-season-3",
+          "title": "Season 3",
+          "episodeCount": 12,
+          "episodeStart": 27,
+          "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/extra/vertical_logo/mobile/thumbnail/xxlarge/mob-psycho-100-season-3-et00361570-1690462652.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://in.bookmyshow.com/movies/mob-psycho-100-season-3/ET00361570",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "mob-psycho-100-anniversary-short",
+          "title": "10th Anniversary Short",
+          "episodeCount": 1,
+          "episodeStart": 39,
+          "posterUrl": "https://mobpsycho100.com/wp-content/uploads/2026/05/img_kv_10thanniv.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://mobpsycho100.com/news/post-39",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
       "sources": [
         {
           "type": "official",
           "url": "https://mobpsycho100.com/news/post-39",
           "fields": [
-            "description",
-            "genres",
-            "poster"
+            "series_information",
+            "anniversary_visual"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://en.wikipedia.org/wiki/List_of_Mob_Psycho_100_episodes",
+          "fields": [
+            "season_episode_counts",
+            "ova_episode_count"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://orderofanime.com/guide/mob-psycho-100",
+          "fields": [
+            "company_trip_ova",
+            "anniversary_short"
           ]
         }
       ],
@@ -5053,7 +5269,7 @@
         "Chainsaw Man"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 12,
       "emoji": "✦",
       "tone": "",
       "essential": true,
@@ -5064,22 +5280,61 @@
         "sourceUrl": "https://watch.plex.tv/show/chainsaw-man/season/1",
         "permissionEvidence": null
       },
-      "verificationStatus": "partially_verified",
-      "seasons": [],
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "chainsaw-man-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://images.plex.tv/photo?scale=2&size=large-720&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FwYZmuYFgXJdT1OECKqrj16Wc7m0.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://watch.plex.tv/show/chainsaw-man/season/1",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "chainsaw-man-assassins-arc",
+          "title": "Assassins Arc — Upcoming",
+          "episodeCount": 0,
+          "episodeStart": 13,
+          "posterUrl": "https://images.plex.tv/photo?scale=2&size=large-720&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FwYZmuYFgXJdT1OECKqrj16Wc7m0.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.chainsawman.dog/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
+        }
+      ],
       "sources": [
         {
           "type": "official",
           "url": "https://www.chainsawman.dog/",
           "fields": [
-            "description",
-            "genres"
+            "series_information",
+            "future_arc_announcement"
           ]
         },
         {
           "type": "third_party",
           "url": "https://watch.plex.tv/show/chainsaw-man/season/1",
           "fields": [
+            "season_1_episode_count",
             "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://primetimeanime.com/blog/anime-announcements-new-seasons-release-dates",
+          "fields": [
+            "assassins_arc_format_and_status"
           ]
         }
       ],
@@ -5101,7 +5356,7 @@
         "Vinland Saga"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 48,
       "emoji": "✦",
       "tone": "blue",
       "essential": true,
@@ -5112,22 +5367,60 @@
         "sourceUrl": "https://www.rottentomatoes.com/tv/vinland_saga/s01",
         "permissionEvidence": null
       },
-      "verificationStatus": "partially_verified",
-      "seasons": [],
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "vinland-saga-season-1",
+          "title": "Season 1",
+          "episodeCount": 24,
+          "episodeStart": 1,
+          "posterUrl": "https://flxt.tmsimg.com/assets/p17127060_b_v8_aa.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.rottentomatoes.com/tv/vinland_saga/s01",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "vinland-saga-season-2",
+          "title": "Season 2",
+          "episodeCount": 24,
+          "episodeStart": 25,
+          "posterUrl": "https://images.justwatch.com/poster/341035959/s718/temporada-2.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.justwatch.com/es/serie/vinland-saga/temporada-2",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
       "sources": [
         {
           "type": "official",
           "url": "https://vinlandsaga.jp/movie/",
           "fields": [
-            "description",
-            "genres"
+            "series_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://en.wikipedia.org/wiki/List_of_Vinland_Saga_episodes",
+          "fields": [
+            "season_episode_counts",
+            "episode_ranges"
           ]
         },
         {
           "type": "third_party",
-          "url": "https://www.rottentomatoes.com/tv/vinland_saga/s01",
+          "url": "https://www.justwatch.com/es/serie/vinland-saga/temporada-2",
           "fields": [
-            "poster"
+            "season_2_poster"
           ]
         }
       ],
@@ -5149,7 +5442,7 @@
         "Dr. STONE"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 95,
       "emoji": "✦",
       "tone": "pink",
       "essential": true,
@@ -5160,16 +5453,114 @@
         "sourceUrl": "https://dr-stone.jp/special/gallery/",
         "permissionEvidence": null
       },
-      "verificationStatus": "partially_verified",
-      "seasons": [],
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "dr-stone-season-1",
+          "title": "Season 1",
+          "episodeCount": 24,
+          "episodeStart": 1,
+          "posterUrl": "https://dr-stone.jp/wp-content/themes/dr-stone-4th/assets/img/special/gallery/hero01_thumb.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://dr-stone.jp/special/gallery/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "dr-stone-stone-wars",
+          "title": "Stone Wars",
+          "episodeCount": 11,
+          "episodeStart": 25,
+          "posterUrl": "https://p2.bahamut.com.tw/B/2KU/28/e9aeb290cfb1eb306255818b4d1asqs5.JPG",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://gnn.gamer.com.tw/detail.php?sn=207479",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "dr-stone-ryusui",
+          "title": "Ryusui (Special)",
+          "episodeCount": 1,
+          "episodeStart": 36,
+          "posterUrl": "https://dr-stone.jp/wp-content/themes/dr-stone-4th/assets/img/special/gallery/hero01_thumb.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://dr-stone.jp/special/gallery/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "dr-stone-new-world",
+          "title": "New World",
+          "episodeCount": 22,
+          "episodeStart": 37,
+          "posterUrl": "https://i0.wp.com/anitrendz.net/news/wp-content/uploads/2023/05/drstonenewworld_specialkeyvisual-scaled.jpg?ssl=1",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://anitrendz.net/news/2023/05/31/dr-stone-new-world-receives-new-visual/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "dr-stone-science-future",
+          "title": "Science Future (Final Season)",
+          "episodeCount": 37,
+          "episodeStart": 59,
+          "posterUrl": "https://image.lag.vn/upload/news/26/03/06/Dr-Stone_LNHS.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://animecorner.me/dr-stone-season-4-cour-2-begins-in-july-2025-reveals-teaser-visual/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
       "sources": [
         {
           "type": "official",
           "url": "https://dr-stone.jp/special/gallery/",
           "fields": [
-            "description",
-            "genres",
-            "poster"
+            "series_information",
+            "season_1_poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://animecorner.me/dr-stone-anime-ends-after-seven-years-and-95-episodes/",
+          "fields": [
+            "total_episode_count",
+            "season_episode_counts",
+            "ryusui_special"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://fs2.magicalir.net/tdnet/2026/9602/20261015551238.pdf",
+          "fields": [
+            "science_future_part_3_release_schedule"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://lag.vn/tin/giai-tri/dr-stone-season-4-cour-3-trailer-visual-cuoi.html",
+          "fields": [
+            "science_future_final_cour_poster"
           ]
         }
       ],
@@ -5180,7 +5571,7 @@
         "Science Fiction"
       ],
       "posterUrl": "https://dr-stone.jp/wp-content/themes/dr-stone-4th/assets/img/special/gallery/hero01_thumb.jpg",
-      "releaseStatus": "upcoming"
+      "releaseStatus": "completed"
     },
     {
       "id": "local-anime-theapothecarydiaries",
@@ -5190,7 +5581,7 @@
         "The Apothecary Diaries"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 72,
       "emoji": "✦",
       "tone": "gold",
       "essential": true,
@@ -5201,22 +5592,77 @@
         "sourceUrl": "https://leclaireur.fnac.com/article/565259-les-carnets-de-lapothicaire-saison-2-que-vaut-la-suite-de-lanime/",
         "permissionEvidence": null
       },
-      "verificationStatus": "partially_verified",
-      "seasons": [],
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "apothecary-diaries-season-1",
+          "title": "Season 1",
+          "episodeCount": 24,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/7qx7OwBZcI0dRWc8DrbtxY5IrlV.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://kusuriyanohitorigoto.jp/season1/gallery/keyvisual01.html",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "apothecary-diaries-season-2",
+          "title": "Season 2",
+          "episodeCount": 24,
+          "episodeStart": 25,
+          "posterUrl": "https://adala-news.fr/wp-content/uploads/2025/03/The-Apothecary-Diaries-season2-scaled.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://adala-news.fr/2025/03/les-carnets-de-lapothicaire-saison-2-nouveau-trailer/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "apothecary-diaries-season-3",
+          "title": "Season 3",
+          "episodeCount": 24,
+          "episodeStart": 49,
+          "posterUrl": "https://pbs.twimg.com/media/G32s703XUAA2oJC.jpg",
+          "artwork": {
+            "status": "third_party_image_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://kusuriyanohitorigoto.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "airing"
+        }
+      ],
       "sources": [
         {
           "type": "official",
           "url": "https://kusuriyanohitorigoto.jp/",
           "fields": [
-            "description",
-            "genres"
+            "series_information",
+            "season_3_announcement"
           ]
         },
         {
-          "type": "third_party",
-          "url": "https://leclaireur.fnac.com/article/565259-les-carnets-de-lapothicaire-saison-2-que-vaut-la-suite-de-lanime/",
+          "type": "reference",
+          "url": "https://en.wikipedia.org/wiki/List_of_The_Apothecary_Diaries_episodes",
           "fields": [
-            "poster"
+            "season_episode_counts",
+            "episode_ranges",
+            "season_3_split_cour"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll",
+          "fields": [
+            "season_3_release_status"
           ]
         }
       ],
