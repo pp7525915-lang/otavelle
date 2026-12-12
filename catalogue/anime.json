@@ -513,7 +513,7 @@
         "Naruto Shippuden"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 500,
       "emoji": "✦",
       "tone": "gold",
       "essential": true,
@@ -525,7 +525,316 @@
         "permissionEvidence": null
       },
       "verificationStatus": "partially_verified",
-      "seasons": [],
+      "seasons": [
+        {
+          "id": "naruto-shippuden-season-1",
+          "title": "Season 1",
+          "episodeCount": 32,
+          "episodeStart": 1,
+          "posterUrl": "https://naruto-official.com/special/anime_gallery/anime-gallery4.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "naruto-shippuden-season-2",
+          "title": "Season 2",
+          "episodeCount": 21,
+          "episodeStart": 33,
+          "posterUrl": "https://naruto-official.com/special/anime_gallery/anime-gallery4.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "naruto-shippuden-season-3",
+          "title": "Season 3",
+          "episodeCount": 18,
+          "episodeStart": 54,
+          "posterUrl": "https://naruto-official.com/special/anime_gallery/anime-gallery4.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "naruto-shippuden-season-4",
+          "title": "Season 4",
+          "episodeCount": 17,
+          "episodeStart": 72,
+          "posterUrl": "https://naruto-official.com/special/anime_gallery/anime-gallery4.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "naruto-shippuden-season-5",
+          "title": "Season 5",
+          "episodeCount": 24,
+          "episodeStart": 89,
+          "posterUrl": "https://naruto-official.com/special/anime_gallery/anime-gallery4.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "naruto-shippuden-season-6",
+          "title": "Season 6",
+          "episodeCount": 31,
+          "episodeStart": 113,
+          "posterUrl": "https://naruto-official.com/special/anime_gallery/anime-gallery4.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "naruto-shippuden-season-7",
+          "title": "Season 7",
+          "episodeCount": 8,
+          "episodeStart": 144,
+          "posterUrl": "https://naruto-official.com/special/anime_gallery/anime-gallery4.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "naruto-shippuden-season-8",
+          "title": "Season 8",
+          "episodeCount": 24,
+          "episodeStart": 152,
+          "posterUrl": "https://naruto-official.com/special/anime_gallery/anime-gallery4.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "naruto-shippuden-season-9",
+          "title": "Season 9",
+          "episodeCount": 21,
+          "episodeStart": 176,
+          "posterUrl": "https://naruto-official.com/special/anime_gallery/anime-gallery4.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "naruto-shippuden-season-10",
+          "title": "Season 10",
+          "episodeCount": 26,
+          "episodeStart": 197,
+          "posterUrl": "https://naruto-official.com/special/anime_gallery/anime-gallery4.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "naruto-shippuden-season-11",
+          "title": "Season 11",
+          "episodeCount": 20,
+          "episodeStart": 223,
+          "posterUrl": "https://naruto-official.com/special/anime_gallery/anime-gallery4.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "naruto-shippuden-season-12",
+          "title": "Season 12",
+          "episodeCount": 18,
+          "episodeStart": 243,
+          "posterUrl": "https://naruto-official.com/special/anime_gallery/anime-gallery4.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "naruto-shippuden-season-13",
+          "title": "Season 13",
+          "episodeCount": 35,
+          "episodeStart": 261,
+          "posterUrl": "https://naruto-official.com/special/anime_gallery/anime-gallery4.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "naruto-shippuden-season-14",
+          "title": "Season 14",
+          "episodeCount": 25,
+          "episodeStart": 296,
+          "posterUrl": "https://naruto-official.com/special/anime_gallery/anime-gallery4.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "naruto-shippuden-season-15",
+          "title": "Season 15",
+          "episodeCount": 28,
+          "episodeStart": 321,
+          "posterUrl": "https://naruto-official.com/special/anime_gallery/anime-gallery4.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "naruto-shippuden-season-16",
+          "title": "Season 16",
+          "episodeCount": 13,
+          "episodeStart": 349,
+          "posterUrl": "https://naruto-official.com/special/anime_gallery/anime-gallery4.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "naruto-shippuden-season-17",
+          "title": "Season 17",
+          "episodeCount": 32,
+          "episodeStart": 362,
+          "posterUrl": "https://naruto-official.com/special/anime_gallery/anime-gallery4.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "naruto-shippuden-season-18",
+          "title": "Season 18",
+          "episodeCount": 20,
+          "episodeStart": 394,
+          "posterUrl": "https://naruto-official.com/special/anime_gallery/anime-gallery4.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "naruto-shippuden-season-19",
+          "title": "Season 19",
+          "episodeCount": 18,
+          "episodeStart": 414,
+          "posterUrl": "https://naruto-official.com/special/anime_gallery/anime-gallery4.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "naruto-shippuden-season-20",
+          "title": "Season 20",
+          "episodeCount": 19,
+          "episodeStart": 432,
+          "posterUrl": "https://naruto-official.com/special/anime_gallery/anime-gallery4.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "naruto-shippuden-season-21",
+          "title": "Season 21",
+          "episodeCount": 8,
+          "episodeStart": 451,
+          "posterUrl": "https://naruto-official.com/special/anime_gallery/anime-gallery4.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "naruto-shippuden-season-22",
+          "title": "Season 22",
+          "episodeCount": 42,
+          "episodeStart": 459,
+          "posterUrl": "https://naruto-official.com/special/anime_gallery/anime-gallery4.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
+            "permissionEvidence": null
+          }
+        }
+      ],
       "sources": [
         {
           "type": "official",
@@ -534,6 +843,21 @@
             "description",
             "genres",
             "poster"
+          ]
+        },
+        {
+          "type": "episode_season_reference",
+          "url": "https://thetvdb.com/series/naruto-shippuden",
+          "fields": [
+            "season_order",
+            "episode_counts"
+          ]
+        },
+        {
+          "type": "official_artwork_reference",
+          "url": "https://naruto-official.com/en/special/anime-gallery",
+          "fields": [
+            "season_poster_visuals"
           ]
         }
       ],
@@ -553,7 +877,7 @@
         "Boruto: Naruto Next Generations"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 293,
       "emoji": "✦",
       "tone": "",
       "essential": true,
@@ -565,7 +889,176 @@
         "permissionEvidence": null
       },
       "verificationStatus": "partially_verified",
-      "seasons": [],
+      "seasons": [
+        {
+          "id": "boruto-season-1",
+          "title": "Season 1",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "posterUrl": "https://naruto-official.com/anime/series/boruto_visual.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/anime/boruto",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "boruto-season-2",
+          "title": "Season 2",
+          "episodeCount": 25,
+          "episodeStart": 27,
+          "posterUrl": "https://naruto-official.com/anime/series/boruto_visual.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/anime/boruto",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "boruto-season-3",
+          "title": "Season 3",
+          "episodeCount": 24,
+          "episodeStart": 52,
+          "posterUrl": "https://naruto-official.com/anime/series/boruto_visual.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/anime/boruto",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "boruto-season-4",
+          "title": "Season 4",
+          "episodeCount": 25,
+          "episodeStart": 76,
+          "posterUrl": "https://naruto-official.com/anime/series/boruto_visual.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/anime/boruto",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "boruto-season-5",
+          "title": "Season 5",
+          "episodeCount": 26,
+          "episodeStart": 101,
+          "posterUrl": "https://naruto-official.com/anime/series/boruto_visual.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/anime/boruto",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "boruto-season-6",
+          "title": "Season 6",
+          "episodeCount": 24,
+          "episodeStart": 127,
+          "posterUrl": "https://naruto-official.com/anime/series/boruto_visual.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/anime/boruto",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "boruto-season-7",
+          "title": "Season 7",
+          "episodeCount": 30,
+          "episodeStart": 151,
+          "posterUrl": "https://naruto-official.com/anime/series/boruto_visual.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/anime/boruto",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "boruto-season-8",
+          "title": "Season 8",
+          "episodeCount": 25,
+          "episodeStart": 181,
+          "posterUrl": "https://naruto-official.com/anime/series/boruto_visual.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/anime/boruto",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "boruto-season-9",
+          "title": "Season 9",
+          "episodeCount": 25,
+          "episodeStart": 206,
+          "posterUrl": "https://naruto-official.com/anime/series/boruto_visual.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/anime/boruto",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "boruto-season-10",
+          "title": "Season 10",
+          "episodeCount": 25,
+          "episodeStart": 231,
+          "posterUrl": "https://naruto-official.com/anime/series/boruto_visual.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/anime/boruto",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "boruto-season-11",
+          "title": "Season 11",
+          "episodeCount": 26,
+          "episodeStart": 256,
+          "posterUrl": "https://naruto-official.com/anime/series/boruto_visual.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/anime/boruto",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "boruto-season-12",
+          "title": "Season 12",
+          "episodeCount": 12,
+          "episodeStart": 282,
+          "posterUrl": "https://naruto-official.com/anime/series/boruto_visual.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://naruto-official.com/en/anime/boruto",
+            "permissionEvidence": null
+          }
+        }
+      ],
       "sources": [
         {
           "type": "official",
@@ -574,6 +1067,21 @@
             "description",
             "genres",
             "poster"
+          ]
+        },
+        {
+          "type": "episode_season_reference",
+          "url": "https://thetvdb.com/series/boruto-naruto-next-generations",
+          "fields": [
+            "regional_season_order",
+            "episode_counts"
+          ]
+        },
+        {
+          "type": "official_artwork_reference",
+          "url": "https://naruto-official.com/en/anime/boruto",
+          "fields": [
+            "season_poster_visuals"
           ]
         }
       ],
