@@ -91,10 +91,10 @@
       "tone": "pink",
       "essential": true,
       "artwork": {
-        "status": "official_press_image_link",
+        "status": "third_party_catalogue_image",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://sololeveling-anime.net/1st/news/?id=62709",
+        "sourceUrl": "https://www.themoviedb.org/tv/226851-solo-leveling/images/posters",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -118,12 +118,12 @@
           "title": "Season 2",
           "episodeCount": 13,
           "episodeStart": 13,
-          "posterUrl": "https://sololeveling-anime.net/assets/img/top/kv_shun.png",
+          "posterUrl": "https://image.tmdb.org/t/p/w1280/rsOApVLbIQEcNkqSlOxNPyg3FyI.jpg",
           "artwork": {
-            "status": "official_site_image_link",
+            "status": "third_party_catalogue_image",
             "creator": null,
             "license": null,
-            "sourceUrl": "https://sololeveling-anime.net/news/?id=66194",
+            "sourceUrl": "https://www.themoviedb.org/tv/226851-solo-leveling/images/posters",
             "permissionEvidence": null
           }
         }
@@ -152,7 +152,7 @@
         "Adventure",
         "Fantasy"
       ],
-      "posterUrl": "https://newscast.jp/attachments/YI1lN7mLEs8pFOZQ1RDB.jpg"
+      "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FgeCRueV3ElhRTr0xtJuEWJt6dJ1.jpg"
     },
     {
       "id": "spy-family",
