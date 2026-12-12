@@ -5485,6 +5485,2322 @@
         "Fantasy"
       ],
       "posterUrl": "https://archives.bulbagarden.net/media/upload/2/23/M23_English_poster_digital.png"
+    },
+    {
+      "id": "detective-conan-time-bombed-skyscraper",
+      "title": "Detective Conan: The Time-Bombed Skyscraper",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: The Time-Bombed Skyscraper",
+        "Detective Conan",
+        "1997",
+        "Detective Conan movies"
+      ],
+      "year": 1997,
+      "meta": "Detective Conan Film · 1997",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tms-e.co.jp/global/alltitles/conan/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/",
+          "fields": [
+            "title",
+            "franchise"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.detectiveconanworld.com/wiki/Movies",
+          "fields": [
+            "release_year"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_%27THE_TIME_BOMBED_SKYSCRAPER%27_087301.jpg?v=20200606121149",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A series of bomb threats puts Conan and his friends in a race to uncover the bomber before the city is destroyed.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_%27THE_TIME_BOMBED_SKYSCRAPER%27_087301.jpg?v=20200606121149",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-fourteenth-target",
+      "title": "Detective Conan: The Fourteenth Target",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: The Fourteenth Target",
+        "Detective Conan",
+        "1998",
+        "Detective Conan movies"
+      ],
+      "year": 1998,
+      "meta": "Detective Conan Film · 1998",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tms-e.co.jp/global/alltitles/conan/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/",
+          "fields": [
+            "title",
+            "franchise"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.detectiveconanworld.com/wiki/Movies",
+          "fields": [
+            "release_year"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_%27The_Fourteenth_Target%27_087302.jpg?v=20200606121330",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Conan investigates a string of attacks connected by playing-card numbers and the past of Inspector Megure.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_%27The_Fourteenth_Target%27_087302.jpg?v=20200606121330",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-last-wizard-century",
+      "title": "Detective Conan: The Last Wizard of the Century",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: The Last Wizard of the Century",
+        "Detective Conan",
+        "1999",
+        "Detective Conan movies"
+      ],
+      "year": 1999,
+      "meta": "Detective Conan Film · 1999",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tms-e.co.jp/global/alltitles/conan/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/",
+          "fields": [
+            "title",
+            "franchise"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.detectiveconanworld.com/wiki/Movies",
+          "fields": [
+            "release_year"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_%27The_Last_Wizard_of_the_Century%27_087303.jpg?v=20200606121227",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Conan pursues the Phantom Thief Kid while protecting a priceless Fabergé egg and uncovering a mystery from the past.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_%27The_Last_Wizard_of_the_Century%27_087303.jpg?v=20200606121227",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-captured-in-her-eyes",
+      "title": "Detective Conan: Captured in Her Eyes",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: Captured in Her Eyes",
+        "Detective Conan",
+        "2000",
+        "Detective Conan movies"
+      ],
+      "year": 2000,
+      "meta": "Detective Conan Film · 2000",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tms-e.co.jp/global/alltitles/conan/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/",
+          "fields": [
+            "title",
+            "franchise"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.detectiveconanworld.com/wiki/Movies",
+          "fields": [
+            "release_year"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_%27Captured_in_Her_Eyes%27_087304.jpg?v=20200606121410",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "After a series of attacks on police officers, Conan must protect Ran as the investigation closes in on a hidden witness.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_%27Captured_in_Her_Eyes%27_087304.jpg?v=20200606121410",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-countdown-to-heaven",
+      "title": "Detective Conan: Countdown to Heaven",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: Countdown to Heaven",
+        "Detective Conan",
+        "2001",
+        "Detective Conan movies"
+      ],
+      "year": 2001,
+      "meta": "Detective Conan Film · 2001",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tms-e.co.jp/global/alltitles/conan/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/",
+          "fields": [
+            "title",
+            "franchise"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.detectiveconanworld.com/wiki/Movies",
+          "fields": [
+            "release_year"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_COUNTDOWN_TO_HEAVEN_087305.jpg?v=20200606121113",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A new twin-tower complex becomes the scene of danger as Conan faces a case connected to the Black Organization.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_COUNTDOWN_TO_HEAVEN_087305.jpg?v=20200606121113",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-phantom-baker-street",
+      "title": "Detective Conan: The Phantom of Baker Street",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: The Phantom of Baker Street",
+        "Detective Conan",
+        "2002",
+        "Detective Conan movies"
+      ],
+      "year": 2002,
+      "meta": "Detective Conan Film · 2002",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tms-e.co.jp/global/alltitles/conan/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/",
+          "fields": [
+            "title",
+            "franchise"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.detectiveconanworld.com/wiki/Movies",
+          "fields": [
+            "release_year"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_%27The_Phantom_of_Baker_Street%27_087306.jpg?v=20200605165608",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Conan enters a virtual-reality game recreating Victorian London, where a deadly mystery threatens every player.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_%27The_Phantom_of_Baker_Street%27_087306.jpg?v=20200605165608",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-crossroad-ancient-capital",
+      "title": "Detective Conan: Crossroad in the Ancient Capital",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: Crossroad in the Ancient Capital",
+        "Detective Conan",
+        "2003",
+        "Detective Conan movies"
+      ],
+      "year": 2003,
+      "meta": "Detective Conan Film · 2003",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tms-e.co.jp/global/alltitles/conan/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/",
+          "fields": [
+            "title",
+            "franchise"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.detectiveconanworld.com/wiki/Movies",
+          "fields": [
+            "release_year"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_%27CROSSROAD_in_the_Ancient_Capital%27_087307.jpg?v=20200605164704",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A case involving stolen Buddhist statues leads Conan and Heiji through Kyoto's historic streets and old secrets.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_%27CROSSROAD_in_the_Ancient_Capital%27_087307.jpg?v=20200605164704",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-magician-silver-sky",
+      "title": "Detective Conan: Magician of the Silver Sky",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: Magician of the Silver Sky",
+        "Detective Conan",
+        "2004",
+        "Detective Conan movies"
+      ],
+      "year": 2004,
+      "meta": "Detective Conan Film · 2004",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tms-e.co.jp/global/alltitles/conan/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/",
+          "fields": [
+            "title",
+            "franchise"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.detectiveconanworld.com/wiki/Movies",
+          "fields": [
+            "release_year"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/media/002/202007/mode3_w650-pdt_key_visual_file5_087308.jpg?v=20200702120853",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Conan must stop a daring theft and solve a mystery aboard an aircraft bound for Hakodate.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.tms-e.co.jp/media/002/202007/mode3_w650-pdt_key_visual_file5_087308.jpg?v=20200702120853",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-strategy-above-depths",
+      "title": "Detective Conan: Strategy Above the Depths",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: Strategy Above the Depths",
+        "Detective Conan",
+        "2005",
+        "Detective Conan movies"
+      ],
+      "year": 2005,
+      "meta": "Detective Conan Film · 2005",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tms-e.co.jp/global/alltitles/conan/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/",
+          "fields": [
+            "title",
+            "franchise"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.detectiveconanworld.com/wiki/Movies",
+          "fields": [
+            "release_year"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_STRATEGY_ABOVE_THE_DEPTH_087309.jpg?v=20200605170423",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A luxury cruise becomes the setting for a murder investigation and a dangerous conspiracy at sea.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_STRATEGY_ABOVE_THE_DEPTH_087309.jpg?v=20200605170423",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-private-eyes-requiem",
+      "title": "Detective Conan: The Private Eyes' Requiem",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: The Private Eyes' Requiem",
+        "Detective Conan",
+        "2006",
+        "Detective Conan movies"
+      ],
+      "year": 2006,
+      "meta": "Detective Conan Film · 2006",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tms-e.co.jp/global/alltitles/conan/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/",
+          "fields": [
+            "title",
+            "franchise"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.detectiveconanworld.com/wiki/Movies",
+          "fields": [
+            "release_year"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_THE_PRIVATE_EYE%27S_REQUIEM_087310.jpg?v=20200605170628",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Conan and his allies are drawn into a hostage crisis at an amusement park, where a hidden identity holds the key.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_THE_PRIVATE_EYE%27S_REQUIEM_087310.jpg?v=20200605170628",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-jolly-roger-deep-azure",
+      "title": "Detective Conan: Jolly Roger in the Deep Azure",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: Jolly Roger in the Deep Azure",
+        "Detective Conan",
+        "2007",
+        "Detective Conan movies"
+      ],
+      "year": 2007,
+      "meta": "Detective Conan Film · 2007",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tms-e.co.jp/global/alltitles/conan/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/",
+          "fields": [
+            "title",
+            "franchise"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.detectiveconanworld.com/wiki/Movies",
+          "fields": [
+            "release_year"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_JOLLY_ROGER%27S_IN_THE_AZURE_087311.jpg?v=20200605170223",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A holiday on a southern island turns into a treasure hunt involving pirates, legends and a dangerous pursuit.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_JOLLY_ROGER%27S_IN_THE_AZURE_087311.jpg?v=20200605170223",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-full-score-fear",
+      "title": "Detective Conan: Full Score of Fear",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: Full Score of Fear",
+        "Detective Conan",
+        "2008",
+        "Detective Conan movies"
+      ],
+      "year": 2008,
+      "meta": "Detective Conan Film · 2008",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tms-e.co.jp/global/alltitles/conan/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/",
+          "fields": [
+            "title",
+            "franchise"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.detectiveconanworld.com/wiki/Movies",
+          "fields": [
+            "release_year"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_%27FULL_SCORE_OF_FEAR%27_087312.jpg?v=20200605164934",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Conan investigates a series of attacks connected to musicians and a concert hall preparing for a major performance.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_%27FULL_SCORE_OF_FEAR%27_087312.jpg?v=20200605164934",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-raven-chaser",
+      "title": "Detective Conan: The Raven Chaser",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: The Raven Chaser",
+        "Detective Conan",
+        "2009",
+        "Detective Conan movies"
+      ],
+      "year": 2009,
+      "meta": "Detective Conan Film · 2009",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tms-e.co.jp/global/alltitles/conan/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/",
+          "fields": [
+            "title",
+            "franchise"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.detectiveconanworld.com/wiki/Movies",
+          "fields": [
+            "release_year"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_%27THE_RAVEN_CHASER%27_087313.jpg?v=20200605165711",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "The Black Organization becomes involved in a murder case, bringing Conan dangerously close to being exposed.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_%27THE_RAVEN_CHASER%27_087313.jpg?v=20200605165711",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-lost-ship-sky",
+      "title": "Detective Conan: The Lost Ship in the Sky",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: The Lost Ship in the Sky",
+        "Detective Conan",
+        "2010",
+        "Detective Conan movies"
+      ],
+      "year": 2010,
+      "meta": "Detective Conan Film · 2010",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tms-e.co.jp/global/alltitles/conan/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/",
+          "fields": [
+            "title",
+            "franchise"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.detectiveconanworld.com/wiki/Movies",
+          "fields": [
+            "release_year"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_THE_LOST_SHIP_IN_THE_SKY_087314.jpg?v=20200605170528",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Conan faces a group of hijackers aboard a flying airship while the Phantom Thief Kid pursues a valuable jewel.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_THE_LOST_SHIP_IN_THE_SKY_087314.jpg?v=20200605170528",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-quarter-silence",
+      "title": "Detective Conan: Quarter of Silence",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: Quarter of Silence",
+        "Detective Conan",
+        "2011",
+        "Detective Conan movies"
+      ],
+      "year": 2011,
+      "meta": "Detective Conan Film · 2011",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tms-e.co.jp/global/alltitles/conan/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/",
+          "fields": [
+            "title",
+            "franchise"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.detectiveconanworld.com/wiki/Movies",
+          "fields": [
+            "release_year"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_%27QUARTER_OF_SILENCE%27_087315.jpg?v=20200605165144",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A threat against a new railway line leads Conan to a snowy village and a mystery buried beneath the mountains.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_%27QUARTER_OF_SILENCE%27_087315.jpg?v=20200605165144",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-eleventh-striker",
+      "title": "Detective Conan: The Eleventh Striker",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: The Eleventh Striker",
+        "Detective Conan",
+        "2012",
+        "Detective Conan movies"
+      ],
+      "year": 2012,
+      "meta": "Detective Conan Film · 2012",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tms-e.co.jp/global/alltitles/conan/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/",
+          "fields": [
+            "title",
+            "franchise"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.detectiveconanworld.com/wiki/Movies",
+          "fields": [
+            "release_year"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_%27The_Eleventh_Striker%27_087316.jpg?v=20200605165431",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A series of bomb threats targets football stadiums, forcing Conan to solve clues tied to the beautiful game.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_%27The_Eleventh_Striker%27_087316.jpg?v=20200605165431",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-private-eye-distant-sea",
+      "title": "Detective Conan: Private Eye in the Distant Sea",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: Private Eye in the Distant Sea",
+        "Detective Conan",
+        "2013",
+        "Detective Conan movies"
+      ],
+      "year": 2013,
+      "meta": "Detective Conan Film · 2013",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tms-e.co.jp/global/alltitles/conan/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/",
+          "fields": [
+            "title",
+            "franchise"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.detectiveconanworld.com/wiki/Movies",
+          "fields": [
+            "release_year"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_%27PRIVATE_EYE_IN_THE_DISTANT_SEA_%27_087317.jpg?v=20200605165041",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A suspicious incident aboard a naval vessel draws Conan into a case involving national security and hidden motives.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_%27PRIVATE_EYE_IN_THE_DISTANT_SEA_%27_087317.jpg?v=20200605165041",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-dimensional-sniper",
+      "title": "Detective Conan: Dimensional Sniper",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: Dimensional Sniper",
+        "Detective Conan",
+        "2014",
+        "Detective Conan movies"
+      ],
+      "year": 2014,
+      "meta": "Detective Conan Film · 2014",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tms-e.co.jp/global/alltitles/conan/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/",
+          "fields": [
+            "title",
+            "franchise"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.detectiveconanworld.com/wiki/Movies",
+          "fields": [
+            "release_year"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_%27DIMENSIONAL_SNIPER%27_087318.jpg?v=20200605164833",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A sniper terrorizes Tokyo, and Conan teams up with the FBI to uncover the truth behind the attacks.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_%27DIMENSIONAL_SNIPER%27_087318.jpg?v=20200605164833",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-sunflowers-inferno",
+      "title": "Detective Conan: Sunflowers of Inferno",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: Sunflowers of Inferno",
+        "Detective Conan",
+        "2015",
+        "Detective Conan movies"
+      ],
+      "year": 2015,
+      "meta": "Detective Conan Film · 2015",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tms-e.co.jp/global/alltitles/conan/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/",
+          "fields": [
+            "title",
+            "franchise"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.detectiveconanworld.com/wiki/Movies",
+          "fields": [
+            "release_year"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_%27SunFlowers_of_Inferno%27_087319.jpg?v=20200605165258",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Conan investigates a high-profile art mystery surrounding a collection of Van Gogh's Sunflowers paintings.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_%27SunFlowers_of_Inferno%27_087319.jpg?v=20200605165258",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-darkest-nightmare",
+      "title": "Detective Conan: The Darkest Nightmare",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: The Darkest Nightmare",
+        "Detective Conan",
+        "2016",
+        "Detective Conan movies"
+      ],
+      "year": 2016,
+      "meta": "Detective Conan Film · 2016",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tms-e.co.jp/global/alltitles/conan/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/",
+          "fields": [
+            "title",
+            "franchise"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.detectiveconanworld.com/wiki/Movies",
+          "fields": [
+            "release_year"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_%27The_Darkest_Nightmare%27_087320.jpg?v=20200605165347",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A mysterious woman with no memory and a dangerous connection to the Black Organization draws Conan into a high-stakes case.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_%27The_Darkest_Nightmare%27_087320.jpg?v=20200605165347",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-crimson-love-letter",
+      "title": "Detective Conan: The Crimson Love Letter",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: The Crimson Love Letter",
+        "Detective Conan",
+        "2017",
+        "Detective Conan movies"
+      ],
+      "year": 2017,
+      "meta": "Detective Conan Film · 2017",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tms-e.co.jp/global/alltitles/conan/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/",
+          "fields": [
+            "title",
+            "franchise"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.detectiveconanworld.com/wiki/Movies",
+          "fields": [
+            "release_year"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_CRIMSON_LOVE_LETTER_087321.jpg?v=20200605165954",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A bombing and a competitive karuta tournament bring Conan and Heiji into a case tied to Kyoto and a complicated romance.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_CRIMSON_LOVE_LETTER_087321.jpg?v=20200605165954",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-zero-enforcer",
+      "title": "Detective Conan: Zero the Enforcer",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: Zero the Enforcer",
+        "Detective Conan",
+        "2018",
+        "Detective Conan movies"
+      ],
+      "year": 2018,
+      "meta": "Detective Conan Film · 2018",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tms-e.co.jp/global/alltitles/conan/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/",
+          "fields": [
+            "title",
+            "franchise"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.detectiveconanworld.com/wiki/Movies",
+          "fields": [
+            "release_year"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_Zero_the_Enforcer_087322.jpg?v=20200606120954",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "An explosion at a major facility puts public security officer Toru Amuro at the center of a case that Conan must unravel.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_Zero_the_Enforcer_087322.jpg?v=20200606120954",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-fist-blue-sapphire",
+      "title": "Detective Conan: The Fist of Blue Sapphire",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: The Fist of Blue Sapphire",
+        "Detective Conan",
+        "2019",
+        "Detective Conan movies"
+      ],
+      "year": 2019,
+      "meta": "Detective Conan Film · 2019",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tms-e.co.jp/global/alltitles/conan/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/",
+          "fields": [
+            "title",
+            "franchise"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.detectiveconanworld.com/wiki/Movies",
+          "fields": [
+            "release_year"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_The_Fist_of_Blue_Sapphire_087323.jpg?v=20200606121029",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Conan travels to Singapore and becomes entangled in a jewel theft and a case involving the martial artist Makoto Kyogoku.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-DETECTIVE_CONAN_The_Fist_of_Blue_Sapphire_087323.jpg?v=20200606121029",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-scarlet-bullet",
+      "title": "Detective Conan: The Scarlet Bullet",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: The Scarlet Bullet",
+        "Detective Conan",
+        "2021",
+        "Detective Conan movies"
+      ],
+      "year": 2021,
+      "meta": "Detective Conan Film · 2021",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tms-e.co.jp/global/alltitles/conan/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/",
+          "fields": [
+            "title",
+            "franchise"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.detectiveconanworld.com/wiki/Movies",
+          "fields": [
+            "release_year"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/media/002/202102/mode3_w650-%E7%B7%8B%E8%89%B2%E3%81%AE%E5%BC%BE%E4%B8%B8%E3%83%BB%E6%96%B0%E3%83%93%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AB_210224_155450_1.png?v=20220309111802",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A major international sports event is disrupted by a series of kidnappings linked to a high-speed experimental train.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.tms-e.co.jp/media/002/202102/mode3_w650-%E7%B7%8B%E8%89%B2%E3%81%AE%E5%BC%BE%E4%B8%B8%E3%83%BB%E6%96%B0%E3%83%93%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AB_210224_155450_1.png?v=20220309111802",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-bride-halloween",
+      "title": "Detective Conan: The Bride of Halloween",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: The Bride of Halloween",
+        "Detective Conan",
+        "2022",
+        "Detective Conan movies"
+      ],
+      "year": 2022,
+      "meta": "Detective Conan Film · 2022",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tms-e.co.jp/global/alltitles/conan/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/",
+          "fields": [
+            "title",
+            "franchise"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.detectiveconanworld.com/wiki/Movies",
+          "fields": [
+            "release_year"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/media/002/202202/mode3_w650-%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3_%E3%83%8F%E3%83%AD%E3%82%A6%E3%82%A3%E3%83%B3%E3%81%AE%E8%8A%B1%E5%AB%81KV.jpg?v=20220202140842",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A wedding ceremony in Shibuya is interrupted by an attack, reopening a case tied to a series of bombings and the police academy.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.tms-e.co.jp/media/002/202202/mode3_w650-%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3_%E3%83%8F%E3%83%AD%E3%82%A6%E3%82%A3%E3%83%B3%E3%81%AE%E8%8A%B1%E5%AB%81KV.jpg?v=20220202140842",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-black-iron-submarine",
+      "title": "Detective Conan: Black Iron Submarine",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: Black Iron Submarine",
+        "Detective Conan",
+        "2023",
+        "Detective Conan movies"
+      ],
+      "year": 2023,
+      "meta": "Detective Conan Film · 2023",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tms-e.co.jp/global/alltitles/conan/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/",
+          "fields": [
+            "title",
+            "franchise"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.detectiveconanworld.com/wiki/Movies",
+          "fields": [
+            "release_year"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/media/002/202306/mode3_w650-132-1064-1A_0118%E5%AE%9F_CMYK.jpg?v=20230622105729",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Conan investigates a high-tech marine facility where a system designed to connect police cameras worldwide becomes a target.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.tms-e.co.jp/media/002/202306/mode3_w650-132-1064-1A_0118%E5%AE%9F_CMYK.jpg?v=20230622105729",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-million-dollar-pentagram",
+      "title": "Detective Conan: The Million-dollar Pentagram",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: The Million-dollar Pentagram",
+        "Detective Conan",
+        "2024",
+        "Detective Conan movies"
+      ],
+      "year": 2024,
+      "meta": "Detective Conan Film · 2024",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tms-e.co.jp/global/alltitles/conan/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/",
+          "fields": [
+            "title",
+            "franchise"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.detectiveconanworld.com/wiki/Movies",
+          "fields": [
+            "release_year"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/media/002/202402/mode3_w650-122-003941-1A-RGB_%281%29.jpg?v=20240226121110",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Conan and Heiji investigate a mysterious message connected to a valuable Japanese sword collection in Hakodate.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.tms-e.co.jp/media/002/202402/mode3_w650-122-003941-1A-RGB_%281%29.jpg?v=20240226121110",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-one-eyed-flashback",
+      "title": "Detective Conan: One-Eyed Flashback",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: One-Eyed Flashback",
+        "Detective Conan",
+        "2025",
+        "Detective Conan movies"
+      ],
+      "year": 2025,
+      "meta": "Detective Conan Film · 2025",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.conan-movie.jp/2026/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/",
+          "fields": [
+            "title",
+            "franchise"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.detectiveconanworld.com/wiki/Movies",
+          "fields": [
+            "release_year"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/media/002/202504/mode3_w650-122-013550-1A_RGB.jpg?v=20250408163624",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A case in the snowy mountains of Nagano brings Conan into an investigation involving Inspector Yamato and a long-buried memory.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.tms-e.co.jp/media/002/202504/mode3_w650-122-013550-1A_RGB.jpg?v=20250408163624",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-fallen-angel-highway",
+      "title": "Detective Conan: Fallen Angel of the Highway",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: Fallen Angel of the Highway",
+        "Detective Conan",
+        "2026",
+        "Detective Conan movies"
+      ],
+      "year": 2026,
+      "meta": "Detective Conan Film · 2026",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.conan-movie.jp/2026/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/",
+          "fields": [
+            "title",
+            "franchise"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.detectiveconanworld.com/wiki/Movies",
+          "fields": [
+            "release_year"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://imgix.hoyts.com.au/mx/posters/nz/detective-conan-fallen-angel-of-the-highway-ffe25d26.jpg",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Conan and his companions become involved in a high-speed mystery surrounding a mysterious motorcycle and Kanagawa's traffic police.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Crime",
+        "Adventure"
+      ],
+      "posterUrl": "https://imgix.hoyts.com.au/mx/posters/nz/detective-conan-fallen-angel-of-the-highway-ffe25d26.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-scarlet-alibi",
+      "title": "Detective Conan: The Scarlet Alibi",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: The Scarlet Alibi",
+        "Detective Conan",
+        "2021"
+      ],
+      "year": 2021,
+      "meta": "Detective Conan Film · 2021",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tms-e.co.jp/global/alltitles/conan/entry-087102.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/entry-087102.html",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/media/001/202102/mode3_w650-%E7%B7%8B%E8%89%B2%E3%81%AE%E4%B8%8D%E5%9C%A8%E8%A8%BC%E6%98%8E_210217_111734_1.jpg?v=20220309111147",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A theatrical compilation tracing the Akai family's story and the clues surrounding Shuichi Akai's return.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.tms-e.co.jp/media/001/202102/mode3_w650-%E7%B7%8B%E8%89%B2%E3%81%AE%E4%B8%8D%E5%9C%A8%E8%A8%BC%E6%98%8E_210217_111734_1.jpg?v=20220309111147",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-ai-haibara-black-iron-mystery-train",
+      "title": "Detective Conan: The Story of Ai Haibara — Black Iron Mystery Train",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: The Story of Ai Haibara — Black Iron Mystery Train",
+        "Detective Conan",
+        "2023"
+      ],
+      "year": 2023,
+      "meta": "Detective Conan Film · 2023",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tms-e.co.jp/global/alltitles/conan/entry-25959.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/entry-25959.html",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/media/002/202212/mode3_w650-%E3%80%8C%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3%E7%81%B0%E5%8E%9F%E5%93%80%E7%89%A9%E8%AA%9E%E3%80%8D%E6%9C%AC%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC_221222_115533.jpg?v=20221222115533",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A theatrical compilation focusing on Ai Haibara, the Black Organization and the events surrounding the Mystery Train.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.tms-e.co.jp/media/002/202212/mode3_w650-%E3%80%8C%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3%E7%81%B0%E5%8E%9F%E5%93%80%E7%89%A9%E8%AA%9E%E3%80%8D%E6%9C%AC%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC_221222_115533.jpg?v=20221222115533",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-vs-kid-phantom-thief",
+      "title": "Detective Conan vs. Kid the Phantom Thief",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan vs. Kid the Phantom Thief",
+        "Detective Conan",
+        "2024"
+      ],
+      "year": 2024,
+      "meta": "Detective Conan Film · 2024",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.odex.sg/detective-conan-vs-kid-the-phantom-thief",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.odex.sg/detective-conan-vs-kid-the-phantom-thief",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://assets.st-note.com/img/1702045508870-7egZdI57za.png?width=800",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A theatrical compilation revisiting the rivalry between Conan and Kaito Kid, including their first encounter and new footage.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Adventure"
+      ],
+      "posterUrl": "https://assets.st-note.com/img/1702045508870-7egZdI57za.png?width=800",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "lupin-iii-vs-detective-conan-the-movie",
+      "title": "Lupin the 3rd vs. Detective Conan: The Movie",
+      "kind": "movie",
+      "searchTerms": [
+        "Lupin the 3rd vs. Detective Conan: The Movie",
+        "Detective Conan",
+        "2013"
+      ],
+      "year": 2013,
+      "meta": "Detective Conan Film · 2013",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tms-e.co.jp/global/alltitles/conan/640301.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/conan/640301.html",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-LUPIN_THE_3rd_VS.jpg?v=20200605173340",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Conan and Lupin III cross paths in a feature-length mystery involving a royal family, a valuable jewel and a dangerous conspiracy.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.tms-e.co.jp/media/002/202006/mode3_w650-LUPIN_THE_3rd_VS.jpg?v=20200605173340",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "detective-conan-two-great-detectives",
+      "title": "Detective Conan: The Two Great Detectives",
+      "kind": "movie",
+      "searchTerms": [
+        "Detective Conan: The Two Great Detectives",
+        "Detective Conan",
+        "2027",
+        "Futari no Sherlock"
+      ],
+      "year": 2027,
+      "meta": "Upcoming · April 2027",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-detectiveconan",
+      "franchiseTitle": "Detective Conan",
+      "artwork": {
+        "status": "official_teaser_art",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.youtube.com/watch?v=bP2Y0Be6WS8",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "officially_announced",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.youtube.com/watch?v=bP2Y0Be6WS8",
+          "fields": [
+            "title",
+            "release_year",
+            "poster",
+            "release_status"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://us.oricon-group.com/news/9563/",
+          "fields": [
+            "release_date"
+          ]
+        }
+      ],
+      "description": "The 30th Detective Conan theatrical film, officially announced for Japanese cinemas on April 16, 2027. A final theatrical poster and full story details have not yet been released.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Adventure"
+      ],
+      "posterUrl": "https://img.youtube.com/vi/bP2Y0Be6WS8/maxresdefault.jpg",
+      "releaseStatus": "upcoming"
+    },
+    {
+      "id": "attack-on-titan-crimson-bow-and-arrow",
+      "title": "Attack on Titan: Crimson Bow and Arrow",
+      "kind": "movie",
+      "searchTerms": [
+        "Attack on Titan: Crimson Bow and Arrow",
+        "Attack on Titan",
+        "2014",
+        "Attack on Titan movies"
+      ],
+      "year": 2014,
+      "meta": "Attack on Titan Film · 2014",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "pink",
+      "essential": true,
+      "franchiseId": "local-anime-attackontitan",
+      "franchiseTitle": "Attack on Titan",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://image.tmdb.org/t/p/original/k4E04qJvSTQYUPOpYp5YYvdrdcc.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://aot-portal.com/en/animation/movie-part1-guren-no-yumiya/",
+          "fields": [
+            "title",
+            "release_year",
+            "description",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://image.tmdb.org/t/p/original/k4E04qJvSTQYUPOpYp5YYvdrdcc.jpg",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "The first theatrical compilation film retelling the opening portion of the anime's first season.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Drama",
+        "Fantasy"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/k4E04qJvSTQYUPOpYp5YYvdrdcc.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "attack-on-titan-wings-of-freedom",
+      "title": "Attack on Titan: Wings of Freedom",
+      "kind": "movie",
+      "searchTerms": [
+        "Attack on Titan: Wings of Freedom",
+        "Attack on Titan",
+        "2015",
+        "Attack on Titan movies"
+      ],
+      "year": 2015,
+      "meta": "Attack on Titan Film · 2015",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "pink",
+      "essential": true,
+      "franchiseId": "local-anime-attackontitan",
+      "franchiseTitle": "Attack on Titan",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.crank-in.net/img/db/1120697_1200.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://aot-portal.com/en/animation/",
+          "fields": [
+            "title",
+            "release_year",
+            "description",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.crank-in.net/img/db/1120697_1200.jpg",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "The second theatrical compilation film continues the first season's story through the Female Titan conflict.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Drama",
+        "Fantasy"
+      ],
+      "posterUrl": "https://www.crank-in.net/img/db/1120697_1200.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "attack-on-titan-roar-of-awakening",
+      "title": "Attack on Titan: The Roar of Awakening",
+      "kind": "movie",
+      "searchTerms": [
+        "Attack on Titan: The Roar of Awakening",
+        "Attack on Titan",
+        "2018",
+        "Attack on Titan movies"
+      ],
+      "year": 2018,
+      "meta": "Attack on Titan Film · 2018",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "pink",
+      "essential": true,
+      "franchiseId": "local-anime-attackontitan",
+      "franchiseTitle": "Attack on Titan",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://image.tmdb.org/t/p/original/tLkdCvfmTOvxirrpSaaOBJD7qsU.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://aot-portal.com/en/animation/movie-season2-kakusei-no-hokou/",
+          "fields": [
+            "title",
+            "release_year",
+            "description",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://image.tmdb.org/t/p/original/tLkdCvfmTOvxirrpSaaOBJD7qsU.jpg",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A theatrical compilation of the second season, covering the struggle to defend Wall Rose and the secrets of the Titans.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Drama",
+        "Fantasy"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/tLkdCvfmTOvxirrpSaaOBJD7qsU.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "attack-on-titan-chronicle",
+      "title": "Attack on Titan: Chronicle",
+      "kind": "movie",
+      "searchTerms": [
+        "Attack on Titan: Chronicle",
+        "Attack on Titan",
+        "2020",
+        "Attack on Titan movies"
+      ],
+      "year": 2020,
+      "meta": "Attack on Titan Film · 2020",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "pink",
+      "essential": true,
+      "franchiseId": "local-anime-attackontitan",
+      "franchiseTitle": "Attack on Titan",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p19166654_p_v10_aa.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://aot-portal.com/en/animation/movie-chronicle/",
+          "fields": [
+            "title",
+            "release_year",
+            "description",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p19166654_p_v10_aa.jpg",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A feature-length recap bringing together all 59 episodes from the first three seasons into one film.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Drama",
+        "Fantasy"
+      ],
+      "posterUrl": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p19166654_p_v10_aa.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "attack-on-titan-last-attack",
+      "title": "Attack on Titan: The Last Attack",
+      "kind": "movie",
+      "searchTerms": [
+        "Attack on Titan: The Last Attack",
+        "Attack on Titan",
+        "2024",
+        "Attack on Titan movies"
+      ],
+      "year": 2024,
+      "meta": "Attack on Titan Film · 2024",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "pink",
+      "essential": true,
+      "franchiseId": "local-anime-attackontitan",
+      "franchiseTitle": "Attack on Titan",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://d32qys9a6wm9no.cloudfront.net/images/movies/poster/56/ed61f0813716394d2c69e354db0504cf_original.jpg?t=1737077801",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://aot-portal.com/en/animation/movie-the-last-attack/",
+          "fields": [
+            "title",
+            "release_year",
+            "description",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://d32qys9a6wm9no.cloudfront.net/images/movies/poster/56/ed61f0813716394d2c69e354db0504cf_original.jpg?t=1737077801",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A feature-film version of The Final Chapters, combining the two concluding specials with cinema-focused presentation and sound.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Drama",
+        "Fantasy"
+      ],
+      "posterUrl": "https://d32qys9a6wm9no.cloudfront.net/images/movies/poster/56/ed61f0813716394d2c69e354db0504cf_original.jpg?t=1737077801",
+      "releaseStatus": "completed"
     }
   ]
 }
