@@ -55,21 +55,22 @@
       "tone": "pink",
       "essential": true,
       "artwork": {
-        "status": "official_source_poster_pending",
+        "status": "official_press_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://sololeveling-anime.net/1st/",
+        "sourceUrl": "https://sololeveling-anime.net/1st/news/?id=62709",
         "permissionEvidence": null
       },
-      "verificationStatus": "metadata_added_poster_pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
       "sources": [
         {
           "type": "official",
-          "url": "https://sololeveling-anime.net/1st/",
+          "url": "https://sololeveling-anime.net/1st/news/?id=62709",
           "fields": [
             "description",
-            "genres"
+            "genres",
+            "poster"
           ]
         }
       ],
@@ -79,7 +80,7 @@
         "Adventure",
         "Fantasy"
       ],
-      "posterUrl": null
+      "posterUrl": "https://newscast.jp/attachments/YI1lN7mLEs8pFOZQ1RDB.jpg"
     },
     {
       "id": "spy-family",
