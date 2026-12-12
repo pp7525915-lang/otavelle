@@ -1177,6 +1177,241 @@
         "Comedy"
       ],
       "posterUrl": "https://onepiece-movie.jp/pastworks/img/poster-12.png"
+    },
+    {
+      "id": "one-piece-3d-straw-hat-chase",
+      "title": "One Piece 3D: Straw Hat Chase",
+      "kind": "movie",
+      "searchTerms": [
+        "One Piece 3D: Straw Hat Chase",
+        "One Piece",
+        "2011",
+        "One Piece movies"
+      ],
+      "year": 2011,
+      "meta": "One Piece Film · 2011",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-onepiece",
+      "franchiseTitle": "One Piece",
+      "artwork": {
+        "status": "poster_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.themoviedb.org/movie/79082-one-piece-3d/images/posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official_listing",
+          "url": "https://www.themoviedb.org/movie/79082-one-piece-3d/images/posters",
+          "fields": [
+            "title",
+            "release_year",
+            "poster",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "A thief steals Luffy's treasured straw hat, sending the Straw Hat crew on a frantic chase to recover it.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/krHkuzdmSYqXaVJnhobUh1V8rW6.jpg"
+    },
+    {
+      "id": "one-piece-stampede",
+      "title": "One Piece: Stampede",
+      "kind": "movie",
+      "searchTerms": [
+        "One Piece: Stampede",
+        "One Piece",
+        "2019",
+        "One Piece movies"
+      ],
+      "year": 2019,
+      "meta": "One Piece Film · 2019",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-onepiece",
+      "franchiseTitle": "One Piece",
+      "artwork": {
+        "status": "poster_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://one-piece.com/news/o20190604_9277/index.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official_listing",
+          "url": "https://one-piece.com/news/o20190604_9277/index.html",
+          "fields": [
+            "title",
+            "release_year",
+            "poster",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "The Straw Hat Pirates join the Pirate Festival, a massive treasure hunt that draws pirates and powerful forces from across the world.",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://hips.hearstapps.com/hmg-prod/images/once-piece-estampida-poster-1573849657.jpg"
+    },
+    {
+      "id": "one-piece-film-red",
+      "title": "One Piece Film: Red",
+      "kind": "movie",
+      "searchTerms": [
+        "One Piece Film: Red",
+        "One Piece",
+        "2022",
+        "One Piece movies"
+      ],
+      "year": 2022,
+      "meta": "One Piece Film · 2022",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-onepiece",
+      "franchiseTitle": "One Piece",
+      "artwork": {
+        "status": "poster_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://one-piece.com/movie/o15/index.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official_listing",
+          "url": "https://one-piece.com/movie/o15/index.html",
+          "fields": [
+            "title",
+            "release_year",
+            "poster",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "The Straw Hat crew reunites with Uta, a world-famous singer whose concert hides a plan that could trap the audience in an endless dream.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Music"
+      ],
+      "posterUrl": "https://www.turksatkablonet.com/upload/medya/One_Piece_Film_Red_Poster_Visual_1.webp"
+    },
+    {
+      "id": "one-piece-film-god-valley",
+      "title": "One Piece Film: God Valley",
+      "kind": "movie",
+      "searchTerms": [
+        "One Piece Film: God Valley",
+        "One Piece",
+        "2027",
+        "One Piece movies"
+      ],
+      "year": 2027,
+      "meta": "Upcoming · Summer 2027",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-onepiece",
+      "franchiseTitle": "One Piece",
+      "artwork": {
+        "status": "official_teaser_art",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.youtube.com/watch?v=rB13j38BtK0",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "officially_announced",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.youtube.com/watch?v=rB13j38BtK0",
+          "fields": [
+            "title",
+            "release_year",
+            "poster",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "Officially announced One Piece theatrical film scheduled for summer 2027 in Japan. Final poster and further story details have not yet been released.",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://img.youtube.com/vi/rB13j38BtK0/maxresdefault.jpg",
+      "releaseStatus": "upcoming"
+    },
+    {
+      "id": "one-piece-film-baad",
+      "title": "One Piece Film: Baad",
+      "kind": "movie",
+      "searchTerms": [
+        "One Piece Film: Baad",
+        "One Piece",
+        "2029",
+        "One Piece movies"
+      ],
+      "year": 2029,
+      "meta": "Upcoming · 2029",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-onepiece",
+      "franchiseTitle": "One Piece",
+      "artwork": {
+        "status": "official_teaser_art",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.youtube.com/watch?v=rB13j38BtK0",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "officially_announced",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.youtube.com/watch?v=rB13j38BtK0",
+          "fields": [
+            "title",
+            "release_year",
+            "poster",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "Officially announced One Piece theatrical film planned for 2029 in Japan. Final poster, release date and story details have not yet been released.",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://img.youtube.com/vi/rB13j38BtK0/maxresdefault.jpg",
+      "releaseStatus": "upcoming"
     }
   ]
 }
