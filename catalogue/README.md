@@ -17,7 +17,7 @@ Each entry should use a stable Otavelle ID (for example, `one-piece`) and includ
 - `description`: original wording written for Otavelle.
 - `seasons`: anime seasons; each season can contain arcs and episode-number records.
 - `sources`: factual sources used to verify the entry.
-- `artwork`: rights and provenance information. Do not add an image URL unless Otavelle has permission or a suitable licence to use it.
+- `artwork`: rights and provenance information. The website displays `artwork.url` only when `status` is `original`, `licensed`, or `permission_granted`. Record the creator, licence, source URL, and permission evidence; otherwise leave the URL absent.
 - `verificationStatus`: `pending`, `verified`, or `needs_review`.
 
 ## Data and rights rules
@@ -66,4 +66,6 @@ This is a structural example only, not a verified title record:
 }
 ```
 
-The catalogue starts empty on purpose. We will add a small number of well-verified entries first, then connect these files to the website without disturbing existing watch progress.
+The website loads these two static JSON files directly and keeps anime and movie entries in separate collections. This is a local-file workflow, not a third-party catalogue API. Existing watch progress is stored separately in the browser and is retained when catalogue entries keep their stable IDs.
+
+Artwork is intentionally pending until rights are documented. A missing poster is shown as an Otavelle-styled placeholder rather than a broken image. We will add real artwork only when it is original, licensed, public domain, or permission is documented.
