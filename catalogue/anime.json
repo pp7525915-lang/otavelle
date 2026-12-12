@@ -104,12 +104,12 @@
           "title": "Season 1",
           "episodeCount": 12,
           "episodeStart": 1,
-          "posterUrl": "https://newscast.jp/attachments/YI1lN7mLEs8pFOZQ1RDB.jpg",
+          "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FgeCRueV3ElhRTr0xtJuEWJt6dJ1.jpg",
           "artwork": {
-            "status": "official_press_image_link",
+            "status": "third_party_catalogue_image",
             "creator": null,
             "license": null,
-            "sourceUrl": "https://sololeveling-anime.net/1st/news/?id=62709",
+            "sourceUrl": "https://www.themoviedb.org/tv/226851-solo-leveling/images/posters",
             "permissionEvidence": null
           }
         },
