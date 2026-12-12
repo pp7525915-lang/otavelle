@@ -389,10 +389,10 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "third_party_press_image_reference",
+        "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://www.fashion-press.net/news/123550",
+        "sourceUrl": "https://www.ghibli.jp/works/howl/",
         "permissionEvidence": null
       },
       "verificationStatus": "partially_verified",
@@ -407,8 +407,8 @@
           ]
         },
         {
-          "type": "third_party",
-          "url": "https://www.fashion-press.net/news/123550",
+          "type": "official",
+          "url": "https://www.ghibli.jp/works/howl/",
           "fields": [
             "poster"
           ]
@@ -422,7 +422,7 @@
         "Fantasy",
         "Romance"
       ],
-      "posterUrl": "https://www.fashion-press.net/img/news/123550/XWg.jpg"
+      "posterUrl": "https://www.ghibli.jp/images/howl.jpg"
     },
     {
       "id": "local-movie-myneighbortotoro",
@@ -437,10 +437,10 @@
       "tone": "pink",
       "essential": true,
       "artwork": {
-        "status": "third_party_poster_reference",
+        "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://www.filmaffinity.com/es/filmimages.php?movie_id=646631",
+        "sourceUrl": "https://www.ghibli.jp/works/totoro/",
         "permissionEvidence": null
       },
       "verificationStatus": "partially_verified",
@@ -455,8 +455,8 @@
           ]
         },
         {
-          "type": "third_party",
-          "url": "https://www.filmaffinity.com/es/filmimages.php?movie_id=646631",
+          "type": "official",
+          "url": "https://www.ghibli.jp/works/totoro/",
           "fields": [
             "poster"
           ]
@@ -468,7 +468,7 @@
         "Family",
         "Fantasy"
       ],
-      "posterUrl": "https://pics.filmaffinity.com/Mi_vecino_Totoro-735954775-large.jpg"
+      "posterUrl": "https://www.ghibli.jp/images/totoro.jpg"
     },
     {
       "id": "local-movie-thegardenofwords",
@@ -576,15 +576,31 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "third_party_poster_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://aniplexusa.com/pdf/PR_070518_I_want_to_eat_your_pancreas.pdf",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "third_party",
+          "url": "https://aniplexusa.com/pdf/PR_070518_I_want_to_eat_your_pancreas.pdf",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A quiet, book-loving high school student discovers that his outgoing classmate Sakura is living with a terminal illness, and the two begin sharing moments that change them both.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Romance",
+        "Coming-of-Age"
+      ],
+      "posterUrl": "https://i.pinimg.com/originals/1a/82/e1/1a82e13747ed52a173d894f55465fca5.jpg"
     },
     {
       "id": "local-movie-joseethetigerandthefish",
@@ -599,15 +615,30 @@
       "tone": "pink",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "third_party_poster_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://www.rottentomatoes.com/m/josee_the_tiger_and_the_fish_2021",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "third_party",
+          "url": "https://www.rottentomatoes.com/m/josee_the_tiger_and_the_fish_2021",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Tsuneo, a university student who dreams of studying abroad, takes a job caring for Josee, a young woman who uses a wheelchair; their growing bond opens new possibilities for them both.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Romance"
+      ],
+      "posterUrl": "https://resizing.flixster.com/-0x8zDhqrGyT796AAiu0G6fiSTk%3D/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzc4YWQ2Y2ZlLTYwMmQtNDgzZC1iNGVjLTNjOTBlNTRhOGM1Ny5qcGc%3D"
     }
   ]
 }
