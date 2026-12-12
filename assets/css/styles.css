@@ -238,3 +238,42 @@
 .account-profile-note{margin:12px 0 0;color:#89829f;font-size:10px;line-height:1.6}
 .account-avatar{display:grid;place-items:center}
 @media(max-width:700px){.account-profile-editor{padding:16px}.account-profile-editor form{grid-template-columns:1fr}.account-profile-editor label:nth-child(2){grid-column:auto}.account-profile-editor .primary-button{width:100%}}
+
+
+/* Account profile polish — visual-only, keeps all saved profile and progress data intact. */
+#account-view .account-hero{
+  position:relative;isolation:isolate;overflow:hidden;min-height:190px;
+  border-color:#9b7bff66;
+  background:radial-gradient(circle at 88% 18%,#d98bdc28,transparent 28%),radial-gradient(circle at 72% 110%,#789cff20,transparent 35%),linear-gradient(112deg,#21183b,#19182f 60%,#2b1b39);
+  box-shadow:0 16px 42px #05040d55;
+}
+#account-view .account-hero:after{
+  content:"✦";position:absolute;z-index:-1;right:5%;top:50%;transform:translateY(-55%);
+  color:#ffffff0b;font-size:clamp(130px,20vw,220px);line-height:1;pointer-events:none;
+}
+#account-view .account-avatar{
+  position:relative;flex-basis:94px;width:94px;height:94px;border:2px solid #e2d2ff;
+  border-radius:29px;background:linear-gradient(145deg,#a58aff 0%,#8061d5 48%,#df8bc9 100%);
+  box-shadow:0 0 0 6px #ffffff0a,0 0 38px #a17cff66,inset 0 1px 12px #ffffff55;
+  font-size:43px;
+}
+#account-view .account-identity{position:relative;z-index:1;min-width:0}
+#account-view .account-identity h2{font-size:clamp(25px,3vw,32px);letter-spacing:-.035em;text-shadow:0 3px 22px #0008;overflow-wrap:anywhere}
+#account-view .account-identity p{max-width:600px;line-height:1.65;overflow-wrap:anywhere}
+#account-view .account-mode{padding:7px 10px;border:1px solid #e3bd7938;border-radius:999px;background:#09091455}
+#account-view .equipped-title-badge{border-color:#c4a2ff75;background:linear-gradient(110deg,#a17bff30,#e58bce20);box-shadow:inset 0 1px #ffffff14}
+#account-view .equipped-title-empty{display:inline-block;padding:7px 10px;border:1px dashed #706486;border-radius:999px}
+#account-view .account-profile-editor{border-color:#554879;background:linear-gradient(135deg,#19172d,#11111f 72%);box-shadow:0 12px 30px #05040d33}
+#account-view .account-profile-editor input:focus,#account-view .account-profile-editor textarea:focus,#account-view .account-profile-editor select:focus{outline:2px solid #9b7bff;outline-offset:2px;border-color:#b49aff}
+#account-view .account-notice{background:linear-gradient(110deg,#19172d,#151322);border-color:#5a4b7d}
+#account-view .account-tabs{box-shadow:0 8px 22px #05040d33}
+#account-view .account-tab-button{transition:background .18s,border-color .18s,color .18s}
+#account-view .account-stat-card{position:relative;overflow:hidden;background:linear-gradient(145deg,#1c1932,#11111f);transition:transform .18s,border-color .18s}
+#account-view .account-stat-card:after{content:"";position:absolute;width:90px;height:90px;right:-42px;top:-45px;border:1px solid #b99aff20;border-radius:50%;box-shadow:0 0 0 12px #b99aff08,0 0 0 25px #b99aff05;pointer-events:none}
+#account-view .account-stat-card:hover{transform:translateY(-2px);border-color:#7657bd}
+@media(max-width:700px){
+  #account-view .account-hero{min-height:0;align-items:flex-start;padding:20px 16px}
+  #account-view .account-avatar{flex-basis:66px;width:66px;height:66px;border-radius:21px;font-size:31px}
+  #account-view .account-identity h2{font-size:21px}
+  #account-view .account-hero:after{right:-12px;font-size:125px}
+}
