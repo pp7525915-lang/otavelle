@@ -866,15 +866,39 @@
       "tone": "pink",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "third_party_press_image_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://animageplus.jp/articles/detail/34807/2/1/1",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://aot-portal.com/en/special-gallery/kv/",
+          "fields": [
+            "description",
+            "genres"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://animageplus.jp/articles/detail/34807/2/1/1",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Humanity fights for survival behind enormous walls after giant humanoid Titans begin devouring people, driving Eren Yeager and his friends into a desperate struggle for freedom.",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Post-Apocalyptic"
+      ],
+      "posterUrl": "https://images.animageplus.jp/articles/34000/34807/OG/3a3dd1cdcb1c0ca8dad079ab93b6f101.jpg"
     },
     {
       "id": "local-anime-demonslayerkimetsunoyaiba",
@@ -889,15 +913,38 @@
       "tone": "gold",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "third_party_poster_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://www.themoviedb.org/tv/85937/images/posters",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://demonslayer-anime.com/",
+          "fields": [
+            "description",
+            "genres"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.themoviedb.org/tv/85937/images/posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "After his family is attacked by demons and his sister Nezuko is transformed, Tanjiro joins the Demon Slayer Corps to find a cure and protect others.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Dark Fantasy"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/4oy1X4QDgwxmUycIxU7T2VrQkIr.jpg"
     },
     {
       "id": "local-anime-jujutsukaisen",
@@ -912,15 +959,38 @@
       "tone": "",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "third_party_press_image_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://animeanime.jp/article/2021/04/12/60720.html",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://jujutsukaisen.jp/",
+          "fields": [
+            "description",
+            "genres"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://animeanime.jp/article/2021/04/12/60720.html",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Yuji Itadori enters the world of Jujutsu Sorcerers after swallowing a cursed object, joining a dangerous fight against curses while sharing his body with Sukuna.",
+      "genres": [
+        "Action",
+        "Dark Fantasy",
+        "Supernatural"
+      ],
+      "posterUrl": "https://animeanime.jp/imgs/zoom/400458.jpg"
     },
     {
       "id": "local-anime-haikyu",
@@ -935,15 +1005,38 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "third_party_poster_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://www.themoviedb.org/tv/60863-haikyuu/images/posters",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://haikyu.jp/",
+          "fields": [
+            "description",
+            "genres"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.themoviedb.org/tv/60863-haikyuu/images/posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Inspired by a volleyball player he once admired, Shoyo Hinata joins Karasuno High's volleyball team and works with former rival Tobio Kageyama to reach the national stage.",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sports"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/h0bVEP8doITKTfrkEhzgGesYuQz.jpg"
     },
     {
       "id": "local-anime-fullmetalalchemistbrotherhood",
@@ -958,15 +1051,39 @@
       "tone": "pink",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "third_party_poster_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://www.themoviedb.org/tv/31911-fullmetal-alchemist-brotherhood/images/posters",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://store.aniplexusa.com/fma/",
+          "fields": [
+            "description",
+            "genres"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.themoviedb.org/tv/31911-fullmetal-alchemist-brotherhood/images/posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Brothers Edward and Alphonse Elric search for the Philosopher's Stone after a forbidden alchemical experiment costs them dearly, uncovering a conspiracy that threatens their country.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/dzSALlMy3Mss6kPMjvf4Sl4pAtR.jpg"
     },
     {
       "id": "local-anime-swordartonline",
@@ -981,15 +1098,40 @@
       "tone": "gold",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "third_party_poster_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://rascal.pl/en/anime-manga/sword-art-online-2012/",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.swordart-online.net/",
+          "fields": [
+            "description",
+            "genres"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://rascal.pl/en/anime-manga/sword-art-online-2012/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Players become trapped inside a virtual reality game where dying in the game means dying in real life, forcing Kirito and other players to fight their way toward freedom.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Romance",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://rascal.pl/pics/Plakaty/Sword-Art-Online-SAO-2012-Recenzja-Anime-Rascal-pl.jpg"
     },
     {
       "id": "local-anime-onepunchman",
