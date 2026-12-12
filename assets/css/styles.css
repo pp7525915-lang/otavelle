@@ -124,3 +124,12 @@
 .genre-type-button:hover{color:#eee8ff;border-color:#594879}
 .genre-type-button.active{border-color:#8065bd;background:linear-gradient(135deg,#7657bd,#59427e);color:#fff;box-shadow:0 3px 12px #7657bd30}
 @media(max-width:700px){.genre-type-switch{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.genre-type-button{min-width:0;padding:10px 8px}}
+
+/* One Piece saga cards use the same poster layout as anime season cards. */
+.saga-list{display:grid;gap:12px;margin-top:16px}
+.saga-card{align-items:start}
+.saga-episodes>summary{display:inline-flex;align-items:center;gap:7px;cursor:pointer;color:#c6aaff;font-size:11px;font-weight:700;list-style:none}
+.saga-episodes>summary::-webkit-details-marker{display:none}
+.saga-episodes>summary:after{content:'＋';font-size:14px}
+.saga-episodes[open]>summary:after{content:'−'}
+.saga-card .saga-episode-picker{margin:12px 0 0}
