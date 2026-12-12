@@ -781,22 +781,28 @@
       "tone": "",
       "essential": true,
       "artwork": {
-        "status": "pending_poster",
+        "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://www.anime-gintama.com/",
+        "sourceUrl": "https://www.anime-gintama.com/movie2026/news/post.php?id=23385",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
       "sources": [
+        {
+          "type": "official",
+          "url": "https://www.anime-gintama.com/movie2026/news/post.php?id=23385",
+          "fields": [
+            "poster"
+          ]
+        },
         {
           "type": "official",
           "url": "https://www.anime-gintama.com/",
           "fields": [
             "description",
-            "genres",
-            "poster"
+            "genres"
           ]
         }
       ],
@@ -806,7 +812,7 @@
         "Comedy",
         "Sci-Fi"
       ],
-      "posterUrl": null
+      "posterUrl": "https://img.sunrise-inc.co.jp/images/2026/03/thm_202603291124160638.jpg"
     },
     {
       "id": "local-anime-myheroacademia",
