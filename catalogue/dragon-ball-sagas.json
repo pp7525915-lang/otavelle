@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 1,
+  "catalogueType": "anime_story_guides",
+  "episodeNumbering": "continuous_original_tv_episode_numbers",
+  "series": [
+    {
+      "seriesId": "local-anime-dragonball",
+      "seriesTitle": "Dragon Ball",
+      "totalEpisodes": 153,
+      "groupingBasis": "Seven broad saga groupings used in the cited episode guide; these are editorial saga labels, not a claim that every source uses identical arc boundaries.",
+      "sagas": [
+        {
+          "id": "emperor-pilaf",
+          "title": "Emperor Pilaf Saga",
+          "episodeRange": [
+            1,
+            13
+          ],
+          "posterUrl": "https://images.justwatch.com/poster/110587840/s718/temporada-1.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/110587840/s718/temporada-1.jpg",
+            "sourceUrl": "https://www.justwatch.com/ar/serie/dragon-ball/temporada-1",
+            "status": "third_party_catalogue_or_release_artwork",
+            "license": null
+          }
+        },
+        {
+          "id": "21st-tournament",
+          "title": "21st World Martial Arts Tournament Saga",
+          "episodeRange": [
+            14,
+            28
+          ],
+          "posterUrl": "https://bracketfights.com/images/hero/2019/dragon-ball-21st-tournament-44837/1652762992.png",
+          "artwork": {
+            "url": "https://bracketfights.com/images/hero/2019/dragon-ball-21st-tournament-44837/1652762992.png",
+            "sourceUrl": "https://bracketfights.com/create/dragon-ball-21st-tournament-44837",
+            "status": "third_party_catalogue_or_release_artwork",
+            "license": null
+          }
+        },
+        {
+          "id": "red-ribbon-army",
+          "title": "Red Ribbon Army Saga",
+          "episodeRange": [
+            29,
+            68
+          ],
+          "posterUrl": "https://pic.baike.soso.com/ugc/baikepic2/1284/20221014154126-128253999_jpeg_1025_683_638351.jpg/1284",
+          "artwork": {
+            "url": "https://pic.baike.soso.com/ugc/baikepic2/1284/20221014154126-128253999_jpeg_1025_683_638351.jpg/1284",
+            "sourceUrl": "https://baike.sogou.com/m/fullLemma?lid=10204555",
+            "status": "third_party_catalogue_or_release_artwork",
+            "license": null
+          }
+        },
+        {
+          "id": "fortuneteller-baba",
+          "title": "Fortuneteller Baba Saga",
+          "episodeRange": [
+            69,
+            83
+          ],
+          "posterUrl": "https://1.bp.blogspot.com/-peA7_vQWrD4/UWwpQJh8LEI/AAAAAAAABJ8/mu_nrmOnkC8/s1600/Saga%2BBaba.jpg",
+          "artwork": {
+            "url": "https://1.bp.blogspot.com/-peA7_vQWrD4/UWwpQJh8LEI/AAAAAAAABJ8/mu_nrmOnkC8/s1600/Saga%2BBaba.jpg",
+            "sourceUrl": "https://mimundoboladedragon.blogspot.com/2013/04/saga-uranai-baba.html",
+            "status": "third_party_catalogue_or_release_artwork",
+            "license": null
+          }
+        },
+        {
+          "id": "22nd-tournament",
+          "title": "22nd World Martial Arts Tournament Saga",
+          "episodeRange": [
+            84,
+            101
+          ],
+          "posterUrl": "https://images.justwatch.com/poster/110537232/s718/temporada-5.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/110537232/s718/temporada-5.jpg",
+            "sourceUrl": "https://www.justwatch.com/mx/serie/dragon-ball/temporada-5",
+            "status": "third_party_catalogue_or_release_artwork",
+            "license": null
+          }
+        },
+        {
+          "id": "king-piccolo",
+          "title": "King Piccolo Saga",
+          "episodeRange": [
+            102,
+            122
+          ],
+          "posterUrl": "https://img.rgstatic.com/content/show/778c15cf-90c1-490e-a1e4-e4ffd4a2547d/dcf2db17-8bb4-45f0-813f-4a539d9a3897/poster-500.jpg",
+          "artwork": {
+            "url": "https://img.rgstatic.com/content/show/778c15cf-90c1-490e-a1e4-e4ffd4a2547d/dcf2db17-8bb4-45f0-813f-4a539d9a3897/poster-500.jpg",
+            "sourceUrl": "https://www.thetvdb.com/series/dragon-ball",
+            "status": "third_party_catalogue_or_release_artwork",
+            "license": null
+          }
+        },
+        {
+          "id": "piccolo-jr",
+          "title": "Piccolo Jr. Saga",
+          "episodeRange": [
+            123,
+            153
+          ],
+          "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1280&url=https%3A%2F%2Fartworks.thetvdb.com%2Fbanners%2Fseasons%2F76666-6.jpg",
+          "artwork": {
+            "url": "https://images.plex.tv/photo?scale=1&size=large-1280&url=https%3A%2F%2Fartworks.thetvdb.com%2Fbanners%2Fseasons%2F76666-6.jpg",
+            "sourceUrl": "https://watch.plex.tv/show/dragon-ball",
+            "status": "third_party_catalogue_or_release_artwork",
+            "license": null
+          }
+        }
+      ]
+    },
+    {
+      "seriesId": "local-anime-dragonballz",
+      "seriesTitle": "Dragon Ball Z",
+      "totalEpisodes": 291,
+      "groupingBasis": "Seven broad saga groupings from the cited episode guide. The final Majin Buu grouping intentionally combines later story arcs into one saga card.",
+      "sagas": [
+        {
+          "id": "saiyan",
+          "title": "Saiyan Saga",
+          "episodeRange": [
+            1,
+            35
+          ],
+          "posterUrl": "https://images.justwatch.com/poster/336125623/s718/Staffel-1.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/336125623/s718/Staffel-1.jpg",
+            "sourceUrl": "https://www.justwatch.com/de/Serie/Dragon-Ball-Z/Staffel-1",
+            "status": "third_party_catalogue_or_release_artwork",
+            "license": null
+          }
+        },
+        {
+          "id": "frieza",
+          "title": "Frieza Saga",
+          "episodeRange": [
+            36,
+            107
+          ],
+          "posterUrl": "https://image.tmdb.org/t/p/w500/a2L4vWPp2NFHBALWBPyVH5vPk6e.jpg",
+          "artwork": {
+            "url": "https://image.tmdb.org/t/p/w500/a2L4vWPp2NFHBALWBPyVH5vPk6e.jpg",
+            "sourceUrl": "https://www.themoviedb.org/tv/12971/season/3",
+            "status": "third_party_catalogue_or_release_artwork",
+            "license": null
+          }
+        },
+        {
+          "id": "garlic-jr",
+          "title": "Garlic Jr. Saga",
+          "episodeRange": [
+            108,
+            117
+          ],
+          "posterUrl": "https://s3.amazonaws.com/glr-fileserver/ElPopular/2019/01/12/goku1-1547311114.jpg",
+          "artwork": {
+            "url": "https://s3.amazonaws.com/glr-fileserver/ElPopular/2019/01/12/goku1-1547311114.jpg",
+            "sourceUrl": "https://elpopular.pe/espectaculos/2019-01-12-dragon-ball-z-willax-tv-tra-nuevas-aventuras-goku",
+            "status": "third_party_catalogue_or_release_artwork",
+            "license": null
+          }
+        },
+        {
+          "id": "androids",
+          "title": "Androids Saga",
+          "episodeRange": [
+            118,
+            139
+          ],
+          "posterUrl": "https://image.tmdb.org/t/p/w500/tB5YM9eFFF3OmLg3zsR67oNUfAF.jpg",
+          "artwork": {
+            "url": "https://image.tmdb.org/t/p/w500/tB5YM9eFFF3OmLg3zsR67oNUfAF.jpg",
+            "sourceUrl": "https://www.themoviedb.org/tv/12971/season/4",
+            "status": "third_party_catalogue_or_release_artwork",
+            "license": null
+          }
+        },
+        {
+          "id": "cell",
+          "title": "Cell Saga",
+          "episodeRange": [
+            140,
+            194
+          ],
+          "posterUrl": "https://image.tmdb.org/t/p/w500/iIzYMnpLtBTh9Vg8yj91RhjQMFy.jpg",
+          "artwork": {
+            "url": "https://image.tmdb.org/t/p/w500/iIzYMnpLtBTh9Vg8yj91RhjQMFy.jpg",
+            "sourceUrl": "https://www.themoviedb.org/tv/12971/season/5",
+            "status": "third_party_catalogue_or_release_artwork",
+            "license": null
+          }
+        },
+        {
+          "id": "other-world-tournament",
+          "title": "Other World Tournament Saga",
+          "episodeRange": [
+            195,
+            199
+          ],
+          "posterUrl": "https://images1.wikia.nocookie.net/__cb20120623122918/dragonball/es/images/0/04/Dragon_Ball_Z_The_Other_World_Tournament_Saga.jpg",
+          "artwork": {
+            "url": "https://images1.wikia.nocookie.net/__cb20120623122918/dragonball/es/images/0/04/Dragon_Ball_Z_The_Other_World_Tournament_Saga.jpg",
+            "sourceUrl": "https://mundodragonballpedrojuegos.blogspot.com/2013/03/recordando-la-serie-saga-el-torneo-de.html",
+            "status": "third_party_catalogue_or_release_artwork",
+            "license": null
+          }
+        },
+        {
+          "id": "majin-buu",
+          "title": "Majin Buu Saga",
+          "episodeRange": [
+            200,
+            291
+          ],
+          "posterUrl": "https://images.justwatch.com/poster/14165478/s718/season-8.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/14165478/s718/season-8.jpg",
+            "sourceUrl": "https://www.justwatch.com/us/tv-show/dragon-ball-z/season-8",
+            "status": "third_party_catalogue_or_release_artwork",
+            "license": null
+          }
+        }
+      ]
+    },
+    {
+      "seriesId": "local-anime-dragonballsuper",
+      "seriesTitle": "Dragon Ball Super",
+      "totalEpisodes": 131,
+      "groupingBasis": "Five broad saga groupings used in the cited episode guide.",
+      "sagas": [
+        {
+          "id": "battle-of-gods",
+          "title": "Battle of Gods Saga",
+          "episodeRange": [
+            1,
+            18
+          ],
+          "posterUrl": "https://cdn.moviepilot.de/files/7804a482d298ed7e4c43fde3b22addc6886084e3810c94dd061d72bde453/copyright/62f8312376c23.jpg",
+          "artwork": {
+            "url": "https://cdn.moviepilot.de/files/7804a482d298ed7e4c43fde3b22addc6886084e3810c94dd061d72bde453/copyright/62f8312376c23.jpg",
+            "sourceUrl": "https://www.moviepilot.de/serie/dragon-ball-super/staffel/1",
+            "status": "third_party_catalogue_or_release_artwork",
+            "license": null
+          }
+        },
+        {
+          "id": "resurrection-f",
+          "title": "Resurrection 'F' Saga",
+          "episodeRange": [
+            19,
+            27
+          ],
+          "posterUrl": "https://image.tmdb.org/t/p/original/soq3AxjALdBfdPAm8H7yuMmNL5Y.jpg",
+          "artwork": {
+            "url": "https://image.tmdb.org/t/p/original/soq3AxjALdBfdPAm8H7yuMmNL5Y.jpg",
+            "sourceUrl": "https://www.themoviedb.org/movie/303857-z-f/images/posters",
+            "status": "third_party_catalogue_or_release_artwork",
+            "license": null
+          }
+        },
+        {
+          "id": "universe-6",
+          "title": "Universe 6 Saga",
+          "episodeRange": [
+            28,
+            46
+          ],
+          "posterUrl": "https://legacy.badtaste.it/media-library/legacy/sites/3/2016/09/dbs_champa_arc.jpg",
+          "artwork": {
+            "url": "https://legacy.badtaste.it/media-library/legacy/sites/3/2016/09/dbs_champa_arc.jpg",
+            "sourceUrl": "https://www.badtaste.it/focus/chrono-dragon-ball-41-il-torneo-di-arti-marziali-del-sesto-universo",
+            "status": "third_party_catalogue_or_release_artwork",
+            "license": null
+          }
+        },
+        {
+          "id": "future-trunks",
+          "title": "Future Trunks Saga",
+          "episodeRange": [
+            47,
+            76
+          ],
+          "posterUrl": "https://i0.wp.com/twincitiesgeek.com/wp-content/uploads/2018/03/DBS-FT-arc.jpg",
+          "artwork": {
+            "url": "https://i0.wp.com/twincitiesgeek.com/wp-content/uploads/2018/03/DBS-FT-arc.jpg",
+            "sourceUrl": "https://twincitiesgeek.com/2018/04/a-look-back-on-the-troubled-yet-iconic-dragon-ball-super/",
+            "status": "third_party_catalogue_or_release_artwork",
+            "license": null
+          }
+        },
+        {
+          "id": "universe-survival",
+          "title": "Universe Survival Saga",
+          "episodeRange": [
+            77,
+            131
+          ],
+          "posterUrl": "https://res.cloudinary.com/jerrick/image/upload/d_642250b563292b35f27461a7.png%2Cf_jpg%2Cq_auto%2Cw_720/qvjsdhcbuccejzi9my2p.jpg",
+          "artwork": {
+            "url": "https://res.cloudinary.com/jerrick/image/upload/d_642250b563292b35f27461a7.png%2Cf_jpg%2Cq_auto%2Cw_720/qvjsdhcbuccejzi9my2p.jpg",
+            "sourceUrl": "https://vocal.media/geeks/does-dragon-ball-super-universal-survival-saga-mark-the-return-of-android-17",
+            "status": "third_party_catalogue_or_release_artwork",
+            "license": null
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "DragonBallStars episode guide",
+      "url": "https://dragonballstars.net/en/episodes/",
+      "supports": "Dragon Ball, Dragon Ball Z and Dragon Ball Super broad saga episode ranges and total episode counts."
+    },
+    {
+      "name": "Pokémon official season catalogue",
+      "url": "https://www.pokemon.com/us/pokemon-episodes/pokemon-tv-seasons/season-0/",
+      "supports": "International Pokémon seasons 1–25 names."
+    },
+    {
+      "name": "Bulbapedia season reference",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Seasons",
+      "supports": "Pokémon season names and episode counts, including Horizons seasons."
+    },
+    {
+      "name": "Pokémon official press release",
+      "url": "https://press.pokemon.com/en-NZ/releases/Pokemon-Horizons-The-Series-to-Return-for-Fourth-Season",
+      "supports": "Horizons Season 4 English release schedule and official season name."
+    },
+    {
+      "name": "Pokémon Horizons episode guide",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/List_of_Horizons_series_episodes",
+      "supports": "Japanese broadcast episode sequence and current episode verification."
+    }
+  ],
+  "coverageNotes": [
+    "Dragon Ball: all 153 original TV episodes are covered by seven contiguous saga ranges.",
+    "Dragon Ball Z: all 291 original TV episodes are covered by seven contiguous broad saga ranges. These saga labels combine some finer story arcs.",
+    "Dragon Ball Super: all 131 original TV episodes are covered by five contiguous saga ranges.",
+    "Pokémon: 29 international seasons are represented. Seasons 1–28 have their completed episode counts; Season 29 currently shows 25 Japanese-broadcast episodes through HZ161 (11 December 2026). Future episodes are not pre-created.",
+    "Pokémon episode buttons are numbered within each season, matching the season-specific episode order. Season progress remains separate for every season.",
+    "Poster image URLs and their reference pages are recorded per saga or season. License is left null unless an explicit license is confirmed."
+  ]
+}
