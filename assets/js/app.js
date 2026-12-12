@@ -17,7 +17,56 @@ function updateStats(){const values=Object.values(appState.progress);document.ge
 function renderAnime(){const input=document.getElementById("anime-search");if(!input)return;const items=filtered("anime",input.value);renderGrid("anime-grid",items,"No anime found. Try another search.");document.getElementById("anime-count").textContent=items.length+" titles";}
 function renderMovies(){const input=document.getElementById("movies-search");if(!input)return;const items=filtered("movie",input.value);renderGrid("movies-grid",items,"No anime movies found. Try another search.");document.getElementById("movies-count").textContent=items.length+" films";}
 function renderGenres(){const root=document.getElementById("genres-content");if(!root)return;const types=[{id:"anime",label:"Anime"},{id:"movie",label:"Movies"},{id:"both",label:"Both"}];const pool=appState.catalogue.filter(x=>appState.genreKind==="both"||x.kind===appState.genreKind),counts=new Map();pool.forEach(item=>(item.genres||[]).forEach(genre=>{if(!counts.has(genre))counts.set(genre,{anime:0,movie:0});counts.get(genre)[item.kind==="movie"?"movie":"anime"]++;}));const selector=`<div class="genre-type-switch" role="group" aria-label="Choose content type">${types.map(type=>`<button type="button" class="genre-type-button ${appState.genreKind===type.id?"active":""}" data-genre-kind="${type.id}" aria-pressed="${appState.genreKind===type.id}">${type.label}</button>`).join("")}</div>`;if(!appState.activeGenre){const names=[...counts.keys()].sort((a,b)=>a.localeCompare(b));root.innerHTML=selector+`<div class="genre-grid">${names.map(name=>{const count=counts.get(name),detail=appState.genreKind==="anime"?count.anime+" anime":appState.genreKind==="movie"?count.movie+" movies":count.anime+" anime · "+count.movie+" movies";return `<button type="button" class="genre-card" data-genre="${escapeHtml(name)}"><span>EXPLORE GENRE</span><strong>${escapeHtml(name)}</strong><small>${detail}</small></button>`;}).join("")}</div>`;return;}const matches=pool.filter(item=>(item.genres||[]).includes(appState.activeGenre));root.innerHTML=selector+`<div class="genre-results-heading"><button type="button" class="text-button" data-genre-back>← All genres</button><div><span class="eyebrow">${appState.genreKind==="both"?"ANIME & MOVIE GENRE":appState.genreKind==="movie"?"MOVIE GENRE":"ANIME GENRE"}</span><h3>${escapeHtml(appState.activeGenre)}</h3><p>${matches.length} result${matches.length===1?"":"s"} · ${matches.filter(x=>x.kind==="anime").length} anime · ${matches.filter(x=>x.kind==="movie").length} movies</p></div></div><div id="genre-results-grid" class="title-grid"></div>`;renderGrid("genre-results-grid",matches,"No titles currently listed in this genre.");}
-function renderJourney(){const items=appState.catalogue.filter(x=>appState.progress[x.id]&&appState.progress[x.id].status!=="Plan to Watch");const counts=["Watching","Completed","On Hold","Dropped"].map(s=>`<span class="journey-pill">${s}: ${items.filter(x=>statusOf(x.id)===s).length}</span>`).join("");const summary=document.getElementById("journey-summary");if(summary)summary.innerHTML=counts;renderGrid("journey-grid",items,"Your journey is waiting. Add a title by changing its status to Watching or Completed.");}
+function journeyEpisodeTotals(anime){
+ let watched=0,total=0;
+ anime.forEach(item=>{
+  const record=appState.progress[item.id]||{},seasonEntries=Object.entries(record.watchedBySeason||{}).filter(([,list])=>Array.isArray(list));
+  const ranges=(item.seasons||[]).map((season,index)=>({id:String(season.id||"season-"+(index+1)),start:Number(season.episodeStart??season.startEpisode)||1,count:Number(season.episodeCount??season.episodes)||0}));
+  const episodeKeys=new Set();
+  seasonEntries.forEach(([seasonId,list])=>list.forEach(number=>{const n=Number(number);if(Number.isInteger(n)&&n>0)episodeKeys.add(seasonId+":"+n);}));
+  (record.watchedEpisodes||[]).forEach(number=>{const n=Number(number);if(!Number.isInteger(n)||n<1)return;const covered=ranges.some(range=>range.count>0&&n>=range.start&&n<range.start+range.count);if(!covered)episodeKeys.add("series:"+n);});
+  watched+=episodeKeys.size;
+  const known=Number(item.episodes)>0?Number(item.episodes):ranges.reduce((sum,range)=>sum+range.count,0);
+  total+=known;
+ });
+ return {watched,total};
+}
+function journeyAchievement(title,detail,unlocked,icon){return `<article class="achievement-card ${unlocked?"unlocked":"locked"}"><span class="achievement-icon" aria-hidden="true">${icon}</span><div><strong>${title}</strong><p>${detail}</p></div><span class="achievement-state">${unlocked?"UNLOCKED":"IN PROGRESS"}</span></article>`;}
+function renderJourney(){
+ const tracked=appState.catalogue.filter(item=>statusOf(item.id)!=="Plan to Watch");
+ const anime=tracked.filter(item=>item.kind==="anime"),movies=tracked.filter(item=>item.kind==="movie");
+ const completedAnime=anime.filter(item=>statusOf(item.id)==="Completed").length;
+ const completedMovies=movies.filter(item=>statusOf(item.id)==="Completed").length;
+ const completed=tracked.filter(item=>statusOf(item.id)==="Completed").length;
+ const episodes=journeyEpisodeTotals(appState.catalogue.filter(item=>item.kind==="anime"));
+ const stats=[
+  ["IN YOUR JOURNEY",tracked.length,"Anime & movies you're tracking","✧"],
+  ["ANIME COMPLETED",completedAnime,"Series marked completed","◈"],
+  ["MOVIES WATCHED",completedMovies,"Films marked completed","▣"],
+  ["EPISODES WATCHED",episodes.watched,"Episodes you've marked watched","✦"]
+ ];
+ const statsRoot=document.getElementById("journey-stats");
+ if(statsRoot)statsRoot.innerHTML=stats.map(([label,value,note,icon])=>`<article class="journey-stat-card"><span class="journey-stat-icon" aria-hidden="true">${icon}</span><span class="journey-stat-label">${label}</span><strong>${value}</strong><small>${note}</small></article>`).join("");
+ const episodeTotal=document.getElementById("journey-episode-total"),bar=document.getElementById("journey-episode-bar"),note=document.getElementById("journey-progress-note");
+ if(episodeTotal)episodeTotal.textContent=episodes.watched.toLocaleString();
+ if(bar)bar.style.width=(episodes.total?Math.min(100,episodes.watched/episodes.total*100):0)+"%";
+ if(note)note.textContent=episodes.total?episodes.watched.toLocaleString()+" watched out of "+episodes.total.toLocaleString()+" verified catalogue episodes. Titles without confirmed episode counts are not included in the total.":"Your watched episodes are counted above. Verified episode totals will appear here as catalogue data is added.";
+ const achievements=document.getElementById("journey-achievements-grid");
+ if(achievements)achievements.innerHTML=[
+  journeyAchievement("First steps","Track your first anime or movie.",tracked.length>=1,"✧"),
+  journeyAchievement("Episode explorer","Mark 10 episodes as watched.",episodes.watched>=10,"✦"),
+  journeyAchievement("Story finisher","Complete your first anime series.",completedAnime>=1,"◈"),
+  journeyAchievement("Movie night","Complete your first anime movie.",completedMovies>=1,"▣"),
+  journeyAchievement("A growing collection","Complete 5 anime or movies.",completed>=5,"★"),
+  journeyAchievement("Marathon spirit","Watch 100 episodes.",episodes.watched>=100,"✺")
+ ].join("");
+ const animeGrid=anime.slice().sort((a,b)=>a.title.localeCompare(b.title)),movieGrid=movies.slice().sort((a,b)=>a.title.localeCompare(b.title));
+ const animeCount=document.getElementById("journey-anime-count"),movieCount=document.getElementById("journey-movie-count");
+ if(animeCount)animeCount.textContent=animeGrid.length+" tracked";
+ if(movieCount)movieCount.textContent=movieGrid.length+" tracked";
+ renderGrid("journey-anime-grid",animeGrid,"Your anime journey will appear here when you change an anime's status.");
+ renderGrid("journey-movie-grid",movieGrid,"Your movie journey will appear here when you change a movie's status.");
+}
 function renderHome(){const picks=appState.catalogue.filter(x=>x.kind==="anime").slice(0,4);renderGrid("featured-grid",picks,"Your catalogue is getting ready.");updateStats();}
 function switchView(view){appState.view=view;document.querySelectorAll(".view").forEach(el=>el.classList.toggle("active",el.id===view+"-view"));document.querySelectorAll(".nav-link").forEach(el=>el.classList.toggle("active",el.dataset.view===view));const titles={home:"Welcome to Otavelle",anime:"Explore Anime",movies:"Explore Anime Movies",genres:"Explore Genres",journey:"My Journey",detail:"Title Details"};document.getElementById("page-title").textContent=titles[view]||"Otavelle";if(view==="home")renderHome();if(view==="anime")renderAnime();if(view==="movies")renderMovies();if(view==="genres")renderGenres();if(view==="journey")renderJourney();window.scrollTo({top:0,behavior:"smooth"});}
 function episodePicker(item,seasonId,label,episodes,count,startEpisode=1){const start=Math.max(1,Number(startEpisode)||1),limit=Number.isInteger(count)&&count>0?count:12,safeLimit=Math.min(2000,limit),end=start+safeLimit-1,watched=new Set(episodes),max=start+1999;return `<div class="episode-picker" data-picker-title="${escapeHtml(label)}"><div class="picker-toolbar"><div><strong>Choose watched episodes</strong><small>Tap a number to mark it watched or unwatched.</small></div><label>Show through <input type="number" min="${start}" max="${count?end:max}" value="${end}" data-episode-range data-range-start="${start}" data-range-absolute="true" data-season-id="${escapeHtml(seasonId||"")}" aria-label="Last episode number to show"></label></div><div class="episode-grid">${Array.from({length:safeLimit},(_,i)=>{const n=start+i;return `<button type="button" class="episode-number ${watched.has(n)?"is-watched":""}" data-toggle-episode="${n}" data-season-id="${escapeHtml(seasonId||"")}" aria-pressed="${watched.has(n)}" aria-label="Episode ${n}, ${watched.has(n)?"watched":"not watched"}">${n}</button>`;}).join("")}</div><form class="range-form" data-range-form data-season-id="${escapeHtml(seasonId||"")}" data-range-start="${start}" data-range-end="${count?end:max}"><label>Mark episodes ${start} through <input type="number" name="through" min="${start}" max="${count?end:max}" value="" placeholder="e.g. ${Math.min(count?end:max,start+11)}" required></label><button class="secondary-button" type="submit">Mark range watched</button></form></div>`;}
