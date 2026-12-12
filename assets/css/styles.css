@@ -219,3 +219,11 @@
 .account-tab-panel[hidden]{display:none!important}
 .account-tab-panel.account-overview{margin-top:20px}
 @media(max-width:700px){.account-tabs{width:100%;display:grid;grid-template-columns:1fr 1fr}.account-tab-button{justify-content:center;padding:10px 8px}}
+
+/* Earned titles selected for the local account profile. */
+.account-equipped-titles{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px;max-width:620px}
+.equipped-title-badge{display:inline-flex;align-items:center;padding:7px 10px;border:1px solid #7657bd;border-radius:999px;background:#7657bd20;color:#e4d5ff;font-size:10px;font-weight:800}
+.equipped-title-empty{color:#938aa9;font-size:10px}
+.title-equip-button{align-self:center;white-space:nowrap;padding:8px 11px;border:1px solid #7657bd;border-radius:9px;background:#211a35;color:#d9c6ff;font-size:9px;font-weight:800;cursor:pointer}
+.title-equip-button.selected{background:#7657bd;color:#fff}
+@media(max-width:520px){.anime-title-card{flex-wrap:wrap}.title-equip-button{margin-left:48px}}
