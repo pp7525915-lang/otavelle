@@ -173,3 +173,17 @@
 .journey-library-section .title-grid{margin-top:13px}
 @media(max-width:900px){.journey-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.journey-hero{min-height:150px;padding:23px 20px}.journey-hero-mark{flex-basis:66px;width:66px;height:66px;font-size:32px;opacity:.8}.journey-hero p{font-size:11px;max-width:85%}.journey-stat-card{padding:13px}.journey-stat-card strong{font-size:23px}.journey-progress-panel{padding:16px}.journey-section-heading h3{font-size:17px}.achievement-grid{grid-template-columns:1fr}.achievement-card{padding:11px}.achievement-state{font-size:6px}}
+
+/* Ultimate anime title collection */
+.anime-title-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:13px}
+.anime-title-card{display:flex;align-items:center;gap:12px;min-width:0;padding:13px;border:1px solid var(--line);border-radius:13px;background:#141323}
+.anime-title-card.earned{border-color:#9876d5;background:linear-gradient(110deg,#292044,#171426);box-shadow:0 0 20px #8e70d51a}
+.anime-title-emblem{display:grid;place-items:center;flex:0 0 38px;width:38px;height:38px;border:1px solid #554477;border-radius:12px;background:#28213f;color:#d8c5ff;font-size:19px}
+.anime-title-card.earned .anime-title-emblem{border-color:#9b7bff88;background:#3a2b5b}
+.anime-title-copy{display:grid;gap:4px;min-width:0;flex:1}
+.anime-title-copy .eyebrow{font-size:7px;letter-spacing:.12em;overflow-wrap:anywhere}
+.anime-title-copy strong{font:700 11px/1.4 Manrope;overflow-wrap:anywhere}
+.anime-title-copy small{color:#8f86a4;font-size:7px;font-weight:700;letter-spacing:.07em}
+.anime-title-card.earned .anime-title-copy small,.anime-title-card.earned .anime-title-state{color:#d2b5ff}
+.anime-title-state{color:#8f86a4;font-size:7px;font-weight:800;letter-spacing:.07em;white-space:nowrap}
+@media(max-width:700px){.anime-title-grid{grid-template-columns:1fr}.anime-title-card{padding:11px}.anime-title-state{font-size:6px}}
