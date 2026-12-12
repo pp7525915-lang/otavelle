@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#0b0a18">
   <meta name="description" content="Otavelle — Your Journey. Your Worlds. Your Story.">
   <title>Otavelle — Your Journey, Your Worlds, Your Story</title>
-  <link rel="stylesheet" href="./assets/css/styles.css?v=20261213-account-foundation">
+  <link rel="stylesheet" href="./assets/css/styles.css?v=20261213-account-titles-tab">
   <script src="./assets/js/app.js?v=20261213-account-foundation" defer></script>
 </head>
 <body>
@@ -107,12 +107,16 @@
           </div>
         </div>
         <div class="account-notice"><span aria-hidden="true">☁</span><p><strong>Your progress is currently stored on this device.</strong><br>Sign-in and secure cloud sync will be added in a later step. Your existing watch progress is not being moved or reset.</p></div>
-        <section class="account-overview">
+        <nav class="account-tabs" aria-label="Account sections">
+          <button type="button" class="account-tab-button active" data-account-tab="overview" aria-selected="true">Overview</button>
+          <button type="button" class="account-tab-button" data-account-tab="titles" aria-selected="false">Anime Titles <span id="account-ultimate-count" class="account-tab-count">0 / 0</span></button>
+        </nav>
+        <section class="account-tab-panel account-overview" data-account-panel="overview">
           <div class="journey-section-heading"><div><span class="eyebrow">YOUR COLLECTION</span><h3>Account overview</h3></div></div>
           <div id="account-stats" class="account-stats"></div>
         </section>
-        <section class="journey-library-section account-title-section">
-          <div class="journey-section-heading"><div><span class="eyebrow">YOUR HIGHEST ANIME ACHIEVEMENTS</span><h3>Ultimate Anime Titles</h3></div><span id="account-ultimate-count" class="result-count"></span></div>
+        <section class="account-tab-panel journey-library-section account-title-section" data-account-panel="titles" hidden>
+          <div class="journey-section-heading"><div><span class="eyebrow">YOUR HIGHEST ANIME ACHIEVEMENTS</span><h3>Ultimate Anime Titles</h3></div></div>
           <p class="journey-note">Earn a title by watching every episode currently listed for that anime. Once earned, it stays yours even if new episodes are added later.</p>
           <div id="account-ultimate-titles" class="anime-title-grid"></div>
         </section>
