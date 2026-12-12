@@ -65,7 +65,7 @@
         "status": "third_party_poster_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://movieposterdb.com/koe-no-katachi/p/01J01FFNFR39VF3MHQ04Q7QB4C",
+        "sourceUrl": "https://www.themoviedb.org/movie/378064-a-silent-voice/images/posters",
         "permissionEvidence": null
       },
       "verificationStatus": "partially_verified",
@@ -81,7 +81,7 @@
         },
         {
           "type": "third_party",
-          "url": "https://movieposterdb.com/koe-no-katachi/p/01J01FFNFR39VF3MHQ04Q7QB4C",
+          "url": "https://www.themoviedb.org/movie/378064-a-silent-voice/images/posters",
           "fields": [
             "poster"
           ]
@@ -93,7 +93,7 @@
         "Drama",
         "Coming-of-Age"
       ],
-      "posterUrl": "https://posters.movieposterdb.com/24_06/2016/5323662/l_koe-no-katachi-movie-poster_1d9a2968.jpg?v=2"
+      "posterUrl": "https://image.tmdb.org/t/p/original/tuFaWiqX0TXoWu7DGNcmX3UW7sT.jpg"
     },
     {
       "id": "spirited-away",
