@@ -8,8 +8,11 @@ Otavelle is being rebuilt as an independent anime and anime-movie journey platfo
 - Anime series and anime movies in separate catalogue sections.
 - One combined personal journey.
 - Search and watch statuses: Plan to Watch, Watching, Completed, On Hold and Dropped.
-- Individual anime detail pages with manually recorded watched episodes.
-- Mark one episode at a time or mark episodes 1 through a chosen episode number as watched.
+- Anime and movie detail pages with poster-ready artwork fields and optional verified information (year, format, genres, studio and duration).
+- Visual episode-number picker: tap numbers to mark episodes watched or unwatched; expand the displayed range up to 300.
+- Keep the quick action to mark episodes 1 through a chosen number as watched.
+- Season-aware catalogue support: each season can have its own title, poster, episode count and separately saved watch progress.
+- Artwork URLs are displayed only when the catalogue record supplies them; placeholders remain when no rights-cleared image is available.
 - Episode progress and status remain in the current browser's local storage; cloud accounts and cross-device sync are not implemented.
 - Mobile-first responsive interface.
 
