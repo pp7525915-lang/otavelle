@@ -204,11 +204,11 @@
             195,
             199
           ],
-          "posterUrl": "https://images1.wikia.nocookie.net/__cb20120623122918/dragonball/es/images/0/04/Dragon_Ball_Z_The_Other_World_Tournament_Saga.jpg",
+          "posterUrl": "https://image.tmdb.org/t/p/w1280/w2x8LhWuoXyFp2i2syagpTbrfcR.jpg",
           "artwork": {
-            "url": "https://images1.wikia.nocookie.net/__cb20120623122918/dragonball/es/images/0/04/Dragon_Ball_Z_The_Other_World_Tournament_Saga.jpg",
-            "sourceUrl": "https://mundodragonballpedrojuegos.blogspot.com/2013/03/recordando-la-serie-saga-el-torneo-de.html",
-            "status": "third_party_catalogue_or_release_artwork",
+            "url": "https://image.tmdb.org/t/p/w1280/w2x8LhWuoXyFp2i2syagpTbrfcR.jpg",
+            "sourceUrl": "https://www.filmozrout.cz/serial/925-dragon-ball-z/",
+            "status": "third_party_catalogue_release_artwork",
             "license": null
           }
         },
@@ -219,11 +219,11 @@
             200,
             291
           ],
-          "posterUrl": "https://images.justwatch.com/poster/14165478/s718/season-8.jpg",
+          "posterUrl": "https://images.justwatch.com/poster/8573119/s718/season-9.jpg",
           "artwork": {
-            "url": "https://images.justwatch.com/poster/14165478/s718/season-8.jpg",
-            "sourceUrl": "https://www.justwatch.com/us/tv-show/dragon-ball-z/season-8",
-            "status": "third_party_catalogue_or_release_artwork",
+            "url": "https://images.justwatch.com/poster/8573119/s718/season-9.jpg",
+            "sourceUrl": "https://www.justwatch.com/us/tv-show/dragon-ball-z/season-9",
+            "status": "third_party_catalogue_release_artwork",
             "license": null
           }
         }
