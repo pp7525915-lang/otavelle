@@ -279,6 +279,8 @@ async function loadOtavelleCatalogue(){
   catalogue.forEach(item=>{if(!state[item.id])state[item.id]={status:'planned',watched:0};});
   localStorage.setItem('otavelle-library',JSON.stringify(state));
   renderStats();go('home');
+  // Load the One Piece tracker only after the local anime catalogue exists.
+  const tracker=document.createElement('script');tracker.src='./one-piece-arcs.js';tracker.onerror=()=>console.error('One Piece tracker could not be loaded.');document.body.appendChild(tracker);
 }
 function showCatalogueError(){
   const message='<div class="empty">Otavelle could not load its own catalogue. Please refresh the page. Your saved watch progress has not been deleted.</div>';
