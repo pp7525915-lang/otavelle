@@ -1,5 +1,328 @@
 {
   "schemaVersion": 1,
   "catalogueType": "movie",
-  "entries": []
+  "entries": [
+    {
+      "id": "your-name",
+      "title": "Your Name",
+      "kind": "movie",
+      "searchTerms": [
+        "Your Name"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "silent-voice",
+      "title": "A Silent Voice",
+      "kind": "movie",
+      "searchTerms": [
+        "A Silent Voice"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "pink",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "spirited-away",
+      "title": "Spirited Away",
+      "kind": "movie",
+      "searchTerms": [
+        "Spirited Away"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "gold",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "suzume",
+      "title": "Suzume",
+      "kind": "movie",
+      "searchTerms": [
+        "Suzume"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-movie-awhiskeraway",
+      "title": "A Whisker Away",
+      "kind": "movie",
+      "searchTerms": [
+        "A Whisker Away"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-movie-weatheringwithyou",
+      "title": "Weathering With You",
+      "kind": "movie",
+      "searchTerms": [
+        "Weathering With You"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "pink",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-movie-theboyandtheheron",
+      "title": "The Boy and the Heron",
+      "kind": "movie",
+      "searchTerms": [
+        "The Boy and the Heron"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "gold",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-movie-princessmononoke",
+      "title": "Princess Mononoke",
+      "kind": "movie",
+      "searchTerms": [
+        "Princess Mononoke"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-movie-howlsmovingcastle",
+      "title": "Howl’s Moving Castle",
+      "kind": "movie",
+      "searchTerms": [
+        "Howl’s Moving Castle"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-movie-myneighbortotoro",
+      "title": "My Neighbor Totoro",
+      "kind": "movie",
+      "searchTerms": [
+        "My Neighbor Totoro"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "pink",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-movie-thegardenofwords",
+      "title": "The Garden of Words",
+      "kind": "movie",
+      "searchTerms": [
+        "The Garden of Words"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "gold",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-movie-thegirlwholeaptthroughtime",
+      "title": "The Girl Who Leapt Through Time",
+      "kind": "movie",
+      "searchTerms": [
+        "The Girl Who Leapt Through Time"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-movie-iwanttoeatyourpancreas",
+      "title": "I Want to Eat Your Pancreas",
+      "kind": "movie",
+      "searchTerms": [
+        "I Want to Eat Your Pancreas"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-movie-joseethetigerandthefish",
+      "title": "Josee, the Tiger and the Fish",
+      "kind": "movie",
+      "searchTerms": [
+        "Josee, the Tiger and the Fish"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "pink",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    }
+  ]
 }
