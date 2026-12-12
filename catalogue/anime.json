@@ -3189,7 +3189,7 @@
         "Gintama"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 369,
       "emoji": "✦",
       "tone": "",
       "essential": true,
@@ -3200,22 +3200,228 @@
         "sourceUrl": "https://www.anime-gintama.com/movie2026/news/post.php?id=23385",
         "permissionEvidence": null
       },
-      "verificationStatus": "partially_verified",
-      "seasons": [],
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "gintama-season-1",
+          "title": "Season 1",
+          "episodeCount": 49,
+          "episodeStart": 1,
+          "releaseStatus": "completed",
+          "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/311_main.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.sunrise-inc.co.jp/work/detail.php?cid=311",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "gintama-season-2",
+          "title": "Season 2",
+          "episodeCount": 50,
+          "episodeStart": 50,
+          "releaseStatus": "completed",
+          "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/311_main.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.sunrise-inc.co.jp/work/detail.php?cid=311",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "gintama-season-3",
+          "title": "Season 3",
+          "episodeCount": 51,
+          "episodeStart": 100,
+          "releaseStatus": "completed",
+          "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/311_main.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.sunrise-inc.co.jp/work/detail.php?cid=311",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "gintama-season-4",
+          "title": "Season 4",
+          "episodeCount": 51,
+          "episodeStart": 151,
+          "releaseStatus": "completed",
+          "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/311_main.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.sunrise-inc.co.jp/work/detail.php?cid=311",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "gintama-season-5",
+          "title": "Season 5",
+          "episodeCount": 51,
+          "episodeStart": 202,
+          "releaseStatus": "completed",
+          "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/319_main.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.sunrise-inc.co.jp/work/detail.php?cid=319",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "gintama-season-6",
+          "title": "Season 6",
+          "episodeCount": 13,
+          "episodeStart": 253,
+          "releaseStatus": "completed",
+          "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/347_main.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.sunrise-inc.co.jp/work/detail.php?cid=347",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "gintama-season-7",
+          "title": "Season 7",
+          "episodeCount": 51,
+          "episodeStart": 266,
+          "releaseStatus": "completed",
+          "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/369_main.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.sunrise-inc.co.jp/work/detail.php?cid=369",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "gintama-season-8",
+          "title": "Season 8",
+          "episodeCount": 12,
+          "episodeStart": 317,
+          "releaseStatus": "completed",
+          "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/426_main.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.sunrise-inc.co.jp/work/detail.php?cid=426",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "gintama-season-9",
+          "title": "Season 9",
+          "episodeCount": 13,
+          "episodeStart": 329,
+          "releaseStatus": "completed",
+          "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/426_main.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.sunrise-inc.co.jp/work/detail.php?cid=426",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "gintama-season-10",
+          "title": "Season 10",
+          "episodeCount": 26,
+          "episodeStart": 342,
+          "releaseStatus": "completed",
+          "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/426_main.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.sunrise-inc.co.jp/work/detail.php?cid=426",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "gintama-semi-final-specials",
+          "title": "Specials — The Semi-Final",
+          "episodeCount": 2,
+          "episodeStart": 368,
+          "releaseStatus": "completed",
+          "posterUrl": "https://www.animeclick.it/prove/img_tmp/202603/Gintama-Final.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.animeclick.it/news/110084-gintama-ventanni-per-ladattamento-dello-studio-sunrise",
+            "permissionEvidence": null
+          }
+        }
+      ],
       "sources": [
         {
-          "type": "official",
-          "url": "https://www.anime-gintama.com/movie2026/news/post.php?id=23385",
+          "type": "third_party",
+          "url": "https://thetvdb.com/series/gintama",
           "fields": [
-            "poster"
+            "season_episode_ranges",
+            "episode_counts"
           ]
         },
         {
           "type": "official",
-          "url": "https://www.anime-gintama.com/",
+          "url": "https://www.sunrise-inc.co.jp/work/detail.php?cid=311",
           "fields": [
-            "description",
-            "genres"
+            "season_posters",
+            "season_metadata"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.sunrise-inc.co.jp/work/detail.php?cid=319",
+          "fields": [
+            "season_posters",
+            "season_metadata"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.sunrise-inc.co.jp/work/detail.php?cid=347",
+          "fields": [
+            "season_posters",
+            "season_metadata"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.sunrise-inc.co.jp/work/detail.php?cid=369",
+          "fields": [
+            "season_posters",
+            "season_metadata"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.sunrise-inc.co.jp/work/detail.php?cid=426",
+          "fields": [
+            "season_posters",
+            "season_metadata"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.animeclick.it/news/110084-gintama-ventanni-per-ladattamento-dello-studio-sunrise",
+          "fields": [
+            "semi_final_special_artwork"
           ]
         }
       ],
@@ -3236,7 +3442,7 @@
         "My Hero Academia"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 171,
       "emoji": "✦",
       "tone": "blue",
       "essential": true,
@@ -3247,16 +3453,167 @@
         "sourceUrl": "https://tohoanimationstore.us/blogs/news/new-my-hero-academia-key-visuals-help-launch-the-10th-anniversary-celebration",
         "permissionEvidence": null
       },
-      "verificationStatus": "partially_verified",
-      "seasons": [],
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "my-hero-academia-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "releaseStatus": "completed",
+          "posterUrl": "https://heroaca.com/wp/wp-content/uploads/2020/09/c_gallery_visual1.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://heroaca.com/gallery/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "my-hero-academia-season-2",
+          "title": "Season 2",
+          "episodeCount": 25,
+          "episodeStart": 14,
+          "releaseStatus": "completed",
+          "posterUrl": "https://heroaca.com/wp/wp-content/uploads/2020/09/c_gallery_visual3.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://heroaca.com/gallery/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "my-hero-academia-season-3",
+          "title": "Season 3",
+          "episodeCount": 25,
+          "episodeStart": 39,
+          "releaseStatus": "completed",
+          "posterUrl": "https://heroaca.com/wp/wp-content/uploads/2020/09/c_gallery_am2_thumb-1-300x212.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://heroaca.com/gallery/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "my-hero-academia-season-4",
+          "title": "Season 4",
+          "episodeCount": 25,
+          "episodeStart": 64,
+          "releaseStatus": "completed",
+          "posterUrl": "https://heroaca.com/wp/wp-content/uploads/2020/09/c_gallery_visual13.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://heroaca.com/gallery/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "my-hero-academia-season-5",
+          "title": "Season 5",
+          "episodeCount": 25,
+          "episodeStart": 89,
+          "releaseStatus": "completed",
+          "posterUrl": "https://heroaca.com/wp/wp-content/uploads/2022/06/t-213x300.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://heroaca.com/gallery/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "my-hero-academia-season-6",
+          "title": "Season 6",
+          "episodeCount": 25,
+          "episodeStart": 114,
+          "releaseStatus": "completed",
+          "posterUrl": "https://heroaca.com/wp/wp-content/uploads/2023/03/gt-1-212x300.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://heroaca.com/gallery/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "my-hero-academia-season-7",
+          "title": "Season 7",
+          "episodeCount": 21,
+          "episodeStart": 139,
+          "releaseStatus": "completed",
+          "posterUrl": "https://heroaca.com/wp/wp-content/uploads/2024/09/g_t-225x300.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://heroaca.com/gallery/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "my-hero-academia-season-8",
+          "title": "Season 8 — Final Season",
+          "episodeCount": 11,
+          "episodeStart": 160,
+          "releaseStatus": "completed",
+          "posterUrl": "https://heroaca.com/wp/wp-content/uploads/2025/12/t2-1-212x300.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://heroaca.com/gallery/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "my-hero-academia-more-special",
+          "title": "Special — More (170+1)",
+          "episodeCount": 1,
+          "episodeStart": 171,
+          "releaseStatus": "completed",
+          "posterUrl": "https://heroaca.com/wp/wp-content/uploads/2025/12/t2-1-212x300.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://heroaca.com/gallery/",
+            "permissionEvidence": null
+          }
+        }
+      ],
       "sources": [
         {
           "type": "official",
           "url": "https://heroaca.com/gallery/",
           "fields": [
-            "description",
-            "genres",
-            "poster"
+            "season_posters",
+            "season_metadata"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://thetvdb.com/series/my-hero-academia",
+          "fields": [
+            "season_episode_ranges",
+            "episode_counts"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.youtube.com/watch?v=4sNrzUoSLQY",
+          "fields": [
+            "series_episode_total",
+            "final_season_episode_count"
           ]
         }
       ],
@@ -3277,7 +3634,7 @@
         "Attack on Titan"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 89,
       "emoji": "✦",
       "tone": "pink",
       "essential": true,
@@ -3288,22 +3645,133 @@
         "sourceUrl": "https://animageplus.jp/articles/detail/34807/2/1/1",
         "permissionEvidence": null
       },
-      "verificationStatus": "partially_verified",
-      "seasons": [],
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "attack-on-titan-season-1",
+          "title": "Season 1",
+          "episodeCount": 25,
+          "episodeStart": 1,
+          "releaseStatus": "completed",
+          "posterUrl": "https://images.animageplus.jp/articles/34000/34807/OG/3a3dd1cdcb1c0ca8dad079ab93b6f101.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://animageplus.jp/articles/detail/34807/2/1/1",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "attack-on-titan-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 26,
+          "releaseStatus": "completed",
+          "posterUrl": "https://images.animageplus.jp/articles/34000/34807/OG/3a3dd1cdcb1c0ca8dad079ab93b6f101.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://aot-portal.com/en/special-gallery/kv/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "attack-on-titan-season-3",
+          "title": "Season 3",
+          "episodeCount": 22,
+          "episodeStart": 38,
+          "releaseStatus": "completed",
+          "posterUrl": "https://media.s-bol.com/KpoZLmoW4BlR/vgK6AXX/550x811.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.bol.com/be/nl/p/maxi-poster-attack-on-titan-seizoen-3-anime-serie/9300000265893949/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "attack-on-titan-final-season",
+          "title": "The Final Season",
+          "episodeCount": 28,
+          "episodeStart": 60,
+          "releaseStatus": "completed",
+          "posterUrl": "https://mx.web.img3.acsta.net/pictures/20/12/28/10/24/5603983.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.sensacine.com.mx/series/serie-17425/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "attack-on-titan-final-chapters",
+          "title": "Specials — The Final Chapters",
+          "episodeCount": 2,
+          "episodeStart": 88,
+          "releaseStatus": "completed",
+          "posterUrl": "https://i.imgur.com/TQq6XjD.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.crunchyroll.com/news/latest/2023/5/21/attack-on-titan-final-season-the-final-chapters-part-2-says-goodbye-in-new-key-visual",
+            "permissionEvidence": null
+          }
+        }
+      ],
       "sources": [
         {
           "type": "official",
           "url": "https://aot-portal.com/en/special-gallery/kv/",
           "fields": [
-            "description",
-            "genres"
+            "season_visual_gallery"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://en.wikipedia.org/wiki/Attack_on_Titan_(TV_series)",
+          "fields": [
+            "season_episode_ranges",
+            "episode_counts"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://myanimetime.com/guides/attack-on-titan-watch-order",
+          "fields": [
+            "final_chapters_special_count"
           ]
         },
         {
           "type": "third_party",
           "url": "https://animageplus.jp/articles/detail/34807/2/1/1",
           "fields": [
-            "poster"
+            "series_poster"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.bol.com/be/nl/p/maxi-poster-attack-on-titan-seizoen-3-anime-serie/9300000265893949/",
+          "fields": [
+            "season_3_poster"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.sensacine.com.mx/series/serie-17425/",
+          "fields": [
+            "final_season_poster"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.crunchyroll.com/news/latest/2023/5/21/attack-on-titan-final-season-the-final-chapters-part-2-says-goodbye-in-new-key-visual",
+          "fields": [
+            "final_chapters_special_artwork"
           ]
         }
       ],
