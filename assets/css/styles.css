@@ -103,3 +103,16 @@
 .saga-panel .saga-episode-picker{margin:12px}
 .saga-range-note{display:block;margin-top:10px;color:#8e87a5;font-size:9px}
 @media(max-width:700px){.saga-panel>summary{padding:12px;font-size:11px}.saga-panel>summary small{font-size:9px}}
+
+
+/* Genre browsing */
+.genre-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin-top:22px}
+.genre-card{display:flex;min-height:125px;flex-direction:column;align-items:flex-start;justify-content:center;gap:9px;padding:20px;border:1px solid #38304f;border-radius:14px;background:linear-gradient(135deg,#1b1731,#141322);color:#f4f1ff;text-align:left;transition:transform .18s,border-color .18s}
+.genre-card:hover{transform:translateY(-3px);border-color:#9b7bff}
+.genre-card span{color:#a99bcf;font-size:8px;font-weight:700;letter-spacing:.16em}
+.genre-card strong{font:700 19px Manrope,sans-serif}
+.genre-card small,.genre-results-heading p{color:#9e96b6;font-size:10px}
+.genre-results-heading{display:flex;align-items:center;gap:22px;margin:22px 0 17px;padding:16px;border:1px solid var(--line);border-radius:13px;background:#141322}
+.genre-results-heading h3{margin:5px 0;font:700 22px Manrope}
+.genre-results-heading p{margin:0}
+@media(max-width:700px){.genre-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.genre-card{min-height:105px;padding:14px}.genre-card strong{font-size:16px}.genre-results-heading{align-items:flex-start;flex-direction:column;gap:9px}}
