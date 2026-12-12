@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#0b0a18">
   <meta name="description" content="Otavelle — Your Journey. Your Worlds. Your Story.">
   <title>Otavelle — Your Journey, Your Worlds, Your Story</title>
-  <link rel="stylesheet" href="./assets/css/styles.css?v=20261212-dragon-ball-pokemon">
-  <script src="./assets/js/app.js?v=20261212-naruto-movies" defer></script>
+  <link rel="stylesheet" href="./assets/css/styles.css?v=20261213-my-journey">
+  <script src="./assets/js/app.js?v=20261213-my-journey" defer></script>
 </head>
 <body>
   <div class="app-shell">
@@ -71,9 +71,28 @@
       </section>
 
       <section id="journey-view" class="view">
-        <div class="intro-panel"><span class="eyebrow">EVERY STORY COUNTS</span><h2>My Journey</h2><p>Your anime and movie progress, together in one place.</p></div>
-        <div class="journey-summary" id="journey-summary"></div>
-        <div id="journey-grid" class="title-grid"></div>
+        <div class="journey-hero">
+          <div><span class="eyebrow">YOUR STORY SO FAR</span><h2>My Journey</h2><p>Every episode, every film, every world you've explored — all together.</p></div>
+          <div class="journey-hero-mark" aria-hidden="true">✦</div>
+        </div>
+        <div id="journey-stats" class="journey-stats"></div>
+        <section class="journey-progress-panel" aria-labelledby="journey-progress-title">
+          <div class="journey-section-heading"><div><span class="eyebrow">YOUR WATCH PROGRESS</span><h3 id="journey-progress-title">Episodes explored</h3></div><strong id="journey-episode-total">0</strong></div>
+          <div class="journey-progress-track"><span id="journey-episode-bar"></span></div>
+          <p id="journey-progress-note" class="journey-note"></p>
+        </section>
+        <section class="journey-achievements">
+          <div class="journey-section-heading"><div><span class="eyebrow">LITTLE BIG MOMENTS</span><h3>Milestones</h3></div></div>
+          <div id="journey-achievements-grid" class="achievement-grid"></div>
+        </section>
+        <section class="journey-library-section">
+          <div class="journey-section-heading"><div><span class="eyebrow">SERIES YOU'VE ENTERED</span><h3>Anime journey</h3></div><span id="journey-anime-count" class="result-count"></span></div>
+          <div id="journey-anime-grid" class="title-grid"></div>
+        </section>
+        <section class="journey-library-section">
+          <div class="journey-section-heading"><div><span class="eyebrow">FEATURE-LENGTH STORIES</span><h3>Movie journey</h3></div><span id="journey-movie-count" class="result-count"></span></div>
+          <div id="journey-movie-grid" class="title-grid"></div>
+        </section>
       </section>
 
       <section id="detail-view" class="view">

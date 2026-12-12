@@ -141,3 +141,35 @@
 
 /* Top-level tabs for anime seasons and franchise movies. */
 .detail-tabs{display:flex;gap:8px;margin:22px 0 16px;padding:5px;width:max-content;max-width:100%;border:1px solid #38304f;border-radius:12px;background:#121120}.detail-tab-button{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-width:112px;padding:11px 18px;border:1px solid transparent;border-radius:8px;background:transparent;color:#aaa1c0;font-size:12px;font-weight:800}.detail-tab-button:hover{border-color:#594879;color:#eee8ff}.detail-tab-button.active{border-color:#8065bd;background:linear-gradient(135deg,#7657bd,#59427e);color:#fff;box-shadow:0 3px 12px #7657bd30}.detail-tab-button span{display:inline-flex;min-width:19px;height:19px;align-items:center;justify-content:center;border-radius:10px;background:#ffffff20;font-size:10px}.detail-tab-panel[hidden]{display:none}@media(max-width:700px){.detail-tabs{display:grid;width:100%;grid-template-columns:repeat(2,minmax(0,1fr))}.detail-tab-button{min-width:0;padding:11px 10px}}
+
+/* My Journey dashboard */
+.journey-hero{position:relative;display:flex;align-items:center;justify-content:space-between;overflow:hidden;min-height:178px;padding:30px 34px;border:1px solid #7860ad55;border-radius:20px;background:linear-gradient(112deg,#21183b,#19182f 58%,#2b1b39)}
+.journey-hero h2{font:800 clamp(28px,4vw,38px)/1.1 Manrope;margin:9px 0}
+.journey-hero p{max-width:540px;margin:0;color:#bdb4d2;font-size:13px;line-height:1.7}
+.journey-hero-mark{display:grid;place-items:center;flex:0 0 104px;width:104px;height:104px;border:1px solid #c3aaff55;border-radius:50%;color:#e6d6ff;font-size:48px;background:radial-gradient(circle,#9b7bff55,transparent 70%);box-shadow:0 0 55px #9875df33}
+.journey-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:16px 0}
+.journey-stat-card{position:relative;min-width:0;padding:17px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,#17162a,#11111f)}
+.journey-stat-icon{position:absolute;right:15px;top:14px;color:#c6a9ff;font-size:19px}
+.journey-stat-label{display:block;max-width:80%;color:#a49abf;font-size:8px;font-weight:700;letter-spacing:.13em}
+.journey-stat-card strong{display:block;margin:10px 0 3px;font:700 27px Manrope}
+.journey-stat-card small{color:#9189a7;font-size:9px;line-height:1.5}
+.journey-progress-panel,.journey-achievements,.journey-library-section{margin-top:24px}
+.journey-progress-panel{padding:20px 22px;border:1px solid var(--line);border-radius:15px;background:#121221}
+.journey-section-heading{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:14px}
+.journey-section-heading h3{margin:5px 0 0;font:700 19px Manrope}
+.journey-progress-track{height:10px;overflow:hidden;border-radius:20px;background:#29253d}
+.journey-progress-track span{display:block;width:0;height:100%;border-radius:20px;background:linear-gradient(90deg,#8f70f4,#d88acb);transition:width .25s}
+.journey-note{margin:10px 0 0;color:#9991ae;font-size:10px;line-height:1.6}
+#journey-episode-total{font:700 22px Manrope;color:#e4d7ff}
+.achievement-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.achievement-card{display:flex;align-items:center;gap:12px;min-width:0;padding:13px;border:1px solid var(--line);border-radius:13px;background:#141323}
+.achievement-card.unlocked{border-color:#8065b866;background:linear-gradient(110deg,#211b37,#151323)}
+.achievement-icon{display:grid;place-items:center;flex:0 0 38px;width:38px;height:38px;border-radius:12px;background:#28213f;color:#cbb4ff;font-size:19px}
+.achievement-card>div{min-width:0;flex:1}
+.achievement-card strong{font:700 11px Manrope}
+.achievement-card p{margin:4px 0 0;color:#958da9;font-size:9px;line-height:1.45}
+.achievement-state{color:#8f86a4;font-size:7px;font-weight:700;letter-spacing:.08em;white-space:nowrap}
+.achievement-card.unlocked .achievement-state{color:#c9a8ff}
+.journey-library-section .title-grid{margin-top:13px}
+@media(max-width:900px){.journey-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.journey-hero{min-height:150px;padding:23px 20px}.journey-hero-mark{flex-basis:66px;width:66px;height:66px;font-size:32px;opacity:.8}.journey-hero p{font-size:11px;max-width:85%}.journey-stat-card{padding:13px}.journey-stat-card strong{font-size:23px}.journey-progress-panel{padding:16px}.journey-section-heading h3{font-size:17px}.achievement-grid{grid-template-columns:1fr}.achievement-card{padding:11px}.achievement-state{font-size:6px}}
