@@ -1,60 +1,28 @@
 {
-  "schemaVersion": 1,
-  "catalogueType": "anime_arc_guide",
+  "schemaVersion": 2,
+  "catalogueType": "anime_saga_guide",
   "seriesId": "local-anime-onepiece",
   "seriesTitle": "One Piece",
   "episodeNumbering": "original_tv_episode",
-  "groups": [
-    { "id": "east-blue", "title": "East Blue Saga", "arcs": [
-      { "id": "east-blue", "title": "East Blue", "episodeRanges": [[1, 61]], "status": "complete" }
-    ]},
-    { "id": "alabasta-saga", "title": "Alabasta Saga", "arcs": [
-      { "id": "alabasta", "title": "Alabasta", "episodeRanges": [[62, 130]], "status": "complete" }
-    ]},
-    { "id": "sky-island-saga", "title": "Sky Island Saga", "arcs": [
-      { "id": "sky-island", "title": "Sky Island", "episodeRanges": [[144, 195]], "status": "complete" }
-    ]},
-    { "id": "water-seven-saga", "title": "Water 7 Saga", "arcs": [
-      { "id": "davy-back-fight", "title": "Davy Back Fight", "episodeRanges": [[207, 228]], "status": "complete" },
-      { "id": "water-seven", "title": "Water 7", "episodeRanges": [[229, 263]], "status": "complete" },
-      { "id": "enies-lobby", "title": "Enies Lobby", "episodeRanges": [[264, 325]], "status": "complete" }
-    ]},
-    { "id": "thriller-bark-saga", "title": "Thriller Bark Saga", "arcs": [
-      { "id": "thriller-bark", "title": "Thriller Bark", "episodeRanges": [[337, 381]], "status": "complete" }
-    ]},
-    { "id": "summit-war-saga", "title": "Summit War Saga", "arcs": [
-      { "id": "sabaody-archipelago", "title": "Sabaody Archipelago", "episodeRanges": [[382, 405]], "status": "complete" },
-      { "id": "amazon-lily", "title": "Amazon Lily", "episodeRanges": [[408, 421]], "status": "complete" },
-      { "id": "impel-down", "title": "Impel Down", "episodeRanges": [[422, 458]], "status": "complete" },
-      { "id": "marineford", "title": "Marineford", "episodeRanges": [[459, 516]], "status": "complete" }
-    ]},
-    { "id": "fish-man-island-saga", "title": "Fish-Man Island Saga", "arcs": [
-      { "id": "fish-man-island", "title": "Fish-Man Island", "episodeRanges": [[517, 574]], "status": "complete" }
-    ]},
-    { "id": "dressrosa-saga", "title": "Dressrosa Saga", "arcs": [
-      { "id": "punk-hazard", "title": "Punk Hazard", "episodeRanges": [[579, 628]], "status": "complete" },
-      { "id": "dressrosa", "title": "Dressrosa", "episodeRanges": [[629, 746]], "status": "complete" }
-    ]},
-    { "id": "whole-cake-island-saga", "title": "Whole Cake Island Saga", "arcs": [
-      { "id": "zou", "title": "Zou", "episodeRanges": [[751, 779]], "status": "complete" },
-      { "id": "whole-cake-island", "title": "Whole Cake Island", "episodeRanges": [[783, 877]], "status": "complete" },
-      { "id": "reverie", "title": "Levely / Reverie", "episodeRanges": [[878, 891]], "status": "complete" }
-    ]},
-    { "id": "wano-country-saga", "title": "Wano Country Saga", "arcs": [
-      { "id": "wano-country", "title": "Wano Country", "episodeRanges": [[892, 1088]], "status": "complete" }
-    ]},
-    { "id": "final-saga", "title": "Final Saga", "arcs": [
-      { "id": "egghead", "title": "Egghead", "episodeRanges": [[1089, 1155]], "status": "complete" },
-      { "id": "elbaph", "title": "Elbaph", "episodeRanges": [[1156, 1180]], "status": "airing", "lastVerifiedEpisode": 1180 }
-    ]}
+  "sagas": [
+    { "id": "east-blue-saga", "title": "East Blue Saga", "episodeRange": [1, 61], "status": "complete" },
+    { "id": "alabasta-saga", "title": "Alabasta Saga", "episodeRange": [62, 143], "status": "complete" },
+    { "id": "sky-island-saga", "title": "Sky Island Saga", "episodeRange": [144, 206], "status": "complete" },
+    { "id": "water-seven-saga", "title": "Water 7 Saga", "episodeRange": [207, 325], "status": "complete" },
+    { "id": "thriller-bark-saga", "title": "Thriller Bark Saga", "episodeRange": [326, 384], "status": "complete" },
+    { "id": "summit-war-saga", "title": "Summit War Saga", "episodeRange": [385, 516], "status": "complete" },
+    { "id": "fish-man-island-saga", "title": "Fish-Man Island Saga", "episodeRange": [517, 574], "status": "complete" },
+    { "id": "dressrosa-saga", "title": "Dressrosa Saga", "episodeRange": [575, 750], "status": "complete" },
+    { "id": "four-emperors-saga", "title": "Four Emperors Saga", "episodeRange": [751, 1085], "status": "complete" },
+    { "id": "final-saga", "title": "Final Saga", "episodeRange": [1086, 1180], "status": "airing", "lastVerifiedEpisode": 1180 }
   ],
   "coverageNotes": [
-    "This first data pass contains the official broad story arcs; it is not yet a complete breakdown of every sub-arc, filler arc, crossover, or TV special.",
-    "Episodes in gaps between these ranges are intentionally left unassigned until their story placement is verified. They must not be silently counted inside a neighboring arc.",
-    "The Elbaph range is current through episode 1180 as checked on 12 December 2026 and must be updated when new episodes air."
+    "The tracker intentionally displays only saga names. It does not expose individual story-arc, filler-arc, or special names.",
+    "Episode ranges are broad saga-level ranges and include episodes within those saga boundaries; they are not a canon-only episode filter.",
+    "The Final Saga range is current through episode 1180 as checked on 12 December 2026 and must be updated as new episodes air."
   ],
   "sources": [
-    { "name": "ONE PIECE.com — Official story guide", "url": "https://one-piece.com/story/index.html", "supports": "Official story arc names and anime episode ranges." },
+    { "name": "ONE PIECE.com — Official story guide", "url": "https://one-piece.com/story/index.html", "supports": "Official story structure and saga context." },
     { "name": "ONE PIECE.com — Official TV anime episode guide", "url": "https://one-piece.com/anime/", "supports": "Episode listing and current episode verification." }
   ]
 }
