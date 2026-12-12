@@ -3891,7 +3891,7 @@
         "status": "third_party_poster_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://discover.hubpages.com/entertainment/Film-Review-Sword-Art-Online-Ordinal-Scale",
+        "sourceUrl": "https://www.fandango.com/sword-art-online-the-movie-ordinal-scale--200323/movie-photos-posters",
         "permissionEvidence": null
       },
       "verificationStatus": "partially_verified",
@@ -3908,7 +3908,7 @@
         },
         {
           "type": "third_party",
-          "url": "https://discover.hubpages.com/entertainment/Film-Review-Sword-Art-Online-Ordinal-Scale",
+          "url": "https://www.fandango.com/sword-art-online-the-movie-ordinal-scale--200323/movie-photos-posters",
           "fields": [
             "poster"
           ]
@@ -3920,7 +3920,7 @@
         "Action",
         "Adventure"
       ],
-      "posterUrl": "https://images.saymedia-content.com/.image/t_share/MTc1MTEwOTYzMzcwOTkyNzM1/film-review-sword-art-online-ordinal-scale.png"
+      "posterUrl": "https://images.fandango.com/ImageRenderer/200/0/redesign/static/img/default_poster.png/0/images/masterrepository/fandango/200323/SAO.jpg"
     },
     {
       "id": "sword-art-online-progressive-aria",
@@ -3943,7 +3943,7 @@
         "status": "third_party_poster_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_the_Movie_-Progressive-_Aria_of_a_Starless_Night",
+        "sourceUrl": "https://www.fandango.com/sword-art-online-progressive-aria-of-a-starless-night-2021-226229/movie-photos-posters",
         "permissionEvidence": null
       },
       "verificationStatus": "partially_verified",
@@ -3960,7 +3960,7 @@
         },
         {
           "type": "third_party",
-          "url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_the_Movie_-Progressive-_Aria_of_a_Starless_Night",
+          "url": "https://www.fandango.com/sword-art-online-progressive-aria-of-a-starless-night-2021-226229/movie-photos-posters",
           "fields": [
             "poster"
           ]
@@ -3972,7 +3972,7 @@
         "Action",
         "Adventure"
       ],
-      "posterUrl": "https://static.wikia.nocookie.net/swordartonline/images/f/f3/Aria_of_a_Starless_Night_Poster_Main_Visual.png/revision/latest/scale-to-width-down/1200?cb=20250504095508"
+      "posterUrl": "https://images.fandango.com/ImageRenderer/200/0/redesign/static/img/default_poster.png/0/images/masterrepository/fandango/226229/SF_SAOProgressive_400x600_B_V3.jpg"
     },
     {
       "id": "sword-art-online-progressive-scherzo",
@@ -3995,7 +3995,7 @@
         "status": "third_party_poster_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://www.hoyts.co.nz/movies/sword-art-online-progressive-scherzo-of-deep-night",
+        "sourceUrl": "https://www.fandango.com/sword-art-online-the-movie-progressive-scherzo-of-deep-night-2023-230690/movie-photos-posters",
         "permissionEvidence": null
       },
       "verificationStatus": "partially_verified",
@@ -4012,7 +4012,7 @@
         },
         {
           "type": "third_party",
-          "url": "https://www.hoyts.co.nz/movies/sword-art-online-progressive-scherzo-of-deep-night",
+          "url": "https://www.fandango.com/sword-art-online-the-movie-progressive-scherzo-of-deep-night-2023-230690/movie-photos-posters",
           "fields": [
             "poster"
           ]
@@ -4024,7 +4024,7 @@
         "Action",
         "Adventure"
       ],
-      "posterUrl": "https://imgix.hoyts.com.au/mx/posters/nz/sword-art-online-progressive---scherzo-of-deep-night-fec509a0.jpg"
+      "posterUrl": "https://images.fandango.com/ImageRenderer/200/0/redesign/static/img/default_poster.png/0/images/masterrepository/fandango/230690/SAOProgressive-ScherzoOfDeepNight_TheatricalPoster_US_400x600.jpg"
     },
     {
       "id": "gintama-the-movie-benizakura",
