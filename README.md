@@ -8,6 +8,9 @@ Otavelle is being rebuilt as an independent anime and anime-movie journey platfo
 - Anime series and anime movies in separate catalogue sections.
 - One combined personal journey.
 - Search and watch statuses: Plan to Watch, Watching, Completed, On Hold and Dropped.
+- Individual anime detail pages with manually recorded watched episodes.
+- Mark one episode at a time or mark episodes 1 through a chosen episode number as watched.
+- Episode progress and status remain in the current browser's local storage; cloud accounts and cross-device sync are not implemented.
 - Mobile-first responsive interface.
 
 Manga is not part of Version 1.

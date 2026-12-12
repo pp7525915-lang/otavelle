@@ -23,7 +23,7 @@
         <button class="nav-link" data-view="movies"><span>▣</span> Anime Movies</button>
         <button class="nav-link" data-view="journey"><span>◷</span> My Journey</button>
       </nav>
-      <div class="sidebar-bottom"><span class="status-dot"></span> Your world. Your progress.<small>Otavelle · Foundation</small></div>
+      <div class="sidebar-bottom"><span class="status-dot"></span> Your world. Your progress.<small>Otavelle · Growing together</small></div>
     </aside>
 
     <main class="main-content">
@@ -53,7 +53,7 @@
       </section>
 
       <section id="anime-view" class="view">
-        <div class="intro-panel"><span class="eyebrow">SERIES & STORIES</span><h2>Anime</h2><p>Find your next world, and keep every series in its own place.</p></div>
+        <div class="intro-panel"><span class="eyebrow">SERIES & STORIES</span><h2>Anime</h2><p>Open a series to explore its details and record the episodes you've watched.</p></div>
         <div class="library-toolbar"><label class="search-box"><span>⌕</span><input id="anime-search" type="search" placeholder="Search anime..." autocomplete="off"></label><span id="anime-count" class="result-count"></span></div>
         <div id="anime-grid" class="title-grid"></div>
       </section>
@@ -68,6 +68,11 @@
         <div class="intro-panel"><span class="eyebrow">EVERY STORY COUNTS</span><h2>My Journey</h2><p>Your anime and movie progress, together in one place.</p></div>
         <div class="journey-summary" id="journey-summary"></div>
         <div id="journey-grid" class="title-grid"></div>
+      </section>
+
+      <section id="detail-view" class="view">
+        <button class="text-button back-button" id="detail-back">← Back to catalogue</button>
+        <div id="detail-content"></div>
       </section>
       <footer class="site-footer">OTAVELLE <span>✦</span> YOUR JOURNEY. YOUR WORLDS. YOUR STORY.</footer>
     </main>

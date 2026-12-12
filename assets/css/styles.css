@@ -3,3 +3,43 @@
 @media(max-width:1050px){.title-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero-orbit{right:2%;opacity:.55}}
 @media(max-width:700px){.app-shell{display:block}.sidebar{height:auto;position:sticky;z-index:5;top:0;padding:10px 13px 9px;border-right:0;border-bottom:1px solid var(--line);backdrop-filter:blur(18px)}.brand{padding:0 4px 9px;gap:9px}.brand-mark{width:32px;height:32px;border-radius:11px;font-size:19px}.brand-copy strong{font-size:16px}.brand-copy small{font-size:8px}.nav-label,.sidebar-bottom{display:none}.main-nav{display:flex;overflow:auto;gap:4px}.nav-link{white-space:nowrap;padding:8px 10px;font-size:11px}.nav-link span{display:none}.main-content{padding:19px 14px 20px}.topbar{margin-bottom:17px}.topbar h1{font-size:19px}.profile-chip{font-size:0;padding:8px}.profile-star{font-size:14px}.hero{min-height:265px;padding:27px 22px;border-radius:17px}.hero h2{font-size:32px}.hero p{font-size:12px;max-width:90%}.hero-orbit{right:-75px;top:40px;opacity:.2}.section-heading{margin:26px 0 13px}.section-heading h2{font-size:18px}.stats-grid{gap:8px}.stat-card{padding:13px 11px;border-radius:12px}.stat-card span{font-size:7px}.stat-card strong{font-size:23px}.stat-card small{font-size:8px}.title-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.poster{height:clamp(130px,43vw,180px)}.card-body{padding:10px}.card-title{font-size:11px}.intro-panel{padding:21px}.intro-panel h2{font-size:25px}.library-toolbar{gap:8px}.search-box{padding:10px}.result-count{font-size:9px}.site-footer{font-size:8px;line-height:1.8}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+
+/* Title detail and episode tracking */
+.card-open{display:block;width:100%;padding:0;border:0;background:transparent;color:inherit;text-align:left;text-decoration:none}
+.card-open:focus-visible,.text-button:focus-visible,.episode-chip button:focus-visible{outline:2px solid var(--purple);outline-offset:3px}
+.card-progress{display:block;color:#a99bcf;font-size:9px;margin-top:-7px;margin-bottom:8px}
+.card-status{padding:0 12px 12px}
+.back-button{margin:0 0 18px;padding:8px 0;font-size:12px}
+.detail-hero{display:grid;grid-template-columns:minmax(170px,260px) minmax(0,1fr);gap:28px;align-items:center;padding:26px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(115deg,#1a1730,#141322)}
+.detail-poster{min-height:300px;border:1px solid #ffffff20;border-radius:13px;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,#66518b,#26203f 55%,#171626)}
+.detail-poster span{font-size:65px;color:#eadcff;text-shadow:0 0 35px #d0a8ff99}
+.detail-poster.movie{background:radial-gradient(circle at 50% 40%,#74507c,#30213f 55%,#171626)}
+.detail-copy h2{font:800 clamp(25px,4vw,39px)/1.15 Manrope;margin:10px 0}
+.detail-copy p,.detail-help{color:#b7b0cc;font-size:12px;line-height:1.75;max-width:650px}
+.detail-status-label,.episode-form label{display:block;margin:18px 0 8px;color:#a99bcf;font-size:10px;font-weight:700;letter-spacing:.08em}
+.detail-copy .status-select{max-width:240px}
+.detail-section{margin-top:20px;padding:23px;border:1px solid var(--line);border-radius:16px;background:#111120}
+.detail-section h3{font:700 20px Manrope;margin:7px 0}
+.episode-heading{display:flex;align-items:center;justify-content:space-between}
+.episode-total{display:grid;text-align:center;padding:8px 15px;border:1px solid #51416e;border-radius:12px;background:#1a1730}
+.episode-total strong{font:700 22px Manrope}.episode-total span{font-size:9px;color:#aaa0c2}
+.episode-form{margin-top:18px;max-width:470px}
+.episode-form label{margin-top:0}
+.episode-controls{display:flex;gap:9px}
+.episode-controls input{min-width:0;flex:1;padding:12px;border:1px solid #34304b;border-radius:9px;background:#19182b;color:#fff}
+.episode-controls .primary-button{margin:0;white-space:nowrap}
+.episode-stats{display:flex;flex-wrap:wrap;gap:10px 22px;margin:17px 0;color:#a9a1bd;font-size:10px}
+.episode-stats strong{color:#f2edff}
+.watched-list{margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
+.watched-list h4{margin:0 0 12px;font:700 12px Manrope}
+.episode-chip{display:inline-flex;align-items:center;gap:8px;margin:0 7px 8px 0;padding:7px 9px;border:1px solid #51416e;border-radius:8px;background:#1b1830;color:#e6dcff;font-size:10px}
+.episode-chip button{border:0;background:transparent;color:#e7a4d6;font-size:16px;line-height:1;padding:0 2px}
+.empty-episodes{color:#89829f;font-size:11px}
+.season-list{display:grid;gap:8px;margin-top:14px}
+.season-row{display:flex;justify-content:space-between;gap:12px;padding:12px;border:1px solid var(--line);border-radius:9px;background:#171628;font-size:11px}
+.season-row small{color:#9d95b2}
+@media(max-width:700px){.detail-hero{grid-template-columns:105px minmax(0,1fr);gap:15px;padding:15px}.detail-poster{min-height:155px}.detail-poster span{font-size:40px}.detail-copy h2{font-size:22px}.detail-copy p{font-size:10px;line-height:1.55}.detail-copy .status-select{max-width:100%;font-size:10px}.detail-section{padding:16px}.episode-controls{flex-wrap:wrap}.episode-controls input{flex-basis:100%}.episode-controls .primary-button{width:100%}.season-row{flex-direction:column;gap:5px}}
+
+.secondary-button{border:1px solid #554477;border-radius:10px;padding:12px 14px;background:#211a35;color:#e8ddff;font-size:11px;font-weight:700}
+.secondary-button:hover{background:#2b2144;border-color:#8d70c9}
+@media(max-width:700px){.episode-controls .secondary-button{width:100%}}
