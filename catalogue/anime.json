@@ -1595,10 +1595,10 @@
       "tone": "pink",
       "essential": true,
       "artwork": {
-        "status": "official_site_image_link",
+        "status": "third_party_catalogue_image",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://bleach-anime.com/20th/",
+        "sourceUrl": "https://www.themoviedb.org/tv/30984-bleach/images/posters",
         "permissionEvidence": null
       },
       "verificationStatus": "partially_verified",
@@ -1866,7 +1866,7 @@
         "Adventure",
         "Supernatural"
       ],
-      "posterUrl": "https://bleach-anime.com/20th/ogp.png"
+      "posterUrl": "https://image.tmdb.org/t/p/original/ldLzOgDlAeoX3NgyhFQI1H3MXGk.jpg"
     },
     {
       "id": "local-anime-bleachthousandyearbloodwar",
@@ -1881,10 +1881,10 @@
       "tone": "gold",
       "essential": true,
       "artwork": {
-        "status": "official_site_image_link",
+        "status": "official_press_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://bleach-anime.com/news/?id=66930",
+        "sourceUrl": "https://prtimes.jp/main/html/rd/p/000001471.000002734.html",
         "permissionEvidence": null
       },
       "verificationStatus": "partially_verified",
@@ -1984,7 +1984,7 @@
         "Adventure",
         "Supernatural"
       ],
-      "posterUrl": "https://bleach-anime.com/news/SYS/CONTENTS/4330a72d-7d72-4999-872e-d4452002d7e4/w709"
+      "posterUrl": "https://prcdn.freetls.fastly.net/release_image/2734/1471/2734-1471-5ebee0a74437fc01ddb16a6b89283643-1280x1809.jpg?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950"
     },
     {
       "id": "local-anime-dragonball",
