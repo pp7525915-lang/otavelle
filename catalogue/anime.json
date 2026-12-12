@@ -175,21 +175,23 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "official_source_poster_pending",
+        "status": "third_party_mirror_of_official_visual",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://one-piece.com/",
+        "sourceUrl": "https://one-piece.com/news/77176/index.html",
+        "assetMirrorUrl": "https://finalweapon.net/2025/12/21/one-piece-elbaph-arc-anime-release-date/",
         "permissionEvidence": null
       },
-      "verificationStatus": "metadata_added_poster_pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
       "sources": [
         {
           "type": "official",
-          "url": "https://one-piece.com/",
+          "url": "https://one-piece.com/news/77176/index.html",
           "fields": [
             "description",
-            "genres"
+            "genres",
+            "poster"
           ]
         }
       ],
@@ -199,7 +201,7 @@
         "Adventure",
         "Fantasy"
       ],
-      "posterUrl": null
+      "posterUrl": "https://i0.wp.com/finalweapon.net/wp-content/uploads/2025/12/One_Piece_Elbaph_Arc_anime_1920x1080.webp?fit=1920%2C1080&ssl=1"
     },
     {
       "id": "local-anime-naruto",
