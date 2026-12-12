@@ -133,3 +133,7 @@
 .saga-episodes>summary:after{content:'＋';font-size:14px}
 .saga-episodes[open]>summary:after{content:'−'}
 .saga-card .saga-episode-picker{margin:12px 0 0}
+
+
+/* Release status badges for ongoing and upcoming anime. */
+.release-status{display:inline-flex;align-items:center;width:max-content;margin:5px 0 7px;padding:4px 8px;border:1px solid #426d64;border-radius:20px;background:#17352f;color:#a8f0d4;font-size:8px;font-weight:800;letter-spacing:.04em}.release-upcoming{border-color:#66548c;background:#28203d;color:#d7c4ff}.release-completed{border-color:#48445c;background:#211f30;color:#aaa3bf}.season-card-copy .release-status{margin:0 0 0 5px;vertical-align:middle}
