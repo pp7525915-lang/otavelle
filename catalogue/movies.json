@@ -296,15 +296,39 @@
       "tone": "gold",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "third_party_press_image_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://rowhousecinemas.com/hollywood/movies/the-boy-and-the-heron/",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://gkids.com/films/the-boy-and-the-heron/",
+          "fields": [
+            "description",
+            "genres"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://rowhousecinemas.com/hollywood/movies/the-boy-and-the-heron/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "After his mother's death and his father's remarriage, young Mahito follows a mysterious grey heron into a strange world shared by the living and the dead.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "posterUrl": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/303/2023/11/27191231/HERON_KeyArt_Digital_NoDubCast_2023-10-20-scaled.jpg"
     },
     {
       "id": "local-movie-princessmononoke",
@@ -319,15 +343,38 @@
       "tone": "",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "third_party_poster_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://filmartgallery.com/products/princess-mononoke",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.ghibli.jp/works/mononoke/",
+          "fields": [
+            "description",
+            "genres"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://filmartgallery.com/products/princess-mononoke",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A young warrior named Ashitaka becomes caught between a mining settlement and the forest gods, while Princess San fights to protect the forest.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://filmartgallery.com/cdn/shop/files/Princess-Mononoke-Vintage-Movie-Poster-Original_2f64d6c3_5000x.jpg?v=1771943820"
     },
     {
       "id": "local-movie-howlsmovingcastle",
@@ -342,15 +389,40 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "third_party_press_image_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://www.fashion-press.net/news/123550",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.ghibli.jp/works/howl/",
+          "fields": [
+            "description",
+            "genres"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.fashion-press.net/news/123550",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Sophie, a young hat maker transformed by a witch's curse, finds refuge in the moving castle of the mysterious wizard Howl.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Family",
+        "Fantasy",
+        "Romance"
+      ],
+      "posterUrl": "https://www.fashion-press.net/img/news/123550/XWg.jpg"
     },
     {
       "id": "local-movie-myneighbortotoro",
@@ -365,15 +437,38 @@
       "tone": "pink",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "third_party_poster_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://www.filmaffinity.com/es/filmimages.php?movie_id=646631",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.ghibli.jp/works/tonari/",
+          "fields": [
+            "description",
+            "genres"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.filmaffinity.com/es/filmimages.php?movie_id=646631",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Sisters Satsuki and Mei move to the countryside and discover friendly forest spirits, including the gentle giant Totoro.",
+      "genres": [
+        "Animation",
+        "Family",
+        "Fantasy"
+      ],
+      "posterUrl": "https://pics.filmaffinity.com/Mi_vecino_Totoro-735954775-large.jpg"
     },
     {
       "id": "local-movie-thegardenofwords",
@@ -388,15 +483,38 @@
       "tone": "gold",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "third_party_poster_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://www.ashleyhajimirsadeghi.com/blog/the-garden-of-words-2013",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.cwfilms.jp/en/products/article/kotonohanoniwa.html",
+          "fields": [
+            "description",
+            "genres"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.ashleyhajimirsadeghi.com/blog/the-garden-of-words-2013",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Takao, a student who dreams of becoming a shoemaker, begins meeting Yukari in a quiet garden on rainy mornings, and the two form an unexpected bond.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Romance"
+      ],
+      "posterUrl": "https://images.squarespace-cdn.com/content/v1/5ea1f794501b7153b29e7cd7/1726100262261-1YYHR31Q49U59X3QVF09/The%2BGarden%2Bof%2BWords.jpg"
     },
     {
       "id": "local-movie-thegirlwholeaptthroughtime",
@@ -411,15 +529,39 @@
       "tone": "",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "third_party_image_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://note.com/haruhi_cinema/n/n810ac784fe6b",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.kadokawa-pictures.jp/official/tokikake/",
+          "fields": [
+            "description",
+            "genres"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://note.com/haruhi_cinema/n/n810ac784fe6b",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Seventeen-year-old Makoto Konno discovers she can leap backward through time, but soon learns that changing the past brings unexpected consequences.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Fantasy",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://assets.st-note.com/production/uploads/images/45687938/picture_pc_649bf8a9eedba29aeefa33df6402e039.jpg"
     },
     {
       "id": "local-movie-iwanttoeatyourpancreas",
