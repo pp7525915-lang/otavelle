@@ -1101,7 +1101,7 @@
         "Detective Conan"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 1226,
       "emoji": "✦",
       "tone": "blue",
       "essential": true,
@@ -1113,7 +1113,442 @@
         "permissionEvidence": null
       },
       "verificationStatus": "partially_verified",
-      "seasons": [],
+      "seasons": [
+        {
+          "id": "detective-conan-season-1",
+          "title": "Season 1",
+          "episodeCount": 42,
+          "episodeStart": 1,
+          "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ytv.co.jp/conan30/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "detective-conan-season-2",
+          "title": "Season 2",
+          "episodeCount": 43,
+          "episodeStart": 43,
+          "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ytv.co.jp/conan30/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "detective-conan-season-3",
+          "title": "Season 3",
+          "episodeCount": 43,
+          "episodeStart": 86,
+          "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ytv.co.jp/conan30/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "detective-conan-season-4",
+          "title": "Season 4",
+          "episodeCount": 45,
+          "episodeStart": 129,
+          "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ytv.co.jp/conan30/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "detective-conan-season-5",
+          "title": "Season 5",
+          "episodeCount": 45,
+          "episodeStart": 174,
+          "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ytv.co.jp/conan30/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "detective-conan-season-6",
+          "title": "Season 6",
+          "episodeCount": 44,
+          "episodeStart": 219,
+          "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ytv.co.jp/conan30/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "detective-conan-season-7",
+          "title": "Season 7",
+          "episodeCount": 41,
+          "episodeStart": 263,
+          "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ytv.co.jp/conan30/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "detective-conan-season-8",
+          "title": "Season 8",
+          "episodeCount": 41,
+          "episodeStart": 304,
+          "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ytv.co.jp/conan30/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "detective-conan-season-9",
+          "title": "Season 9",
+          "episodeCount": 39,
+          "episodeStart": 345,
+          "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ytv.co.jp/conan30/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "detective-conan-season-10",
+          "title": "Season 10",
+          "episodeCount": 41,
+          "episodeStart": 384,
+          "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ytv.co.jp/conan30/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "detective-conan-season-11",
+          "title": "Season 11",
+          "episodeCount": 35,
+          "episodeStart": 425,
+          "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ytv.co.jp/conan30/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "detective-conan-season-12",
+          "title": "Season 12",
+          "episodeCount": 31,
+          "episodeStart": 460,
+          "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ytv.co.jp/conan30/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "detective-conan-season-13",
+          "title": "Season 13",
+          "episodeCount": 30,
+          "episodeStart": 491,
+          "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ytv.co.jp/conan30/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "detective-conan-season-14",
+          "title": "Season 14",
+          "episodeCount": 41,
+          "episodeStart": 521,
+          "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ytv.co.jp/conan30/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "detective-conan-season-15",
+          "title": "Season 15",
+          "episodeCount": 40,
+          "episodeStart": 562,
+          "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ytv.co.jp/conan30/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "detective-conan-season-16",
+          "title": "Season 16",
+          "episodeCount": 40,
+          "episodeStart": 602,
+          "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ytv.co.jp/conan30/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "detective-conan-season-17",
+          "title": "Season 17",
+          "episodeCount": 39,
+          "episodeStart": 642,
+          "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ytv.co.jp/conan30/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "detective-conan-season-18",
+          "title": "Season 18",
+          "episodeCount": 43,
+          "episodeStart": 681,
+          "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ytv.co.jp/conan30/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "detective-conan-season-19",
+          "title": "Season 19",
+          "episodeCount": 39,
+          "episodeStart": 724,
+          "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ytv.co.jp/conan30/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "detective-conan-season-20",
+          "title": "Season 20",
+          "episodeCount": 41,
+          "episodeStart": 763,
+          "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ytv.co.jp/conan30/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "detective-conan-season-21",
+          "title": "Season 21",
+          "episodeCount": 41,
+          "episodeStart": 804,
+          "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ytv.co.jp/conan30/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "detective-conan-season-22",
+          "title": "Season 22",
+          "episodeCount": 42,
+          "episodeStart": 845,
+          "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ytv.co.jp/conan30/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "detective-conan-season-23",
+          "title": "Season 23",
+          "episodeCount": 40,
+          "episodeStart": 887,
+          "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ytv.co.jp/conan30/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "detective-conan-season-24",
+          "title": "Season 24",
+          "episodeCount": 38,
+          "episodeStart": 927,
+          "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ytv.co.jp/conan30/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "detective-conan-season-25",
+          "title": "Season 25",
+          "episodeCount": 28,
+          "episodeStart": 965,
+          "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ytv.co.jp/conan30/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "detective-conan-season-26",
+          "title": "Season 26",
+          "episodeCount": 40,
+          "episodeStart": 993,
+          "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ytv.co.jp/conan30/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "detective-conan-season-27",
+          "title": "Season 27",
+          "episodeCount": 35,
+          "episodeStart": 1033,
+          "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ytv.co.jp/conan30/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "detective-conan-season-28",
+          "title": "Season 28",
+          "episodeCount": 41,
+          "episodeStart": 1068,
+          "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ytv.co.jp/conan30/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "detective-conan-season-29",
+          "title": "Season 29",
+          "episodeCount": 39,
+          "episodeStart": 1109,
+          "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ytv.co.jp/conan30/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "detective-conan-season-30",
+          "title": "Season 30",
+          "episodeCount": 39,
+          "episodeStart": 1148,
+          "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ytv.co.jp/conan30/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "detective-conan-season-31",
+          "title": "Season 31",
+          "episodeCount": 40,
+          "episodeStart": 1187,
+          "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ytv.co.jp/conan30/",
+            "permissionEvidence": null
+          }
+        }
+      ],
       "sources": [
         {
           "type": "official",
@@ -1122,6 +1557,20 @@
             "description",
             "genres",
             "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.detectiveconanworld.com/wiki/Anime",
+          "fields": [
+            "season episode ranges"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://thetvdb.com/series/detective-conan",
+          "fields": [
+            "season episode counts"
           ]
         }
       ],
@@ -1141,7 +1590,7 @@
         "Bleach"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 366,
       "emoji": "✦",
       "tone": "pink",
       "essential": true,
@@ -1153,7 +1602,232 @@
         "permissionEvidence": null
       },
       "verificationStatus": "partially_verified",
-      "seasons": [],
+      "seasons": [
+        {
+          "id": "bleach-season-1",
+          "title": "Season 1",
+          "episodeCount": 20,
+          "episodeStart": 1,
+          "posterUrl": "https://bleach-anime.com/20th/ogp.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bleach-anime.com/20th/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "bleach-season-2",
+          "title": "Season 2",
+          "episodeCount": 21,
+          "episodeStart": 21,
+          "posterUrl": "https://bleach-anime.com/20th/ogp.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bleach-anime.com/20th/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "bleach-season-3",
+          "title": "Season 3",
+          "episodeCount": 22,
+          "episodeStart": 42,
+          "posterUrl": "https://bleach-anime.com/20th/ogp.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bleach-anime.com/20th/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "bleach-season-4",
+          "title": "Season 4",
+          "episodeCount": 28,
+          "episodeStart": 64,
+          "posterUrl": "https://bleach-anime.com/20th/ogp.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bleach-anime.com/20th/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "bleach-season-5",
+          "title": "Season 5",
+          "episodeCount": 18,
+          "episodeStart": 92,
+          "posterUrl": "https://bleach-anime.com/20th/ogp.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bleach-anime.com/20th/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "bleach-season-6",
+          "title": "Season 6",
+          "episodeCount": 22,
+          "episodeStart": 110,
+          "posterUrl": "https://bleach-anime.com/20th/ogp.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bleach-anime.com/20th/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "bleach-season-7",
+          "title": "Season 7",
+          "episodeCount": 20,
+          "episodeStart": 132,
+          "posterUrl": "https://bleach-anime.com/20th/ogp.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bleach-anime.com/20th/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "bleach-season-8",
+          "title": "Season 8",
+          "episodeCount": 16,
+          "episodeStart": 152,
+          "posterUrl": "https://bleach-anime.com/20th/ogp.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bleach-anime.com/20th/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "bleach-season-9",
+          "title": "Season 9",
+          "episodeCount": 22,
+          "episodeStart": 168,
+          "posterUrl": "https://bleach-anime.com/20th/ogp.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bleach-anime.com/20th/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "bleach-season-10",
+          "title": "Season 10",
+          "episodeCount": 16,
+          "episodeStart": 190,
+          "posterUrl": "https://bleach-anime.com/20th/ogp.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bleach-anime.com/20th/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "bleach-season-11",
+          "title": "Season 11",
+          "episodeCount": 7,
+          "episodeStart": 206,
+          "posterUrl": "https://bleach-anime.com/20th/ogp.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bleach-anime.com/20th/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "bleach-season-12",
+          "title": "Season 12",
+          "episodeCount": 17,
+          "episodeStart": 213,
+          "posterUrl": "https://bleach-anime.com/20th/ogp.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bleach-anime.com/20th/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "bleach-season-13",
+          "title": "Season 13",
+          "episodeCount": 36,
+          "episodeStart": 230,
+          "posterUrl": "https://bleach-anime.com/20th/ogp.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bleach-anime.com/20th/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "bleach-season-14",
+          "title": "Season 14",
+          "episodeCount": 51,
+          "episodeStart": 266,
+          "posterUrl": "https://bleach-anime.com/20th/ogp.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bleach-anime.com/20th/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "bleach-season-15",
+          "title": "Season 15",
+          "episodeCount": 26,
+          "episodeStart": 317,
+          "posterUrl": "https://bleach-anime.com/20th/ogp.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bleach-anime.com/20th/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "bleach-season-16",
+          "title": "Season 16",
+          "episodeCount": 24,
+          "episodeStart": 343,
+          "posterUrl": "https://bleach-anime.com/20th/ogp.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bleach-anime.com/20th/",
+            "permissionEvidence": null
+          }
+        }
+      ],
       "sources": [
         {
           "type": "official",
@@ -1162,6 +1836,20 @@
             "description",
             "genres",
             "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://thetvdb.com/series/bleach",
+          "fields": [
+            "season episode counts"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://cpg.viz.com/brands/bleach-tybw",
+          "fields": [
+            "original series episode total"
           ]
         }
       ],
@@ -1181,7 +1869,7 @@
         "Bleach: Thousand-Year Blood War"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 50,
       "emoji": "✦",
       "tone": "gold",
       "essential": true,
@@ -1193,7 +1881,64 @@
         "permissionEvidence": null
       },
       "verificationStatus": "partially_verified",
-      "seasons": [],
+      "seasons": [
+        {
+          "id": "bleach-tybw-part-1",
+          "title": "Part 1 — The Blood Warfare",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://bleach-anime.com/news/SYS/CONTENTS/4330a72d-7d72-4999-872e-d4452002d7e4/w709",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bleach-anime.com/news/?id=66930",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "bleach-tybw-part-2",
+          "title": "Part 2 — The Separation",
+          "episodeCount": 13,
+          "episodeStart": 14,
+          "posterUrl": "https://bleach-anime.com/news/SYS/CONTENTS/4330a72d-7d72-4999-872e-d4452002d7e4/w709",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bleach-anime.com/news/?id=66930",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "bleach-tybw-part-3",
+          "title": "Part 3 — The Conflict",
+          "episodeCount": 14,
+          "episodeStart": 27,
+          "posterUrl": "https://bleach-anime.com/news/SYS/CONTENTS/4330a72d-7d72-4999-872e-d4452002d7e4/w709",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bleach-anime.com/news/?id=66930",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "bleach-tybw-part-4",
+          "title": "Part 4 — The Calamity",
+          "episodeCount": 10,
+          "episodeStart": 41,
+          "posterUrl": "https://bleach-anime.com/news/SYS/CONTENTS/4330a72d-7d72-4999-872e-d4452002d7e4/w709",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bleach-anime.com/news/?id=66930",
+            "permissionEvidence": null
+          }
+        }
+      ],
       "sources": [
         {
           "type": "official",
@@ -1202,6 +1947,20 @@
             "description",
             "genres",
             "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://en.wikipedia.org/wiki/Bleach:_Thousand-Year_Blood_War",
+          "fields": [
+            "four-part episode counts"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.viz.com/blog/posts/where-to-watch-bleach-thousand-year-blood-war-part-4",
+          "fields": [
+            "final part release and episode schedule"
           ]
         }
       ],
