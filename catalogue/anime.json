@@ -1146,15 +1146,33 @@
       "tone": "",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://onepunchman-anime.net/news/archives/7808",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://onepunchman-anime.net/news/archives/7808",
+          "fields": [
+            "description",
+            "genres",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Saitama becomes a hero for fun, but his overwhelming strength leaves him struggling to find an opponent who can challenge him.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Science Fiction",
+        "Superhero"
+      ],
+      "posterUrl": "https://onepunchman-anime.net/news/wp-content/uploads/2026/10/10f7f073197f6d26ac88d6b3ae17f992-566x800.png"
     },
     {
       "id": "local-anime-tokyoghoul",
@@ -1169,15 +1187,33 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "third_party_press_image_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://www.anitrendz.com/news/2024/03/22/tokyo-ghoul-anime-celebrates-10th-anniversary-with-new-key-visual",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.anitrendz.com/news/2024/03/22/tokyo-ghoul-anime-celebrates-10th-anniversary-with-new-key-visual",
+          "fields": [
+            "description",
+            "genres",
+            "poster"
+          ]
+        }
+      ],
+      "description": "College student Ken Kaneki is transformed into a half-ghoul and must navigate a hidden world where humans and ghouls struggle to survive.",
+      "genres": [
+        "Action",
+        "Dark Fantasy",
+        "Horror",
+        "Supernatural"
+      ],
+      "posterUrl": "https://i0.wp.com/anitrendz.net/news/wp-content/uploads/2024/03/tokyo-ghoul-10th-anniversary-visual-1.jpg?resize=350%2C505&ssl=1"
     },
     {
       "id": "local-anime-rezerostartinglifeinanotherworld",
@@ -1192,15 +1228,39 @@
       "tone": "pink",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "third_party_poster_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://fansconference.org/dRuZ33A/wp-content/uploads/2022/08/06-Art-in-Translation-by-Robbins-75-107.pdf",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://re-zero-anime.jp/",
+          "fields": [
+            "description",
+            "genres"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://fansconference.org/dRuZ33A/wp-content/uploads/2022/08/06-Art-in-Translation-by-Robbins-75-107.pdf",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "After being transported to another world, Subaru Natsuki discovers he can return from death and uses that power to protect the people he cares about.",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Thriller"
+      ],
+      "posterUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6421/6421969_so.jpg"
     },
     {
       "id": "local-anime-deathnote",
@@ -1215,15 +1275,33 @@
       "tone": "gold",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "third_party_press_image_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://bessatsu.com/en/articles/death-note/",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "third_party",
+          "url": "https://bessatsu.com/en/articles/death-note/",
+          "fields": [
+            "description",
+            "genres",
+            "poster"
+          ]
+        }
+      ],
+      "description": "When student Light Yagami finds a notebook that can kill anyone whose name is written in it, he begins a battle of wits with detective L.",
+      "genres": [
+        "Mystery",
+        "Psychological",
+        "Supernatural",
+        "Thriller"
+      ],
+      "posterUrl": "https://bessatsu.com/gallery/cover/bx1535-kUgkcrfOrkUM.jpg"
     },
     {
       "id": "local-anime-steinsgate",
@@ -1238,15 +1316,33 @@
       "tone": "",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://kadokawa-animation.jp/lineup/steinsgate",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://kadokawa-animation.jp/lineup/steinsgate",
+          "fields": [
+            "description",
+            "genres",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Self-proclaimed scientist Rintaro Okabe and his friends discover a way to send messages into the past, drawing them into a dangerous conspiracy around time travel.",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "posterUrl": "https://kadokawa-animation.jp/wp-content/uploads/2026/04/4007601.jpg"
     },
     {
       "id": "local-anime-codegeass",
@@ -1261,15 +1357,33 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=256",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=256",
+          "fields": [
+            "description",
+            "genres",
+            "poster"
+          ]
+        }
+      ],
+      "description": "After the Holy Britannian Empire conquers Japan, exiled prince Lelouch gains the power of Geass and leads a rebellion under the masked identity Zero.",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/256_main.jpg"
     },
     {
       "id": "local-anime-yourlieinapril",
