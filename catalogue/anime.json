@@ -55,15 +55,31 @@
       "tone": "pink",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "official_source_poster_pending",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://sololeveling-anime.net/1st/",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "metadata_added_poster_pending",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://sololeveling-anime.net/1st/",
+          "fields": [
+            "description",
+            "genres"
+          ]
+        }
+      ],
+      "description": "Sung Jinwoo, once known as the weakest hunter, gains a mysterious ability that lets him grow stronger after surviving a deadly dungeon.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": null
     },
     {
       "id": "spy-family",
@@ -158,15 +174,31 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "official_source_poster_pending",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://one-piece.com/",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "metadata_added_poster_pending",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://one-piece.com/",
+          "fields": [
+            "description",
+            "genres"
+          ]
+        }
+      ],
+      "description": "Monkey D. Luffy sets out to sea with his crew in search of the legendary treasure known as the One Piece and dreams of becoming the King of the Pirates.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": null
     },
     {
       "id": "local-anime-naruto",
@@ -181,15 +213,32 @@
       "tone": "pink",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://naruto-official.com/en/special/anime-gallery",
+          "fields": [
+            "description",
+            "genres",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Naruto Uzumaki, a young ninja seeking recognition and dreaming of becoming Hokage, works to prove himself while building bonds with his friends and rivals.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://naruto-official.com/special/anime_gallery/anime-gallery1.webp"
     },
     {
       "id": "local-anime-narutoshippuden",
@@ -204,15 +253,32 @@
       "tone": "gold",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://naruto-official.com/en/special/anime-gallery",
+          "fields": [
+            "description",
+            "genres",
+            "poster"
+          ]
+        }
+      ],
+      "description": "After returning to the Hidden Leaf Village, Naruto continues his ninja journey as he faces powerful enemies and searches for a way to bring Sasuke home.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://naruto-official.com/special/anime_gallery/anime-gallery4.webp"
     },
     {
       "id": "local-anime-borutonarutonextgenerations",
@@ -227,15 +293,32 @@
       "tone": "",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://naruto-official.com/en/anime/boruto",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://naruto-official.com/en/anime/boruto",
+          "fields": [
+            "description",
+            "genres",
+            "poster"
+          ]
+        }
+      ],
+      "description": "In a modernizing Hidden Leaf Village, Naruto's son Boruto begins his own ninja journey at the Academy and encounters new friends, challenges and mysterious incidents.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://naruto-official.com/anime/series/boruto_visual.webp"
     },
     {
       "id": "local-anime-detectiveconan",
@@ -250,15 +333,31 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "official_source_poster_pending",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://www.ytv.co.jp/conan/",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "metadata_added_poster_pending",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.ytv.co.jp/conan/",
+          "fields": [
+            "description",
+            "genres"
+          ]
+        }
+      ],
+      "description": "High school detective Shinichi Kudo is transformed into a child and takes the name Conan Edogawa while secretly solving cases and searching for the organization behind his transformation.",
+      "genres": [
+        "Mystery",
+        "Crime",
+        "Comedy"
+      ],
+      "posterUrl": null
     },
     {
       "id": "local-anime-bleach",
