@@ -3193,6 +3193,474 @@
         "Adventure"
       ],
       "posterUrl": "https://toei-animation-usa.com/images/dragonBall/MOVIES/dragonBallSuper/dragonBallsuperhero.jpg"
+    },
+    {
+      "id": "my-hero-academia-two-heroes",
+      "title": "My Hero Academia: Two Heroes",
+      "kind": "movie",
+      "searchTerms": [
+        "My Hero Academia: Two Heroes",
+        "My Hero Academia",
+        "2018"
+      ],
+      "year": 2018,
+      "meta": "My Hero Academia Film · 2018",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-myheroacademia",
+      "franchiseTitle": "My Hero Academia",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.otakunews.com/Article/5631/my-hero-academia-two-heroes-uk-and-ireland-cinema-release-details",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://heroaca.com/news/6671/",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.otakunews.com/Article/5631/my-hero-academia-two-heroes-uk-and-ireland-cinema-release-details",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Deku and All Might travel to I-Island for a technology exhibition, where a villain takes control of the island's security system.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.otakunews.com/Images/Content/3ec6f634-8818-4493-80e9-3d48fa086fd6.jpg"
+    },
+    {
+      "id": "my-hero-academia-heroes-rising",
+      "title": "My Hero Academia: Heroes Rising",
+      "kind": "movie",
+      "searchTerms": [
+        "My Hero Academia: Heroes Rising",
+        "My Hero Academia",
+        "2019"
+      ],
+      "year": 2019,
+      "meta": "My Hero Academia Film · 2019",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-myheroacademia",
+      "franchiseTitle": "My Hero Academia",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.imdb.com/title/tt11107074/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://jfdb.jp/en/title/9002",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.imdb.com/title/tt11107074/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Class 1-A visits Nabu Island for hero training, but the peaceful assignment becomes a fight to protect its residents from the powerful villain Nine.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BZDEzZDdkNWQtNDk4Yy00OTU5LWI4Y2EtYjNmMjQ4YzM3OTQzXkEyXkFqcGc%40._V1_.jpg"
+    },
+    {
+      "id": "my-hero-academia-world-heroes-mission",
+      "title": "My Hero Academia: World Heroes' Mission",
+      "kind": "movie",
+      "searchTerms": [
+        "My Hero Academia: World Heroes' Mission",
+        "My Hero Academia",
+        "2021"
+      ],
+      "year": 2021,
+      "meta": "My Hero Academia Film · 2021",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-myheroacademia",
+      "franchiseTitle": "My Hero Academia",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://curez.hatenablog.com/entry/2021/08/08/130245",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://jfdb.jp/en/title/9517",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://curez.hatenablog.com/entry/2021/08/08/130245",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A global team of heroes confronts Humarise, an organization seeking to eliminate people with Quirks, while Deku, Bakugo and Todoroki join the mission.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/curez/20210808/20210808125430.jpg"
+    },
+    {
+      "id": "my-hero-academia-youre-next",
+      "title": "My Hero Academia: You're Next",
+      "kind": "movie",
+      "searchTerms": [
+        "My Hero Academia: You're Next",
+        "My Hero Academia",
+        "2024"
+      ],
+      "year": 2024,
+      "meta": "My Hero Academia Film · 2024",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-myheroacademia",
+      "franchiseTitle": "My Hero Academia",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.hoyts.co.nz/movies/my-hero-academia-youre-next",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.mhayourenext.com/",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.hoyts.co.nz/movies/my-hero-academia-youre-next",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A mysterious man resembling All Might declares himself the new Symbol of Peace, and Class 1-A must stop his dangerous plans.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://imgix.hoyts.com.au/mx/posters/nz/my-hero-academia-youre-next-subbed-87f15983.jpg"
+    },
+    {
+      "id": "demon-slayer-mugen-train",
+      "title": "Demon Slayer: Kimetsu no Yaiba – The Movie: Mugen Train",
+      "kind": "movie",
+      "searchTerms": [
+        "Demon Slayer: Kimetsu no Yaiba – The Movie: Mugen Train",
+        "Demon Slayer: Kimetsu no Yaiba",
+        "2020"
+      ],
+      "year": 2020,
+      "meta": "Demon Slayer: Kimetsu no Yaiba Film · 2020",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-demonslayerkimetsunoyaiba",
+      "franchiseTitle": "Demon Slayer: Kimetsu no Yaiba",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.livreshebdo.fr/article/demon-slayer-kimetsu-no-yaiba-succes-phenomenal-au-box-office-japonais",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://demonslayer-anime.com/mugentrain/",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.livreshebdo.fr/article/demon-slayer-kimetsu-no-yaiba-succes-phenomenal-au-box-office-japonais",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Tanjiro, Nezuko, Zenitsu and Inosuke board the Mugen Train with Flame Hashira Kyojuro Rengoku to investigate a series of mysterious disappearances.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.livreshebdo.fr/sites/default/files/styles/article_principal/public/assets/images/wakanim.jpeg?itok=m8EDnHLC"
+    },
+    {
+      "id": "demon-slayer-infinity-castle",
+      "title": "Demon Slayer: Kimetsu no Yaiba – Infinity Castle",
+      "kind": "movie",
+      "searchTerms": [
+        "Demon Slayer: Kimetsu no Yaiba – Infinity Castle",
+        "Demon Slayer: Kimetsu no Yaiba",
+        "2025"
+      ],
+      "year": 2025,
+      "meta": "Demon Slayer: Kimetsu no Yaiba Film · 2025",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-demonslayerkimetsunoyaiba",
+      "franchiseTitle": "Demon Slayer: Kimetsu no Yaiba",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.sonypictures.in/movies/demon-slayer-kimetsu-no-yaiba-infinity-castle",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://demonslayer-anime.com/infinitycastle/",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.sonypictures.in/movies/demon-slayer-kimetsu-no-yaiba-infinity-castle",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "The Demon Slayer Corps and the Hashira are drawn into Muzan's stronghold for the opening battle of the final confrontation.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://www.sonypictures.in/sites/india/files/2025-08/DSIC_CAN_Digi_1080x1600_TSR_01.jpg"
+    },
+    {
+      "id": "jujutsu-kaisen-0",
+      "title": "Jujutsu Kaisen 0",
+      "kind": "movie",
+      "searchTerms": [
+        "Jujutsu Kaisen 0",
+        "Jujutsu Kaisen",
+        "2021"
+      ],
+      "year": 2021,
+      "meta": "Jujutsu Kaisen Film · 2021",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-jujutsukaisen",
+      "franchiseTitle": "Jujutsu Kaisen",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://times.abema.tv/articles/-/8659634",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://jujutsukaisen-movie.jp",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://times.abema.tv/articles/-/8659634",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Yuta Okkotsu enters Tokyo Jujutsu High seeking help with the curse of his childhood friend Rika, and becomes entangled in a plan to unleash curses on the world.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://times-abema.ismcdn.jp/mwimgs/7/9/1448w/img_79db6f8f455bcc210576478ef218fd5f361794.jpg"
+    },
+    {
+      "id": "jujutsu-kaisen-hidden-inventory-premature-death",
+      "title": "Jujutsu Kaisen: Hidden Inventory / Premature Death – The Movie",
+      "kind": "movie",
+      "searchTerms": [
+        "Jujutsu Kaisen: Hidden Inventory / Premature Death – The Movie",
+        "Jujutsu Kaisen",
+        "2025"
+      ],
+      "year": 2025,
+      "meta": "Jujutsu Kaisen Film · 2025",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-jujutsukaisen",
+      "franchiseTitle": "Jujutsu Kaisen",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.amctheatres.com/movies/jujutsu-kaisen-hidden-inventory-premature-death-the-movie-80042",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://jujutsukaisen.jp/kaigyokugyokusetsu/introduction.php",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.amctheatres.com/movies/jujutsu-kaisen-hidden-inventory-premature-death-the-movie-80042",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A theatrical compilation revisiting Gojo and Geto's high-school mission to protect Riko Amanai, the events that shaped their futures.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://amc-theatres-res.cloudinary.com/v1751904267/amc-cdn/production/2/movies/80000/80042/PosterDynamic/172067.jpg"
+    },
+    {
+      "id": "jujutsu-kaisen-execution",
+      "title": "Jujutsu Kaisen: Execution",
+      "kind": "movie",
+      "searchTerms": [
+        "Jujutsu Kaisen: Execution",
+        "Jujutsu Kaisen",
+        "2025"
+      ],
+      "year": 2025,
+      "meta": "Jujutsu Kaisen Film · 2025",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-jujutsukaisen",
+      "franchiseTitle": "Jujutsu Kaisen",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://universe.oneone.com.tw/posts/4378",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://jujutsukaisen.jp/shibuyashimetsu/introduction.php",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://universe.oneone.com.tw/posts/4378",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A theatrical event combining a special-edition recap of the Shibuya Incident with the first two episodes of the Culling Game arc.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://d89889xojlqhy.cloudfront.net/images/editor/2025-11-07/99338bf99abc49ab9e16c8943b575d01690dd4f04b009.jpg"
     }
   ]
 }
