@@ -1,5 +1,903 @@
 {
   "schemaVersion": 1,
   "catalogueType": "anime",
-  "entries": []
+  "entries": [
+    {
+      "id": "frieren",
+      "title": "Frieren: Beyond Journey’s End",
+      "kind": "anime",
+      "searchTerms": [
+        "Frieren: Beyond Journey’s End"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "solo-leveling",
+      "title": "Solo Leveling",
+      "kind": "anime",
+      "searchTerms": [
+        "Solo Leveling"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "spy-family",
+      "title": "SPY x FAMILY",
+      "kind": "anime",
+      "searchTerms": [
+        "SPY x FAMILY"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "violet",
+      "title": "Violet Evergarden",
+      "kind": "anime",
+      "searchTerms": [
+        "Violet Evergarden"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-onepiece",
+      "title": "One Piece",
+      "kind": "anime",
+      "searchTerms": [
+        "One Piece"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-naruto",
+      "title": "Naruto",
+      "kind": "anime",
+      "searchTerms": [
+        "Naruto"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-narutoshippuden",
+      "title": "Naruto Shippuden",
+      "kind": "anime",
+      "searchTerms": [
+        "Naruto Shippuden"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-borutonarutonextgenerations",
+      "title": "Boruto: Naruto Next Generations",
+      "kind": "anime",
+      "searchTerms": [
+        "Boruto: Naruto Next Generations"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-detectiveconan",
+      "title": "Detective Conan",
+      "kind": "anime",
+      "searchTerms": [
+        "Detective Conan"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-bleach",
+      "title": "Bleach",
+      "kind": "anime",
+      "searchTerms": [
+        "Bleach"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-bleachthousandyearbloodwar",
+      "title": "Bleach: Thousand-Year Blood War",
+      "kind": "anime",
+      "searchTerms": [
+        "Bleach: Thousand-Year Blood War"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-dragonball",
+      "title": "Dragon Ball",
+      "kind": "anime",
+      "searchTerms": [
+        "Dragon Ball"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-dragonballz",
+      "title": "Dragon Ball Z",
+      "kind": "anime",
+      "searchTerms": [
+        "Dragon Ball Z"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-dragonballsuper",
+      "title": "Dragon Ball Super",
+      "kind": "anime",
+      "searchTerms": [
+        "Dragon Ball Super"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-pokmon",
+      "title": "Pokémon",
+      "kind": "anime",
+      "searchTerms": [
+        "Pokémon"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-fairytail",
+      "title": "Fairy Tail",
+      "kind": "anime",
+      "searchTerms": [
+        "Fairy Tail"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-blackclover",
+      "title": "Black Clover",
+      "kind": "anime",
+      "searchTerms": [
+        "Black Clover"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-hunterxhunter",
+      "title": "Hunter x Hunter",
+      "kind": "anime",
+      "searchTerms": [
+        "Hunter x Hunter"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-jojosbizarreadventure",
+      "title": "JoJo's Bizarre Adventure",
+      "kind": "anime",
+      "searchTerms": [
+        "JoJo's Bizarre Adventure"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-gintama",
+      "title": "Gintama",
+      "kind": "anime",
+      "searchTerms": [
+        "Gintama"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-myheroacademia",
+      "title": "My Hero Academia",
+      "kind": "anime",
+      "searchTerms": [
+        "My Hero Academia"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-attackontitan",
+      "title": "Attack on Titan",
+      "kind": "anime",
+      "searchTerms": [
+        "Attack on Titan"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-demonslayerkimetsunoyaiba",
+      "title": "Demon Slayer: Kimetsu no Yaiba",
+      "kind": "anime",
+      "searchTerms": [
+        "Demon Slayer: Kimetsu no Yaiba"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-jujutsukaisen",
+      "title": "Jujutsu Kaisen",
+      "kind": "anime",
+      "searchTerms": [
+        "Jujutsu Kaisen"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-haikyu",
+      "title": "Haikyu!!",
+      "kind": "anime",
+      "searchTerms": [
+        "Haikyu!!"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-fullmetalalchemistbrotherhood",
+      "title": "Fullmetal Alchemist: Brotherhood",
+      "kind": "anime",
+      "searchTerms": [
+        "Fullmetal Alchemist: Brotherhood"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-swordartonline",
+      "title": "Sword Art Online",
+      "kind": "anime",
+      "searchTerms": [
+        "Sword Art Online"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-onepunchman",
+      "title": "One-Punch Man",
+      "kind": "anime",
+      "searchTerms": [
+        "One-Punch Man"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-tokyoghoul",
+      "title": "Tokyo Ghoul",
+      "kind": "anime",
+      "searchTerms": [
+        "Tokyo Ghoul"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-rezerostartinglifeinanotherworld",
+      "title": "Re:ZERO -Starting Life in Another World-",
+      "kind": "anime",
+      "searchTerms": [
+        "Re:ZERO -Starting Life in Another World-"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-deathnote",
+      "title": "Death Note",
+      "kind": "anime",
+      "searchTerms": [
+        "Death Note"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-steinsgate",
+      "title": "Steins;Gate",
+      "kind": "anime",
+      "searchTerms": [
+        "Steins;Gate"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-codegeass",
+      "title": "Code Geass",
+      "kind": "anime",
+      "searchTerms": [
+        "Code Geass"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-yourlieinapril",
+      "title": "Your Lie in April",
+      "kind": "anime",
+      "searchTerms": [
+        "Your Lie in April"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-mobpsycho100",
+      "title": "Mob Psycho 100",
+      "kind": "anime",
+      "searchTerms": [
+        "Mob Psycho 100"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-chainsawman",
+      "title": "Chainsaw Man",
+      "kind": "anime",
+      "searchTerms": [
+        "Chainsaw Man"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-vinlandsaga",
+      "title": "Vinland Saga",
+      "kind": "anime",
+      "searchTerms": [
+        "Vinland Saga"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-drstone",
+      "title": "Dr. STONE",
+      "kind": "anime",
+      "searchTerms": [
+        "Dr. STONE"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    },
+    {
+      "id": "local-anime-theapothecarydiaries",
+      "title": "The Apothecary Diaries",
+      "kind": "anime",
+      "searchTerms": [
+        "The Apothecary Diaries"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": true,
+      "artwork": {
+        "status": "not_used",
+        "creator": null,
+        "license": null,
+        "sourceUrl": null,
+        "permissionEvidence": null
+      },
+      "verificationStatus": "pending",
+      "seasons": [],
+      "sources": []
+    }
+  ]
 }
