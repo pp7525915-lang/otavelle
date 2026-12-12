@@ -175,11 +175,10 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "third_party_mirror_of_official_visual",
+        "status": "third_party_image_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://one-piece.com/news/77176/index.html",
-        "assetMirrorUrl": "https://finalweapon.net/2025/12/21/one-piece-elbaph-arc-anime-release-date/",
+        "sourceUrl": "https://note.com/0930_1992/n/n05aeb9d7c477",
         "permissionEvidence": null
       },
       "verificationStatus": "partially_verified",
@@ -201,7 +200,7 @@
         "Adventure",
         "Fantasy"
       ],
-      "posterUrl": "https://i0.wp.com/finalweapon.net/wp-content/uploads/2025/12/One_Piece_Elbaph_Arc_anime_1920x1080.webp?fit=1920%2C1080&ssl=1"
+      "posterUrl": "https://assets.st-note.com/img/1745837207-hZpQ9sjdf0LnaMluJ3oBb7wC.jpg?fit=bounds&height=2000&quality=85&width=2000"
     },
     {
       "id": "local-anime-naruto",
@@ -661,10 +660,10 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "official_site_image_link",
+        "status": "official_press_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://bclover.jp/en/",
+        "sourceUrl": "https://www.crunchyroll.com/news/latest/2026/6/15/black-clover-season-2-anime-october-2026-release-date-director",
         "permissionEvidence": null
       },
       "verificationStatus": "partially_verified",
@@ -686,7 +685,7 @@
         "Adventure",
         "Fantasy"
       ],
-      "posterUrl": "https://bclover.jp/en/assets/img/top/visual/thumb_visual2.jpg"
+      "posterUrl": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/a9fd6d17462d51dd2da47a749e61a38e.png"
     },
     {
       "id": "local-anime-hunterxhunter",
@@ -701,10 +700,10 @@
       "tone": "pink",
       "essential": true,
       "artwork": {
-        "status": "official_distributor_product_image_link",
+        "status": "third_party_poster_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://shop.ntv.co.jp/item/1003aEEZ0149",
+        "sourceUrl": "https://www.themoviedb.org/tv/46298-hunter-x-hunter/images/posters",
         "permissionEvidence": null
       },
       "verificationStatus": "partially_verified",
@@ -726,7 +725,7 @@
         "Adventure",
         "Fantasy"
       ],
-      "posterUrl": "https://img.shop.ntv.co.jp/img/item/1003a/1003aEEZ0149/1003aEEZ0149_l1_a001.jpg"
+      "posterUrl": "https://image.tmdb.org/t/p/original/gOJt3Z00E0DTGE60ta1MH4XIhSK.jpg"
     },
     {
       "id": "local-anime-jojosbizarreadventure",
@@ -827,10 +826,10 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "official_site_image_link",
+        "status": "official_store_editorial_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://heroaca.com/gallery/",
+        "sourceUrl": "https://tohoanimationstore.us/blogs/news/new-my-hero-academia-key-visuals-help-launch-the-10th-anniversary-celebration",
         "permissionEvidence": null
       },
       "verificationStatus": "partially_verified",
@@ -852,7 +851,7 @@
         "Adventure",
         "Superhero"
       ],
-      "posterUrl": "https://heroaca.com/wp/wp-content/uploads/2026/04/g3_t-212x300.jpg"
+      "posterUrl": "https://tohoanimationstore.us/cdn/shop/files/Hero-1200x800-Blog_Banner_MHA_10th_Anniversary.jpg?v=1775598720&width=1920"
     },
     {
       "id": "local-anime-attackontitan",
