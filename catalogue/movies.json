@@ -1412,6 +1412,598 @@
       ],
       "posterUrl": "https://img.youtube.com/vi/rB13j38BtK0/maxresdefault.jpg",
       "releaseStatus": "upcoming"
+    },
+    {
+      "id": "naruto-ninja-clash-land-of-snow",
+      "title": "Naruto the Movie: Ninja Clash in the Land of Snow",
+      "kind": "movie",
+      "searchTerms": [
+        "Naruto the Movie: Ninja Clash in the Land of Snow",
+        "Naruto",
+        "Naruto movies",
+        "2004"
+      ],
+      "year": 2004,
+      "meta": "Anime Film · 2004",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-naruto",
+      "franchiseTitle": "Naruto",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://onesheet.org/movie/naruto-the-movie-ninja-clash-in-the-land-of-snow-2004/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/",
+          "fields": [
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://onesheet.org/movie/naruto-the-movie-ninja-clash-in-the-land-of-snow-2004/",
+          "fields": [
+            "poster",
+            "title",
+            "year"
+          ]
+        }
+      ],
+      "description": "Naruto and Team 7 are assigned to protect actress Yukie Fujikaze during a film shoot in the Land of Snow, where a dangerous secret awaits.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "posterUrl": "https://posters.onesheet.org/posters/modern/2004/naruto-the-movie-ninja-clash-in-the-land-of-snow-2004-us-theatrical.jpg"
+    },
+    {
+      "id": "naruto-legend-stone-gelel",
+      "title": "Naruto the Movie: Legend of the Stone of Gelel",
+      "kind": "movie",
+      "searchTerms": [
+        "Naruto the Movie: Legend of the Stone of Gelel",
+        "Naruto",
+        "Naruto movies",
+        "2005"
+      ],
+      "year": 2005,
+      "meta": "Anime Film · 2005",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-naruto",
+      "franchiseTitle": "Naruto",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://onesheet.org/movie/naruto-the-movie-legend-of-the-stone-of-gelel-2005/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/",
+          "fields": [
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://onesheet.org/movie/naruto-the-movie-legend-of-the-stone-of-gelel-2005/",
+          "fields": [
+            "poster",
+            "title",
+            "year"
+          ]
+        }
+      ],
+      "description": "Naruto, Shikamaru and Sakura become caught in a conflict involving a mysterious knight and the powerful Stone of Gelel.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://posters.onesheet.org/posters/modern/2005/naruto-the-movie-legend-of-the-stone-of-gelel-2005-us-theatrical.jpg"
+    },
+    {
+      "id": "naruto-guardians-crescent-moon",
+      "title": "Naruto the Movie: Guardians of the Crescent Moon Kingdom",
+      "kind": "movie",
+      "searchTerms": [
+        "Naruto the Movie: Guardians of the Crescent Moon Kingdom",
+        "Naruto",
+        "Naruto movies",
+        "2006"
+      ],
+      "year": 2006,
+      "meta": "Anime Film · 2006",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-naruto",
+      "franchiseTitle": "Naruto",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://onesheet.org/movie/naruto-the-movie-guardians-of-the-crescent-moon-kingdom-2006/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/",
+          "fields": [
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://onesheet.org/movie/naruto-the-movie-guardians-of-the-crescent-moon-kingdom-2006/",
+          "fields": [
+            "poster",
+            "title",
+            "year"
+          ]
+        }
+      ],
+      "description": "Naruto, Sakura, Rock Lee and Kakashi protect the prince of the wealthy Land of the Moon on his journey home.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://posters.onesheet.org/posters/modern/2006/naruto-the-movie-guardians-of-the-crescent-moon-kingdom-2006-us-theatrical.jpg"
+    },
+    {
+      "id": "naruto-shippuden-movie-2007",
+      "title": "Naruto Shippuden the Movie",
+      "kind": "movie",
+      "searchTerms": [
+        "Naruto Shippuden the Movie",
+        "Naruto",
+        "Naruto movies",
+        "2007"
+      ],
+      "year": 2007,
+      "meta": "Anime Film · 2007",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-narutoshippuden",
+      "franchiseTitle": "Naruto Shippuden",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://japanposter.co.uk/products/lev-kuleshov-retrospective-%E3%83%AC%E3%83%95-%E3%82%AF%E3%83%AC%E3%82%B7%E3%83%A7%E3%83%95%E5%82%91%E4%BD%9C%E9%81%B8-original-japanese-movie-poster-2014-b2-size-51-73-cm-n239-copy",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/",
+          "fields": [
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://japanposter.co.uk/products/lev-kuleshov-retrospective-%E3%83%AC%E3%83%95-%E3%82%AF%E3%83%AC%E3%82%B7%E3%83%A7%E3%83%95%E5%82%91%E4%BD%9C%E9%81%B8-original-japanese-movie-poster-2014-b2-size-51-73-cm-n239-copy",
+          "fields": [
+            "poster",
+            "title",
+            "year"
+          ]
+        }
+      ],
+      "description": "Naruto is tasked with protecting the priestess Shion, whose visions predict his death as a demonic force threatens the world.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://japanposter.co.uk/cdn/shop/files/wall-shelf-with-ornaments-2025-08-30T103236.535.jpg?v=1756517683&width=600"
+    },
+    {
+      "id": "naruto-shippuden-bonds",
+      "title": "Naruto Shippuden the Movie: Bonds",
+      "kind": "movie",
+      "searchTerms": [
+        "Naruto Shippuden the Movie: Bonds",
+        "Naruto",
+        "Naruto movies",
+        "2008"
+      ],
+      "year": 2008,
+      "meta": "Anime Film · 2008",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-narutoshippuden",
+      "franchiseTitle": "Naruto Shippuden",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://onesheet.org/movie/naruto-shippuden-the-movie-bonds-2008/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/",
+          "fields": [
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://onesheet.org/movie/naruto-shippuden-the-movie-bonds-2008/",
+          "fields": [
+            "poster",
+            "title",
+            "year"
+          ]
+        }
+      ],
+      "description": "After an attack devastates the Hidden Leaf, Naruto and Sasuke are forced into an uneasy alliance against a new threat.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy"
+      ],
+      "posterUrl": "https://posters.onesheet.org/posters/modern/2008/naruto-shippuden-the-movie-bonds-2008-us-theatrical.jpg"
+    },
+    {
+      "id": "naruto-shippuden-will-of-fire",
+      "title": "Naruto Shippuden the Movie: The Will of Fire",
+      "kind": "movie",
+      "searchTerms": [
+        "Naruto Shippuden the Movie: The Will of Fire",
+        "Naruto",
+        "Naruto movies",
+        "2009"
+      ],
+      "year": 2009,
+      "meta": "Anime Film · 2009",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-narutoshippuden",
+      "franchiseTitle": "Naruto Shippuden",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://onesheet.org/movie/naruto-shippuden-the-movie-the-will-of-fire-2009/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/",
+          "fields": [
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://onesheet.org/movie/naruto-shippuden-the-movie-the-will-of-fire-2009/",
+          "fields": [
+            "poster",
+            "title",
+            "year"
+          ]
+        }
+      ],
+      "description": "As shinobi with special bloodline abilities disappear, Naruto fights to stop a conflict and save Kakashi from a terrible fate.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "posterUrl": "https://posters.onesheet.org/posters/modern/2009/naruto-shippuden-the-movie-the-will-of-fire-2009-us-theatrical.jpg"
+    },
+    {
+      "id": "naruto-shippuden-lost-tower",
+      "title": "Naruto Shippuden the Movie: The Lost Tower",
+      "kind": "movie",
+      "searchTerms": [
+        "Naruto Shippuden the Movie: The Lost Tower",
+        "Naruto",
+        "Naruto movies",
+        "2010"
+      ],
+      "year": 2010,
+      "meta": "Anime Film · 2010",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-narutoshippuden",
+      "franchiseTitle": "Naruto Shippuden",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://onesheet.org/movie/naruto-shippuden-the-movie-the-lost-tower-2010/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/",
+          "fields": [
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://onesheet.org/movie/naruto-shippuden-the-movie-the-lost-tower-2010/",
+          "fields": [
+            "poster",
+            "title",
+            "year"
+          ]
+        }
+      ],
+      "description": "A mission to capture the rogue ninja Mukade sends Naruto into the past, where he encounters the Fourth Hokage, Minato.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://posters.onesheet.org/posters/modern/2010/naruto-shippuden-the-movie-the-lost-tower-2010-us-theatrical.jpg"
+    },
+    {
+      "id": "naruto-shippuden-blood-prison",
+      "title": "Naruto Shippuden the Movie: Blood Prison",
+      "kind": "movie",
+      "searchTerms": [
+        "Naruto Shippuden the Movie: Blood Prison",
+        "Naruto",
+        "Naruto movies",
+        "2011"
+      ],
+      "year": 2011,
+      "meta": "Anime Film · 2011",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-narutoshippuden",
+      "franchiseTitle": "Naruto Shippuden",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://onesheet.org/movie/naruto-shippuden-the-movie-blood-prison-2011/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/",
+          "fields": [
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://onesheet.org/movie/naruto-shippuden-the-movie-blood-prison-2011/",
+          "fields": [
+            "poster",
+            "title",
+            "year"
+          ]
+        }
+      ],
+      "description": "Framed for crimes against the allied nations, Naruto is sent to the high-security Hozuki Castle and works to uncover the truth.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Mystery",
+        "Thriller"
+      ],
+      "posterUrl": "https://posters.onesheet.org/posters/modern/2011/naruto-shippuden-the-movie-blood-prison-2011-us-theatrical.jpg"
+    },
+    {
+      "id": "naruto-road-to-ninja",
+      "title": "Road to Ninja: Naruto the Movie",
+      "kind": "movie",
+      "searchTerms": [
+        "Road to Ninja: Naruto the Movie",
+        "Naruto",
+        "Naruto movies",
+        "2012"
+      ],
+      "year": 2012,
+      "meta": "Anime Film · 2012",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-narutoshippuden",
+      "franchiseTitle": "Naruto Shippuden",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://onesheet.org/movie/road-to-ninja-naruto-the-movie-2012/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/",
+          "fields": [
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://onesheet.org/movie/road-to-ninja-naruto-the-movie-2012/",
+          "fields": [
+            "poster",
+            "title",
+            "year"
+          ]
+        }
+      ],
+      "description": "Naruto and Sakura are pulled into an alternate version of their world, where familiar friends and family have unexpected lives.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://posters.onesheet.org/posters/modern/2012/road-to-ninja-naruto-the-movie-2012-us-theatrical.jpg"
+    },
+    {
+      "id": "naruto-the-last",
+      "title": "The Last: Naruto the Movie",
+      "kind": "movie",
+      "searchTerms": [
+        "The Last: Naruto the Movie",
+        "Naruto",
+        "Naruto movies",
+        "2014"
+      ],
+      "year": 2014,
+      "meta": "Anime Film · 2014",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-narutoshippuden",
+      "franchiseTitle": "Naruto Shippuden",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://onesheet.org/movie/the-last-naruto-the-movie-2014/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/",
+          "fields": [
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://onesheet.org/movie/the-last-naruto-the-movie-2014/",
+          "fields": [
+            "poster",
+            "title",
+            "year"
+          ]
+        }
+      ],
+      "description": "Two years after the Fourth Great Ninja War, Naruto and his allies race to stop a lunar threat and rescue Hanabi Hyuga.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Romance",
+        "Adventure"
+      ],
+      "posterUrl": "https://posters.onesheet.org/posters/modern/2014/the-last-naruto-the-movie-2014-us-theatrical.jpg"
+    },
+    {
+      "id": "boruto-naruto-the-movie",
+      "title": "Boruto: Naruto the Movie",
+      "kind": "movie",
+      "searchTerms": [
+        "Boruto: Naruto the Movie",
+        "Naruto",
+        "Naruto movies",
+        "2015"
+      ],
+      "year": 2015,
+      "meta": "Anime Film · 2015",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-borutonarutonextgenerations",
+      "franchiseTitle": "Boruto: Naruto Next Generations",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://onesheet.org/movie/boruto-naruto-the-movie-2015/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/",
+          "fields": [
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://onesheet.org/movie/boruto-naruto-the-movie-2015/",
+          "fields": [
+            "poster",
+            "title",
+            "year"
+          ]
+        }
+      ],
+      "description": "Boruto trains under Sasuke as the Chunin Exams approach, while a powerful new enemy threatens the Hidden Leaf.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://posters.onesheet.org/posters/modern/2015/boruto-naruto-the-movie-2015-us-theatrical.jpg"
     }
   ]
 }
