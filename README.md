@@ -2,28 +2,31 @@
 
 **Your Journey. Your Worlds. Your Story.**
 
-Otavelle is a personal watch-journey platform for **anime series and anime films**.
+Otavelle is being rebuilt as an independent anime and anime-movie journey platform. The visual identity stays dark and cosmic: deep navy, purple, blue and pink, with the existing star mark.
 
-## Version 1 scope
-- Anime series, including episode-by-episode watch progress.
-- Anime films only (not live-action films).
-- Personal library, watch statuses, and journey statistics.
-- Responsive desktop and mobile experience.
+## Version 1
+- Anime series and anime movies in separate catalogue sections.
+- One combined personal journey.
+- Search and watch statuses: Plan to Watch, Watching, Completed, On Hold and Dropped.
+- Mobile-first responsive interface.
 
-**Manga is intentionally out of scope for Version 1.** It may be considered in a later phase.
+Manga is not part of Version 1.
 
-## Current prototype
-The first foundation is a static, responsive HTML prototype in `index.html`. It includes:
-- Home dashboard and Anime / Anime Movies / My Journey navigation.
-- Sample titles to demonstrate the layout.
-- Search and status filtering.
-- Episode progress controls for anime and watched status for films.
-- Browser-local storage for prototype progress.
+## Architecture (rebuild)
+- `index.html`: semantic application shell.
+- `assets/css/styles.css`: visual system and responsive layout.
+- `assets/js/app.js`: navigation, catalogue loading and prototype progress.
+- `catalogue/anime.json` and `catalogue/movies.json`: Otavelle-owned data files.
 
-The displayed catalogue is sample data, not a complete catalogue. No external catalogue API, account system, or cloud sync is connected yet. Those will be added in later development steps with careful data deduplication and reliable episode counts.
+The current branch is a frontend foundation. Progress is temporarily stored in this browser only. It is not a user account or cloud backup. The next stage will introduce the independently operated backend, database and secure account system before enabling cross-device sync.
 
-## Development principles
-- Keep anime series and anime films distinct, while combining them in the overall journey.
-- Never invent episode totals when reliable data is unavailable.
+## Data and rights principles
+- No AniList or third-party anime catalogue API.
+- Keep series and films separate; combine them only in My Journey.
+- Never guess episode totals or copy protected synopsis text.
+- Only use artwork created by Otavelle, licensed, public domain or explicitly permitted.
 - Do not host or stream copyrighted episodes or films.
-- Prioritize accessibility, mobile usability, data safety, and maintainable code.
+- Keep source and artwork-rights provenance with catalogue records.
+
+## Local preview
+Serve this folder with any static HTTP server (for example, `python -m http.server 8000`) and open the local address. Catalogue JSON is fetched as files, so opening `index.html` directly with a file URL may not work.
