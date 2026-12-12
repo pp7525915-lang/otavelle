@@ -28,7 +28,14 @@
         62,
         143
       ],
-      "status": "complete"
+      "status": "complete",
+      "posterUrl": "https://d32qys9a6wm9no.cloudfront.net/images/tvs/poster/a7/144ae16a3d37e8b8d3d853bfda7982f9_original.jpg?t=1697098201",
+      "artwork": {
+        "url": "https://d32qys9a6wm9no.cloudfront.net/images/tvs/poster/a7/144ae16a3d37e8b8d3d853bfda7982f9_original.jpg?t=1697098201",
+        "sourceUrl": "https://www.flicks.com.au/tv/one-piece-alabasta/",
+        "status": "third_party_catalogue_image",
+        "license": null
+      }
     },
     {
       "id": "sky-island-saga",
@@ -37,7 +44,14 @@
         144,
         206
       ],
-      "status": "complete"
+      "status": "complete",
+      "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Foriginal%2FhYasiagbhomaEj0Vv1LMqewOuBE.jpg",
+      "artwork": {
+        "url": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Foriginal%2FhYasiagbhomaEj0Vv1LMqewOuBE.jpg",
+        "sourceUrl": "https://watch.plex.tv/show/one-piece/season/6",
+        "status": "third_party_catalogue_image",
+        "license": null
+      }
     },
     {
       "id": "water-seven-saga",
@@ -46,7 +60,14 @@
         207,
         325
       ],
-      "status": "complete"
+      "status": "complete",
+      "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Foriginal%2Fww1JO056uv4KhDSycDTLkNRveIg.jpg",
+      "artwork": {
+        "url": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Foriginal%2Fww1JO056uv4KhDSycDTLkNRveIg.jpg",
+        "sourceUrl": "https://watch.plex.tv/show/one-piece/season/8",
+        "status": "third_party_catalogue_image",
+        "license": null
+      }
     },
     {
       "id": "thriller-bark-saga",
@@ -55,7 +76,14 @@
         326,
         384
       ],
-      "status": "complete"
+      "status": "complete",
+      "posterUrl": "https://d32qys9a6wm9no.cloudfront.net/images/tvs/poster/f0/7e7e34b3da5ca198ad5e5e9b49da57d0_original.jpg?t=1697146801",
+      "artwork": {
+        "url": "https://d32qys9a6wm9no.cloudfront.net/images/tvs/poster/f0/7e7e34b3da5ca198ad5e5e9b49da57d0_original.jpg?t=1697146801",
+        "sourceUrl": "https://www.flicks.com.au/tv/one-piece-thriller-bark/",
+        "status": "third_party_catalogue_image",
+        "license": null
+      }
     },
     {
       "id": "summit-war-saga",
@@ -64,7 +92,14 @@
         385,
         516
       ],
-      "status": "complete"
+      "status": "complete",
+      "posterUrl": "https://cdn.displate.com/artwork/857x1200/2024-10-09/5d4eba90de74ce07043237d69556b3dc_9fe9e9ceb8dceb1c4d44aa76bfbd0d23.jpg",
+      "artwork": {
+        "url": "https://cdn.displate.com/artwork/857x1200/2024-10-09/5d4eba90de74ce07043237d69556b3dc_9fe9e9ceb8dceb1c4d44aa76bfbd0d23.jpg",
+        "sourceUrl": "https://displate.com/displate/7549036",
+        "status": "third_party_catalogue_image",
+        "license": null
+      }
     },
     {
       "id": "fish-man-island-saga",
@@ -73,7 +108,14 @@
         517,
         574
       ],
-      "status": "complete"
+      "status": "complete",
+      "posterUrl": "https://image.animationdigitalnetwork.fr/license/onepiecefishmansaga/tv/web/affiche_600x856.jpg",
+      "artwork": {
+        "url": "https://image.animationdigitalnetwork.fr/license/onepiecefishmansaga/tv/web/affiche_600x856.jpg",
+        "sourceUrl": "https://animationdigitalnetwork.com/video/1260-one-piece-log-fish-man-island-saga",
+        "status": "third_party_catalogue_image",
+        "license": null
+      }
     },
     {
       "id": "dressrosa-saga",
@@ -82,7 +124,14 @@
         575,
         750
       ],
-      "status": "complete"
+      "status": "complete",
+      "posterUrl": "https://d32qys9a6wm9no.cloudfront.net/images/tvs/poster/5b/3c83101f7e35575d02cb37d3d26d8e45_original.jpg?t=1697152201",
+      "artwork": {
+        "url": "https://d32qys9a6wm9no.cloudfront.net/images/tvs/poster/5b/3c83101f7e35575d02cb37d3d26d8e45_original.jpg?t=1697152201",
+        "sourceUrl": "https://www.flicks.co.uk/tv/one-piece-dressrosa/",
+        "status": "third_party_catalogue_image",
+        "license": null
+      }
     },
     {
       "id": "four-emperors-saga",
@@ -91,7 +140,14 @@
         751,
         1085
       ],
-      "status": "complete"
+      "status": "complete",
+      "posterUrl": "https://www.yourdecoration.co.uk/cdn/shop/files/Poster-One-Piece-The-Four-Emperors-91-5x61cm-GBYDCO993.jpg?v=1767621864",
+      "artwork": {
+        "url": "https://www.yourdecoration.co.uk/cdn/shop/files/Poster-One-Piece-The-Four-Emperors-91-5x61cm-GBYDCO993.jpg?v=1767621864",
+        "sourceUrl": "https://www.yourdecoration.co.uk/products/poster-one-piece-the-four-emperors-91-5x61cm-gbydco993",
+        "status": "third_party_catalogue_image",
+        "license": null
+      }
     },
     {
       "id": "final-saga",
@@ -101,14 +157,22 @@
         1180
       ],
       "status": "airing",
-      "lastVerifiedEpisode": 1180
+      "lastVerifiedEpisode": 1180,
+      "posterUrl": "https://i0.wp.com/finalweapon.net/wp-content/uploads/2025/12/One_Piece_Elbaph_Arc_anime_1920x1080.webp?fit=1920%2C1080&ssl=1",
+      "artwork": {
+        "url": "https://i0.wp.com/finalweapon.net/wp-content/uploads/2025/12/One_Piece_Elbaph_Arc_anime_1920x1080.webp?fit=1920%2C1080&ssl=1",
+        "sourceUrl": "https://finalweapon.net/2025/12/21/one-piece-elbaph-arc-anime-release-date/",
+        "status": "third_party_catalogue_image",
+        "license": null
+      }
     }
   ],
   "coverageNotes": [
     "The tracker intentionally displays only saga names. It does not expose individual story-arc, filler-arc, or special names.",
     "Episode ranges are broad saga-level ranges and include episodes within those saga boundaries; they are not a canon-only episode filter.",
     "The Final Saga range is current through episode 1180 as checked on 12 December 2026 and must be updated as new episodes air.",
-    "Saga cards may carry their own saga-specific poster. East Blue uses a distinct East Blue Saga catalogue visual; other saga posters will be added after each image is verified."
+    "Saga cards may carry their own saga-specific poster. East Blue uses a distinct East Blue Saga catalogue visual; other saga posters will be added after each image is verified.",
+    "Saga cards display distinct saga-specific poster artwork; the Final Saga card uses the Elbaph arc key visual as its current representative image."
   ],
   "sources": [
     {
