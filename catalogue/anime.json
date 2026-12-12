@@ -113,9 +113,22 @@
         "sourceUrl": null,
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        "https://www.toei-animation-usa.com/one-piece.html",
+        "https://www.toei-animation.com/catalog/one-piece/"
+      ],
+      "year": 1999,
+      "format": "TV Series",
+      "releaseStatus": "Ongoing",
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "studio": "Toei Animation",
+      "duration": "Approx. 30 minutes per episode",
+      "description": "Monkey D. Luffy sets out to become King of the Pirates, gathering the Straw Hat crew as they search the seas for the legendary treasure known as the One Piece."
     },
     {
       "id": "local-anime-naruto",
