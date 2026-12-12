@@ -187,3 +187,24 @@
 .anime-title-card.earned .anime-title-copy small,.anime-title-card.earned .anime-title-state{color:#d2b5ff}
 .anime-title-state{color:#8f86a4;font-size:7px;font-weight:800;letter-spacing:.07em;white-space:nowrap}
 @media(max-width:700px){.anime-title-grid{grid-template-columns:1fr}.anime-title-card{padding:11px}.anime-title-state{font-size:6px}}
+
+/* Account foundation — local guest profile until secure authentication is added. */
+.account-hero{display:flex;align-items:center;gap:22px;padding:28px;border:1px solid #7860ad66;border-radius:19px;background:linear-gradient(112deg,#21183b,#19182f 60%,#2b1b39)}
+.account-avatar{display:grid;place-items:center;flex:0 0 82px;width:82px;height:82px;border:1px solid #c3aaff77;border-radius:25px;background:linear-gradient(135deg,#8c6bff,#d77cc9);color:#fff;font-size:39px;box-shadow:0 0 34px #9b76ff44}
+.account-identity h2{margin:7px 0 4px;font:800 26px Manrope}
+.account-identity p{margin:0 0 12px;color:#b7b0cc;font-size:12px}
+.account-mode{display:inline-flex;align-items:center;gap:7px;color:#c9b7f1;font-size:8px;font-weight:800;letter-spacing:.12em}
+.account-mode i{width:7px;height:7px;border-radius:50%;background:#e3bd79;box-shadow:0 0 9px #e3bd79}
+.account-notice{display:flex;align-items:center;gap:13px;margin:15px 0;padding:14px 17px;border:1px solid #554879;border-radius:13px;background:#171528;color:#bcb4d0}
+.account-notice>span{font-size:23px;color:#c6a9ff}
+.account-notice p{margin:0;font-size:10px;line-height:1.7}
+.account-notice strong{color:#eee7ff}
+.account-overview{margin-top:25px}
+.account-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}
+.account-stat-card{min-width:0;padding:16px;border:1px solid var(--line);border-radius:13px;background:linear-gradient(145deg,#17162a,#11111f)}
+.account-stat-card span{display:block;color:#a49abf;font-size:8px;font-weight:800;letter-spacing:.1em}
+.account-stat-card strong{display:block;margin:9px 0 3px;font:700 25px Manrope}
+.account-stat-card small{color:#9189a7;font-size:9px}
+.account-title-section{margin-top:28px}
+@media(max-width:900px){.account-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.account-hero{gap:15px;padding:21px}.account-avatar{flex-basis:62px;width:62px;height:62px;border-radius:19px;font-size:30px}.account-identity h2{font-size:22px}.account-identity p{font-size:10px}.account-stat-card{padding:13px}.account-stat-card strong{font-size:22px}}
