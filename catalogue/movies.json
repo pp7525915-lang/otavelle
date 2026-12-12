@@ -7216,7 +7216,7 @@
         "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://www.conan-movie.jp/2026/",
+        "sourceUrl": "https://www.impawards.com/intl/japan/2026/meitantei_konan_haiwei_no_datenshi.html",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -7238,8 +7238,8 @@
           ]
         },
         {
-          "type": "official",
-          "url": "https://imgix.hoyts.com.au/mx/posters/nz/detective-conan-fallen-angel-of-the-highway-ffe25d26.jpg",
+          "type": "reference",
+          "url": "https://www.impawards.com/intl/japan/2026/meitantei_konan_haiwei_no_datenshi.html",
           "fields": [
             "poster"
           ]
@@ -7252,7 +7252,7 @@
         "Crime",
         "Adventure"
       ],
-      "posterUrl": "https://imgix.hoyts.com.au/mx/posters/nz/detective-conan-fallen-angel-of-the-highway-ffe25d26.jpg",
+      "posterUrl": "https://www.impawards.com/intl/japan/2026/meitantei_konan_haiwei_no_datenshi_xlg.jpg",
       "releaseStatus": "completed"
     },
     {
