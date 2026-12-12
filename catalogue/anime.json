@@ -35,7 +35,8 @@
             "license": null,
             "sourceUrl": "https://frieren-anime.jp/special/gallery/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "frieren-season-2",
@@ -49,7 +50,8 @@
             "license": null,
             "sourceUrl": "https://frieren-anime.jp/special/gallery/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         }
       ],
       "sources": [
@@ -76,7 +78,8 @@
         "Drama",
         "Fantasy"
       ],
-      "posterUrl": "https://frieren-anime.jp/wp-content/uploads/2023/08/g8-1024x723.jpg"
+      "posterUrl": "https://frieren-anime.jp/wp-content/uploads/2023/08/g8-1024x723.jpg",
+      "releaseStatus": "upcoming"
     },
     {
       "id": "solo-leveling",
@@ -111,7 +114,8 @@
             "license": null,
             "sourceUrl": "https://www.themoviedb.org/tv/226851-solo-leveling/images/posters",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "solo-leveling-season-2",
@@ -125,7 +129,8 @@
             "license": null,
             "sourceUrl": "https://www.themoviedb.org/tv/226851-solo-leveling/images/posters",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         }
       ],
       "sources": [
@@ -152,7 +157,8 @@
         "Adventure",
         "Fantasy"
       ],
-      "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FgeCRueV3ElhRTr0xtJuEWJt6dJ1.jpg"
+      "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FgeCRueV3ElhRTr0xtJuEWJt6dJ1.jpg",
+      "releaseStatus": "upcoming"
     },
     {
       "id": "spy-family",
@@ -187,7 +193,8 @@
             "license": null,
             "sourceUrl": "https://spy-family.net/tvseries/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "spy-family-season-2",
@@ -201,7 +208,8 @@
             "license": null,
             "sourceUrl": "https://spy-family.net/tvseries/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "spy-family-season-3",
@@ -215,7 +223,8 @@
             "license": null,
             "sourceUrl": "https://spy-family.net/tvseries/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         }
       ],
       "sources": [
@@ -242,7 +251,8 @@
         "Comedy",
         "Spy"
       ],
-      "posterUrl": "https://spy-family.net/tvseries/assets/img/top/gallery_visual_26.jpg"
+      "posterUrl": "https://spy-family.net/tvseries/assets/img/top/gallery_visual_26.jpg",
+      "releaseStatus": "upcoming"
     },
     {
       "id": "violet",
@@ -277,7 +287,8 @@
             "license": null,
             "sourceUrl": "https://tv.violet-evergarden.jp/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         }
       ],
       "sources": [
@@ -305,7 +316,8 @@
         "Fantasy",
         "Slice of Life"
       ],
-      "posterUrl": "https://tv.violet-evergarden.jp/img/top/keyvisual_slide01.jpg"
+      "posterUrl": "https://tv.violet-evergarden.jp/img/top/keyvisual_slide01.jpg",
+      "releaseStatus": "completed"
     },
     {
       "id": "local-anime-onepiece",
@@ -345,7 +357,8 @@
         "Adventure",
         "Fantasy"
       ],
-      "posterUrl": "https://assets.st-note.com/img/1745837207-hZpQ9sjdf0LnaMluJ3oBb7wC.jpg?fit=bounds&height=2000&quality=85&width=2000"
+      "posterUrl": "https://assets.st-note.com/img/1745837207-hZpQ9sjdf0LnaMluJ3oBb7wC.jpg?fit=bounds&height=2000&quality=85&width=2000",
+      "releaseStatus": "airing"
     },
     {
       "id": "local-anime-naruto",
@@ -380,7 +393,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "naruto-season-2",
@@ -394,7 +408,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "naruto-season-3",
@@ -408,7 +423,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "naruto-season-4",
@@ -422,7 +438,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "naruto-season-5",
@@ -436,7 +453,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         }
       ],
       "sources": [
@@ -503,7 +521,8 @@
         "Adventure",
         "Fantasy"
       ],
-      "posterUrl": "https://naruto-official.com/special/anime_gallery/anime-gallery1.webp"
+      "posterUrl": "https://naruto-official.com/special/anime_gallery/anime-gallery1.webp",
+      "releaseStatus": "completed"
     },
     {
       "id": "local-anime-narutoshippuden",
@@ -538,7 +557,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "naruto-shippuden-season-2",
@@ -552,7 +572,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "naruto-shippuden-season-3",
@@ -566,7 +587,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "naruto-shippuden-season-4",
@@ -580,7 +602,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "naruto-shippuden-season-5",
@@ -594,7 +617,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "naruto-shippuden-season-6",
@@ -608,7 +632,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "naruto-shippuden-season-7",
@@ -622,7 +647,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "naruto-shippuden-season-8",
@@ -636,7 +662,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "naruto-shippuden-season-9",
@@ -650,7 +677,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "naruto-shippuden-season-10",
@@ -664,7 +692,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "naruto-shippuden-season-11",
@@ -678,7 +707,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "naruto-shippuden-season-12",
@@ -692,7 +722,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "naruto-shippuden-season-13",
@@ -706,7 +737,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "naruto-shippuden-season-14",
@@ -720,7 +752,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "naruto-shippuden-season-15",
@@ -734,7 +767,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "naruto-shippuden-season-16",
@@ -748,7 +782,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "naruto-shippuden-season-17",
@@ -762,7 +797,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "naruto-shippuden-season-18",
@@ -776,7 +812,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "naruto-shippuden-season-19",
@@ -790,7 +827,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "naruto-shippuden-season-20",
@@ -804,7 +842,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "naruto-shippuden-season-21",
@@ -818,7 +857,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "naruto-shippuden-season-22",
@@ -832,7 +872,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/special/anime-gallery",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         }
       ],
       "sources": [
@@ -867,7 +908,8 @@
         "Adventure",
         "Fantasy"
       ],
-      "posterUrl": "https://naruto-official.com/special/anime_gallery/anime-gallery4.webp"
+      "posterUrl": "https://naruto-official.com/special/anime_gallery/anime-gallery4.webp",
+      "releaseStatus": "completed"
     },
     {
       "id": "local-anime-borutonarutonextgenerations",
@@ -902,7 +944,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/anime/boruto",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "boruto-season-2",
@@ -916,7 +959,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/anime/boruto",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "boruto-season-3",
@@ -930,7 +974,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/anime/boruto",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "boruto-season-4",
@@ -944,7 +989,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/anime/boruto",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "boruto-season-5",
@@ -958,7 +1004,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/anime/boruto",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "boruto-season-6",
@@ -972,7 +1019,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/anime/boruto",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "boruto-season-7",
@@ -986,7 +1034,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/anime/boruto",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "boruto-season-8",
@@ -1000,7 +1049,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/anime/boruto",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "boruto-season-9",
@@ -1014,7 +1064,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/anime/boruto",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "boruto-season-10",
@@ -1028,7 +1079,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/anime/boruto",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "boruto-season-11",
@@ -1042,7 +1094,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/anime/boruto",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "boruto-season-12",
@@ -1056,7 +1109,8 @@
             "license": null,
             "sourceUrl": "https://naruto-official.com/en/anime/boruto",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         }
       ],
       "sources": [
@@ -1091,7 +1145,8 @@
         "Adventure",
         "Fantasy"
       ],
-      "posterUrl": "https://naruto-official.com/anime/series/boruto_visual.webp"
+      "posterUrl": "https://naruto-official.com/anime/series/boruto_visual.webp",
+      "releaseStatus": "completed"
     },
     {
       "id": "local-anime-detectiveconan",
@@ -1126,7 +1181,8 @@
             "license": null,
             "sourceUrl": "https://www.ytv.co.jp/conan30/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "detective-conan-season-2",
@@ -1140,7 +1196,8 @@
             "license": null,
             "sourceUrl": "https://www.ytv.co.jp/conan30/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "detective-conan-season-3",
@@ -1154,7 +1211,8 @@
             "license": null,
             "sourceUrl": "https://www.ytv.co.jp/conan30/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "detective-conan-season-4",
@@ -1168,7 +1226,8 @@
             "license": null,
             "sourceUrl": "https://www.ytv.co.jp/conan30/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "detective-conan-season-5",
@@ -1182,7 +1241,8 @@
             "license": null,
             "sourceUrl": "https://www.ytv.co.jp/conan30/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "detective-conan-season-6",
@@ -1196,7 +1256,8 @@
             "license": null,
             "sourceUrl": "https://www.ytv.co.jp/conan30/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "detective-conan-season-7",
@@ -1210,7 +1271,8 @@
             "license": null,
             "sourceUrl": "https://www.ytv.co.jp/conan30/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "detective-conan-season-8",
@@ -1224,7 +1286,8 @@
             "license": null,
             "sourceUrl": "https://www.ytv.co.jp/conan30/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "detective-conan-season-9",
@@ -1238,7 +1301,8 @@
             "license": null,
             "sourceUrl": "https://www.ytv.co.jp/conan30/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "detective-conan-season-10",
@@ -1252,7 +1316,8 @@
             "license": null,
             "sourceUrl": "https://www.ytv.co.jp/conan30/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "detective-conan-season-11",
@@ -1266,7 +1331,8 @@
             "license": null,
             "sourceUrl": "https://www.ytv.co.jp/conan30/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "detective-conan-season-12",
@@ -1280,7 +1346,8 @@
             "license": null,
             "sourceUrl": "https://www.ytv.co.jp/conan30/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "detective-conan-season-13",
@@ -1294,7 +1361,8 @@
             "license": null,
             "sourceUrl": "https://www.ytv.co.jp/conan30/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "detective-conan-season-14",
@@ -1308,7 +1376,8 @@
             "license": null,
             "sourceUrl": "https://www.ytv.co.jp/conan30/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "detective-conan-season-15",
@@ -1322,7 +1391,8 @@
             "license": null,
             "sourceUrl": "https://www.ytv.co.jp/conan30/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "detective-conan-season-16",
@@ -1336,7 +1406,8 @@
             "license": null,
             "sourceUrl": "https://www.ytv.co.jp/conan30/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "detective-conan-season-17",
@@ -1350,7 +1421,8 @@
             "license": null,
             "sourceUrl": "https://www.ytv.co.jp/conan30/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "detective-conan-season-18",
@@ -1364,7 +1436,8 @@
             "license": null,
             "sourceUrl": "https://www.ytv.co.jp/conan30/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "detective-conan-season-19",
@@ -1378,7 +1451,8 @@
             "license": null,
             "sourceUrl": "https://www.ytv.co.jp/conan30/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "detective-conan-season-20",
@@ -1392,7 +1466,8 @@
             "license": null,
             "sourceUrl": "https://www.ytv.co.jp/conan30/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "detective-conan-season-21",
@@ -1406,7 +1481,8 @@
             "license": null,
             "sourceUrl": "https://www.ytv.co.jp/conan30/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "detective-conan-season-22",
@@ -1420,7 +1496,8 @@
             "license": null,
             "sourceUrl": "https://www.ytv.co.jp/conan30/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "detective-conan-season-23",
@@ -1434,7 +1511,8 @@
             "license": null,
             "sourceUrl": "https://www.ytv.co.jp/conan30/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "detective-conan-season-24",
@@ -1448,7 +1526,8 @@
             "license": null,
             "sourceUrl": "https://www.ytv.co.jp/conan30/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "detective-conan-season-25",
@@ -1462,7 +1541,8 @@
             "license": null,
             "sourceUrl": "https://www.ytv.co.jp/conan30/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "detective-conan-season-26",
@@ -1476,7 +1556,8 @@
             "license": null,
             "sourceUrl": "https://www.ytv.co.jp/conan30/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "detective-conan-season-27",
@@ -1490,7 +1571,8 @@
             "license": null,
             "sourceUrl": "https://www.ytv.co.jp/conan30/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "detective-conan-season-28",
@@ -1504,7 +1586,8 @@
             "license": null,
             "sourceUrl": "https://www.ytv.co.jp/conan30/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "detective-conan-season-29",
@@ -1518,7 +1601,8 @@
             "license": null,
             "sourceUrl": "https://www.ytv.co.jp/conan30/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "detective-conan-season-30",
@@ -1532,7 +1616,8 @@
             "license": null,
             "sourceUrl": "https://www.ytv.co.jp/conan30/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "detective-conan-season-31",
@@ -1546,7 +1631,8 @@
             "license": null,
             "sourceUrl": "https://www.ytv.co.jp/conan30/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "airing"
         }
       ],
       "sources": [
@@ -1580,7 +1666,8 @@
         "Crime",
         "Comedy"
       ],
-      "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png"
+      "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png",
+      "releaseStatus": "airing"
     },
     {
       "id": "local-anime-bleach",
@@ -1615,7 +1702,8 @@
             "license": null,
             "sourceUrl": "https://en.wikipedia.org/wiki/Bleach_season_1",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "bleach-season-2",
@@ -1629,7 +1717,8 @@
             "license": null,
             "sourceUrl": "https://en.wikipedia.org/wiki/Bleach_season_2",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "bleach-season-3",
@@ -1643,7 +1732,8 @@
             "license": null,
             "sourceUrl": "https://en.wikipedia.org/wiki/Bleach_season_3",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "bleach-season-4",
@@ -1657,7 +1747,8 @@
             "license": null,
             "sourceUrl": "https://www.collectorsanime.com/bleach4dvd.html",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "bleach-season-5",
@@ -1671,7 +1762,8 @@
             "license": null,
             "sourceUrl": "https://en.wikipedia.org/wiki/Bleach_season_5",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "bleach-season-6",
@@ -1685,7 +1777,8 @@
             "license": null,
             "sourceUrl": "https://thetvdb.com/series/bleach/seasons/official/6",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "bleach-season-7",
@@ -1699,7 +1792,8 @@
             "license": null,
             "sourceUrl": "https://thetvdb.com/series/bleach/seasons/official/7",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "bleach-season-8",
@@ -1713,7 +1807,8 @@
             "license": null,
             "sourceUrl": "https://en.wikipedia.org/wiki/Bleach_season_8",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "bleach-season-9",
@@ -1727,7 +1822,8 @@
             "license": null,
             "sourceUrl": "https://www.smeonline.it/sp/260142900513",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "bleach-season-10",
@@ -1741,7 +1837,8 @@
             "license": null,
             "sourceUrl": "https://www.justwatch.com/us/tv-show/bleach/season-10",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "bleach-season-11",
@@ -1755,7 +1852,8 @@
             "license": null,
             "sourceUrl": "https://www.neowing.co.jp/product/ANSB-2955",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "bleach-season-12",
@@ -1769,7 +1867,8 @@
             "license": null,
             "sourceUrl": "https://thetvdb.com/series/bleach/seasons/official/12",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "bleach-season-13",
@@ -1783,7 +1882,8 @@
             "license": null,
             "sourceUrl": "https://www.cede.ch/en/movies/?aid=18225549&view=detail",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "bleach-season-14",
@@ -1797,7 +1897,8 @@
             "license": null,
             "sourceUrl": "https://thetvdb.com/series/bleach/seasons/official/14",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "bleach-season-15",
@@ -1811,7 +1912,8 @@
             "license": null,
             "sourceUrl": "https://www.zavvi.ie/dvd/bleach-series-15-part-1-episodes-317-329/11088299.html",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "bleach-season-16",
@@ -1825,7 +1927,8 @@
             "license": null,
             "sourceUrl": "https://www.animebluray.co.uk/Home/Product/109",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         }
       ],
       "sources": [
@@ -1866,7 +1969,8 @@
         "Adventure",
         "Supernatural"
       ],
-      "posterUrl": "https://image.tmdb.org/t/p/original/ldLzOgDlAeoX3NgyhFQI1H3MXGk.jpg"
+      "posterUrl": "https://image.tmdb.org/t/p/original/ldLzOgDlAeoX3NgyhFQI1H3MXGk.jpg",
+      "releaseStatus": "completed"
     },
     {
       "id": "local-anime-bleachthousandyearbloodwar",
@@ -1901,7 +2005,8 @@
             "license": null,
             "sourceUrl": "https://www.walmart.com/ip/Bleach-Thousand-Year-Blood-War-Part-1-Blu-ray/5226693745",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "bleach-tybw-part-2",
@@ -1915,7 +2020,8 @@
             "license": null,
             "sourceUrl": "https://www.walmart.com/ip/8995167162",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "bleach-tybw-part-3",
@@ -1929,7 +2035,8 @@
             "license": null,
             "sourceUrl": "https://bleach-anime.com/special/gallery/",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "bleach-tybw-part-4",
@@ -1943,7 +2050,8 @@
             "license": null,
             "sourceUrl": "https://bleach-anime.com/en/story/story-4th.html",
             "permissionEvidence": null
-          }
+          },
+          "releaseStatus": "completed"
         }
       ],
       "sources": [
@@ -1984,7 +2092,8 @@
         "Adventure",
         "Supernatural"
       ],
-      "posterUrl": "https://prcdn.freetls.fastly.net/release_image/2734/1471/2734-1471-5ebee0a74437fc01ddb16a6b89283643-1280x1809.jpg?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950"
+      "posterUrl": "https://prcdn.freetls.fastly.net/release_image/2734/1471/2734-1471-5ebee0a74437fc01ddb16a6b89283643-1280x1809.jpg?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "releaseStatus": "completed"
     },
     {
       "id": "local-anime-dragonball",
@@ -2025,7 +2134,8 @@
         "Comedy",
         "Fantasy"
       ],
-      "posterUrl": "https://en.dragon-ball-official.com/assets/img/anime_1.jpg"
+      "posterUrl": "https://en.dragon-ball-official.com/assets/img/anime_1.jpg",
+      "releaseStatus": "completed"
     },
     {
       "id": "local-anime-dragonballz",
@@ -2066,7 +2176,8 @@
         "Fantasy",
         "Martial Arts"
       ],
-      "posterUrl": "https://en.dragon-ball-official.com/assets/img/anime_2.jpg"
+      "posterUrl": "https://en.dragon-ball-official.com/assets/img/anime_2.jpg",
+      "releaseStatus": "completed"
     },
     {
       "id": "local-anime-dragonballsuper",
@@ -2107,7 +2218,8 @@
         "Fantasy",
         "Martial Arts"
       ],
-      "posterUrl": "https://en.dragon-ball-official.com/assets/img/anime_5.jpg"
+      "posterUrl": "https://en.dragon-ball-official.com/assets/img/anime_5.jpg",
+      "releaseStatus": "completed"
     },
     {
       "id": "local-anime-pokmon",
@@ -2142,7 +2254,8 @@
             "sourceUrl": "https://www.justwatch.com/cz/serial/pokemon/rada-1",
             "status": "third_party_catalogue_or_release_artwork",
             "license": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "pokemon-season-2",
@@ -2156,7 +2269,8 @@
             "sourceUrl": "https://www.justwatch.com/ca/tv-show/pokemon/season-2",
             "status": "third_party_catalogue_or_release_artwork",
             "license": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "pokemon-season-3",
@@ -2170,7 +2284,8 @@
             "sourceUrl": "https://www.justwatch.com/us/tv-show/pokemon/season-3",
             "status": "third_party_catalogue_or_release_artwork",
             "license": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "pokemon-season-4",
@@ -2184,7 +2299,8 @@
             "sourceUrl": "https://www.justwatch.com/fr/serie/pokemon/saison-4",
             "status": "third_party_catalogue_or_release_artwork",
             "license": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "pokemon-season-5",
@@ -2198,7 +2314,8 @@
             "sourceUrl": "https://thetvdb.com/series/pokemon/seasons/regional/5",
             "status": "third_party_catalogue_or_release_artwork",
             "license": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "pokemon-season-6",
@@ -2212,7 +2329,8 @@
             "sourceUrl": "https://www.themoviedb.org/tv/60572/season/6",
             "status": "third_party_catalogue_or_release_artwork",
             "license": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "pokemon-season-7",
@@ -2226,7 +2344,8 @@
             "sourceUrl": "https://thetvdb.com/series/pokemon/seasons/dvd/7",
             "status": "third_party_catalogue_or_release_artwork",
             "license": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "pokemon-season-8",
@@ -2240,7 +2359,8 @@
             "sourceUrl": "https://www.themoviedb.org/tv/60572/season/8/images/posters",
             "status": "third_party_catalogue_or_release_artwork",
             "license": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "pokemon-season-9",
@@ -2254,7 +2374,8 @@
             "sourceUrl": "https://www.justwatch.com/in/tv-show/pokemon/season-9",
             "status": "third_party_catalogue_or_release_artwork",
             "license": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "pokemon-season-10",
@@ -2268,7 +2389,8 @@
             "sourceUrl": "https://watch.pokemon.com/en-gb/player.html?id=8a08334be8714241b5b7476712e8ee6e",
             "status": "third_party_catalogue_or_release_artwork",
             "license": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "pokemon-season-11",
@@ -2282,7 +2404,8 @@
             "sourceUrl": "https://www.pocketmonsters.net/dvd/view/1117",
             "status": "third_party_catalogue_or_release_artwork",
             "license": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "pokemon-season-12",
@@ -2296,7 +2419,8 @@
             "sourceUrl": "https://www.justwatch.com/us/tv-show/pokemon/season-12",
             "status": "third_party_catalogue_or_release_artwork",
             "license": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "pokemon-season-13",
@@ -2310,7 +2434,8 @@
             "sourceUrl": "https://www.justwatch.com/in/tv-show/pokemon/season-13",
             "status": "third_party_catalogue_or_release_artwork",
             "license": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "pokemon-season-14",
@@ -2324,7 +2449,8 @@
             "sourceUrl": "https://watch.plex.tv/show/pokemon/season/14",
             "status": "third_party_catalogue_or_release_artwork",
             "license": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "pokemon-season-15",
@@ -2338,7 +2464,8 @@
             "sourceUrl": "https://www.thetvdb.com/series/pokemon/seasons/dvd/15",
             "status": "third_party_catalogue_or_release_artwork",
             "license": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "pokemon-season-16",
@@ -2352,7 +2479,8 @@
             "sourceUrl": "https://www.themoviedb.org/tv/60572/season/16/images/posters",
             "status": "third_party_catalogue_or_release_artwork",
             "license": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "pokemon-season-17",
@@ -2366,7 +2494,8 @@
             "sourceUrl": "https://www.justwatch.com/fr/serie/pokemon/saison-17",
             "status": "third_party_catalogue_or_release_artwork",
             "license": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "pokemon-season-18",
@@ -2380,7 +2509,8 @@
             "sourceUrl": "https://www.imdb.com/title/tt12987648/",
             "status": "third_party_catalogue_or_release_artwork",
             "license": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "pokemon-season-19",
@@ -2394,7 +2524,8 @@
             "sourceUrl": "https://www.justwatch.com/us/tv-show/pokemon/season-19",
             "status": "third_party_catalogue_or_release_artwork",
             "license": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "pokemon-season-20",
@@ -2408,7 +2539,8 @@
             "sourceUrl": "https://www.pokemon.com/tv/",
             "status": "official_pokemon_tv_artwork",
             "license": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "pokemon-season-21",
@@ -2422,7 +2554,8 @@
             "sourceUrl": "https://www.pokemon.com/tv/",
             "status": "official_pokemon_tv_artwork",
             "license": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "pokemon-season-22",
@@ -2436,7 +2569,8 @@
             "sourceUrl": "https://www.pokemon.com/tv/",
             "status": "official_pokemon_tv_artwork",
             "license": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "pokemon-season-23",
@@ -2450,7 +2584,8 @@
             "sourceUrl": "https://www.pokemon.com/tv/",
             "status": "official_pokemon_tv_artwork",
             "license": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "pokemon-season-24",
@@ -2464,7 +2599,8 @@
             "sourceUrl": "https://watch.pokemon.com/en-us/player.html?id=cc5e347d6cd94958ae391472eca24e89",
             "status": "official_pokemon_tv_artwork",
             "license": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "pokemon-season-25",
@@ -2478,7 +2614,8 @@
             "sourceUrl": "https://www.pokemon.com/tv/",
             "status": "official_pokemon_tv_artwork",
             "license": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "pokemon-season-26",
@@ -2492,7 +2629,8 @@
             "sourceUrl": "https://www.rottentomatoes.com/tv/pokemon_horizons_the_series/s01",
             "status": "season_promotional_artwork",
             "license": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "pokemon-season-27",
@@ -2506,7 +2644,8 @@
             "sourceUrl": "https://archives.bulbagarden.net/wiki/File:Horizons_S02_poster_3.png",
             "status": "season_promotional_artwork",
             "license": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "pokemon-season-28",
@@ -2520,7 +2659,8 @@
             "sourceUrl": "https://archives.bulbagarden.net/wiki/File:Horizons_S03_poster_2.jpg",
             "status": "season_promotional_artwork",
             "license": null
-          }
+          },
+          "releaseStatus": "completed"
         },
         {
           "id": "pokemon-season-29",
@@ -2536,7 +2676,8 @@
             "sourceUrl": "https://press.pokemon.com/en-NZ/releases/Pokemon-Horizons-The-Series-to-Return-for-Fourth-Season",
             "status": "season_promotional_artwork",
             "license": null
-          }
+          },
+          "releaseStatus": "completed"
         }
       ],
       "sources": [
@@ -2557,7 +2698,8 @@
         "Comedy",
         "Fantasy"
       ],
-      "posterUrl": "https://www.tv-tokyo.co.jp/anime/pocketmonster2023/images/top/kv8.jpg"
+      "posterUrl": "https://www.tv-tokyo.co.jp/anime/pocketmonster2023/images/top/kv8.jpg",
+      "releaseStatus": "airing"
     },
     {
       "id": "local-anime-fairytail",
@@ -3083,7 +3225,8 @@
         "Comedy",
         "Sci-Fi"
       ],
-      "posterUrl": "https://img.sunrise-inc.co.jp/images/2026/03/thm_202603291124160638.jpg"
+      "posterUrl": "https://img.sunrise-inc.co.jp/images/2026/03/thm_202603291124160638.jpg",
+      "releaseStatus": "completed"
     },
     {
       "id": "local-anime-myheroacademia",
@@ -3123,7 +3266,8 @@
         "Adventure",
         "Superhero"
       ],
-      "posterUrl": "https://tohoanimationstore.us/cdn/shop/files/Hero-1200x800-Blog_Banner_MHA_10th_Anniversary.jpg?v=1775598720&width=1920"
+      "posterUrl": "https://tohoanimationstore.us/cdn/shop/files/Hero-1200x800-Blog_Banner_MHA_10th_Anniversary.jpg?v=1775598720&width=1920",
+      "releaseStatus": "completed"
     },
     {
       "id": "local-anime-attackontitan",
@@ -3170,7 +3314,8 @@
         "Fantasy",
         "Post-Apocalyptic"
       ],
-      "posterUrl": "https://images.animageplus.jp/articles/34000/34807/OG/3a3dd1cdcb1c0ca8dad079ab93b6f101.jpg"
+      "posterUrl": "https://images.animageplus.jp/articles/34000/34807/OG/3a3dd1cdcb1c0ca8dad079ab93b6f101.jpg",
+      "releaseStatus": "completed"
     },
     {
       "id": "local-anime-demonslayerkimetsunoyaiba",
@@ -3216,7 +3361,8 @@
         "Adventure",
         "Dark Fantasy"
       ],
-      "posterUrl": "https://image.tmdb.org/t/p/original/4oy1X4QDgwxmUycIxU7T2VrQkIr.jpg"
+      "posterUrl": "https://image.tmdb.org/t/p/original/4oy1X4QDgwxmUycIxU7T2VrQkIr.jpg",
+      "releaseStatus": "upcoming"
     },
     {
       "id": "local-anime-jujutsukaisen",
@@ -3262,7 +3408,8 @@
         "Dark Fantasy",
         "Supernatural"
       ],
-      "posterUrl": "https://animeanime.jp/imgs/zoom/400458.jpg"
+      "posterUrl": "https://animeanime.jp/imgs/zoom/400458.jpg",
+      "releaseStatus": "upcoming"
     },
     {
       "id": "local-anime-haikyu",
@@ -3308,7 +3455,8 @@
         "Drama",
         "Sports"
       ],
-      "posterUrl": "https://image.tmdb.org/t/p/original/h0bVEP8doITKTfrkEhzgGesYuQz.jpg"
+      "posterUrl": "https://image.tmdb.org/t/p/original/h0bVEP8doITKTfrkEhzgGesYuQz.jpg",
+      "releaseStatus": "upcoming"
     },
     {
       "id": "local-anime-fullmetalalchemistbrotherhood",
@@ -3355,7 +3503,8 @@
         "Drama",
         "Fantasy"
       ],
-      "posterUrl": "https://image.tmdb.org/t/p/original/dzSALlMy3Mss6kPMjvf4Sl4pAtR.jpg"
+      "posterUrl": "https://image.tmdb.org/t/p/original/dzSALlMy3Mss6kPMjvf4Sl4pAtR.jpg",
+      "releaseStatus": "completed"
     },
     {
       "id": "local-anime-swordartonline",
@@ -3403,7 +3552,8 @@
         "Romance",
         "Science Fiction"
       ],
-      "posterUrl": "https://rascal.pl/pics/Plakaty/Sword-Art-Online-SAO-2012-Recenzja-Anime-Rascal-pl.jpg"
+      "posterUrl": "https://rascal.pl/pics/Plakaty/Sword-Art-Online-SAO-2012-Recenzja-Anime-Rascal-pl.jpg",
+      "releaseStatus": "upcoming"
     },
     {
       "id": "local-anime-onepunchman",
@@ -3444,7 +3594,8 @@
         "Science Fiction",
         "Superhero"
       ],
-      "posterUrl": "https://onepunchman-anime.net/news/wp-content/uploads/2026/10/10f7f073197f6d26ac88d6b3ae17f992-566x800.png"
+      "posterUrl": "https://onepunchman-anime.net/news/wp-content/uploads/2026/10/10f7f073197f6d26ac88d6b3ae17f992-566x800.png",
+      "releaseStatus": "upcoming"
     },
     {
       "id": "local-anime-tokyoghoul",
@@ -3490,7 +3641,8 @@
         "Horror",
         "Supernatural"
       ],
-      "posterUrl": "https://image.tmdb.org/t/p/original/5XBk7T4NsGeN9RG39y2nU6gRWQl.jpg"
+      "posterUrl": "https://image.tmdb.org/t/p/original/5XBk7T4NsGeN9RG39y2nU6gRWQl.jpg",
+      "releaseStatus": "completed"
     },
     {
       "id": "local-anime-rezerostartinglifeinanotherworld",
@@ -3537,7 +3689,8 @@
         "Fantasy",
         "Thriller"
       ],
-      "posterUrl": "https://pbs.twimg.com/media/G-4Yk1hWoAArfPG.jpg"
+      "posterUrl": "https://pbs.twimg.com/media/G-4Yk1hWoAArfPG.jpg",
+      "releaseStatus": "completed"
     },
     {
       "id": "local-anime-deathnote",
@@ -3578,7 +3731,8 @@
         "Supernatural",
         "Thriller"
       ],
-      "posterUrl": "https://bessatsu.com/gallery/cover/bx1535-kUgkcrfOrkUM.jpg"
+      "posterUrl": "https://bessatsu.com/gallery/cover/bx1535-kUgkcrfOrkUM.jpg",
+      "releaseStatus": "completed"
     },
     {
       "id": "local-anime-steinsgate",
@@ -3619,7 +3773,8 @@
         "Science Fiction",
         "Thriller"
       ],
-      "posterUrl": "https://kadokawa-animation.jp/wp-content/uploads/2026/04/4007601.jpg"
+      "posterUrl": "https://kadokawa-animation.jp/wp-content/uploads/2026/04/4007601.jpg",
+      "releaseStatus": "completed"
     },
     {
       "id": "local-anime-codegeass",
@@ -3660,7 +3815,8 @@
         "Mecha",
         "Science Fiction"
       ],
-      "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/256_main.jpg"
+      "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/256_main.jpg",
+      "releaseStatus": "completed"
     },
     {
       "id": "local-anime-yourlieinapril",
@@ -3707,7 +3863,8 @@
         "Romance",
         "Slice of Life"
       ],
-      "posterUrl": "https://prcdn.freetls.fastly.net/release_image/1719/6118/1719-6118-7df2a890176d5f365599e0d160f4bf96-1080x1521.jpg?auto=webp&fit=bounds&format=jpeg&height=1260&width=2400"
+      "posterUrl": "https://prcdn.freetls.fastly.net/release_image/1719/6118/1719-6118-7df2a890176d5f365599e0d160f4bf96-1080x1521.jpg?auto=webp&fit=bounds&format=jpeg&height=1260&width=2400",
+      "releaseStatus": "completed"
     },
     {
       "id": "local-anime-mobpsycho100",
@@ -3747,7 +3904,8 @@
         "Comedy",
         "Supernatural"
       ],
-      "posterUrl": "https://mobpsycho100.com/wp-content/uploads/2026/05/img_kv_10thanniv.jpg"
+      "posterUrl": "https://mobpsycho100.com/wp-content/uploads/2026/05/img_kv_10thanniv.jpg",
+      "releaseStatus": "completed"
     },
     {
       "id": "local-anime-chainsawman",
@@ -3794,7 +3952,8 @@
         "Horror",
         "Supernatural"
       ],
-      "posterUrl": "https://image.tmdb.org/t/p/original/wYZmuYFgXJdT1OECKqrj16Wc7m0.jpg"
+      "posterUrl": "https://image.tmdb.org/t/p/original/wYZmuYFgXJdT1OECKqrj16Wc7m0.jpg",
+      "releaseStatus": "upcoming"
     },
     {
       "id": "local-anime-vinlandsaga",
@@ -3841,7 +4000,8 @@
         "Drama",
         "Historical"
       ],
-      "posterUrl": "https://flxt.tmsimg.com/assets/p17127060_b_v8_aa.jpg"
+      "posterUrl": "https://flxt.tmsimg.com/assets/p17127060_b_v8_aa.jpg",
+      "releaseStatus": "completed"
     },
     {
       "id": "local-anime-drstone",
@@ -3881,7 +4041,8 @@
         "Comedy",
         "Science Fiction"
       ],
-      "posterUrl": "https://dr-stone.jp/wp-content/themes/dr-stone-4th/assets/img/special/gallery/hero01_thumb.jpg"
+      "posterUrl": "https://dr-stone.jp/wp-content/themes/dr-stone-4th/assets/img/special/gallery/hero01_thumb.jpg",
+      "releaseStatus": "upcoming"
     },
     {
       "id": "local-anime-theapothecarydiaries",
@@ -3927,7 +4088,8 @@
         "Historical",
         "Mystery"
       ],
-      "posterUrl": "https://leclaireur.fnac.com/wp-content/uploads/2025/01/carnets-de-lapothicaire-683x1024.jpg"
+      "posterUrl": "https://leclaireur.fnac.com/wp-content/uploads/2025/01/carnets-de-lapothicaire-683x1024.jpg",
+      "releaseStatus": "airing"
     }
   ]
 }
