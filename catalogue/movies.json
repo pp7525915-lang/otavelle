@@ -3661,6 +3661,370 @@
         "Adventure"
       ],
       "posterUrl": "https://d89889xojlqhy.cloudfront.net/images/editor/2025-11-07/99338bf99abc49ab9e16c8943b575d01690dd4f04b009.jpg"
+    },
+    {
+      "id": "fairy-tail-phoenix-priestess",
+      "title": "Fairy Tail the Movie: Phoenix Priestess",
+      "kind": "movie",
+      "searchTerms": [
+        "Fairy Tail the Movie: Phoenix Priestess",
+        "Fairy Tail",
+        "2012"
+      ],
+      "year": 2012,
+      "meta": "Fairy Tail Film · 2012",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-fairytail",
+      "franchiseTitle": "Fairy Tail",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.themoviedb.org/movie/135531-fairy-tail/images/posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://tv.apple.com/in/movie/fairy-tail-the-movie-phoenix-priestess/umc.cmc.2nlslzon9g2xltppj2wpyb5l3",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.themoviedb.org/movie/135531-fairy-tail/images/posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A young woman named Éclair, carrying a mysterious Phoenix Stone, seeks to recover her lost memories while Fairy Tail faces a threat that could unleash a devastating ancient power.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/a1lwhG0mmaf6APn9NyM5xdjI8nM.jpg"
+    },
+    {
+      "id": "fairy-tail-dragon-cry",
+      "title": "Fairy Tail: Dragon Cry",
+      "kind": "movie",
+      "searchTerms": [
+        "Fairy Tail: Dragon Cry",
+        "Fairy Tail",
+        "2017"
+      ],
+      "year": 2017,
+      "meta": "Fairy Tail Film · 2017",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-fairytail",
+      "franchiseTitle": "Fairy Tail",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://gaga.ne.jp/FT.DC/top.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://gaga.ne.jp/FT.DC/top.html",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://gaga.ne.jp/FT.DC/top.html",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Natsu and the Fairy Tail guild travel to the Kingdom of Stella to recover the Dragon Cry, a powerful staff whose magic could bring hope—or destruction.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://gaga.ne.jp/FT.DC/common/img/top/main_pc.png"
+    },
+    {
+      "id": "hunter-x-hunter-phantom-rouge",
+      "title": "Hunter × Hunter: Phantom Rouge",
+      "kind": "movie",
+      "searchTerms": [
+        "Hunter × Hunter: Phantom Rouge",
+        "Hunter × Hunter",
+        "2013"
+      ],
+      "year": 2013,
+      "meta": "Hunter × Hunter Film · 2013",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-hunterxhunter",
+      "franchiseTitle": "Hunter × Hunter",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.primevideo.com/-/pt/detail/Hunter-x-Hunter-The-Movie-1-Phantom-Rouge/0QT8T4R1AA89MXU8T6MR5DIAA2",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://jfdb.jp/en/title/3552",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.primevideo.com/-/pt/detail/Hunter-x-Hunter-The-Movie-1-Phantom-Rouge/0QT8T4R1AA89MXU8T6MR5DIAA2",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Gon and Killua investigate after Kurapika's Scarlet Eyes are stolen, uncovering a new threat tied to the Phantom Troupe and Kurapika's past.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://m.media-amazon.com/images/S/pv-target-images/ea23b906e5885218815ad5f3691068012c95258c5ab8bc65bd5266e8b772bc99._UR2000%2C3000_.png"
+    },
+    {
+      "id": "hunter-x-hunter-the-last-mission",
+      "title": "Hunter × Hunter: The Last Mission",
+      "kind": "movie",
+      "searchTerms": [
+        "Hunter × Hunter: The Last Mission",
+        "Hunter × Hunter",
+        "2013"
+      ],
+      "year": 2013,
+      "meta": "Hunter × Hunter Film · 2013",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-hunterxhunter",
+      "franchiseTitle": "Hunter × Hunter",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://watch.plex.tv/movie/hunter-x-hunter-the-last-mission",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.vap.co.jp/hxh-movie/",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://watch.plex.tv/movie/hunter-x-hunter-the-last-mission",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "When a shadow organization attacks the Hunter Association and captures Netero, Gon and his friends confront a dangerous force from the Association's hidden past.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fmetadata-static.plex.tv%2F2%2Fgracenote%2F2126ca27126f72d17b3a69ce3d5a6788.jpg"
+    },
+    {
+      "id": "sword-art-online-ordinal-scale",
+      "title": "Sword Art Online the Movie: Ordinal Scale",
+      "kind": "movie",
+      "searchTerms": [
+        "Sword Art Online the Movie: Ordinal Scale",
+        "Sword Art Online",
+        "2017"
+      ],
+      "year": 2017,
+      "meta": "Sword Art Online Film · 2017",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-swordartonline",
+      "franchiseTitle": "Sword Art Online",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://discover.hubpages.com/entertainment/Film-Review-Sword-Art-Online-Ordinal-Scale",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://sao-movie.net/us/",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://discover.hubpages.com/entertainment/Film-Review-Sword-Art-Online-Ordinal-Scale",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A new augmented-reality game called Ordinal Scale becomes dangerously real when Kirito and his friends discover that its battles are connected to a threat from Aincrad.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://images.saymedia-content.com/.image/t_share/MTc1MTEwOTYzMzcwOTkyNzM1/film-review-sword-art-online-ordinal-scale.png"
+    },
+    {
+      "id": "sword-art-online-progressive-aria",
+      "title": "Sword Art Online the Movie -Progressive-: Aria of a Starless Night",
+      "kind": "movie",
+      "searchTerms": [
+        "Sword Art Online the Movie -Progressive-: Aria of a Starless Night",
+        "Sword Art Online",
+        "2021"
+      ],
+      "year": 2021,
+      "meta": "Sword Art Online Film · 2021",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-swordartonline",
+      "franchiseTitle": "Sword Art Online",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_the_Movie_-Progressive-_Aria_of_a_Starless_Night",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://saop-anime.com/aria/",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_the_Movie_-Progressive-_Aria_of_a_Starless_Night",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Retelling the beginning of the Aincrad death game through Asuna's perspective, the film follows her first steps into Sword Art Online and her meeting with Kirito.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/swordartonline/images/f/f3/Aria_of_a_Starless_Night_Poster_Main_Visual.png/revision/latest/scale-to-width-down/1200?cb=20250504095508"
+    },
+    {
+      "id": "sword-art-online-progressive-scherzo",
+      "title": "Sword Art Online the Movie -Progressive-: Scherzo of Deep Night",
+      "kind": "movie",
+      "searchTerms": [
+        "Sword Art Online the Movie -Progressive-: Scherzo of Deep Night",
+        "Sword Art Online",
+        "2022"
+      ],
+      "year": 2022,
+      "meta": "Sword Art Online Film · 2022",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-swordartonline",
+      "franchiseTitle": "Sword Art Online",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.hoyts.co.nz/movies/sword-art-online-progressive-scherzo-of-deep-night",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://saop-anime.com/",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.hoyts.co.nz/movies/sword-art-online-progressive-scherzo-of-deep-night",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Asuna and Kirito venture deeper into Aincrad's fifth floor, where rival guilds and a dangerous dungeon threaten to turn their progress into a deadly conflict.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://imgix.hoyts.com.au/mx/posters/nz/sword-art-online-progressive---scherzo-of-deep-night-fec509a0.jpg"
     }
   ]
 }
