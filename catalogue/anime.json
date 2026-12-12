@@ -3811,15 +3811,56 @@
           "type": "official",
           "url": "https://demonslayer-anime.com/",
           "fields": [
-            "description",
-            "genres"
+            "arcs_and_release_order"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://demonslayer-anime.com/blu-ray/index.html",
+          "fields": [
+            "episode_counts"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://demonslayer-anime.com/risshihen/",
+          "fields": [
+            "unwavering_resolve_poster"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://demonslayer-anime.com/mugentrainarc/",
+          "fields": [
+            "mugen_train_tv_poster"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://demonslayer-anime.com/eda/",
+          "fields": [
+            "entertainment_district_poster"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://demonslayer-anime.com/sva/",
+          "fields": [
+            "swordsmith_village_poster"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://demonslayer-anime.com/hta/",
+          "fields": [
+            "hashira_training_poster"
           ]
         },
         {
           "type": "third_party",
-          "url": "https://www.themoviedb.org/tv/85937/images/posters",
+          "url": "https://www.animesparks.blog/tools/anime-watch-order/demon-slayer-kimetsu-no-yaiba",
           "fields": [
-            "poster"
+            "episode_counts"
           ]
         }
       ],
@@ -3863,10 +3904,38 @@
           ]
         },
         {
-          "type": "third_party",
-          "url": "https://animeanime.jp/article/2021/04/12/60720.html",
+          "type": "official",
+          "url": "https://jujutsukaisen.jp/news/20200525_01.php",
           "fields": [
-            "poster"
+            "season_1_poster"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://jujutsukaisen.jp/news/20230324_01.php",
+          "fields": [
+            "season_2_poster"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://jujutsukaisen.jp/news/20260109_04.php",
+          "fields": [
+            "season_3_poster"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://jujutsukaisen.jp/news/20260619_01.php",
+          "fields": [
+            "season_4_announcement"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://thetvdb.com/series/jujutsu-kaisen",
+          "fields": [
+            "episode_counts"
           ]
         }
       ],
@@ -3905,15 +3974,42 @@
           "type": "official",
           "url": "https://haikyu.jp/",
           "fields": [
-            "description",
-            "genres"
+            "four_tv_seasons"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://haikyu.jp/season1/",
+          "fields": [
+            "season_1_poster"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://haikyu.jp/season2/",
+          "fields": [
+            "season_2_poster"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://haikyu.jp/season3/",
+          "fields": [
+            "season_3_poster"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://haikyu.jp/season4/",
+          "fields": [
+            "season_4_poster"
           ]
         },
         {
           "type": "third_party",
-          "url": "https://www.themoviedb.org/tv/60863-haikyuu/images/posters",
+          "url": "https://animesensei.app/anime/haikyu",
           "fields": [
-            "poster"
+            "episode_counts"
           ]
         }
       ],
