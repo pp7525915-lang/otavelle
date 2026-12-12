@@ -15,15 +15,39 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "third_party_poster_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://www.themoviedb.org/movie/372058-your-name/images/posters",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://gkids.com/films/your-name/",
+          "fields": [
+            "description",
+            "genres"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.themoviedb.org/movie/372058-your-name/images/posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "High school students Taki and Mitsuha mysteriously begin switching bodies, forming a connection that reaches across distance and time.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/q719jXXEzOoYaps6babgKnONONX.jpg"
     },
     {
       "id": "silent-voice",
@@ -38,15 +62,38 @@
       "tone": "pink",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "third_party_poster_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://movieposterdb.com/koe-no-katachi/p/01J01FFNFR39VF3MHQ04Q7QB4C",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://koenokatachi-movie.com/",
+          "fields": [
+            "description",
+            "genres"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://movieposterdb.com/koe-no-katachi/p/01J01FFNFR39VF3MHQ04Q7QB4C",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "After years of bullying a deaf classmate, Shoya Ishida grows up burdened by guilt and seeks out Shoko Nishimiya to make amends.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Coming-of-Age"
+      ],
+      "posterUrl": "https://posters.movieposterdb.com/24_06/2016/5323662/l_koe-no-katachi-movie-poster_1d9a2968.jpg?v=2"
     },
     {
       "id": "spirited-away",
@@ -61,15 +108,39 @@
       "tone": "gold",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "third_party_poster_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://www.themoviedb.org/movie/129-spirited-away/images/posters",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.ghibli.jp/works/chihiro/",
+          "fields": [
+            "description",
+            "genres"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.themoviedb.org/movie/129-spirited-away/images/posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Ten-year-old Chihiro enters a mysterious spirit world and must find the courage to save her parents and return to the human world.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Family",
+        "Fantasy"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg"
     },
     {
       "id": "suzume",
@@ -84,15 +155,39 @@
       "tone": "",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "third_party_poster_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://www.themoviedb.org/movie/916224-suzume/images/posters",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.cwfilms.jp/en/products/article/suzume.html",
+          "fields": [
+            "description",
+            "genres"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.themoviedb.org/movie/916224-suzume/images/posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Seventeen-year-old Suzume joins a mysterious young man on a journey across Japan to close doors that unleash disasters.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/vIeu8WysZrTSFb2uhPViKjX9EcC.jpg"
     },
     {
       "id": "local-movie-awhiskeraway",
@@ -107,15 +202,39 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "third_party_poster_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://www.impawards.com/intl/japan/2020/nakitai_watashi_wa_neko_o_kaburu.html",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://nakineko-movie.com/",
+          "fields": [
+            "description",
+            "genres"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.impawards.com/intl/japan/2020/nakitai_watashi_wa_neko_o_kaburu.html",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A lively girl nicknamed Muge uses a magical mask to transform into a cat and get closer to her classmate, but the boundary between her two lives begins to blur.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy",
+        "Romance"
+      ],
+      "posterUrl": "https://www.impawards.com/intl/japan/2020/posters/nakitai_watashi_wa_neko_o_kaburu.jpg"
     },
     {
       "id": "local-movie-weatheringwithyou",
@@ -130,15 +249,39 @@
       "tone": "pink",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "third_party_poster_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://www.themoviedb.org/movie/568160-weathering-with-you/images/posters",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://gkids.com/films/weathering-with-you/",
+          "fields": [
+            "description",
+            "genres"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.themoviedb.org/movie/568160-weathering-with-you/images/posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Runaway teenager Hodaka arrives in Tokyo and meets Hina, a girl with the extraordinary ability to clear the rain and bring out the sunshine.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/qgrk7r1fV4IjuoeiGS5HOhXNdLJ.jpg"
     },
     {
       "id": "local-movie-theboyandtheheron",
