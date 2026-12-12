@@ -7213,10 +7213,10 @@
       "franchiseId": "local-anime-detectiveconan",
       "franchiseTitle": "Detective Conan",
       "artwork": {
-        "status": "official_site_image_link",
+        "status": "third_party_poster_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://www.impawards.com/intl/japan/2026/meitantei_konan_haiwei_no_datenshi.html",
+        "sourceUrl": "https://www.scifijapan.com/news/detective-conan-fallen-angel-of-the-highwa-press-notes-and-image-gallery-from-toho",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -7239,7 +7239,7 @@
         },
         {
           "type": "reference",
-          "url": "https://www.impawards.com/intl/japan/2026/meitantei_konan_haiwei_no_datenshi.html",
+          "url": "https://www.scifijapan.com/news/detective-conan-fallen-angel-of-the-highwa-press-notes-and-image-gallery-from-toho",
           "fields": [
             "poster"
           ]
@@ -7252,7 +7252,7 @@
         "Crime",
         "Adventure"
       ],
-      "posterUrl": "https://www.impawards.com/intl/japan/2026/meitantei_konan_haiwei_no_datenshi_xlg.jpg",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BMThkZDkxNmYtNTZiZi00OGVkLTg4NzEtMWVmZWJhYzE0YTQ1XkEyXkFqcGc%40._V1_.jpg",
       "releaseStatus": "completed"
     },
     {
