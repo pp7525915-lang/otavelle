@@ -2248,6 +2248,951 @@
         "Fantasy"
       ],
       "posterUrl": "https://posters.onesheet.org/posters/modern/2010/bleach-the-movie-hell-verse-2010-us-theatrical.jpg"
+    },
+    {
+      "id": "dragon-ball-curse-of-the-blood-rubies",
+      "title": "Dragon Ball: Curse of the Blood Rubies",
+      "kind": "movie",
+      "searchTerms": [
+        "Dragon Ball: Curse of the Blood Rubies",
+        "Dragon Ball",
+        "1986"
+      ],
+      "year": 1986,
+      "meta": "Dragon Ball Film · 1986",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-dragonball",
+      "franchiseTitle": "Dragon Ball",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://toei-animation-usa.com/dragon-ball.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://toei-animation-usa.com/dragon-ball.html",
+          "fields": [
+            "title",
+            "release_year",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Goku and Bulma set out to find the Dragon Balls and confront a king whose wish threatens a peaceful kingdom.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://toei-animation-usa.com/images/dragonBall/MOVIES/dragonBall/dragonBall1.jpg"
+    },
+    {
+      "id": "dragon-ball-sleeping-princess",
+      "title": "Dragon Ball: Sleeping Beauty in Devil Castle",
+      "kind": "movie",
+      "searchTerms": [
+        "Dragon Ball: Sleeping Beauty in Devil Castle",
+        "Dragon Ball",
+        "1987"
+      ],
+      "year": 1987,
+      "meta": "Dragon Ball Film · 1987",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-dragonball",
+      "franchiseTitle": "Dragon Ball",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://toei-animation-usa.com/dragon-ball.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://toei-animation-usa.com/dragon-ball.html",
+          "fields": [
+            "title",
+            "release_year",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Goku and Krillin undertake a dangerous test to rescue a mysterious princess held in Lucifer's castle.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://toei-animation-usa.com/images/dragonBall/MOVIES/dragonBall/dragonBall2.jpg"
+    },
+    {
+      "id": "dragon-ball-mystical-adventure",
+      "title": "Dragon Ball: Mystical Adventure",
+      "kind": "movie",
+      "searchTerms": [
+        "Dragon Ball: Mystical Adventure",
+        "Dragon Ball",
+        "1988"
+      ],
+      "year": 1988,
+      "meta": "Dragon Ball Film · 1988",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-dragonball",
+      "franchiseTitle": "Dragon Ball",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://toei-animation-usa.com/dragon-ball.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://toei-animation-usa.com/dragon-ball.html",
+          "fields": [
+            "title",
+            "release_year",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Goku and his friends become caught up in a martial arts tournament and a plot involving the Dragon Balls.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://toei-animation-usa.com/images/dragonBall/MOVIES/dragonBall/dragonBall3.jpg"
+    },
+    {
+      "id": "dragon-ball-the-path-to-power",
+      "title": "Dragon Ball: The Path to Power",
+      "kind": "movie",
+      "searchTerms": [
+        "Dragon Ball: The Path to Power",
+        "Dragon Ball",
+        "1996"
+      ],
+      "year": 1996,
+      "meta": "Dragon Ball Film · 1996",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-dragonball",
+      "franchiseTitle": "Dragon Ball",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://toei-animation-usa.com/dragon-ball.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://toei-animation-usa.com/dragon-ball.html",
+          "fields": [
+            "title",
+            "release_year",
+            "poster"
+          ]
+        }
+      ],
+      "description": "A feature-length retelling of Goku's early adventures, revisiting the discovery of the Dragon Balls and the Red Ribbon Army.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://toei-animation-usa.com/images/dragonBall/MOVIES/dragonBall/dragonBall4.jpg"
+    },
+    {
+      "id": "dragon-ball-z-dead-zone",
+      "title": "Dragon Ball Z: Dead Zone",
+      "kind": "movie",
+      "searchTerms": [
+        "Dragon Ball Z: Dead Zone",
+        "Dragon Ball Z",
+        "1989"
+      ],
+      "year": 1989,
+      "meta": "Dragon Ball Z Film · 1989",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-dragonballz",
+      "franchiseTitle": "Dragon Ball Z",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://toei-animation-usa.com/dragon-ball.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://toei-animation-usa.com/dragon-ball.html",
+          "fields": [
+            "title",
+            "release_year",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Garlic Jr. seeks immortality and kidnaps Gohan, forcing Goku and his allies to stop his plan.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://toei-animation-usa.com/images/dragonBall/MOVIES/dragonBallZ/dragonBallZ1.jpg"
+    },
+    {
+      "id": "dragon-ball-z-the-worlds-strongest",
+      "title": "Dragon Ball Z: The World's Strongest",
+      "kind": "movie",
+      "searchTerms": [
+        "Dragon Ball Z: The World's Strongest",
+        "Dragon Ball Z",
+        "1990"
+      ],
+      "year": 1990,
+      "meta": "Dragon Ball Z Film · 1990",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-dragonballz",
+      "franchiseTitle": "Dragon Ball Z",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://toei-animation-usa.com/dragon-ball.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://toei-animation-usa.com/dragon-ball.html",
+          "fields": [
+            "title",
+            "release_year",
+            "poster"
+          ]
+        }
+      ],
+      "description": "A scientist's brain is revived in a powerful body, and Goku must stop his attempt to claim the world's strongest form.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://toei-animation-usa.com/images/dragonBall/MOVIES/dragonBallZ/dragonBallZ2.jpg"
+    },
+    {
+      "id": "dragon-ball-z-the-tree-of-might",
+      "title": "Dragon Ball Z: The Tree of Might",
+      "kind": "movie",
+      "searchTerms": [
+        "Dragon Ball Z: The Tree of Might",
+        "Dragon Ball Z",
+        "1990"
+      ],
+      "year": 1990,
+      "meta": "Dragon Ball Z Film · 1990",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-dragonballz",
+      "franchiseTitle": "Dragon Ball Z",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://toei-animation-usa.com/dragon-ball.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://toei-animation-usa.com/dragon-ball.html",
+          "fields": [
+            "title",
+            "release_year",
+            "poster"
+          ]
+        }
+      ],
+      "description": "A Saiyan named Turles plants a destructive tree that drains the planet, bringing him into conflict with Goku.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://toei-animation-usa.com/images/dragonBall/MOVIES/dragonBallZ/dragonBallZ3.jpg"
+    },
+    {
+      "id": "dragon-ball-z-lord-slug",
+      "title": "Dragon Ball Z: Lord Slug",
+      "kind": "movie",
+      "searchTerms": [
+        "Dragon Ball Z: Lord Slug",
+        "Dragon Ball Z",
+        "1991"
+      ],
+      "year": 1991,
+      "meta": "Dragon Ball Z Film · 1991",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-dragonballz",
+      "franchiseTitle": "Dragon Ball Z",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://toei-animation-usa.com/dragon-ball.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://toei-animation-usa.com/dragon-ball.html",
+          "fields": [
+            "title",
+            "release_year",
+            "poster"
+          ]
+        }
+      ],
+      "description": "An ancient Namekian arrives on Earth and attempts to turn it into a new home for his forces.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://toei-animation-usa.com/images/dragonBall/MOVIES/dragonBallZ/dragonBallZ4.jpg"
+    },
+    {
+      "id": "dragon-ball-z-coolers-revenge",
+      "title": "Dragon Ball Z: Cooler's Revenge",
+      "kind": "movie",
+      "searchTerms": [
+        "Dragon Ball Z: Cooler's Revenge",
+        "Dragon Ball Z",
+        "1991"
+      ],
+      "year": 1991,
+      "meta": "Dragon Ball Z Film · 1991",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-dragonballz",
+      "franchiseTitle": "Dragon Ball Z",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://toei-animation-usa.com/dragon-ball.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://toei-animation-usa.com/dragon-ball.html",
+          "fields": [
+            "title",
+            "release_year",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Frieza's brother Cooler comes to Earth seeking revenge against Goku.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://toei-animation-usa.com/images/dragonBall/MOVIES/dragonBallZ/dragonBallZ5.jpg"
+    },
+    {
+      "id": "dragon-ball-z-the-return-of-cooler",
+      "title": "Dragon Ball Z: The Return of Cooler",
+      "kind": "movie",
+      "searchTerms": [
+        "Dragon Ball Z: The Return of Cooler",
+        "Dragon Ball Z",
+        "1992"
+      ],
+      "year": 1992,
+      "meta": "Dragon Ball Z Film · 1992",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-dragonballz",
+      "franchiseTitle": "Dragon Ball Z",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://toei-animation-usa.com/dragon-ball.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://toei-animation-usa.com/dragon-ball.html",
+          "fields": [
+            "title",
+            "release_year",
+            "poster"
+          ]
+        }
+      ],
+      "description": "A mysterious machine planet threatens New Namek, drawing Goku and Vegeta into a battle with Cooler.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://toei-animation-usa.com/images/dragonBall/MOVIES/dragonBallZ/dragonBallZ6.jpg"
+    },
+    {
+      "id": "dragon-ball-z-super-android-13",
+      "title": "Dragon Ball Z: Super Android 13!",
+      "kind": "movie",
+      "searchTerms": [
+        "Dragon Ball Z: Super Android 13!",
+        "Dragon Ball Z",
+        "1992"
+      ],
+      "year": 1992,
+      "meta": "Dragon Ball Z Film · 1992",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-dragonballz",
+      "franchiseTitle": "Dragon Ball Z",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://toei-animation-usa.com/dragon-ball.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://toei-animation-usa.com/dragon-ball.html",
+          "fields": [
+            "title",
+            "release_year",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Three androids created from Dr. Gero's data target Goku and his friends.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://toei-animation-usa.com/images/dragonBall/MOVIES/dragonBallZ/dragonBallZ7.jpg"
+    },
+    {
+      "id": "dragon-ball-z-broly-legendary-super-saiyan",
+      "title": "Dragon Ball Z: Broly – The Legendary Super Saiyan",
+      "kind": "movie",
+      "searchTerms": [
+        "Dragon Ball Z: Broly – The Legendary Super Saiyan",
+        "Dragon Ball Z",
+        "1993"
+      ],
+      "year": 1993,
+      "meta": "Dragon Ball Z Film · 1993",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-dragonballz",
+      "franchiseTitle": "Dragon Ball Z",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://toei-animation-usa.com/dragon-ball.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://toei-animation-usa.com/dragon-ball.html",
+          "fields": [
+            "title",
+            "release_year",
+            "poster"
+          ]
+        }
+      ],
+      "description": "A mysterious Saiyan's immense power emerges as Goku and the others discover the danger behind his arrival.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://toei-animation-usa.com/images/dragonBall/MOVIES/dragonBallZ/dragonBallZ8.jpg"
+    },
+    {
+      "id": "dragon-ball-z-bojack-unbound",
+      "title": "Dragon Ball Z: Bojack Unbound",
+      "kind": "movie",
+      "searchTerms": [
+        "Dragon Ball Z: Bojack Unbound",
+        "Dragon Ball Z",
+        "1993"
+      ],
+      "year": 1993,
+      "meta": "Dragon Ball Z Film · 1993",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-dragonballz",
+      "franchiseTitle": "Dragon Ball Z",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://toei-animation-usa.com/dragon-ball.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://toei-animation-usa.com/dragon-ball.html",
+          "fields": [
+            "title",
+            "release_year",
+            "poster"
+          ]
+        }
+      ],
+      "description": "A martial arts tournament becomes a battle for Earth when the space pirate Bojack and his crew are unleashed.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://toei-animation-usa.com/images/dragonBall/MOVIES/dragonBallZ/dragonBallZ9.jpg"
+    },
+    {
+      "id": "dragon-ball-z-broly-second-coming",
+      "title": "Dragon Ball Z: Broly – Second Coming",
+      "kind": "movie",
+      "searchTerms": [
+        "Dragon Ball Z: Broly – Second Coming",
+        "Dragon Ball Z",
+        "1994"
+      ],
+      "year": 1994,
+      "meta": "Dragon Ball Z Film · 1994",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-dragonballz",
+      "franchiseTitle": "Dragon Ball Z",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://toei-animation-usa.com/dragon-ball.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://toei-animation-usa.com/dragon-ball.html",
+          "fields": [
+            "title",
+            "release_year",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Broly returns to Earth, where Gohan, Goten and Trunks must face the legendary Super Saiyan.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://toei-animation-usa.com/images/dragonBall/MOVIES/dragonBallZ/dragonBallZ10.jpg"
+    },
+    {
+      "id": "dragon-ball-z-bio-broly",
+      "title": "Dragon Ball Z: Bio-Broly",
+      "kind": "movie",
+      "searchTerms": [
+        "Dragon Ball Z: Bio-Broly",
+        "Dragon Ball Z",
+        "1994"
+      ],
+      "year": 1994,
+      "meta": "Dragon Ball Z Film · 1994",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-dragonballz",
+      "franchiseTitle": "Dragon Ball Z",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://toei-animation-usa.com/dragon-ball.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://toei-animation-usa.com/dragon-ball.html",
+          "fields": [
+            "title",
+            "release_year",
+            "poster"
+          ]
+        }
+      ],
+      "description": "A bio-engineered version of Broly emerges from an experimental facility and threatens the fighters.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://toei-animation-usa.com/images/dragonBall/MOVIES/dragonBallZ/dragonBallZ11.jpg"
+    },
+    {
+      "id": "dragon-ball-z-fusion-reborn",
+      "title": "Dragon Ball Z: Fusion Reborn",
+      "kind": "movie",
+      "searchTerms": [
+        "Dragon Ball Z: Fusion Reborn",
+        "Dragon Ball Z",
+        "1995"
+      ],
+      "year": 1995,
+      "meta": "Dragon Ball Z Film · 1995",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-dragonballz",
+      "franchiseTitle": "Dragon Ball Z",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://toei-animation-usa.com/dragon-ball.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://toei-animation-usa.com/dragon-ball.html",
+          "fields": [
+            "title",
+            "release_year",
+            "poster"
+          ]
+        }
+      ],
+      "description": "A disaster in the Other World unleashes chaos, bringing Goku and Vegeta together against Janemba.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://toei-animation-usa.com/images/dragonBall/MOVIES/dragonBallZ/dragonBallZ12.jpg"
+    },
+    {
+      "id": "dragon-ball-z-wrath-of-the-dragon",
+      "title": "Dragon Ball Z: Wrath of the Dragon",
+      "kind": "movie",
+      "searchTerms": [
+        "Dragon Ball Z: Wrath of the Dragon",
+        "Dragon Ball Z",
+        "1995"
+      ],
+      "year": 1995,
+      "meta": "Dragon Ball Z Film · 1995",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-dragonballz",
+      "franchiseTitle": "Dragon Ball Z",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://toei-animation-usa.com/dragon-ball.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://toei-animation-usa.com/dragon-ball.html",
+          "fields": [
+            "title",
+            "release_year",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Goku and his friends help a mysterious musician whose story is tied to the legendary warrior Tapion.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://toei-animation-usa.com/images/dragonBall/MOVIES/dragonBallZ/dragonBallZ13.jpg"
+    },
+    {
+      "id": "dragon-ball-z-battle-of-gods",
+      "title": "Dragon Ball Z: Battle of Gods",
+      "kind": "movie",
+      "searchTerms": [
+        "Dragon Ball Z: Battle of Gods",
+        "Dragon Ball Z",
+        "2013"
+      ],
+      "year": 2013,
+      "meta": "Dragon Ball Z Film · 2013",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-dragonballz",
+      "franchiseTitle": "Dragon Ball Z",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://toei-animation-usa.com/dragon-ball.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://toei-animation-usa.com/dragon-ball.html",
+          "fields": [
+            "title",
+            "release_year",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Beerus, the God of Destruction, awakens and searches for the Super Saiyan God after sensing a new challenge.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://toei-animation-usa.com/images/dragonBall/MOVIES/dragonBallZ/dragonBallZ14.jpg"
+    },
+    {
+      "id": "dragon-ball-z-resurrection-f",
+      "title": "Dragon Ball Z: Resurrection 'F'",
+      "kind": "movie",
+      "searchTerms": [
+        "Dragon Ball Z: Resurrection 'F'",
+        "Dragon Ball Z",
+        "2015"
+      ],
+      "year": 2015,
+      "meta": "Dragon Ball Z Film · 2015",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-dragonballz",
+      "franchiseTitle": "Dragon Ball Z",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://toei-animation-usa.com/dragon-ball.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://toei-animation-usa.com/dragon-ball.html",
+          "fields": [
+            "title",
+            "release_year",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Frieza is resurrected and returns with an army to seek revenge on Goku and the defenders of Earth.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://toei-animation-usa.com/images/dragonBall/MOVIES/dragonBallZ/dragonBallZ15.jpg"
+    },
+    {
+      "id": "dragon-ball-super-broly",
+      "title": "Dragon Ball Super: Broly",
+      "kind": "movie",
+      "searchTerms": [
+        "Dragon Ball Super: Broly",
+        "Dragon Ball Super",
+        "2018"
+      ],
+      "year": 2018,
+      "meta": "Dragon Ball Super Film · 2018",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-dragonballsuper",
+      "franchiseTitle": "Dragon Ball Super",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://toei-animation-usa.com/dragon-ball.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://toei-animation-usa.com/dragon-ball.html",
+          "fields": [
+            "title",
+            "release_year",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Goku and Vegeta encounter Broly, a Saiyan whose extraordinary power leads to a monumental confrontation.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://toei-animation-usa.com/images/dragonBall/MOVIES/dragonBallSuper/dragonballsuperbroly.jpg"
+    },
+    {
+      "id": "dragon-ball-super-super-hero",
+      "title": "Dragon Ball Super: Super Hero",
+      "kind": "movie",
+      "searchTerms": [
+        "Dragon Ball Super: Super Hero",
+        "Dragon Ball Super",
+        "2022"
+      ],
+      "year": 2022,
+      "meta": "Dragon Ball Super Film · 2022",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-dragonballsuper",
+      "franchiseTitle": "Dragon Ball Super",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://toei-animation-usa.com/dragon-ball.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://toei-animation-usa.com/dragon-ball.html",
+          "fields": [
+            "title",
+            "release_year",
+            "poster"
+          ]
+        }
+      ],
+      "description": "The revived Red Ribbon Army launches a new threat, drawing Piccolo and Gohan into the fight.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://toei-animation-usa.com/images/dragonBall/MOVIES/dragonBallSuper/dragonBallsuperhero.jpg"
     }
   ]
 }
