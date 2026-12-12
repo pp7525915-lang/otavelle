@@ -6,6 +6,7 @@ function seasonProgress(id,seasonId){const p=progressFor(id);if(!p.watchedBySeas
 function saveProgress(){localStorage.setItem(STORAGE_KEY,JSON.stringify(appState.progress));updateStats();renderJourney();renderAnime();renderMovies();}
 function escapeHtml(value){return String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 function statusOf(id){return appState.progress[id]?.status||"Plan to Watch";}
+function releaseStatusBadge(status){const labels={airing:"Currently Airing",upcoming:"Upcoming",completed:"Completed"};return labels[status]?`<span class="release-status release-${status}">${labels[status]}</span>`:"";}
 function showToast(message){const el=document.getElementById("toast");el.textContent=message;el.classList.add("show");clearTimeout(showToast.timer);showToast.timer=setTimeout(()=>el.classList.remove("show"),1900);}
 function imageUrl(record){return record?.artwork?.url||record?.posterUrl||record?.imageUrl||"";}
 function posterMarkup(record,kind="anime",extra=""){const url=imageUrl(record);return `<div class="poster ${kind} ${extra}">${url?`<img src="${escapeHtml(url)}" alt="${escapeHtml(record.title||record.name||"Poster")}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:""}<span class="poster-mark" aria-hidden="true">${kind==="movie"?"✦":"✧"}</span></div>`;}
