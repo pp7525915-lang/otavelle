@@ -1247,20 +1247,20 @@
         "status": "poster_image",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://one-piece.com/news/o20190604_9277/index.html",
+        "sourceUrl": "https://www.fujitv.com/movie/onepiecestampede/",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
       "seasons": [],
       "sources": [
         {
-          "type": "official_listing",
-          "url": "https://one-piece.com/news/o20190604_9277/index.html",
+          "type": "official",
+          "url": "https://www.fujitv.com/movie/onepiecestampede/",
           "fields": [
             "title",
             "release_year",
             "poster",
-            "release_status"
+            "synopsis"
           ]
         }
       ],
@@ -1269,7 +1269,7 @@
         "Action",
         "Adventure"
       ],
-      "posterUrl": "https://hips.hearstapps.com/hmg-prod/images/once-piece-estampida-poster-1573849657.jpg"
+      "posterUrl": "https://www.fujitv.com/wp-content/uploads/2019/04/STAMPEDE_POSTER_ENG_flat.jpg"
     },
     {
       "id": "one-piece-film-red",
