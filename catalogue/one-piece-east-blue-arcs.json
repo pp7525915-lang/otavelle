@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "catalogueType": "one_piece_arc_guide",
+  "seriesId": "local-anime-onepiece",
+  "coverage": {
+    "sagaId": "east-blue-saga",
+    "episodeRange": [
+      1,
+      61
+    ],
+    "episodeNumbering": "original_tv_episode",
+    "coverageNote": "The eight entries partition every numbered East Blue TV episode from 1 through 61 exactly once. Loguetown is non-contiguous because episodes 46–47 are the adapted Buggy cover story."
+  },
+  "arcs": [
+    {
+      "id": "romance-dawn",
+      "sagaId": "east-blue-saga",
+      "title": "Romance Dawn Arc",
+      "type": "main",
+      "episodeRanges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/onepiece/images/9/90/Romance_Dawn_Arc.png/revision/latest/scale-to-width-down/268?cb=20230527232506",
+      "imageSource": "https://oneplacethreads.com/saga/east-blue-saga/"
+    },
+    {
+      "id": "orange-town",
+      "sagaId": "east-blue-saga",
+      "title": "Orange Town Arc",
+      "type": "main",
+      "episodeRanges": [
+        [
+          4,
+          8
+        ]
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/onepiece/images/5/5a/Orange_Town_Arc.png/revision/latest/scale-to-width-down/268?cb=20130206004236",
+      "imageSource": "https://oneplacethreads.com/list-of-arcs/orange-town-arc/"
+    },
+    {
+      "id": "syrup-village",
+      "sagaId": "east-blue-saga",
+      "title": "Syrup Village Arc",
+      "type": "main",
+      "episodeRanges": [
+        [
+          9,
+          18
+        ]
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/onepiece/images/b/bc/Syrup_Village_Arc.png/revision/latest/scale-to-width-down/268?cb=20140728093425",
+      "imageSource": "https://oneplacethreads.com/saga/east-blue-saga/"
+    },
+    {
+      "id": "baratie",
+      "sagaId": "east-blue-saga",
+      "title": "Baratie Arc",
+      "type": "main",
+      "episodeRanges": [
+        [
+          19,
+          30
+        ]
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b0/Baratie_Arc.png/revision/latest/scale-to-width-down/268?cb=20240615143422",
+      "imageSource": "https://oneplacethreads.com/saga/east-blue-saga/"
+    },
+    {
+      "id": "arlong-park",
+      "sagaId": "east-blue-saga",
+      "title": "Arlong Park Arc",
+      "type": "main",
+      "episodeRanges": [
+        [
+          31,
+          44
+        ]
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/onepiece/images/1/19/Arlong_Park_Arc.png/revision/latest/scale-to-width-down/268",
+      "imageSource": "https://oneplacethreads.com/saga/east-blue-saga/"
+    },
+    {
+      "id": "loguetown",
+      "sagaId": "east-blue-saga",
+      "title": "Loguetown Arc",
+      "type": "main",
+      "episodeRanges": [
+        [
+          45,
+          45
+        ],
+        [
+          48,
+          53
+        ]
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/onepiece/images/3/3f/Loguetown_Arc.png/revision/latest/scale-to-width-down/267?cb=20240720203743",
+      "imageSource": "https://oneplacethreads.com/saga/east-blue-saga/"
+    },
+    {
+      "id": "buggys-crew-adventure",
+      "sagaId": "east-blue-saga",
+      "title": "Buggy’s Crew Adventure Chronicles",
+      "type": "cover_story",
+      "episodeRanges": [
+        [
+          46,
+          47
+        ]
+      ],
+      "posterUrl": null,
+      "imageSource": "https://onepiece.fandom.com/wiki/Buggy%27s_Crew_Adventure_Chronicles"
+    },
+    {
+      "id": "warship-island",
+      "sagaId": "east-blue-saga",
+      "title": "Warship Island Arc",
+      "type": "filler",
+      "episodeRanges": [
+        [
+          54,
+          61
+        ]
+      ],
+      "posterUrl": null,
+      "imageSource": "https://onepiece.fandom.com/wiki/Warship_Island_Arc"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Crunchyroll — One Piece arcs",
+      "url": "https://www.crunchyroll.com/id/news/guides/2022/11/1/one-piece-arcs-order",
+      "supports": "East Blue story arc and filler episode grouping."
+    },
+    {
+      "name": "One Place — East Blue Saga",
+      "url": "https://oneplacethreads.com/saga/east-blue-saga/",
+      "supports": "Arc descriptions, episode ranges and image references; images hosted by One Piece Wiki/Fandom."
+    },
+    {
+      "name": "One Piece Wiki — Buggy's Crew Adventure Chronicles",
+      "url": "https://onepiece.fandom.com/wiki/Buggy%27s_Crew_Adventure_Chronicles",
+      "supports": "Episodes 46–47 and cover-story classification."
+    }
+  ],
+  "artworkNote": "Arc image references are third-party wiki-hosted images, not represented as official or open-licensed. Buggy's cover-story and Warship Island still need verified arc-specific images."
+}
