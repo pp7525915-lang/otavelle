@@ -4970,12 +4970,12 @@
           "title": "Akito the Exiled (OVA)",
           "episodeCount": 5,
           "episodeStart": 51,
-          "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/256_main.jpg",
+          "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/340_main.jpg",
           "artwork": {
             "status": "official_site_image_link",
             "creator": null,
             "license": null,
-            "sourceUrl": "https://animedb.jp/en/2026/05/21692?range=2",
+            "sourceUrl": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=340",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -5084,12 +5084,12 @@
           "title": "Moments (OVA)",
           "episodeCount": 1,
           "episodeStart": 23,
-          "posterUrl": "https://prcdn.freetls.fastly.net/release_image/1719/8178/1719-8178-d1dc646503ea1ae3a381646a600e3384-1910x2690.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+          "posterUrl": "https://www.yourlieinapril.com/assets/img/special/summary/thumbs/thumb4_1.jpg",
           "artwork": {
-            "status": "official_press_image_link",
+            "status": "official_site_image_link",
             "creator": null,
             "license": null,
-            "sourceUrl": "https://prtimes.jp/main/html/rd/p/000006118.000001719.html",
+            "sourceUrl": "https://www.yourlieinapril.com/special/",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -5185,12 +5185,12 @@
           "title": "The Spirits and Such Company Trip (OVA)",
           "episodeCount": 1,
           "episodeStart": 26,
-          "posterUrl": "https://resize.cdn.otakumode.com/full/u/ce8f68c839294fbbb362fcd5cdebfe32.jpg",
+          "posterUrl": "https://mobpsycho100.com/2nd/core_sys/images/contents/00000029/block/00000172/00000226.jpg?1633413367=",
           "artwork": {
-            "status": "third_party_catalogue_image",
+            "status": "official_site_image_link",
             "creator": null,
             "license": null,
-            "sourceUrl": "https://orderofanime.com/guide/mob-psycho-100",
+            "sourceUrl": "https://mobpsycho100.com/2nd/bluray/special.html",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -5490,12 +5490,12 @@
           "title": "Ryusui (Special)",
           "episodeCount": 1,
           "episodeStart": 36,
-          "posterUrl": "https://dr-stone.jp/wp-content/themes/dr-stone-4th/assets/img/special/gallery/hero01_thumb.jpg",
+          "posterUrl": "https://dr-stone.jp/wp-content/uploads/2023/03/img_tvspecial01.jpg",
           "artwork": {
             "status": "official_site_image_link",
             "creator": null,
             "license": null,
-            "sourceUrl": "https://dr-stone.jp/special/gallery/",
+            "sourceUrl": "https://dr-stone.jp/story/tv-special/",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
