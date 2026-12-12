@@ -4243,33 +4243,48 @@
         "Fullmetal Alchemist: Brotherhood"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 64,
       "emoji": "✦",
-      "tone": "pink",
+      "tone": "",
       "essential": true,
       "artwork": {
-        "status": "third_party_poster_reference",
+        "status": "third_party_catalogue_image",
         "creator": null,
         "license": null,
         "sourceUrl": "https://www.themoviedb.org/tv/31911-fullmetal-alchemist-brotherhood/images/posters",
         "permissionEvidence": null
       },
-      "verificationStatus": "partially_verified",
-      "seasons": [],
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "fma-brotherhood-season-1",
+          "title": "Season 1",
+          "episodeCount": 64,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/dzSALlMy3Mss6kPMjvf4Sl4pAtR.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.themoviedb.org/tv/31911-fullmetal-alchemist-brotherhood/images/posters",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
       "sources": [
         {
           "type": "official",
           "url": "https://store.aniplexusa.com/fma/",
           "fields": [
-            "description",
-            "genres"
+            "series_information"
           ]
         },
         {
           "type": "third_party",
-          "url": "https://www.themoviedb.org/tv/31911-fullmetal-alchemist-brotherhood/images/posters",
+          "url": "https://thetvdb.com/series/fullmetal-alchemist-brotherhood",
           "fields": [
-            "poster"
+            "episode_count"
           ]
         }
       ],
@@ -4291,33 +4306,94 @@
         "Sword Art Online"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 96,
       "emoji": "✦",
-      "tone": "gold",
+      "tone": "",
       "essential": true,
       "artwork": {
-        "status": "third_party_poster_reference",
+        "status": "third_party_catalogue_image",
         "creator": null,
         "license": null,
         "sourceUrl": "https://rascal.pl/en/anime-manga/sword-art-online-2012/",
         "permissionEvidence": null
       },
-      "verificationStatus": "partially_verified",
-      "seasons": [],
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "sao-season-1",
+          "title": "Season 1",
+          "episodeCount": 25,
+          "episodeStart": 1,
+          "posterUrl": "https://rascal.pl/pics/Plakaty/Sword-Art-Online-SAO-2012-Recenzja-Anime-Rascal-pl.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://rascal.pl/en/anime-manga/sword-art-online-2012/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "sao-season-2",
+          "title": "Season 2",
+          "episodeCount": 24,
+          "episodeStart": 26,
+          "posterUrl": "https://rascal.pl/pics/Plakaty/Sword-Art-Online-SAO-2012-Recenzja-Anime-Rascal-pl.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://thetvdb.com/series/sword-art-online",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "sao-alicization",
+          "title": "Alicization",
+          "episodeCount": 24,
+          "episodeStart": 50,
+          "posterUrl": "https://cdn.myanimelist.net/images/anime/1630/103417l.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://sao-alicization.com/1st/special/gallery/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "sao-war-of-underworld",
+          "title": "Alicization: War of Underworld",
+          "episodeCount": 23,
+          "episodeStart": 74,
+          "posterUrl": "https://cdn.myanimelist.net/images/anime/1630/103417l.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://sao-alicization.com/special/gallery/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
       "sources": [
         {
           "type": "official",
           "url": "https://www.swordart-online.net/",
           "fields": [
-            "description",
-            "genres"
+            "series_information"
           ]
         },
         {
           "type": "third_party",
-          "url": "https://rascal.pl/en/anime-manga/sword-art-online-2012/",
+          "url": "https://thetvdb.com/series/sword-art-online",
           "fields": [
-            "poster"
+            "season_episode_ranges",
+            "episode_counts"
           ]
         }
       ],
@@ -4330,7 +4406,7 @@
         "Science Fiction"
       ],
       "posterUrl": "https://rascal.pl/pics/Plakaty/Sword-Art-Online-SAO-2012-Recenzja-Anime-Rascal-pl.jpg",
-      "releaseStatus": "upcoming"
+      "releaseStatus": "completed"
     },
     {
       "id": "local-anime-onepunchman",
@@ -4340,27 +4416,87 @@
         "One-Punch Man"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 36,
       "emoji": "✦",
       "tone": "",
       "essential": true,
       "artwork": {
-        "status": "official_site_image_link",
+        "status": "third_party_catalogue_image",
         "creator": null,
         "license": null,
         "sourceUrl": "https://onepunchman-anime.net/news/archives/7808",
         "permissionEvidence": null
       },
-      "verificationStatus": "partially_verified",
-      "seasons": [],
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "opm-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://serializd-tmdb-images.b-cdn.net/t/p/w500/gJVaexo0CToX08AW9prtJJtVgHJ.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.serializd.com/show/One-Punch-Man-63926/season/70631/1",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "opm-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 13,
+          "posterUrl": "https://onepunchman-anime.net/news/wp-content/uploads/2026/10/10f7f073197f6d26ac88d6b3ae17f992-566x800.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://onepunchman-anime.net/news/archives/7808",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "opm-season-3",
+          "title": "Season 3",
+          "episodeCount": 12,
+          "episodeStart": 25,
+          "posterUrl": "https://onepunchman-anime.net/news/wp-content/uploads/2026/10/10f7f073197f6d26ac88d6b3ae17f992-566x800.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://onepunchman-anime.net/news/archives/7808",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "airing"
+        }
+      ],
       "sources": [
         {
           "type": "official",
-          "url": "https://onepunchman-anime.net/news/archives/7808",
+          "url": "https://onepunchman-anime.net/",
           "fields": [
-            "description",
-            "genres",
-            "poster"
+            "series_information",
+            "season_3_visual"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://thetvdb.com/series/one-punch-man",
+          "fields": [
+            "season_episode_ranges",
+            "episode_counts"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.viz.com/one-punch-man",
+          "fields": [
+            "season_3_part_2_release_window"
           ]
         }
       ],
@@ -4372,7 +4508,7 @@
         "Superhero"
       ],
       "posterUrl": "https://onepunchman-anime.net/news/wp-content/uploads/2026/10/10f7f073197f6d26ac88d6b3ae17f992-566x800.png",
-      "releaseStatus": "upcoming"
+      "releaseStatus": "airing"
     },
     {
       "id": "local-anime-tokyoghoul",
@@ -4382,32 +4518,109 @@
         "Tokyo Ghoul"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 50,
       "emoji": "✦",
-      "tone": "blue",
+      "tone": "",
       "essential": true,
       "artwork": {
-        "status": "third_party_poster_reference",
+        "status": "third_party_catalogue_image",
         "creator": null,
         "license": null,
         "sourceUrl": "https://www.themoviedb.org/tv/61374/images/posters?language=ja-JP",
         "permissionEvidence": null
       },
-      "verificationStatus": "partially_verified",
-      "seasons": [],
-      "sources": [
+      "verificationStatus": "verified",
+      "seasons": [
         {
-          "type": "third_party",
-          "url": "https://www.themoviedb.org/tv/61374/images/posters?language=ja-JP",
-          "fields": [
-            "poster"
-          ]
+          "id": "tokyo-ghoul-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/5XBk7T4NsGeN9RG39y2nU6gRWQl.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.themoviedb.org/tv/61374/images/posters?language=ja-JP",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
         },
+        {
+          "id": "tokyo-ghoul-root-a",
+          "title": "Tokyo Ghoul √A",
+          "episodeCount": 12,
+          "episodeStart": 13,
+          "posterUrl": "https://image.tmdb.org/t/p/original/5XBk7T4NsGeN9RG39y2nU6gRWQl.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.themoviedb.org/tv/61374/images/posters?language=ja-JP",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "tokyo-ghoul-re-part-1",
+          "title": "Tokyo Ghoul:re — Part 1",
+          "episodeCount": 12,
+          "episodeStart": 25,
+          "posterUrl": "https://image.tmdb.org/t/p/original/5XBk7T4NsGeN9RG39y2nU6gRWQl.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.themoviedb.org/tv/61374/season/3",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "tokyo-ghoul-re-part-2",
+          "title": "Tokyo Ghoul:re — Part 2",
+          "episodeCount": 12,
+          "episodeStart": 37,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/f9AT2GMViB5tK9UajR7AatrIqWK.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.themoviedb.org/tv/61374/season/4",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "tokyo-ghoul-ovas",
+          "title": "Specials — Jack & Pinto",
+          "episodeCount": 2,
+          "episodeStart": 49,
+          "posterUrl": "https://image.tmdb.org/t/p/original/5XBk7T4NsGeN9RG39y2nU6gRWQl.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://thetvdb.com/series/tokyo-ghoul",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
         {
           "type": "official",
           "url": "https://tokyoghoul-anime10th.jp/",
           "fields": [
-            "description"
+            "series_information"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://thetvdb.com/series/tokyo-ghoul",
+          "fields": [
+            "season_episode_ranges",
+            "episode_counts"
           ]
         }
       ],
@@ -4429,33 +4642,116 @@
         "Re:ZERO -Starting Life in Another World-"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 85,
       "emoji": "✦",
-      "tone": "pink",
+      "tone": "",
       "essential": true,
       "artwork": {
-        "status": "third_party_image_reference",
+        "status": "third_party_catalogue_image",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://x.com/AIR_News01/status/2012577299485368579",
+        "sourceUrl": "https://re-zero-anime.jp/",
         "permissionEvidence": null
       },
-      "verificationStatus": "partially_verified",
-      "seasons": [],
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "rezero-season-1",
+          "title": "Season 1",
+          "episodeCount": 25,
+          "episodeStart": 1,
+          "posterUrl": "https://pbs.twimg.com/media/G-4Yk1hWoAArfPG.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://re-zero-anime.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "rezero-season-2",
+          "title": "Season 2",
+          "episodeCount": 25,
+          "episodeStart": 26,
+          "posterUrl": "https://pbs.twimg.com/media/G-4Yk1hWoAArfPG.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://re-zero-anime.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "rezero-season-3",
+          "title": "Season 3",
+          "episodeCount": 16,
+          "episodeStart": 51,
+          "posterUrl": "https://pbs.twimg.com/media/G-4Yk1hWoAArfPG.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://re-zero-anime.jp/tv/news/index_17.html",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "rezero-season-4",
+          "title": "Season 4",
+          "episodeCount": 19,
+          "episodeStart": 67,
+          "posterUrl": "https://prd.anime-japan.jp/img/2026_user_170_0EV2B8g1XgBOv7FouEueSczQO8pZ2bG8cwarnwFA_resize.jpg",
+          "artwork": {
+            "status": "third_party_image_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://kadokawa-anime.com/titles/entry-224.html",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "rezero-season-5",
+          "title": "Season 5 — Upcoming",
+          "episodeCount": 0,
+          "episodeStart": 86,
+          "posterUrl": "https://pbs.twimg.com/media/G-4Yk1hWoAArfPG.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://re-zero-anime.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
+        }
+      ],
       "sources": [
         {
           "type": "official",
-          "url": "https://re-zero-anime.jp/news/index_26.html",
+          "url": "https://re-zero-anime.jp/",
           "fields": [
-            "description",
-            "genres"
+            "series_information",
+            "season_5_announcement"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://kadokawa-anime.com/titles/entry-224.html",
+          "fields": [
+            "season_4_episode_count"
           ]
         },
         {
           "type": "third_party",
-          "url": "https://x.com/AIR_News01/status/2012577299485368579",
+          "url": "https://thetvdb.com/series/re-zero-starting-life-in-another-world",
           "fields": [
-            "poster"
+            "season_episode_ranges"
           ]
         }
       ],
@@ -4467,7 +4763,7 @@
         "Thriller"
       ],
       "posterUrl": "https://pbs.twimg.com/media/G-4Yk1hWoAArfPG.jpg",
-      "releaseStatus": "completed"
+      "releaseStatus": "upcoming"
     },
     {
       "id": "local-anime-deathnote",
@@ -4477,26 +4773,48 @@
         "Death Note"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 37,
       "emoji": "✦",
-      "tone": "gold",
+      "tone": "",
       "essential": true,
       "artwork": {
-        "status": "third_party_press_image_reference",
+        "status": "third_party_catalogue_image",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://bessatsu.com/en/articles/death-note/",
+        "sourceUrl": "https://www.themoviedb.org/tv/13916-death-note/images/posters",
         "permissionEvidence": null
       },
-      "verificationStatus": "partially_verified",
-      "seasons": [],
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "death-note-season-1",
+          "title": "Season 1",
+          "episodeCount": 37,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/o6rz8BTCl2kjQtyNBH3KddRcu7T.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.themoviedb.org/tv/13916-death-note/images/posters",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
       "sources": [
+        {
+          "type": "third_party",
+          "url": "https://thetvdb.com/series/death-note",
+          "fields": [
+            "episode_count"
+          ]
+        },
         {
           "type": "third_party",
           "url": "https://bessatsu.com/en/articles/death-note/",
           "fields": [
             "description",
-            "genres",
             "poster"
           ]
         }
@@ -4508,7 +4826,7 @@
         "Supernatural",
         "Thriller"
       ],
-      "posterUrl": "https://bessatsu.com/gallery/cover/bx1535-kUgkcrfOrkUM.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/original/o6rz8BTCl2kjQtyNBH3KddRcu7T.jpg",
       "releaseStatus": "completed"
     },
     {
@@ -4519,27 +4837,70 @@
         "Steins;Gate"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 47,
       "emoji": "✦",
       "tone": "",
       "essential": true,
       "artwork": {
-        "status": "official_site_image_link",
+        "status": "third_party_catalogue_image",
         "creator": null,
         "license": null,
         "sourceUrl": "https://kadokawa-animation.jp/lineup/steinsgate",
         "permissionEvidence": null
       },
-      "verificationStatus": "partially_verified",
-      "seasons": [],
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "steins-gate-season-1",
+          "title": "Steins;Gate",
+          "episodeCount": 24,
+          "episodeStart": 1,
+          "posterUrl": "https://kadokawa-animation.jp/wp-content/uploads/2026/04/4007601.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://kadokawa-animation.jp/lineup/steinsgate",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "steins-gate-zero",
+          "title": "Steins;Gate 0",
+          "episodeCount": 23,
+          "episodeStart": 25,
+          "posterUrl": "https://shiki.one/uploads/poster/animes/30484/main_2x-df7b0344362cbc403084932d4eb7564b.webp",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://shikimori.one/animes/z30484-steins-gate-0",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
       "sources": [
         {
           "type": "official",
           "url": "https://kadokawa-animation.jp/lineup/steinsgate",
           "fields": [
-            "description",
-            "genres",
-            "poster"
+            "series_information"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://thetvdb.com/series/steins-gate",
+          "fields": [
+            "original_series_episode_count"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://theanimelist.net/anime/steinsgate-0",
+          "fields": [
+            "steins_gate_0_episode_count"
           ]
         }
       ],
