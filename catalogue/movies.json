@@ -7801,6 +7801,1086 @@
       ],
       "posterUrl": "https://d32qys9a6wm9no.cloudfront.net/images/movies/poster/56/ed61f0813716394d2c69e354db0504cf_original.jpg?t=1737077801",
       "releaseStatus": "completed"
+    },
+    {
+      "id": "solo-leveling-reawakening",
+      "title": "Solo Leveling: ReAwakening",
+      "kind": "movie",
+      "searchTerms": [
+        "Solo Leveling: ReAwakening",
+        "Solo Leveling",
+        "2024"
+      ],
+      "year": 2024,
+      "meta": "Solo Leveling Film · 2024",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "solo-leveling",
+      "franchiseTitle": "Solo Leveling",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.impawards.com/intl/south_korea/2024/solo_leveling_reawakening.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://sololeveling-anime.net/",
+          "fields": [
+            "title",
+            "release_year",
+            "description",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.impawards.com/intl/south_korea/2024/solo_leveling_reawakening.html",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A theatrical recap of Solo Leveling Season 1, paired with an early look at the next chapter of Jinwoo’s story.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy"
+      ],
+      "posterUrl": "https://www.impawards.com/intl/south_korea/2024/posters/solo_leveling_reawakening.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "spy-family-code-white",
+      "title": "SPY x FAMILY CODE: White",
+      "kind": "movie",
+      "searchTerms": [
+        "SPY x FAMILY CODE: White",
+        "SPY x FAMILY",
+        "2023"
+      ],
+      "year": 2023,
+      "meta": "SPY x FAMILY Film · 2023",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "spy-family",
+      "franchiseTitle": "SPY x FAMILY",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.spyfamily.movie/gallery/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.spyfamily.movie/gallery/",
+          "fields": [
+            "title",
+            "release_year",
+            "description",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.spyfamily.movie/gallery/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "The Forger family’s winter getaway turns into a world-threatening mission after Anya gets caught up in Loid’s operation.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Comedy",
+        "Adventure"
+      ],
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BZThkMDU1MzgtM2U2Yy00NzRlLWE1MjktMmViMDhiZTk1M2FhXkEyXkFqcGc%40._V1_.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "violet-evergarden-eternity-auto-memory-doll",
+      "title": "Violet Evergarden: Eternity and the Auto Memory Doll",
+      "kind": "movie",
+      "searchTerms": [
+        "Violet Evergarden: Eternity and the Auto Memory Doll",
+        "Violet Evergarden",
+        "2019"
+      ],
+      "year": 2019,
+      "meta": "Violet Evergarden Film · 2019",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "violet",
+      "franchiseTitle": "Violet Evergarden",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/violet02/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.kyotoanimation.co.jp/en/works/violet02/",
+          "fields": [
+            "title",
+            "release_year",
+            "description",
+            "franchise"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.kyotoanimation.co.jp/en/works/violet02/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Violet becomes a private tutor at a girls’ academy and forms a meaningful connection with a student who longs to reunite with her sister.",
+      "genres": [
+        "Animation",
+        "Drama"
+      ],
+      "posterUrl": "https://www.kyotoanimation.co.jp/img/works/key_visual/violet02.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "violet-evergarden-the-movie",
+      "title": "Violet Evergarden: The Movie",
+      "kind": "movie",
+      "searchTerms": [
+        "Violet Evergarden: The Movie",
+        "Violet Evergarden",
+        "2020"
+      ],
+      "year": 2020,
+      "meta": "Violet Evergarden Film · 2020",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "violet",
+      "franchiseTitle": "Violet Evergarden",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/violet03/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.kyotoanimation.co.jp/en/works/violet03/",
+          "fields": [
+            "title",
+            "release_year",
+            "description",
+            "franchise"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.kyotoanimation.co.jp/en/works/violet03/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "As Violet continues writing letters for others, a final assignment brings her closer to understanding Gilbert and her own feelings.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Romance"
+      ],
+      "posterUrl": "https://www.kyotoanimation.co.jp/img/works/key_visual/violet03.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "black-clover-sword-of-the-wizard-king",
+      "title": "Black Clover: Sword of the Wizard King",
+      "kind": "movie",
+      "searchTerms": [
+        "Black Clover: Sword of the Wizard King",
+        "Black Clover",
+        "2023"
+      ],
+      "year": 2023,
+      "meta": "Black Clover Film · 2023",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-blackclover",
+      "franchiseTitle": "Black Clover",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.moviepilot.de/movies/black-clover-sword-of-the-wizard-king",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://media.netflix.com/en/only-on-netflix/81448990",
+          "fields": [
+            "title",
+            "release_year",
+            "description",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.moviepilot.de/movies/black-clover-sword-of-the-wizard-king",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Asta and the Magic Knights face former Wizard Kings resurrected to challenge the Clover Kingdom.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy"
+      ],
+      "posterUrl": "https://cdn.moviepilot.de/files/0b360aefb77cc43d73ad1f18203aa6191cd4157a35ca8fb1440800042899/copyright/MV5BNjAzODUzZjktOTA3ZC00M2UzLWI5YzItMGJlMmY1YmM4M2MxXkEyXkFqcGdeQXVyMTA1NjQyNjkw.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "haikyu-the-dumpster-battle",
+      "title": "Haikyu!! The Dumpster Battle",
+      "kind": "movie",
+      "searchTerms": [
+        "Haikyu!! The Dumpster Battle",
+        "Haikyu!!",
+        "2024"
+      ],
+      "year": 2024,
+      "meta": "Haikyu!! Film · 2024",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-haikyu",
+      "franchiseTitle": "Haikyu!!",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.imdb.com/title/tt30476486/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.youtube.com/watch?v=9KO6l9rjZto",
+          "fields": [
+            "title",
+            "release_year",
+            "description",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.imdb.com/title/tt30476486/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Karasuno and Nekoma meet in the long-awaited national tournament showdown known as the Dumpster Battle.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Sports"
+      ],
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BZDcwNDcyODAtNGE2NS00ZTdmLWI3ODgtOWIxNTlhNWYzMjAxXkEyXkFqcGc%40._V1_.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "steins-gate-load-region-deja-vu",
+      "title": "Steins;Gate: The Movie – Load Region of Déjà Vu",
+      "kind": "movie",
+      "searchTerms": [
+        "Steins;Gate: The Movie – Load Region of Déjà Vu",
+        "Steins;Gate",
+        "2013"
+      ],
+      "year": 2013,
+      "meta": "Steins;Gate Film · 2013",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-steinsgate",
+      "franchiseTitle": "Steins;Gate",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://kadokawa-animation.jp/lineup/steinsgate-movie",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://kadokawa-animation.jp/lineup/steinsgate-movie",
+          "fields": [
+            "title",
+            "release_year",
+            "description",
+            "franchise"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://kadokawa-animation.jp/lineup/steinsgate-movie",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "After reaching the Steins Gate world line, Okabe begins to disappear from reality, leaving Kurisu as the only person who remembers him.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://kadokawa-animation.jp/wp-content/uploads/2026/04/4007603-1.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "code-geass-lelouch-rebellion-episode-i-initiation",
+      "title": "Code Geass: Lelouch of the Rebellion I – Initiation",
+      "kind": "movie",
+      "searchTerms": [
+        "Code Geass: Lelouch of the Rebellion I – Initiation",
+        "Code Geass",
+        "2017"
+      ],
+      "year": 2017,
+      "meta": "Code Geass Film · 2017",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-codegeass",
+      "franchiseTitle": "Code Geass",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=451",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=451",
+          "fields": [
+            "title",
+            "release_year",
+            "description",
+            "franchise"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=451",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "The first theatrical compilation retells Lelouch’s origins and the beginning of his rebellion against Britannia.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/451_main.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "code-geass-lelouch-rebellion-episode-ii-transgression",
+      "title": "Code Geass: Lelouch of the Rebellion II – Transgression",
+      "kind": "movie",
+      "searchTerms": [
+        "Code Geass: Lelouch of the Rebellion II – Transgression",
+        "Code Geass",
+        "2018"
+      ],
+      "year": 2018,
+      "meta": "Code Geass Film · 2018",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-codegeass",
+      "franchiseTitle": "Code Geass",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=478",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=478",
+          "fields": [
+            "title",
+            "release_year",
+            "description",
+            "franchise"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=478",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "The second theatrical compilation continues Lelouch’s rebellion and the escalating conflict with Britannia.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/478_main.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "code-geass-lelouch-rebellion-episode-iii-glorification",
+      "title": "Code Geass: Lelouch of the Rebellion III – Glorification",
+      "kind": "movie",
+      "searchTerms": [
+        "Code Geass: Lelouch of the Rebellion III – Glorification",
+        "Code Geass",
+        "2018"
+      ],
+      "year": 2018,
+      "meta": "Code Geass Film · 2018",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-codegeass",
+      "franchiseTitle": "Code Geass",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=479",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=479",
+          "fields": [
+            "title",
+            "release_year",
+            "description",
+            "franchise"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=479",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "The final theatrical compilation brings the original Lelouch of the Rebellion story to its conclusion.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/479_main.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "code-geass-lelouch-resurrection",
+      "title": "Code Geass: Lelouch of the Re;surrection",
+      "kind": "movie",
+      "searchTerms": [
+        "Code Geass: Lelouch of the Re;surrection",
+        "Code Geass",
+        "2019"
+      ],
+      "year": 2019,
+      "meta": "Code Geass Film · 2019",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-codegeass",
+      "franchiseTitle": "Code Geass",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.sunrise-world.net/titles/titles.php?id=409",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.sunrise-world.net/titles/titles.php?id=409",
+          "fields": [
+            "title",
+            "release_year",
+            "description",
+            "franchise"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.sunrise-world.net/titles/titles.php?id=409",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "In a newly reorganized world, an attack on Suzaku and Nunnally draws C.C. and former allies into a new conflict.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/409_main.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "code-geass-roze-act-1",
+      "title": "Code Geass: Rozé of the Recapture – Act 1",
+      "kind": "movie",
+      "searchTerms": [
+        "Code Geass: Rozé of the Recapture – Act 1",
+        "Code Geass",
+        "2024"
+      ],
+      "year": 2024,
+      "meta": "Code Geass Film · 2024",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-codegeass",
+      "franchiseTitle": "Code Geass",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://geass.jp/roze/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://geass.jp/roze/",
+          "fields": [
+            "title",
+            "release_year",
+            "description",
+            "franchise"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://geass.jp/roze/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "The first theatrical chapter introduces mercenary brothers Ash and Rozé as they join a resistance movement in occupied Hokkaido.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://geass.jp/roze/top/images/mv02.png.webp",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "code-geass-roze-act-2",
+      "title": "Code Geass: Rozé of the Recapture – Act 2",
+      "kind": "movie",
+      "searchTerms": [
+        "Code Geass: Rozé of the Recapture – Act 2",
+        "Code Geass",
+        "2024"
+      ],
+      "year": 2024,
+      "meta": "Code Geass Film · 2024",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-codegeass",
+      "franchiseTitle": "Code Geass",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://geass.jp/roze/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://geass.jp/roze/",
+          "fields": [
+            "title",
+            "release_year",
+            "description",
+            "franchise"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://geass.jp/roze/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "The second theatrical chapter continues the brothers’ mission to rescue Princess Sakuya from Neo-Britannia.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://geass.jp/roze/top/images/mv03.png.webp",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "code-geass-roze-act-3",
+      "title": "Code Geass: Rozé of the Recapture – Act 3",
+      "kind": "movie",
+      "searchTerms": [
+        "Code Geass: Rozé of the Recapture – Act 3",
+        "Code Geass",
+        "2024"
+      ],
+      "year": 2024,
+      "meta": "Code Geass Film · 2024",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-codegeass",
+      "franchiseTitle": "Code Geass",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://geass.jp/roze/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://geass.jp/roze/",
+          "fields": [
+            "title",
+            "release_year",
+            "description",
+            "franchise"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://geass.jp/roze/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "The third theatrical chapter escalates the resistance’s struggle against the Einberg knights.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://geass.jp/roze/top/images/mv04.png.webp",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "code-geass-roze-final-act",
+      "title": "Code Geass: Rozé of the Recapture – Final Act",
+      "kind": "movie",
+      "searchTerms": [
+        "Code Geass: Rozé of the Recapture – Final Act",
+        "Code Geass",
+        "2024"
+      ],
+      "year": 2024,
+      "meta": "Code Geass Film · 2024",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-codegeass",
+      "franchiseTitle": "Code Geass",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://geass.jp/roze/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://geass.jp/roze/",
+          "fields": [
+            "title",
+            "release_year",
+            "description",
+            "franchise"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://geass.jp/roze/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "The final theatrical chapter concludes Rozé and Ash’s campaign against Neo-Britannia.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://geass.jp/roze/top/images/mv05.png.webp",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "chainsaw-man-reze-arc",
+      "title": "Chainsaw Man – The Movie: Reze Arc",
+      "kind": "movie",
+      "searchTerms": [
+        "Chainsaw Man – The Movie: Reze Arc",
+        "Chainsaw Man",
+        "2025"
+      ],
+      "year": 2025,
+      "meta": "Chainsaw Man Film · 2025",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-chainsawman",
+      "franchiseTitle": "Chainsaw Man",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.sonypictures.in/movies/chainsaw-man-movie-reze-arc",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.sonypictures.in/movies/chainsaw-man-movie-reze-arc",
+          "fields": [
+            "title",
+            "release_year",
+            "description",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.sonypictures.in/movies/chainsaw-man-movie-reze-arc",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Denji’s ordinary routine is upended when he meets Reze, a mysterious café worker whose arrival leads to a fierce new battle.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy"
+      ],
+      "posterUrl": "https://img1.dancihu.com/2025-06-25/7b566b85-beab-a617-d71e-40381916b6fd.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "demon-slayer-to-the-swordsmith-village",
+      "title": "Demon Slayer: Kimetsu no Yaiba – To the Swordsmith Village",
+      "kind": "movie",
+      "searchTerms": [
+        "Demon Slayer: Kimetsu no Yaiba – To the Swordsmith Village",
+        "Demon Slayer: Kimetsu no Yaiba",
+        "2023"
+      ],
+      "year": 2023,
+      "meta": "Demon Slayer: Kimetsu no Yaiba Film · 2023",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-demonslayerkimetsunoyaiba",
+      "franchiseTitle": "Demon Slayer: Kimetsu no Yaiba",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.impawards.com/intl/japan/2023/demon_slayer_kimetsu_no_yaiba__to_the_swordsmith_village.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://demonslayer-anime.com/worldtour2023/",
+          "fields": [
+            "title",
+            "release_year",
+            "description",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.impawards.com/intl/japan/2023/demon_slayer_kimetsu_no_yaiba__to_the_swordsmith_village.html",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A theatrical world-tour feature combining the Entertainment District Arc finale with the opening of the Swordsmith Village Arc.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy"
+      ],
+      "posterUrl": "https://www.classificationoffice.govt.nz/media/images/Demon_Slayer_Kimetsu_no_Yaiba_-_to_the_Swords.width-1200.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "demon-slayer-to-the-hashira-training",
+      "title": "Demon Slayer: Kimetsu no Yaiba – To the Hashira Training",
+      "kind": "movie",
+      "searchTerms": [
+        "Demon Slayer: Kimetsu no Yaiba – To the Hashira Training",
+        "Demon Slayer: Kimetsu no Yaiba",
+        "2024"
+      ],
+      "year": 2024,
+      "meta": "Demon Slayer: Kimetsu no Yaiba Film · 2024",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-demonslayerkimetsunoyaiba",
+      "franchiseTitle": "Demon Slayer: Kimetsu no Yaiba",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.fandango.com/demon-slayer-kimetsu-no-yaiba-to-the-hashira-training-2024-234807/movie-photos-posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://demonslayer-anime.com/worldtour2024/",
+          "fields": [
+            "title",
+            "release_year",
+            "description",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.fandango.com/demon-slayer-kimetsu-no-yaiba-to-the-hashira-training-2024-234807/movie-photos-posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A theatrical world-tour feature combining the Swordsmith Village Arc finale with the first episode of the Hashira Training Arc.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy"
+      ],
+      "posterUrl": "https://images.fandango.com/ImageRenderer/0/0/redesign/static/img/default_poster.png/0/images/masterrepository/fandango/234807/DemonSlayerTotheHashiraTrainingMovie%20_TheatricalPosters_US_CA_ENG_1400x2100_US.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "apothecary-diaries-late-ladys-treasure",
+      "title": "The Apothecary Diaries: The Late Lady’s Treasure",
+      "kind": "movie",
+      "searchTerms": [
+        "The Apothecary Diaries: The Late Lady’s Treasure",
+        "The Apothecary Diaries",
+        "2026"
+      ],
+      "year": 2026,
+      "meta": "The Apothecary Diaries Film · 2026",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-theapothecarydiaries",
+      "franchiseTitle": "The Apothecary Diaries",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.toho.co.jp/movie/lineup/kusuriya-movie",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.youtube.com/watch?v=1riTxHHBTX4",
+          "fields": [
+            "title",
+            "release_year",
+            "description",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.toho.co.jp/movie/lineup/kusuriya-movie",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Maomao and Jinshi investigate a mysterious concubine’s final wish and a hidden treasure in a southern province.",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Drama"
+      ],
+      "posterUrl": "https://shikimori.io/system/user_images_h/original/6dd71336621391d70c688993/0d5b056b356496d644a26f328496f631787d265fe2167a413d7b3b9ab143494b.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "haikyu-vs-little-giants",
+      "title": "Haikyu!! The Movie: VS Little Giants",
+      "kind": "movie",
+      "searchTerms": [
+        "Haikyu!! The Movie: VS Little Giants",
+        "Haikyu!!",
+        "2027"
+      ],
+      "year": 2027,
+      "meta": "Upcoming · 2027",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-haikyu",
+      "franchiseTitle": "Haikyu!!",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.youtube.com/watch?v=9KO6l9rjZto",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "officially_announced",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.youtube.com/watch?v=9KO6l9rjZto",
+          "fields": [
+            "title",
+            "release_year",
+            "description",
+            "franchise"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.youtube.com/watch?v=9KO6l9rjZto",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "The announced 2027 theatrical sequel will bring Karasuno’s quarterfinal match against Kamomedai to the screen.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Sports"
+      ],
+      "posterUrl": "https://img.youtube.com/vi/9KO6l9rjZto/maxresdefault.jpg",
+      "releaseStatus": "upcoming"
     }
   ]
 }
