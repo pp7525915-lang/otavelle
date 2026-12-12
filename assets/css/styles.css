@@ -43,3 +43,47 @@
 .secondary-button{border:1px solid #554477;border-radius:10px;padding:12px 14px;background:#211a35;color:#e8ddff;font-size:11px;font-weight:700}
 .secondary-button:hover{background:#2b2144;border-color:#8d70c9}
 @media(max-width:700px){.episode-controls .secondary-button{width:100%}}
+
+
+/* Visual episode picker, season cards and poster-ready catalogue fields */
+.poster img,.detail-poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+.poster-mark{position:relative;z-index:0}
+.detail-poster{position:relative;overflow:hidden}
+.detail-poster img{z-index:1}
+.detail-poster span{position:relative;z-index:0}
+.detail-tags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.detail-tags span{padding:6px 9px;border:1px solid #3d3558;border-radius:20px;background:#1b1830;color:#cfc3e8;font-size:9px}
+.detail-facts{display:flex;flex-wrap:wrap;gap:8px 16px;color:#9e96b6;font-size:10px}
+.episode-picker{margin-top:16px;padding:15px;border:1px solid #302b48;border-radius:12px;background:#0e0e1b}
+.picker-toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:13px}
+.picker-toolbar strong,.picker-toolbar small{display:block}
+.picker-toolbar strong{font-size:11px}
+.picker-toolbar small{margin-top:4px;color:#938ba9;font-size:9px}
+.picker-toolbar label,.range-form label{display:flex;align-items:center;gap:6px;color:#aaa1c0;font-size:10px}
+.picker-toolbar input,.range-form input{width:66px;padding:7px;border:1px solid #403858;border-radius:7px;background:#19182b;color:#fff}
+.episode-grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:7px}
+.episode-number{min-height:37px;border:1px solid #39334f;border-radius:8px;background:#19182b;color:#c8c0dc;font-size:11px}
+.episode-number:hover{border-color:#a58aff}
+.episode-number.is-watched{border-color:#8d70d0;background:linear-gradient(135deg,#7657bd,#a45d9b);color:white;box-shadow:0 0 13px #9a72db35}
+.range-form{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px;padding-top:13px;border-top:1px solid #29253d}
+.range-form .secondary-button{padding:9px 12px}
+.season-cards{display:grid;gap:12px;margin-top:16px}
+.season-card{display:grid;grid-template-columns:105px minmax(0,1fr);gap:15px;overflow:hidden;padding:12px;border:1px solid var(--line);border-radius:13px;background:#171628}
+.season-poster{height:145px;border-radius:8px}
+.season-card-copy h4{margin:4px 0 6px;font:700 14px Manrope}
+.season-card-copy>p{margin:0 0 12px;color:#9e96b6;font-size:10px}
+.season-episodes summary{display:inline-block;cursor:pointer;color:#c5aaff;font-size:10px;font-weight:700}
+.season-episodes[open] summary{margin-bottom:8px}
+.season-episodes .episode-picker{margin-top:6px}
+@media(max-width:700px){
+ .detail-tags{gap:4px}.detail-tags span{font-size:8px;padding:5px 7px}
+ .picker-toolbar{align-items:flex-start;flex-direction:column}
+ .episode-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+ .episode-number{min-height:36px}
+ .range-form{align-items:stretch;flex-direction:column}
+ .range-form label{justify-content:space-between}
+ .range-form .secondary-button{width:100%}
+ .season-card{grid-template-columns:82px minmax(0,1fr);gap:11px;padding:9px}
+ .season-poster{height:116px}
+ .season-card-copy h4{font-size:12px}
+}
