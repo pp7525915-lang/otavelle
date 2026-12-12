@@ -252,7 +252,7 @@
         "Violet Evergarden"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 13,
       "emoji": "✦",
       "tone": "",
       "essential": true,
@@ -263,8 +263,23 @@
         "sourceUrl": "https://tv.violet-evergarden.jp/",
         "permissionEvidence": null
       },
-      "verificationStatus": "partially_verified",
-      "seasons": [],
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "violet-evergarden-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://tv.violet-evergarden.jp/img/top/keyvisual_slide01.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://tv.violet-evergarden.jp/",
+            "permissionEvidence": null
+          }
+        }
+      ],
       "sources": [
         {
           "type": "official",
@@ -273,6 +288,14 @@
             "description",
             "genres",
             "poster"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://tv.violet-evergarden.jp/bddvd/",
+          "fields": [
+            "episode_count",
+            "extra_episode_separation"
           ]
         }
       ],
