@@ -376,15 +376,32 @@
       "tone": "pink",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://bleach-anime.com/20th/",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://bleach-anime.com/20th/",
+          "fields": [
+            "description",
+            "genres",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Ichigo Kurosaki gains the powers of a Soul Reaper and is drawn into battles to protect humans and guide lost souls.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Supernatural"
+      ],
+      "posterUrl": "https://bleach-anime.com/20th/ogp.png"
     },
     {
       "id": "local-anime-bleachthousandyearbloodwar",
@@ -399,15 +416,32 @@
       "tone": "gold",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://bleach-anime.com/news/?id=66930",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://bleach-anime.com/news/?id=66930",
+          "fields": [
+            "description",
+            "genres",
+            "poster"
+          ]
+        }
+      ],
+      "description": "As the Soul Society faces a devastating invasion by the Quincy army, Ichigo and his allies fight in the final conflict that threatens both worlds.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Supernatural"
+      ],
+      "posterUrl": "https://bleach-anime.com/news/SYS/CONTENTS/4330a72d-7d72-4999-872e-d4452002d7e4/w709"
     },
     {
       "id": "local-anime-dragonball",
@@ -422,15 +456,33 @@
       "tone": "",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://en.dragon-ball-official.com/about",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://en.dragon-ball-official.com/about",
+          "fields": [
+            "description",
+            "genres",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Young Goku sets out on adventures with Bulma to find the seven Dragon Balls, meeting friends and facing powerful martial artists along the way.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "posterUrl": "https://en.dragon-ball-official.com/assets/img/anime_1.jpg"
     },
     {
       "id": "local-anime-dragonballz",
@@ -445,15 +497,33 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://en.dragon-ball-official.com/about",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://en.dragon-ball-official.com/about",
+          "fields": [
+            "description",
+            "genres",
+            "poster"
+          ]
+        }
+      ],
+      "description": "As new threats endanger Earth, Goku and the Z Fighters defend their world and beyond against increasingly powerful enemies.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts"
+      ],
+      "posterUrl": "https://en.dragon-ball-official.com/assets/img/anime_2.jpg"
     },
     {
       "id": "local-anime-dragonballsuper",
@@ -468,15 +538,33 @@
       "tone": "pink",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://en.dragon-ball-official.com/about",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://en.dragon-ball-official.com/about",
+          "fields": [
+            "description",
+            "genres",
+            "poster"
+          ]
+        }
+      ],
+      "description": "After the battle with Majin Buu, Goku encounters gods and powerful fighters from across the universe in a new series of extraordinary battles.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts"
+      ],
+      "posterUrl": "https://en.dragon-ball-official.com/assets/img/anime_5.jpg"
     },
     {
       "id": "local-anime-pokmon",
@@ -491,15 +579,33 @@
       "tone": "gold",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://www.tv-tokyo.co.jp/anime/pocketmonster2023/",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster2023/",
+          "fields": [
+            "description",
+            "genres",
+            "poster"
+          ]
+        }
+      ],
+      "description": "In the world of Pokémon, young trainers and their Pokémon companions travel, form friendships, and take on adventures and challenges together.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "posterUrl": "https://www.tv-tokyo.co.jp/anime/pocketmonster2023/images/top/kv8.jpg"
     },
     {
       "id": "local-anime-fairytail",
