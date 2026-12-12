@@ -4100,7 +4100,7 @@
         "status": "third_party_poster_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://press.moviewalker.jp/mv51475/gallery/2/",
+        "sourceUrl": "https://middle-edge-neo.jp/articles/28199/",
         "permissionEvidence": null
       },
       "verificationStatus": "partially_verified",
@@ -4117,7 +4117,7 @@
         },
         {
           "type": "third_party",
-          "url": "https://press.moviewalker.jp/mv51475/gallery/2/",
+          "url": "https://middle-edge-neo.jp/articles/28199/",
           "fields": [
             "poster"
           ]
@@ -4130,7 +4130,7 @@
         "Comedy",
         "Science Fiction"
       ],
-      "posterUrl": "https://press.moviewalker.jp/api/resizeimage/flyer/poster/mv51475_9077417e618270c98da83dce7b9ee74cb0a0c.jpg?w=750"
+      "posterUrl": "https://middle-edge-neo.jp/uploads/article/image/28199/d66f5d1b-c9e3-46ee-b525-20915eddddca.jpg"
     },
     {
       "id": "gintama-the-very-final",
@@ -4237,6 +4237,1254 @@
         "Science Fiction"
       ],
       "posterUrl": "https://images.justwatch.com/poster/342788891/s718/gintama-the-movie-2026-yoshiwara-in-flames.jpg"
+    },
+    {
+      "id": "pokemon-first-movie",
+      "title": "Pokémon: The First Movie – Mewtwo Strikes Back",
+      "kind": "movie",
+      "searchTerms": [
+        "Pokémon: The First Movie – Mewtwo Strikes Back",
+        "Pokémon",
+        "1998"
+      ],
+      "year": 1998,
+      "meta": "Pokémon Film · 1998",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-pokmon",
+      "franchiseTitle": "Pokémon",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.pokemon.com/us/animation/movies",
+          "fields": [
+            "title",
+            "release_year",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Mewtwo threatens the world after creating a powerful clone army.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://archives.bulbagarden.net/media/upload/5/50/Pokemon_the_first_movie.jpg"
+    },
+    {
+      "id": "pokemon-movie-2000",
+      "title": "Pokémon the Movie 2000: The Power of One",
+      "kind": "movie",
+      "searchTerms": [
+        "Pokémon the Movie 2000: The Power of One",
+        "Pokémon",
+        "1999"
+      ],
+      "year": 1999,
+      "meta": "Pokémon Film · 1999",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-pokmon",
+      "franchiseTitle": "Pokémon",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.pokemon.com/us/animation/movies",
+          "fields": [
+            "title",
+            "release_year",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Ash and his friends must restore balance among the legendary birds and Lugia.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://archives.bulbagarden.net/media/upload/c/cf/M02_English_poster_digital.png"
+    },
+    {
+      "id": "pokemon-3-spell-of-the-unown",
+      "title": "Pokémon 3: The Movie – Spell of the Unown",
+      "kind": "movie",
+      "searchTerms": [
+        "Pokémon 3: The Movie – Spell of the Unown",
+        "Pokémon",
+        "2000"
+      ],
+      "year": 2000,
+      "meta": "Pokémon Film · 2000",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-pokmon",
+      "franchiseTitle": "Pokémon",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.pokemon.com/us/animation/movies",
+          "fields": [
+            "title",
+            "release_year",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A young girl's wish brings the mysterious Unown into the real world, transforming her home and putting a nearby town in danger.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://archives.bulbagarden.net/media/upload/f/fa/M03_English_poster_digital.png"
+    },
+    {
+      "id": "pokemon-4ever",
+      "title": "Pokémon 4Ever: Celebi – Voice of the Forest",
+      "kind": "movie",
+      "searchTerms": [
+        "Pokémon 4Ever: Celebi – Voice of the Forest",
+        "Pokémon",
+        "2001"
+      ],
+      "year": 2001,
+      "meta": "Pokémon Film · 2001",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-pokmon",
+      "franchiseTitle": "Pokémon",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.pokemon.com/us/animation/movies",
+          "fields": [
+            "title",
+            "release_year",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Ash and his friends meet a Pokémon trainer displaced through time and help protect Celebi and its forest.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://archives.bulbagarden.net/media/upload/f/fa/M04_English_poster_digital.png"
+    },
+    {
+      "id": "pokemon-heroes",
+      "title": "Pokémon Heroes: Latios and Latias",
+      "kind": "movie",
+      "searchTerms": [
+        "Pokémon Heroes: Latios and Latias",
+        "Pokémon",
+        "2002"
+      ],
+      "year": 2002,
+      "meta": "Pokémon Film · 2002",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-pokmon",
+      "franchiseTitle": "Pokémon",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.pokemon.com/us/animation/movies",
+          "fields": [
+            "title",
+            "release_year",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "In the water city of Alto Mare, Ash helps Latias and Latios protect the Soul Dew from thieves.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://archives.bulbagarden.net/media/upload/a/ac/M05_English_poster_digital.png"
+    },
+    {
+      "id": "pokemon-jirachi-wish-maker",
+      "title": "Pokémon: Jirachi – Wish Maker",
+      "kind": "movie",
+      "searchTerms": [
+        "Pokémon: Jirachi – Wish Maker",
+        "Pokémon",
+        "2003"
+      ],
+      "year": 2003,
+      "meta": "Pokémon Film · 2003",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-pokmon",
+      "franchiseTitle": "Pokémon",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.pokemon.com/us/animation/movies",
+          "fields": [
+            "title",
+            "release_year",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Ash and his friends protect the wish-granting Jirachi from a scheme to awaken an ancient power.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://archives.bulbagarden.net/media/upload/8/8f/M06_English_poster_digital_2024.png"
+    },
+    {
+      "id": "pokemon-destiny-deoxys",
+      "title": "Pokémon: Destiny Deoxys",
+      "kind": "movie",
+      "searchTerms": [
+        "Pokémon: Destiny Deoxys",
+        "Pokémon",
+        "2004"
+      ],
+      "year": 2004,
+      "meta": "Pokémon Film · 2004",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-pokmon",
+      "franchiseTitle": "Pokémon",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.pokemon.com/us/animation/movies",
+          "fields": [
+            "title",
+            "release_year",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A mysterious meteor brings Deoxys to a futuristic city, where it clashes with Rayquaza.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://archives.bulbagarden.net/media/upload/e/e7/M07_English_poster_digital_2024.png"
+    },
+    {
+      "id": "pokemon-lucario-mystery-of-mew",
+      "title": "Pokémon: Lucario and the Mystery of Mew",
+      "kind": "movie",
+      "searchTerms": [
+        "Pokémon: Lucario and the Mystery of Mew",
+        "Pokémon",
+        "2005"
+      ],
+      "year": 2005,
+      "meta": "Pokémon Film · 2005",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-pokmon",
+      "franchiseTitle": "Pokémon",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.pokemon.com/us/animation/movies",
+          "fields": [
+            "title",
+            "release_year",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Ash and his friends uncover the story of the ancient guardian Lucario while searching for Mew.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://archives.bulbagarden.net/media/upload/6/6d/M08_English_poster.png"
+    },
+    {
+      "id": "pokemon-ranger-temple-of-the-sea",
+      "title": "Pokémon Ranger and the Temple of the Sea",
+      "kind": "movie",
+      "searchTerms": [
+        "Pokémon Ranger and the Temple of the Sea",
+        "Pokémon",
+        "2006"
+      ],
+      "year": 2006,
+      "meta": "Pokémon Film · 2006",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-pokmon",
+      "franchiseTitle": "Pokémon",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.pokemon.com/us/animation/movies",
+          "fields": [
+            "title",
+            "release_year",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Ash joins a Pokémon Ranger to protect the Sea Crown and the mythical Manaphy.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://archives.bulbagarden.net/media/upload/6/67/M09_English_poster.png"
+    },
+    {
+      "id": "pokemon-rise-of-darkrai",
+      "title": "Pokémon: The Rise of Darkrai",
+      "kind": "movie",
+      "searchTerms": [
+        "Pokémon: The Rise of Darkrai",
+        "Pokémon",
+        "2007"
+      ],
+      "year": 2007,
+      "meta": "Pokémon Film · 2007",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-pokmon",
+      "franchiseTitle": "Pokémon",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.pokemon.com/us/animation/movies",
+          "fields": [
+            "title",
+            "release_year",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Ash and his friends arrive in Alamos Town, where Darkrai is blamed for strange events involving Dialga and Palkia.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://archives.bulbagarden.net/media/upload/2/2b/M10_English_poster_digital.png"
+    },
+    {
+      "id": "pokemon-giratina-sky-warrior",
+      "title": "Pokémon: Giratina and the Sky Warrior",
+      "kind": "movie",
+      "searchTerms": [
+        "Pokémon: Giratina and the Sky Warrior",
+        "Pokémon",
+        "2008"
+      ],
+      "year": 2008,
+      "meta": "Pokémon Film · 2008",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-pokmon",
+      "franchiseTitle": "Pokémon",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.pokemon.com/us/animation/movies",
+          "fields": [
+            "title",
+            "release_year",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Ash and his friends help Shaymin while becoming caught between Giratina and the forces threatening the Reverse World.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://archives.bulbagarden.net/media/upload/3/3f/M11_English_poster_digital.png"
+    },
+    {
+      "id": "pokemon-arceus-jewel-of-life",
+      "title": "Pokémon: Arceus and the Jewel of Life",
+      "kind": "movie",
+      "searchTerms": [
+        "Pokémon: Arceus and the Jewel of Life",
+        "Pokémon",
+        "2009"
+      ],
+      "year": 2009,
+      "meta": "Pokémon Film · 2009",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-pokmon",
+      "franchiseTitle": "Pokémon",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.pokemon.com/us/animation/movies",
+          "fields": [
+            "title",
+            "release_year",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Ash and his friends travel into the past to uncover a betrayal involving Arceus and the Jewel of Life.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://archives.bulbagarden.net/media/upload/b/bc/M12_English_poster_digital.png"
+    },
+    {
+      "id": "pokemon-zoroark-master-of-illusions",
+      "title": "Pokémon—Zoroark: Master of Illusions",
+      "kind": "movie",
+      "searchTerms": [
+        "Pokémon—Zoroark: Master of Illusions",
+        "Pokémon",
+        "2010"
+      ],
+      "year": 2010,
+      "meta": "Pokémon Film · 2010",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-pokmon",
+      "franchiseTitle": "Pokémon",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.pokemon.com/us/animation/movies",
+          "fields": [
+            "title",
+            "release_year",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Ash and his friends encounter Zorua and Zoroark as a plot threatens Crown City.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://archives.bulbagarden.net/media/upload/8/85/M13_English_poster_digital.png"
+    },
+    {
+      "id": "pokemon-black-victini-reshiram",
+      "title": "Pokémon the Movie: Black—Victini and Reshiram",
+      "kind": "movie",
+      "searchTerms": [
+        "Pokémon the Movie: Black—Victini and Reshiram",
+        "Pokémon",
+        "2011"
+      ],
+      "year": 2011,
+      "meta": "Pokémon Film · 2011",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-pokmon",
+      "franchiseTitle": "Pokémon",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.pokemon.com/us/animation/movies",
+          "fields": [
+            "title",
+            "release_year",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Ash meets Victini and joins forces with Reshiram to stop a plan that endangers the people and Pokémon of the region.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://archives.bulbagarden.net/media/upload/6/69/M14_Reshiram_English_poster_digital.png"
+    },
+    {
+      "id": "pokemon-white-victini-zekrom",
+      "title": "Pokémon the Movie: White—Victini and Zekrom",
+      "kind": "movie",
+      "searchTerms": [
+        "Pokémon the Movie: White—Victini and Zekrom",
+        "Pokémon",
+        "2011"
+      ],
+      "year": 2011,
+      "meta": "Pokémon Film · 2011",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-pokmon",
+      "franchiseTitle": "Pokémon",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.pokemon.com/us/animation/movies",
+          "fields": [
+            "title",
+            "release_year",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Ash meets Victini and joins forces with Zekrom to stop a plan that endangers the people and Pokémon of the region.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://archives.bulbagarden.net/media/upload/d/dd/M14_Zekrom_English_poster_digital.png"
+    },
+    {
+      "id": "pokemon-kyurem-sword-of-justice",
+      "title": "Pokémon the Movie: Kyurem vs. the Sword of Justice",
+      "kind": "movie",
+      "searchTerms": [
+        "Pokémon the Movie: Kyurem vs. the Sword of Justice",
+        "Pokémon",
+        "2012"
+      ],
+      "year": 2012,
+      "meta": "Pokémon Film · 2012",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-pokmon",
+      "franchiseTitle": "Pokémon",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.pokemon.com/us/animation/movies",
+          "fields": [
+            "title",
+            "release_year",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Ash and his friends help Keldeo face Kyurem and discover what it means to become a true Sword of Justice.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://archives.bulbagarden.net/media/upload/e/ee/M15_English_poster_digital.png"
+    },
+    {
+      "id": "pokemon-genesect-legend-awakened",
+      "title": "Pokémon the Movie: Genesect and the Legend Awakened",
+      "kind": "movie",
+      "searchTerms": [
+        "Pokémon the Movie: Genesect and the Legend Awakened",
+        "Pokémon",
+        "2013"
+      ],
+      "year": 2013,
+      "meta": "Pokémon Film · 2013",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-pokmon",
+      "franchiseTitle": "Pokémon",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.pokemon.com/us/animation/movies",
+          "fields": [
+            "title",
+            "release_year",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A group of Genesect arrives in New Tork City, bringing Mewtwo into a conflict over home and belonging.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://archives.bulbagarden.net/media/upload/b/b8/M16_English_poster_digital.png"
+    },
+    {
+      "id": "pokemon-diancie-cocoon-destruction",
+      "title": "Pokémon the Movie: Diancie and the Cocoon of Destruction",
+      "kind": "movie",
+      "searchTerms": [
+        "Pokémon the Movie: Diancie and the Cocoon of Destruction",
+        "Pokémon",
+        "2014"
+      ],
+      "year": 2014,
+      "meta": "Pokémon Film · 2014",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-pokmon",
+      "franchiseTitle": "Pokémon",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.pokemon.com/us/animation/movies",
+          "fields": [
+            "title",
+            "release_year",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Diancie seeks the power to create a new Diamond Domain while Yveltal awakens as the Cocoon of Destruction.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://archives.bulbagarden.net/media/upload/d/d3/M17_English_poster_digital.png"
+    },
+    {
+      "id": "pokemon-hoopa-clash-of-ages",
+      "title": "Pokémon the Movie: Hoopa and the Clash of Ages",
+      "kind": "movie",
+      "searchTerms": [
+        "Pokémon the Movie: Hoopa and the Clash of Ages",
+        "Pokémon",
+        "2015"
+      ],
+      "year": 2015,
+      "meta": "Pokémon Film · 2015",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-pokmon",
+      "franchiseTitle": "Pokémon",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.pokemon.com/us/animation/movies",
+          "fields": [
+            "title",
+            "release_year",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Ash and his friends help Hoopa confront a powerful force summoned from its past.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://archives.bulbagarden.net/media/upload/3/36/M18_English_poster_digital.png"
+    },
+    {
+      "id": "pokemon-volcanion-mechanical-marvel",
+      "title": "Pokémon the Movie: Volcanion and the Mechanical Marvel",
+      "kind": "movie",
+      "searchTerms": [
+        "Pokémon the Movie: Volcanion and the Mechanical Marvel",
+        "Pokémon",
+        "2016"
+      ],
+      "year": 2016,
+      "meta": "Pokémon Film · 2016",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-pokmon",
+      "franchiseTitle": "Pokémon",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.pokemon.com/us/animation/movies",
+          "fields": [
+            "title",
+            "release_year",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Ash is bound to the Mythical Pokémon Volcanion and becomes involved in a conflict over the artificial Pokémon Magearna.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://archives.bulbagarden.net/media/upload/1/14/M19_English_poster.png"
+    },
+    {
+      "id": "pokemon-i-choose-you",
+      "title": "Pokémon the Movie: I Choose You!",
+      "kind": "movie",
+      "searchTerms": [
+        "Pokémon the Movie: I Choose You!",
+        "Pokémon",
+        "2017"
+      ],
+      "year": 2017,
+      "meta": "Pokémon Film · 2017",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-pokmon",
+      "franchiseTitle": "Pokémon",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.pokemon.com/us/animation/movies",
+          "fields": [
+            "title",
+            "release_year",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A new telling of Ash and Pikachu's first meeting sends them on a journey to find the legendary Ho-Oh.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://archives.bulbagarden.net/media/upload/f/ff/M20_English_poster.png"
+    },
+    {
+      "id": "pokemon-power-of-us",
+      "title": "Pokémon the Movie: The Power of Us",
+      "kind": "movie",
+      "searchTerms": [
+        "Pokémon the Movie: The Power of Us",
+        "Pokémon",
+        "2018"
+      ],
+      "year": 2018,
+      "meta": "Pokémon Film · 2018",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-pokmon",
+      "franchiseTitle": "Pokémon",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.pokemon.com/us/animation/movies",
+          "fields": [
+            "title",
+            "release_year",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Ash and Pikachu meet a group of strangers whose lives become connected during the annual Wind Festival.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://archives.bulbagarden.net/media/upload/b/b1/M21_English_poster.png"
+    },
+    {
+      "id": "pokemon-mewtwo-strikes-back-evolution",
+      "title": "Pokémon: Mewtwo Strikes Back—Evolution",
+      "kind": "movie",
+      "searchTerms": [
+        "Pokémon: Mewtwo Strikes Back—Evolution",
+        "Pokémon",
+        "2019"
+      ],
+      "year": 2019,
+      "meta": "Pokémon Film · 2019",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-pokmon",
+      "franchiseTitle": "Pokémon",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.pokemon.com/us/animation/movies",
+          "fields": [
+            "title",
+            "release_year",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A computer-animated retelling of the first Pokémon film, as Mewtwo challenges the world that created it.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://archives.bulbagarden.net/media/upload/2/2a/M22_English_poster_digital.png"
+    },
+    {
+      "id": "pokemon-secrets-of-the-jungle",
+      "title": "Pokémon the Movie: Secrets of the Jungle",
+      "kind": "movie",
+      "searchTerms": [
+        "Pokémon the Movie: Secrets of the Jungle",
+        "Pokémon",
+        "2020"
+      ],
+      "year": 2020,
+      "meta": "Pokémon Film · 2020",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-pokmon",
+      "franchiseTitle": "Pokémon",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.pokemon.com/us/animation/movies",
+          "fields": [
+            "title",
+            "release_year",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://archives.bulbagarden.net/wiki/Category:Movie_posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "In the Forest of Okoya, Ash and Pikachu meet Koko, a boy raised by the Mythical Pokémon Zarude.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://archives.bulbagarden.net/media/upload/2/23/M23_English_poster_digital.png"
     }
   ]
 }
