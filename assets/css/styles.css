@@ -116,3 +116,11 @@
 .genre-results-heading h3{margin:5px 0;font:700 22px Manrope}
 .genre-results-heading p{margin:0}
 @media(max-width:700px){.genre-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.genre-card{min-height:105px;padding:14px}.genre-card strong{font-size:16px}.genre-results-heading{align-items:flex-start;flex-direction:column;gap:9px}}
+
+
+/* Genre content type selector */
+.genre-type-switch{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 4px;padding:5px;width:max-content;max-width:100%;border:1px solid #38304f;border-radius:12px;background:#121120}
+.genre-type-button{min-width:86px;padding:10px 16px;border:1px solid transparent;border-radius:8px;background:transparent;color:#aaa1c0;font-size:11px;font-weight:700}
+.genre-type-button:hover{color:#eee8ff;border-color:#594879}
+.genre-type-button.active{border-color:#8065bd;background:linear-gradient(135deg,#7657bd,#59427e);color:#fff;box-shadow:0 3px 12px #7657bd30}
+@media(max-width:700px){.genre-type-switch{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.genre-type-button{min-width:0;padding:10px 8px}}
