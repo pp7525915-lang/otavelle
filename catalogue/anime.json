@@ -27,13 +27,29 @@
           "id": "frieren-season-1",
           "title": "Season 1",
           "episodeCount": 28,
-          "episodeStart": 1
+          "episodeStart": 1,
+          "posterUrl": "https://frieren-anime.jp/wp-content/uploads/2023/12/g-1-912x1024.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://frieren-anime.jp/special/gallery/",
+            "permissionEvidence": null
+          }
         },
         {
           "id": "frieren-season-2",
           "title": "Season 2",
           "episodeCount": 10,
-          "episodeStart": 29
+          "episodeStart": 29,
+          "posterUrl": "https://frieren-anime.jp/wp-content/uploads/2025/09/g-726x1024.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://frieren-anime.jp/special/gallery/",
+            "permissionEvidence": null
+          }
         }
       ],
       "sources": [
@@ -87,13 +103,29 @@
           "id": "solo-leveling-season-1",
           "title": "Season 1",
           "episodeCount": 12,
-          "episodeStart": 1
+          "episodeStart": 1,
+          "posterUrl": "https://newscast.jp/attachments/YI1lN7mLEs8pFOZQ1RDB.jpg",
+          "artwork": {
+            "status": "official_press_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://sololeveling-anime.net/1st/news/?id=62709",
+            "permissionEvidence": null
+          }
         },
         {
           "id": "solo-leveling-season-2",
           "title": "Season 2",
           "episodeCount": 13,
-          "episodeStart": 13
+          "episodeStart": 13,
+          "posterUrl": "https://sololeveling-anime.net/assets/img/top/kv_shun.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://sololeveling-anime.net/news/?id=66194",
+            "permissionEvidence": null
+          }
         }
       ],
       "sources": [
@@ -147,19 +179,43 @@
           "id": "spy-family-season-1",
           "title": "Season 1",
           "episodeCount": 25,
-          "episodeStart": 1
+          "episodeStart": 1,
+          "posterUrl": "https://spy-family.net/tvseries/assets/img/top/gallery_visual_01.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://spy-family.net/tvseries/",
+            "permissionEvidence": null
+          }
         },
         {
           "id": "spy-family-season-2",
           "title": "Season 2",
           "episodeCount": 12,
-          "episodeStart": 26
+          "episodeStart": 26,
+          "posterUrl": "https://spy-family.net/tvseries/assets/img/top/gallery_visual_17.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://spy-family.net/tvseries/",
+            "permissionEvidence": null
+          }
         },
         {
           "id": "spy-family-season-3",
           "title": "Season 3",
           "episodeCount": 13,
-          "episodeStart": 38
+          "episodeStart": 38,
+          "posterUrl": "https://spy-family.net/tvseries/assets/img/top/gallery_visual_26.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://spy-family.net/tvseries/",
+            "permissionEvidence": null
+          }
         }
       ],
       "sources": [
