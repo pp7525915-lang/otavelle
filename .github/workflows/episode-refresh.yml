@@ -1,0 +1,59 @@
+name: Automatic ongoing anime episode refresh
+
+on:
+  schedule:
+    # Run after the weekly Black Clover and JoJo release windows (Japan time).
+    - cron: "0 18 * * 6"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  refresh-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out catalogue
+        uses: actions/checkout@v4
+
+      - name: Check official episode listings
+        run: python3 scripts/update_ongoing_anime_episodes.py
+
+      - name: Commit catalogue changes when new episodes are confirmed
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- catalogue/anime.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No new confirmed episodes."
+          else
+            git add catalogue/anime.json
+            git commit -m "chore: refresh confirmed ongoing anime episodes"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Configure GitHub Pages
+        if: steps.commit.outputs.changed == 'true'
+        uses: actions/configure-pages@v5
+
+      - name: Upload site
+        if: steps.commit.outputs.changed == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - name: Deploy updated catalogue
+        if: steps.commit.outputs.changed == 'true'
+        id: deployment
+        uses: actions/deploy-pages@v4
