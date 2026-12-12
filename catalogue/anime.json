@@ -2304,10 +2304,10 @@
           "episodeCount": 34,
           "episodeStart": 1,
           "status": "complete",
-          "posterUrl": "https://www.sanity.com.au/media/Images/fullimage/254827/TSA_2205502_2015-08-4--01-40-19.jpg",
+          "posterUrl": "https://artworks.thetvdb.com/banners/v4/season/1853474/posters/622b6e2a6e1a5.jpg",
           "artwork": {
-            "url": "https://www.sanity.com.au/media/Images/fullimage/254827/TSA_2205502_2015-08-4--01-40-19.jpg",
-            "sourceUrl": "https://www.sanity.com.au/products/2205502/Pokemon---Diamond-and-Pearl-Sinnoh-League-Victors---Season-13",
+            "url": "https://artworks.thetvdb.com/banners/v4/season/1853474/posters/622b6e2a6e1a5.jpg",
+            "sourceUrl": "https://www.thetvdb.com/series/pokemon/seasons/dvd/13",
             "status": "third_party_catalogue_or_release_artwork",
             "license": null
           }
@@ -2332,10 +2332,10 @@
           "episodeCount": 49,
           "episodeStart": 1,
           "status": "complete",
-          "posterUrl": "https://www.sanity.com.au/media/Images/fullimage/283412/TSA_2231836_2015-17-4--01-22-44.jpg",
+          "posterUrl": "https://artworks.thetvdb.com/banners/v4/season/1853476/posters/622b6e4bd2d53.jpg",
           "artwork": {
-            "url": "https://www.sanity.com.au/media/Images/fullimage/283412/TSA_2231836_2015-17-4--01-22-44.jpg",
-            "sourceUrl": "https://www.sanity.com.au/products/2231836/Pokemon---Rival-Destinies---Season-15",
+            "url": "https://artworks.thetvdb.com/banners/v4/season/1853476/posters/622b6e4bd2d53.jpg",
+            "sourceUrl": "https://www.thetvdb.com/series/pokemon/seasons/dvd/15",
             "status": "third_party_catalogue_or_release_artwork",
             "license": null
           }
@@ -2388,10 +2388,10 @@
           "episodeCount": 48,
           "episodeStart": 1,
           "status": "complete",
-          "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2Fcx06NhIZHD3naq3bpXpqKZx2J1A.jpg",
+          "posterUrl": "https://images.justwatch.com/poster/304420252/s718/season-19.jpg",
           "artwork": {
-            "url": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2Fcx06NhIZHD3naq3bpXpqKZx2J1A.jpg",
-            "sourceUrl": "https://watch.plex.tv/show/pokemon/season/19",
+            "url": "https://images.justwatch.com/poster/304420252/s718/season-19.jpg",
+            "sourceUrl": "https://www.justwatch.com/us/tv-show/pokemon/season-19",
             "status": "third_party_catalogue_or_release_artwork",
             "license": null
           }
