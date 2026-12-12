@@ -7,6 +7,7 @@ function saveProgress(){localStorage.setItem(STORAGE_KEY,JSON.stringify(appState
 function escapeHtml(value){return String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 function statusOf(id){return appState.progress[id]?.status||"Plan to Watch";}
 function releaseStatusBadge(status){const labels={airing:"Currently Airing",upcoming:"Upcoming",completed:"Completed"};return labels[status]?`<span class="release-status release-${status}">${labels[status]}</span>`:"";}
+const ULTIMATE_ANIME_TITLES={"violet":"The Legendary Auto Memory Doll","local-anime-naruto":"The Seventh Hokage","local-anime-narutoshippuden":"Hero of the Hidden Leaf","local-anime-borutonarutonextgenerations":"The Karma Master","local-anime-bleach":"Protector of the Three Worlds","local-anime-bleachthousandyearbloodwar":"Captain-Commander","local-anime-dragonball":"Legendary Saiyan","local-anime-dragonballz":"Earth's Ultimate Defender","local-anime-dragonballsuper":"Master of Ultra Instinct","local-anime-fairytail":"Wizard Saint","local-anime-hunterxhunter":"Legendary Hunter","local-anime-gintama":"Legendary Yorozuya","local-anime-myheroacademia":"The Symbol of Peace","local-anime-attackontitan":"Wings of Freedom","local-anime-demonslayerkimetsunoyaiba":"The Ultimate Hashira","local-anime-haikyu":"The Little Giant","local-anime-fullmetalalchemistbrotherhood":"The Fullmetal Alchemist","local-anime-swordartonline":"The Black Swordsman","local-anime-tokyoghoul":"The One-Eyed King","local-anime-deathnote":"God of the New World","local-anime-steinsgate":"The Worldline Observer","local-anime-codegeass":"The Man Behind Zero","local-anime-yourlieinapril":"The Melody of Spring","local-anime-mobpsycho100":"The Ultimate Esper","local-anime-vinlandsaga":"The True Warrior","local-anime-drstone":"Founder of the Kingdom of Science"};
 function showToast(message){const el=document.getElementById("toast");el.textContent=message;el.classList.add("show");clearTimeout(showToast.timer);showToast.timer=setTimeout(()=>el.classList.remove("show"),1900);}
 function imageUrl(record){return record?.artwork?.url||record?.posterUrl||record?.imageUrl||"";}
 function posterMarkup(record,kind="anime",extra=""){const url=imageUrl(record);return `<div class="poster ${kind} ${extra}">${url?`<img src="${escapeHtml(url)}" alt="${escapeHtml(record.title||record.name||"Poster")}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:""}<span class="poster-mark" aria-hidden="true">${kind==="movie"?"✦":"✧"}</span></div>`;}
@@ -30,6 +31,35 @@ function journeyEpisodeTotals(anime){
   total+=known;
  });
  return {watched,total};
+}
+function animeTitleCompletion(item){
+ const record=progressFor(item.id);
+ if(record.ultimateTitleEarned)return {earned:true,missingData:false,total:0};
+ const seasons=Array.isArray(item.seasons)?item.seasons:[];
+ const seasonTotal=seasons.reduce((sum,season)=>sum+(Number(season.episodeCount??season.episodes)||0),0);
+ const total=Number(item.episodes)>0?Number(item.episodes):seasonTotal;
+ if(!Number.isInteger(total)||total<=0)return {earned:false,missingData:true,total:0};
+ const watched=new Set((record.watchedEpisodes||[]).map(Number).filter(n=>Number.isInteger(n)&&n>0));
+ Object.values(record.watchedBySeason||{}).forEach(list=>{if(Array.isArray(list))list.forEach(number=>{const n=Number(number);if(Number.isInteger(n)&&n>0)watched.add(n);});});
+ for(let episode=1;episode<=total;episode++)if(!watched.has(episode))return {earned:false,missingData:false,total};
+ record.ultimateTitleEarned=true;
+ return {earned:true,missingData:false,total};
+}
+function renderUltimateAnimeTitles(){
+ const root=document.getElementById('journey-ultimate-titles');
+ if(!root)return;
+ let changed=false;
+ const entries=appState.catalogue.filter(item=>item.kind==='anime'&&ULTIMATE_ANIME_TITLES[item.id]).map(item=>{
+  const wasEarned=Boolean(appState.progress[item.id]?.ultimateTitleEarned);
+  const progress=animeTitleCompletion(item);
+  if(!wasEarned&&progress.earned)changed=true;
+  return {item,title:ULTIMATE_ANIME_TITLES[item.id],...progress};
+ });
+ if(changed)localStorage.setItem(STORAGE_KEY,JSON.stringify(appState.progress));
+ const earned=entries.filter(entry=>entry.earned).length;
+ const count=document.getElementById('journey-ultimate-count');
+ if(count)count.textContent=earned+' / '+entries.length+' earned';
+ root.innerHTML=entries.map(({item,title,earned,missingData,total})=>`<article class="anime-title-card ${earned?'earned':''}"><span class="anime-title-emblem" aria-hidden="true">${earned?'👑':'✧'}</span><div class="anime-title-copy"><span class="eyebrow">${escapeHtml(item.title)}</span><strong>${escapeHtml(title)}</strong><small>${earned?'ULTIMATE TITLE EARNED':missingData?'EPISODE DATA NEEDED':'WATCH ALL '+total+' EPISODES TO UNLOCK'}</small></div><span class="anime-title-state">${earned?'EARNED':missingData?'DATA NEEDED':'LOCKED'}</span></article>`).join('');
 }
 function journeyAchievement(title,detail,unlocked,icon){return `<article class="achievement-card ${unlocked?"unlocked":"locked"}"><span class="achievement-icon" aria-hidden="true">${icon}</span><div><strong>${title}</strong><p>${detail}</p></div><span class="achievement-state">${unlocked?"UNLOCKED":"IN PROGRESS"}</span></article>`;}
 function renderJourney(){
@@ -60,6 +90,7 @@ function renderJourney(){
   journeyAchievement("A growing collection","Complete 5 anime or movies.",completed>=5,"★"),
   journeyAchievement("Marathon spirit","Watch 100 episodes.",episodes.watched>=100,"✺")
  ].join("");
+ renderUltimateAnimeTitles();
  const animeGrid=anime.slice().sort((a,b)=>a.title.localeCompare(b.title)),movieGrid=movies.slice().sort((a,b)=>a.title.localeCompare(b.title));
  const animeCount=document.getElementById("journey-anime-count"),movieCount=document.getElementById("journey-movie-count");
  if(animeCount)animeCount.textContent=animeGrid.length+" tracked";
