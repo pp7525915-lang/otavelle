@@ -620,15 +620,33 @@
       "tone": "",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://www.fairytail-tv.com/",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.fairytail-tv.com/",
+          "fields": [
+            "description",
+            "genres",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Lucy Heartfilia, a young celestial spirit mage, joins the Fairy Tail guild and takes on dangerous jobs alongside Natsu, Happy and their friends.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "posterUrl": "https://www.fairytail-tv.com/assets/img/top/main/main_pc_190905.jpg"
     },
     {
       "id": "local-anime-blackclover",
@@ -643,15 +661,32 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://bclover.jp/en/",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://bclover.jp/en/",
+          "fields": [
+            "description",
+            "genres",
+            "poster"
+          ]
+        }
+      ],
+      "description": "In a world where magic is everything, Asta is born without magical power but gains anti-magic and sets out to become the Wizard King alongside his rival Yuno.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://bclover.jp/en/assets/img/top/visual/thumb_visual2.jpg"
     },
     {
       "id": "local-anime-hunterxhunter",
@@ -666,15 +701,32 @@
       "tone": "pink",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "official_distributor_product_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://shop.ntv.co.jp/item/1003aEEZ0149",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://shop.ntv.co.jp/item/1003aEEZ0149",
+          "fields": [
+            "description",
+            "genres",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Young Gon Freecss sets out to become a Hunter and find his father, meeting loyal friends and facing dangerous challenges along the way.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://img.shop.ntv.co.jp/img/item/1003a/1003aEEZ0149/1003aEEZ0149_l1_a001.jpg"
     },
     {
       "id": "local-anime-jojosbizarreadventure",
@@ -689,15 +741,32 @@
       "tone": "gold",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://jojo-portal.com/anime/gw/",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://jojo-portal.com/anime/gw/",
+          "fields": [
+            "description",
+            "genres",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Across generations, members of the Joestar family confront supernatural threats and powerful enemies through courage, strategy and extraordinary abilities.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Supernatural"
+      ],
+      "posterUrl": "https://jojo-portal.com/wp-content/themes/jojo-portal/4th/assets/images/common/index/img_kv.jpg?5752453="
     },
     {
       "id": "local-anime-gintama",
@@ -712,15 +781,38 @@
       "tone": "",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://www.anime-gintama.com/movie2026/news/post.php?id=23385",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.anime-gintama.com/movie2026/news/post.php?id=23385",
+          "fields": [
+            "poster"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.anime-gintama.com/",
+          "fields": [
+            "description",
+            "genres"
+          ]
+        }
+      ],
+      "description": "In an Edo-era Japan occupied by aliens, odd-job man Gintoki Sakata and his friends stumble through absurd adventures, heartfelt moments and explosive battles.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "posterUrl": "https://img.sunrise-inc.co.jp/images/2026/03/thm_202603291124160638.jpg"
     },
     {
       "id": "local-anime-myheroacademia",
@@ -735,15 +827,32 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "not_used",
+        "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": null,
+        "sourceUrl": "https://heroaca.com/gallery/",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
-      "sources": []
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://heroaca.com/gallery/",
+          "fields": [
+            "description",
+            "genres",
+            "poster"
+          ]
+        }
+      ],
+      "description": "In a world where most people have superpowers called Quirks, Izuku Midoriya trains at U.A. High School to become a hero despite being born without a Quirk.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Superhero"
+      ],
+      "posterUrl": "https://heroaca.com/wp/wp-content/uploads/2026/04/g3_t-212x300.jpg"
     },
     {
       "id": "local-anime-attackontitan",
