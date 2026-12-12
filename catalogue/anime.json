@@ -3793,7 +3793,7 @@
         "Demon Slayer: Kimetsu no Yaiba"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 63,
       "emoji": "✦",
       "tone": "gold",
       "essential": true,
@@ -3804,8 +3804,84 @@
         "sourceUrl": "https://www.themoviedb.org/tv/85937/images/posters",
         "permissionEvidence": null
       },
-      "verificationStatus": "partially_verified",
-      "seasons": [],
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "demon-slayer-unwavering-resolve",
+          "title": "Tanjiro Kamado, Unwavering Resolve Arc",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "posterUrl": "https://demonslayer-anime.com/risshihen/assets/img/top/img_main_pc.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://demonslayer-anime.com/risshihen/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "demon-slayer-mugen-train-arc",
+          "title": "Mugen Train Arc (TV)",
+          "episodeCount": 7,
+          "episodeStart": 27,
+          "posterUrl": "https://demonslayer-anime.com/mugentrainarc/assets/img/kv.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://demonslayer-anime.com/mugentrainarc/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "demon-slayer-entertainment-district",
+          "title": "Entertainment District Arc",
+          "episodeCount": 11,
+          "episodeStart": 34,
+          "posterUrl": "https://demonslayer-anime.com/eda/assets/img/top/img_main_pc.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://demonslayer-anime.com/eda/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "demon-slayer-swordsmith-village",
+          "title": "Swordsmith Village Arc",
+          "episodeCount": 11,
+          "episodeStart": 45,
+          "posterUrl": "https://demonslayer-anime.com/sva/assets/img/top/kv.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://demonslayer-anime.com/sva/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "demon-slayer-hashira-training",
+          "title": "Hashira Training Arc",
+          "episodeCount": 8,
+          "episodeStart": 56,
+          "posterUrl": "https://demonslayer-anime.com/hta/assets/img/img_kv.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://demonslayer-anime.com/hta/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
       "sources": [
         {
           "type": "official",
@@ -3871,7 +3947,7 @@
         "Dark Fantasy"
       ],
       "posterUrl": "https://image.tmdb.org/t/p/original/4oy1X4QDgwxmUycIxU7T2VrQkIr.jpg",
-      "releaseStatus": "upcoming"
+      "releaseStatus": "completed"
     },
     {
       "id": "local-anime-jujutsukaisen",
@@ -3881,7 +3957,7 @@
         "Jujutsu Kaisen"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 59,
       "emoji": "✦",
       "tone": "",
       "essential": true,
@@ -3892,8 +3968,54 @@
         "sourceUrl": "https://animeanime.jp/article/2021/04/12/60720.html",
         "permissionEvidence": null
       },
-      "verificationStatus": "partially_verified",
-      "seasons": [],
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "jujutsu-kaisen-season-1",
+          "title": "Season 1",
+          "episodeCount": 24,
+          "episodeStart": 1,
+          "posterUrl": "https://jujutsukaisen.jp/news/images/20200525_01_01.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://jujutsukaisen.jp/news/20200525_01.php",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "jujutsu-kaisen-season-2",
+          "title": "Season 2",
+          "episodeCount": 23,
+          "episodeStart": 25,
+          "posterUrl": "https://jujutsukaisen.jp/news/images/20230324_01_01.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://jujutsukaisen.jp/news/20230324_01.php",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "jujutsu-kaisen-season-3",
+          "title": "Season 3 — The Culling Game Part 1",
+          "episodeCount": 12,
+          "episodeStart": 48,
+          "posterUrl": "https://jujutsukaisen.jp/news/images/20260109_04_01.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://jujutsukaisen.jp/news/20260109_04.php",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
       "sources": [
         {
           "type": "official",
@@ -3956,7 +4078,7 @@
         "Haikyu!!"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 85,
       "emoji": "✦",
       "tone": "blue",
       "essential": true,
@@ -3967,8 +4089,69 @@
         "sourceUrl": "https://www.themoviedb.org/tv/60863-haikyuu/images/posters",
         "permissionEvidence": null
       },
-      "verificationStatus": "partially_verified",
-      "seasons": [],
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "haikyu-season-1",
+          "title": "Season 1",
+          "episodeCount": 25,
+          "episodeStart": 1,
+          "posterUrl": "https://haikyu.jp/c/themes/h/assets/img/common/visual_season1-l.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://haikyu.jp/season1/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "haikyu-season-2",
+          "title": "Season 2",
+          "episodeCount": 25,
+          "episodeStart": 26,
+          "posterUrl": "https://haikyu.jp/c/themes/h/assets/img/common/visual_season2-l.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://haikyu.jp/season2/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "haikyu-season-3",
+          "title": "Season 3 — Karasuno vs Shiratorizawa",
+          "episodeCount": 10,
+          "episodeStart": 51,
+          "posterUrl": "https://haikyu.jp/c/themes/h/assets/img/common/visual_season3-l.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://haikyu.jp/season3/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "haikyu-season-4",
+          "title": "Season 4 — To the Top",
+          "episodeCount": 25,
+          "episodeStart": 61,
+          "posterUrl": "https://haikyu.jp/c/themes/h/assets/img/common/visual_season4-l.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://haikyu.jp/season4/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
       "sources": [
         {
           "type": "official",
@@ -4020,7 +4203,7 @@
         "Sports"
       ],
       "posterUrl": "https://image.tmdb.org/t/p/original/h0bVEP8doITKTfrkEhzgGesYuQz.jpg",
-      "releaseStatus": "upcoming"
+      "releaseStatus": "completed"
     },
     {
       "id": "local-anime-fullmetalalchemistbrotherhood",
