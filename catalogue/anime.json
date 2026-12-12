@@ -4078,7 +4078,7 @@
         "Haikyu!!"
       ],
       "meta": "Anime Series",
-      "episodes": 85,
+      "episodes": 90,
       "emoji": "✦",
       "tone": "blue",
       "essential": true,
@@ -4150,6 +4150,21 @@
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
+        },
+        {
+          "id": "haikyu-oad-ova-specials",
+          "title": "OAD & OVA Specials",
+          "episodeCount": 5,
+          "episodeStart": 86,
+          "posterUrl": "https://haikyu.jp/c/themes/h/assets/img/bddvd/season4/00000400.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://haikyu.jp/bddvd/season4/ova/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
         }
       ],
       "sources": [
@@ -4193,6 +4208,21 @@
           "url": "https://animesensei.app/anime/haikyu",
           "fields": [
             "episode_counts"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://haikyu.jp/bddvd/season4/ova/",
+          "fields": [
+            "two_ova_episodes",
+            "special_poster"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://haikyu.jp/news/2730/",
+          "fields": [
+            "three_oad_episodes"
           ]
         }
       ],
