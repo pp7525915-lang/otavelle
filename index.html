@@ -98,15 +98,25 @@
 
       <section id="account-view" class="view">
         <div class="account-hero">
-          <div class="account-avatar" aria-hidden="true">✦</div>
+          <div id="account-avatar" class="account-avatar" aria-hidden="true">✦</div>
           <div class="account-identity">
             <span class="eyebrow">YOUR OTAVELLE IDENTITY</span>
-            <h2>Guest profile</h2>
-            <p>Your personal space in the Otavelle universe.</p>
+            <h2 id="account-display-name">Guest profile</h2>
+            <p id="account-bio">Your personal space in the Otavelle universe.</p>
             <div id="account-equipped-titles" class="account-equipped-titles" aria-label="Equipped anime titles"></div>
             <span class="account-mode"><i></i> LOCAL PROFILE · THIS DEVICE</span>
           </div>
         </div>
+        <section class="account-profile-editor" aria-labelledby="account-profile-editor-title">
+          <div class="journey-section-heading"><div><span class="eyebrow">MAKE IT YOURS</span><h3 id="account-profile-editor-title">Edit profile</h3></div></div>
+          <form id="account-profile-form">
+            <label>Display name<input name="displayName" type="text" maxlength="24" placeholder="Your name" autocomplete="nickname" required></label>
+            <label>Short bio<textarea name="bio" maxlength="100" rows="2" placeholder="A little about your anime journey..."></textarea></label>
+            <label>Profile icon<select name="avatar"><option value="✦">✦ Star</option><option value="🌙">🌙 Moon</option><option value="⚡">⚡ Lightning</option><option value="🌸">🌸 Blossom</option><option value="🔥">🔥 Flame</option><option value="🐉">🐉 Dragon</option><option value="🎧">🎧 Music</option><option value="✨">✨ Sparkles</option></select></label>
+            <button class="primary-button" type="submit">Save profile <span>→</span></button>
+          </form>
+          <p class="account-profile-note">Your profile is saved on this device. Your watch progress and equipped titles stay unchanged.</p>
+        </section>
         <div class="account-notice"><span aria-hidden="true">☁</span><p><strong>Your progress is currently stored on this device.</strong><br>Sign-in and secure cloud sync will be added in a later step. Your existing watch progress is not being moved or reset.</p></div>
         <nav class="account-tabs" aria-label="Account sections">
           <button type="button" class="account-tab-button active" data-account-tab="overview" aria-selected="true">Overview</button>
