@@ -701,13 +701,13 @@
       "tone": "pink",
       "essential": true,
       "artwork": {
-        "status": "pending_poster",
+        "status": "official_distributor_product_image_link",
         "creator": null,
         "license": null,
         "sourceUrl": "https://shop.ntv.co.jp/item/1003aEEZ0149",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
       "sources": [
         {
@@ -726,7 +726,7 @@
         "Adventure",
         "Fantasy"
       ],
-      "posterUrl": null
+      "posterUrl": "https://img.shop.ntv.co.jp/img/item/1003a/1003aEEZ0149/1003aEEZ0149_l1_a001.jpg"
     },
     {
       "id": "local-anime-jojosbizarreadventure",
@@ -741,18 +741,18 @@
       "tone": "gold",
       "essential": true,
       "artwork": {
-        "status": "pending_poster",
+        "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://jojo-animation.com/",
+        "sourceUrl": "https://jojo-portal.com/anime/gw/",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
       "sources": [
         {
           "type": "official",
-          "url": "https://jojo-animation.com/",
+          "url": "https://jojo-portal.com/anime/gw/",
           "fields": [
             "description",
             "genres",
@@ -766,7 +766,7 @@
         "Adventure",
         "Supernatural"
       ],
-      "posterUrl": null
+      "posterUrl": "https://jojo-portal.com/wp-content/themes/jojo-portal/4th/assets/images/common/index/img_kv.jpg?5752453="
     },
     {
       "id": "local-anime-gintama",
@@ -781,13 +781,13 @@
       "tone": "",
       "essential": true,
       "artwork": {
-        "status": "official_site_image_link",
+        "status": "pending_poster",
         "creator": null,
         "license": null,
         "sourceUrl": "https://www.anime-gintama.com/",
         "permissionEvidence": null
       },
-      "verificationStatus": "partially_verified",
+      "verificationStatus": "pending",
       "seasons": [],
       "sources": [
         {
@@ -806,7 +806,7 @@
         "Comedy",
         "Sci-Fi"
       ],
-      "posterUrl": "https://www.anime-gintama.com/images/top/history-2006.jpg"
+      "posterUrl": null
     },
     {
       "id": "local-anime-myheroacademia",
@@ -821,18 +821,18 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "pending_poster",
+        "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://heroaca.com/",
+        "sourceUrl": "https://heroaca.com/gallery/",
         "permissionEvidence": null
       },
-      "verificationStatus": "pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
       "sources": [
         {
           "type": "official",
-          "url": "https://heroaca.com/",
+          "url": "https://heroaca.com/gallery/",
           "fields": [
             "description",
             "genres",
@@ -846,7 +846,7 @@
         "Adventure",
         "Superhero"
       ],
-      "posterUrl": null
+      "posterUrl": "https://heroaca.com/wp/wp-content/uploads/2026/04/g3_t-212x300.jpg"
     },
     {
       "id": "local-anime-attackontitan",
