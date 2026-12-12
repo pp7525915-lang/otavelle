@@ -333,21 +333,22 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "official_source_poster_pending",
+        "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://www.ytv.co.jp/conan/",
+        "sourceUrl": "https://www.ytv.co.jp/conan30/",
         "permissionEvidence": null
       },
-      "verificationStatus": "metadata_added_poster_pending",
+      "verificationStatus": "partially_verified",
       "seasons": [],
       "sources": [
         {
           "type": "official",
-          "url": "https://www.ytv.co.jp/conan/",
+          "url": "https://www.ytv.co.jp/conan30/",
           "fields": [
             "description",
-            "genres"
+            "genres",
+            "poster"
           ]
         }
       ],
@@ -357,7 +358,7 @@
         "Crime",
         "Comedy"
       ],
-      "posterUrl": null
+      "posterUrl": "https://www.ytv.co.jp/conan30/images/top/img_conan02.png"
     },
     {
       "id": "local-anime-bleach",
