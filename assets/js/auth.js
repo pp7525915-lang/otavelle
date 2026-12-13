@@ -114,8 +114,8 @@
       if (result.session) {
         setMessage("Account created and signed in. Your collection remains local until cloud backup is enabled.");
       } else {
-        setMessage("Account created! Check your email and tap the verification link before signing in.");
         showMode("signin");
+        setMessage("Account created! Check your email and tap the verification link before signing in.");
       }
     } catch (error) {
       const raw = String(error.message || "");
@@ -153,6 +153,39 @@
     }
   });
 
-  client.auth.onAuthStateChange((_event, session) => renderSession(session));
+  client.auth.onAuthStateChange((event, session) => {
+    if (event === "PASSWORD_RECOVERY") {
+      signInForm.hidden = true;
+      signUpForm.hidden = true;
+      signedInPanel.hidden = true;
+      byId("auth-update-password-form").hidden = false;
+      byId("auth-description").textContent = "Choose a new password for your Otavelle account.";
+      setMessage("Enter your new password below.");
+      return;
+    }
+    renderSession(session);
+  });
+  byId("auth-update-password-form").addEventListener("submit", async (event) => {
+    event.preventDefault();
+    const form = event.currentTarget;
+    const password = String(new FormData(form).get("password") || "");
+    if (password.length < 8) {
+      setMessage("Your new password must be at least 8 characters.", true);
+      return;
+    }
+    setBusy(form, true);
+    try {
+      const { error } = await client.auth.updateUser({ password });
+      if (error) throw error;
+      form.hidden = true;
+      await client.auth.signOut();
+      showMode("signin");
+      setMessage("Password updated. You can now sign in with your new password.");
+    } catch (error) {
+      setMessage(error.message || "Could not update your password.", true);
+    } finally {
+      setBusy(form, false);
+    }
+  });
   client.auth.getSession().then(({ data }) => renderSession(data.session));
 })();
