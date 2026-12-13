@@ -5674,6 +5674,712 @@
       ],
       "posterUrl": "https://leclaireur.fnac.com/wp-content/uploads/2025/01/carnets-de-lapothicaire-683x1024.jpg",
       "releaseStatus": "airing"
+    },
+    {
+      "id": "local-anime-bluelock",
+      "title": "Blue Lock",
+      "kind": "anime",
+      "searchTerms": [
+        "Blue Lock"
+      ],
+      "meta": "Anime Series",
+      "episodes": 38,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://bluelock-anime-en.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "local-anime-bluelock-season-1",
+          "title": "Season 1",
+          "episodeCount": 24,
+          "episodeStart": 1,
+          "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FoLsP8FxMIc7epi6QxOxS5EaesGh.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bluelock-anime-en.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "local-anime-bluelock-season-2",
+          "title": "Season 2",
+          "episodeCount": 14,
+          "episodeStart": 25,
+          "posterUrl": "https://bluelock-anime-en.com/wp-content/themes/anime/assets/images/gallery03.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bluelock-anime-en.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://bluelock-anime-en.com/",
+          "fields": [
+            "description",
+            "genres"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.crunchyroll.com/news/latest/2024/6/24/blue-lock-season-2-anime-october-5-2024-release-date",
+          "fields": [
+            "season_episode_counts"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.themoviedb.org/tv/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Yoichi Isagi joins the Blue Lock project, a ruthless training program designed to create Japan’s ultimate striker.",
+      "genres": [
+        "Sports",
+        "Drama",
+        "Action"
+      ],
+      "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FoLsP8FxMIc7epi6QxOxS5EaesGh.jpg",
+      "releaseStatus": "upcoming"
+    },
+    {
+      "id": "local-anime-tokyorevengers",
+      "title": "Tokyo Revengers",
+      "kind": "anime",
+      "searchTerms": [
+        "Tokyo Revengers"
+      ],
+      "meta": "Anime Series",
+      "episodes": 63,
+      "emoji": "✦",
+      "tone": "red",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.viz.com/tokyo-revengers",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "local-anime-tokyorevengers-season-1",
+          "title": "Season 1",
+          "episodeCount": 24,
+          "episodeStart": 1,
+          "posterUrl": "https://times-abema.ismcdn.jp/mwimgs/1/4/1200w/img_1475fe800453b23fc55b67480cc8d0c3230409.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.viz.com/tokyo-revengers",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "local-anime-tokyorevengers-season-2",
+          "title": "Season 2",
+          "episodeCount": 13,
+          "episodeStart": 25,
+          "posterUrl": "https://times-abema.ismcdn.jp/mwimgs/1/4/1200w/img_1475fe800453b23fc55b67480cc8d0c3230409.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.viz.com/tokyo-revengers",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "local-anime-tokyorevengers-season-3",
+          "title": "Season 3",
+          "episodeCount": 13,
+          "episodeStart": 38,
+          "posterUrl": "https://times-abema.ismcdn.jp/mwimgs/1/4/1200w/img_1475fe800453b23fc55b67480cc8d0c3230409.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.viz.com/tokyo-revengers",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "local-anime-tokyorevengers-season-4",
+          "title": "Season 4 — War of the Three Titans Arc",
+          "episodeCount": 13,
+          "episodeStart": 51,
+          "posterUrl": "https://times-abema.ismcdn.jp/mwimgs/1/4/1200w/img_1475fe800453b23fc55b67480cc8d0c3230409.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.viz.com/tokyo-revengers",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "airing"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.viz.com/tokyo-revengers",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://thetvdb.com/series/tokyo-revengers",
+          "fields": [
+            "season_episode_counts"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.youtube.com/watch?v=6hygX2eMHyQ",
+          "fields": [
+            "season_4_broadcast"
+          ]
+        }
+      ],
+      "description": "Takemichi Hanagaki discovers he can travel back in time and tries to change the events that led to the death of the girl he once loved.",
+      "genres": [
+        "Action",
+        "Drama",
+        "Supernatural"
+      ],
+      "posterUrl": "https://times-abema.ismcdn.jp/mwimgs/1/4/1200w/img_1475fe800453b23fc55b67480cc8d0c3230409.jpg",
+      "releaseStatus": "airing"
+    },
+    {
+      "id": "local-anime-kaguyasama",
+      "title": "Kaguya-sama: Love Is War",
+      "kind": "anime",
+      "searchTerms": [
+        "Kaguya-sama: Love Is War"
+      ],
+      "meta": "Anime Series",
+      "episodes": 37,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://kaguyasama-anime.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "local-anime-kaguyasama-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://mudae.net/covers/4320280/cwGOTfA~ZEb8Cn05R.png",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://kaguyasama-anime.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "local-anime-kaguyasama-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 13,
+          "posterUrl": "https://mudae.net/covers/4320280/cwGOTfA~ZEb8Cn05R.png",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://kaguyasama-anime.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "local-anime-kaguyasama-season-3",
+          "title": "Season 3 — Ultra Romantic",
+          "episodeCount": 13,
+          "episodeStart": 25,
+          "posterUrl": "https://mudae.net/covers/4320280/cwGOTfA~ZEb8Cn05R.png",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://kaguyasama-anime.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://kaguyasama-anime.com/",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://centipedia.org/articles/kaguya-sama-love-is-war-tv-series",
+          "fields": [
+            "season_episode_counts"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://kaguyasama-anime.com/firstkiss/",
+          "fields": [
+            "franchise_movie"
+          ]
+        }
+      ],
+      "description": "Two brilliant student council members are secretly in love, but each tries to make the other confess first in a battle of wit and pride.",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Psychological"
+      ],
+      "posterUrl": "https://mudae.net/covers/4320280/cwGOTfA~ZEb8Cn05R.png",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "local-anime-mushokutenseijoblessreincarnation",
+      "title": "Mushoku Tensei: Jobless Reincarnation",
+      "kind": "anime",
+      "searchTerms": [
+        "Mushoku Tensei: Jobless Reincarnation"
+      ],
+      "meta": "Anime Series",
+      "episodes": 62,
+      "emoji": "✦",
+      "tone": "purple",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://mushokutensei.jp/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "local-anime-mushokutenseijoblessreincarnation-season-1",
+          "title": "Season 1",
+          "episodeCount": 23,
+          "episodeStart": 1,
+          "posterUrl": "https://cdn.xlsbox.com/poster/small/1783663814/3570.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://mushokutensei.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "local-anime-mushokutenseijoblessreincarnation-season-2",
+          "title": "Season 2",
+          "episodeCount": 25,
+          "episodeStart": 24,
+          "posterUrl": "https://cdn.xlsbox.com/poster/small/1783663814/3570.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://mushokutensei.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "local-anime-mushokutenseijoblessreincarnation-season-3",
+          "title": "Season 3",
+          "episodeCount": 14,
+          "episodeStart": 49,
+          "posterUrl": "https://cdn.xlsbox.com/poster/small/1783663814/3570.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://mushokutensei.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "airing"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://mushokutensei.jp/",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://animecorner.me/mushoku-tensei-season-3-reveals-tentative-episode-count-14-episodes/",
+          "fields": [
+            "season_episode_counts"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.youtube.com/watch?v=3j1hZPaBynA",
+          "fields": [
+            "season_3_second_cour_2027"
+          ]
+        }
+      ],
+      "description": "A man given a second chance at life is reincarnated as Rudeus Greyrat in a magical world and resolves to live without regrets.",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "posterUrl": "https://cdn.xlsbox.com/poster/small/1783663814/3570.jpg",
+      "releaseStatus": "airing"
+    },
+    {
+      "id": "local-anime-blackbutler",
+      "title": "Black Butler",
+      "kind": "anime",
+      "searchTerms": [
+        "Black Butler"
+      ],
+      "meta": "Anime Series",
+      "episodes": 70,
+      "emoji": "✦",
+      "tone": "dark",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.cloverworks.co.jp/works/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "local-anime-blackbutler-season-1",
+          "title": "Season 1",
+          "episodeCount": 24,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/9l1YOEilLzrjVNFB6vVrAOi9g7j.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.cloverworks.co.jp/works/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "local-anime-blackbutler-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 25,
+          "posterUrl": "https://image.tmdb.org/t/p/original/9l1YOEilLzrjVNFB6vVrAOi9g7j.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.cloverworks.co.jp/works/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "local-anime-blackbutler-season-3",
+          "title": "Book of Circus",
+          "episodeCount": 10,
+          "episodeStart": 37,
+          "posterUrl": "https://image.tmdb.org/t/p/original/9l1YOEilLzrjVNFB6vVrAOi9g7j.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.cloverworks.co.jp/works/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "local-anime-blackbutler-season-4",
+          "title": "Public School Arc",
+          "episodeCount": 11,
+          "episodeStart": 47,
+          "posterUrl": "https://image.tmdb.org/t/p/original/9l1YOEilLzrjVNFB6vVrAOi9g7j.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.cloverworks.co.jp/works/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "local-anime-blackbutler-season-5",
+          "title": "Emerald Witch Arc",
+          "episodeCount": 13,
+          "episodeStart": 58,
+          "posterUrl": "https://image.tmdb.org/t/p/original/9l1YOEilLzrjVNFB6vVrAOi9g7j.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.cloverworks.co.jp/works/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.cloverworks.co.jp/works/",
+          "fields": [
+            "studio"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://animecca.jp/en/series/kuroshitsuji",
+          "fields": [
+            "season_episode_counts"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://thetvdb.com/series/black-butler",
+          "fields": [
+            "season_episode_counts"
+          ]
+        }
+      ],
+      "description": "Ciel Phantomhive, a young noble seeking vengeance, works with his supernatural butler Sebastian to investigate the darkest secrets of Victorian England.",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Mystery",
+        "Supernatural"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/9l1YOEilLzrjVNFB6vVrAOi9g7j.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "local-anime-therisingoftheshieldhero",
+      "title": "The Rising of the Shield Hero",
+      "kind": "anime",
+      "searchTerms": [
+        "The Rising of the Shield Hero"
+      ],
+      "meta": "Anime Series",
+      "episodes": 62,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://shieldhero-anime.jp/en/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "local-anime-therisingoftheshieldhero-season-1",
+          "title": "Season 1",
+          "episodeCount": 25,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/a5PPRNK5fQfmSzhiTKvZhHQKzpM.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://shieldhero-anime.jp/en/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "local-anime-therisingoftheshieldhero-season-2",
+          "title": "Season 2",
+          "episodeCount": 13,
+          "episodeStart": 26,
+          "posterUrl": "https://image.tmdb.org/t/p/original/a5PPRNK5fQfmSzhiTKvZhHQKzpM.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://shieldhero-anime.jp/en/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "local-anime-therisingoftheshieldhero-season-3",
+          "title": "Season 3",
+          "episodeCount": 12,
+          "episodeStart": 39,
+          "posterUrl": "https://image.tmdb.org/t/p/original/a5PPRNK5fQfmSzhiTKvZhHQKzpM.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://shieldhero-anime.jp/en/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "local-anime-therisingoftheshieldhero-season-4",
+          "title": "Season 4",
+          "episodeCount": 12,
+          "episodeStart": 51,
+          "posterUrl": "https://image.tmdb.org/t/p/original/a5PPRNK5fQfmSzhiTKvZhHQKzpM.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://shieldhero-anime.jp/en/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://shieldhero-anime.jp/en/",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://shieldhero-anime.jp/en/news/",
+          "fields": [
+            "season_5_announcement"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://watchordr.com/series/shield-hero/?order=chronological",
+          "fields": [
+            "season_episode_counts"
+          ]
+        }
+      ],
+      "description": "Summoned to another world as the Shield Hero, Naofumi is betrayed and must rebuild his trust while protecting the world from waves of catastrophe.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/a5PPRNK5fQfmSzhiTKvZhHQKzpM.jpg",
+      "releaseStatus": "upcoming"
+    },
+    {
+      "id": "local-anime-slamdunk",
+      "title": "Slam Dunk",
+      "kind": "anime",
+      "searchTerms": [
+        "Slam Dunk"
+      ],
+      "meta": "Anime Series",
+      "episodes": 101,
+      "emoji": "✦",
+      "tone": "orange",
+      "essential": true,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.toei-animation.com/catalog/slam-dunk/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "local-anime-slamdunk-season-1",
+          "title": "Series",
+          "episodeCount": 101,
+          "episodeStart": 1,
+          "posterUrl": "https://www.toei-animation.com/wp-content/uploads/2019/02/slam_dunk_product-540x432.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.toei-animation.com/catalog/slam-dunk/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.toei-animation.com/catalog/slam-dunk/",
+          "fields": [
+            "description",
+            "genres",
+            "episode_count"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://lineup.toei-anim.co.jp/en/tv/movie_slumdunk/",
+          "fields": [
+            "release_dates",
+            "episode_count"
+          ]
+        }
+      ],
+      "description": "After joining his high school basketball team to impress a girl, hot-headed beginner Hanamichi Sakuragi discovers a passion for the sport and aims for victory with his teammates.",
+      "genres": [
+        "Sports",
+        "Drama",
+        "Comedy"
+      ],
+      "posterUrl": "https://www.toei-animation.com/wp-content/uploads/2019/02/slam_dunk_product-540x432.jpg",
+      "releaseStatus": "completed"
     }
   ]
 }
