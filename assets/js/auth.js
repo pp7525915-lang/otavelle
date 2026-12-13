@@ -36,6 +36,7 @@
   let activeUserId = "";
   let profileSyncBusy = false;
   let profileSyncPending = false;
+  let pendingProfileUser = null;
   const PROFILE_KEY = "otavelle-v2-profile";
   const defaultProfile = () => ({displayName:"Guest profile",bio:"Your personal space in the Otavelle universe.",avatar:"✦",equippedTitles:[],favoriteAnimeId:""});
   const readLocalProfile = () => { try { return {...defaultProfile(), ...(JSON.parse(localStorage.getItem(PROFILE_KEY) || "{}") || {})}; } catch { return defaultProfile(); } };
@@ -55,7 +56,8 @@
     if (label) label.textContent = currentUsername ? "@" + currentUsername : "Otavelle member";
   };
   const loadCloudProfile = async (user) => {
-    if (!user || profileSyncBusy) return;
+    if (!user) return;
+    if (profileSyncBusy) { if (activeUserId !== user.id) pendingProfileUser = user; return; }
     profileSyncBusy = true;
     try {
       const {data, error} = await client.from("profiles")
@@ -65,6 +67,10 @@
       if (activeUserId !== user.id) return;
       if (!data) throw new Error("Your account profile record is missing. Please contact Otavelle support.");
       currentUsername = String(data.username || "").trim();
+      const profileOwnerKey = "otavelle-v2-profile-owner";
+      const previousOwner = localStorage.getItem(profileOwnerKey);
+      if (previousOwner && previousOwner !== user.id) writeLocalProfile(defaultProfile());
+      if (!previousOwner) localStorage.setItem(profileOwnerKey, user.id);
       const local = readLocalProfile();
       const cloudHasProfile = data.display_name !== null || data.bio !== null || data.avatar !== null || data.favorite_anime_id !== null || data.equipped_titles !== null;
       let merged;
@@ -93,6 +99,7 @@
         }
       }
       writeLocalProfile(merged);
+      localStorage.setItem(profileOwnerKey, user.id);
       window.dispatchEvent(new CustomEvent("otavelle:cloud-profile-loaded"));
       renderIdentity(user);
       if (window.renderAccountProfile) window.renderAccountProfile();
@@ -102,6 +109,8 @@
       renderIdentity(user);
     } finally {
       profileSyncBusy = false;
+      if (pendingProfileUser) { const nextUser = pendingProfileUser; pendingProfileUser = null; queueMicrotask(() => loadCloudProfile(nextUser)); }
+      else if (profileSyncPending) { profileSyncPending = false; queueMicrotask(syncLocalProfile); }
     }
   };
   const syncLocalProfile = async () => {
