@@ -92,8 +92,7 @@
             bio: local.bio === "Your personal space in the Otavelle universe." ? null : local.bio,
             avatar: local.avatar === "✦" ? null : local.avatar,
             favorite_anime_id: local.favoriteAnimeId || null,
-            equipped_titles: local.equippedTitles?.length ? local.equippedTitles.slice(0,3) : null,
-            updated_at: new Date().toISOString()
+            equipped_titles: local.equippedTitles?.length ? local.equippedTitles.slice(0,3) : null
           }).eq("id", user.id);
           if (saveError) throw saveError;
         }
@@ -125,8 +124,7 @@
         bio: p.bio === "Your personal space in the Otavelle universe." ? null : p.bio,
         avatar: p.avatar === "✦" ? null : p.avatar,
         favorite_anime_id: p.favoriteAnimeId || null,
-        equipped_titles: p.equippedTitles?.length ? p.equippedTitles.slice(0,3) : null,
-        updated_at: new Date().toISOString()
+        equipped_titles: p.equippedTitles?.length ? p.equippedTitles.slice(0,3) : null
       }).eq("id", userId);
       if (error) throw error;
       setMessage("Profile saved to your Otavelle account.");
