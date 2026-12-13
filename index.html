@@ -6,11 +6,11 @@
   <meta name="theme-color" content="#0b0a18">
   <meta name="description" content="Otavelle — Your Journey. Your Worlds. Your Story.">
   <title>Otavelle — Your Journey, Your Worlds, Your Story</title>
-  <link rel="stylesheet" href="./assets/css/styles.css?v=20261213-account-auth">
+  <link rel="stylesheet" href="./assets/css/styles.css?v=20261214-account-polish">
   <script src="./assets/js/supabase-config.js?v=20261213-accounts" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js" defer></script>
-  <script src="./assets/js/app.js?v=20261213-mark-watched-up-to" defer></script>
-  <script src="./assets/js/auth.js?v=20261213-accounts" defer></script>
+  <script src="./assets/js/app.js?v=20261214-account-polish" defer></script>
+  <script src="./assets/js/auth.js?v=20261214-account-polish" defer></script>
 </head>
 <body>
   <div class="app-shell">
@@ -100,28 +100,6 @@
       </section>
 
       <section id="account-view" class="view">
-        <div class="account-hero">
-          <div id="account-avatar" class="account-avatar" aria-hidden="true">✦</div>
-          <div class="account-identity">
-            <span class="eyebrow">YOUR OTAVELLE IDENTITY</span>
-            <h2 id="account-display-name">Guest profile</h2>
-            <p id="account-bio">Your personal space in the Otavelle universe.</p>
-            <div id="account-equipped-titles" class="account-equipped-titles" aria-label="Equipped anime titles"></div>
-            <div id="account-favourite-anime" class="account-favourite-anime" aria-live="polite"><span>✧ FAVOURITE ANIME</span><strong>No favourite selected yet</strong></div>
-            <span class="account-mode"><i></i> LOCAL PROFILE · THIS DEVICE</span>
-          </div>
-        </div>
-        <section class="account-profile-editor" aria-labelledby="account-profile-editor-title">
-          <div class="journey-section-heading"><div><span class="eyebrow">MAKE IT YOURS</span><h3 id="account-profile-editor-title">Edit profile</h3></div></div>
-          <form id="account-profile-form">
-            <label>Display name<input name="displayName" type="text" maxlength="24" placeholder="Your name" autocomplete="nickname" required></label>
-            <label>Short bio<textarea name="bio" maxlength="100" rows="2" placeholder="A little about your anime journey..."></textarea></label>
-            <label>Profile icon<select name="avatar"><option value="✦">✦ Star</option><option value="🌙">🌙 Moon</option><option value="⚡">⚡ Lightning</option><option value="🌸">🌸 Blossom</option><option value="🔥">🔥 Flame</option><option value="🐉">🐉 Dragon</option><option value="🎧">🎧 Music</option><option value="✨">✨ Sparkles</option></select></label>
-            <label>Favourite anime<select name="favoriteAnimeId"><option value="">Choose your favourite anime...</option></select></label>
-            <button class="primary-button" type="submit">Save profile <span>→</span></button>
-          </form>
-          <p class="account-profile-note">Your profile is saved on this device. Your watch progress and equipped titles stay unchanged.</p>
-        </section>
         <section class="account-auth-panel" aria-labelledby="account-auth-title">
           <div class="journey-section-heading"><div><span class="eyebrow">YOUR OTAVELLE ACCOUNT</span><h3 id="account-auth-title">Sign in or create an account</h3></div><span id="auth-state-badge" class="auth-state-badge">Guest</span></div>
           <p id="auth-description" class="account-profile-note">Create an account to prepare for secure cloud backup. Your existing local collection will not be changed by signing in.</p>
@@ -148,6 +126,38 @@
           </form>
           <p class="account-profile-note">Your email is private. Your username is your public Otavelle identity. Passwords are handled by Supabase Authentication.</p>
         </section>
+        <div class="account-hero">
+          <div id="account-avatar" class="account-avatar" aria-hidden="true">✦</div>
+          <div class="account-identity">
+            <span class="eyebrow">YOUR OTAVELLE IDENTITY</span>
+            <h2 id="account-display-name">Guest profile</h2>
+            <p id="account-bio">Your personal space in the Otavelle universe.</p>
+            <div id="account-equipped-titles" class="account-equipped-titles" aria-label="Equipped anime titles"></div>
+            <div id="account-favourite-anime" class="account-favourite-anime" aria-live="polite"><span>✧ FAVOURITE ANIME</span><strong>No favourite selected yet</strong></div>
+            <span class="account-mode"><i></i> LOCAL PROFILE · THIS DEVICE</span>
+          </div>
+        </div>
+        <section class="account-profile-editor" aria-labelledby="account-profile-editor-title">
+          <div class="journey-section-heading"><div><span class="eyebrow">PERSONALISE YOUR SPACE</span><h3 id="account-profile-editor-title">Edit your profile</h3><p class="profile-editor-intro">A few details to make your Otavelle profile feel like yours.</p></div></div>
+          <form id="account-profile-form" class="profile-editor-form">
+            <label class="profile-field">Display name <small>How your name appears on your profile</small><input name="displayName" type="text" maxlength="24" placeholder="e.g. AnimeExplorer" autocomplete="nickname" required></label>
+            <label class="profile-field profile-bio-field">Short bio <small>Share a little about your anime journey · up to 100 characters</small><textarea name="bio" maxlength="100" rows="3" placeholder="I love adventure, fantasy and unforgettable stories..."></textarea></label>
+            <fieldset class="profile-icon-field"><legend>Choose your profile icon</legend><small>Pick the symbol that represents you</small><div class="profile-icon-options">
+              <label><input type="radio" name="avatar" value="✦"><span>✦</span><small>Star</small></label>
+              <label><input type="radio" name="avatar" value="🌙"><span>🌙</span><small>Moon</small></label>
+              <label><input type="radio" name="avatar" value="⚡"><span>⚡</span><small>Lightning</small></label>
+              <label><input type="radio" name="avatar" value="🌸"><span>🌸</span><small>Blossom</small></label>
+              <label><input type="radio" name="avatar" value="🔥"><span>🔥</span><small>Flame</small></label>
+              <label><input type="radio" name="avatar" value="🐉"><span>🐉</span><small>Dragon</small></label>
+              <label><input type="radio" name="avatar" value="🎧"><span>🎧</span><small>Music</small></label>
+              <label><input type="radio" name="avatar" value="✨"><span>✨</span><small>Sparkles</small></label>
+            </div></fieldset>
+            <div class="profile-field favourite-field"><label for="favourite-anime-search">Favourite anime</label><small>Search among anime you've started watching</small><input id="favourite-anime-search" type="search" placeholder="Type an anime name to filter..." autocomplete="off"><select name="favoriteAnimeId" aria-label="Choose your favourite anime"><option value="">Choose your favourite anime...</option></select></div>
+            <div class="profile-save-row"><button class="primary-button" type="submit">Save changes <span>→</span></button><span class="profile-save-hint">Your watch progress and titles won't be changed.</span></div>
+          </form>
+          <p class="account-profile-note">Profile details are currently saved on this device. Account-wide profile sync will be added separately.</p>
+        </section>
+
         <nav class="account-tabs" aria-label="Account sections">
           <button type="button" class="account-tab-button active" data-account-tab="overview" aria-selected="true">Overview</button>
           <button type="button" class="account-tab-button" data-account-tab="titles" aria-selected="false">Anime Titles <span id="account-ultimate-count" class="account-tab-count">0 / 0</span></button>

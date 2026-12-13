@@ -35,13 +35,28 @@
   const renderSession = (session) => {
     const user = session?.user;
     byId("auth-state-badge").textContent = user ? "Signed in" : "Guest";
+    byId("account-auth-title").textContent = user ? "Your Otavelle account" : "Sign in or create an account";
+    byId("auth-description").textContent = user ? "Your account is connected. Your watch collection remains safely on this device until cloud sync is added." : "Create an account to prepare for secure cloud backup. Your existing local collection will not be changed by signing in.";
     signedInPanel.hidden = !user;
     signInForm.hidden = Boolean(user) || mode !== "signin";
     signUpForm.hidden = Boolean(user) || mode !== "signup";
+    const username = user?.user_metadata?.username || "";
+    const profileName = byId("account-display-name");
+    const profileBio = byId("account-bio");
+    const profileAvatar = byId("account-avatar");
+    const profileMode = document.querySelector("#account-view .account-mode");
+    let localProfile = {};
+    try { localProfile = JSON.parse(localStorage.getItem("otavelle-v2-profile") || "{}") || {}; } catch {}
+    const hasCustomName = Boolean(localProfile.displayName && localProfile.displayName !== "Guest profile");
+    if (profileName && !hasCustomName) profileName.textContent = user ? (username ? "@" + username : "Otavelle member") : "Guest profile";
+    if (profileBio && !localProfile.bio) profileBio.textContent = "Your personal space in the Otavelle universe.";
+    if (profileAvatar && !localProfile.avatar) profileAvatar.textContent = "✦";
+    if (profileMode) profileMode.innerHTML = user ? "<i></i> OTAVELLE ACCOUNT · SIGNED IN" : "<i></i> LOCAL PROFILE · THIS DEVICE";
     if (user) {
-      const username = user.user_metadata?.username;
-      byId("auth-user-label").textContent = username ? "@" + username : user.email || "Otavelle member";
+      byId("auth-user-label").textContent = username ? "@" + username : "Otavelle member";
       setMessage("You're signed in. Your collection is still stored locally on this device; cloud backup will be added in a separate step.");
+    } else {
+      setMessage("");
     }
   };
 

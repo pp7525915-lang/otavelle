@@ -323,3 +323,39 @@
 .auth-signed-in strong{color:#f5edff}
 .auth-signed-in .secondary-button{padding:9px 13px;border:1px solid #7657bd;border-radius:9px;background:#241b3b;color:#e6d8ff;font-size:10px;font-weight:800}
 @media(max-width:700px){.account-auth-panel{padding:16px}.auth-form{grid-template-columns:1fr}.auth-form .primary-button{width:100%}.auth-field-note{grid-column:auto}.auth-signed-in{align-items:flex-start;flex-direction:column}.auth-signed-in .secondary-button{width:100%}}
+
+
+/* Account page usability refresh: compact, clear and touch-friendly. */
+#account-view .account-auth-panel{margin:0 0 18px}
+#account-view .account-profile-editor{margin:18px 0 24px;padding:22px}
+.profile-editor-intro{margin:7px 0 0;color:#a79dbb;font-size:11px;line-height:1.5}
+#account-profile-form.profile-editor-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:18px}
+#account-profile-form .profile-field{display:grid;gap:7px;color:#d4cbe8;font-size:11px;font-weight:800}
+#account-profile-form .profile-field small,#account-profile-form .profile-icon-field>small,#account-profile-form .favourite-field>small{color:#9188a7;font-size:9px;font-weight:500;line-height:1.5}
+#account-profile-form input:not([type=radio]),#account-profile-form textarea,#account-profile-form select{min-width:0;width:100%;padding:12px 13px;border:1px solid #44395e;border-radius:10px;background:#121120;color:#f4efff;font:inherit;font-size:12px}
+#account-profile-form input:focus,#account-profile-form textarea:focus,#account-profile-form select:focus{outline:2px solid #9b7bff;outline-offset:2px;border-color:#b49aff}
+#account-profile-form .profile-bio-field,#account-profile-form .profile-icon-field,#account-profile-form .favourite-field,#account-profile-form .profile-save-row{grid-column:1/-1}
+#account-profile-form .profile-bio-field textarea{min-height:84px;resize:vertical}
+#account-profile-form .profile-icon-field{min-width:0;margin:0;padding:0;border:0}
+#account-profile-form .profile-icon-field legend{margin-bottom:5px;color:#d4cbe8;font-size:11px;font-weight:800}
+.profile-icon-options{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px;margin-top:10px}
+.profile-icon-options label{position:relative;display:grid;justify-items:center;gap:5px;min-width:0;padding:10px 5px;border:1px solid #403654;border-radius:11px;background:#171528;cursor:pointer;transition:border-color .15s,background .15s}
+.profile-icon-options input{position:absolute;width:1px;height:1px;opacity:0}
+.profile-icon-options label:has(input:checked){border-color:#a78aff;background:#7657bd35;box-shadow:0 0 0 2px #9b7bff22}
+.profile-icon-options label:focus-within{outline:2px solid #9b7bff;outline-offset:2px}
+.profile-icon-options label span{font-size:23px;line-height:1.2}
+.profile-icon-options label small{color:#a79dbb;font-size:8px}
+#account-profile-form .favourite-field{display:grid;gap:7px;color:#d4cbe8;font-size:11px;font-weight:800}
+#account-profile-form .profile-save-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-top:2px}
+#account-profile-form .profile-save-row .primary-button{margin:0}
+.profile-save-hint{color:#9289a7;font-size:9px;line-height:1.5}
+@media(max-width:700px){
+ #account-view .account-auth-panel{margin-bottom:14px}
+ #account-view .account-profile-editor{padding:16px}
+ #account-profile-form.profile-editor-form{grid-template-columns:1fr;gap:14px}
+ #account-profile-form .profile-bio-field,#account-profile-form .profile-icon-field,#account-profile-form .favourite-field,#account-profile-form .profile-save-row{grid-column:auto}
+ .profile-icon-options{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+ .profile-icon-options label{padding:10px 4px}
+ #account-profile-form .profile-save-row{display:grid;grid-template-columns:1fr;gap:8px}
+ #account-profile-form .profile-save-row .primary-button{width:100%;justify-content:center}
+}
