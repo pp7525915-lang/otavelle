@@ -23,7 +23,6 @@
     mode = next;
     signInForm.hidden = next !== "signin";
     signUpForm.hidden = next !== "signup";
-    byId("auth-title")?.textContent;
     byId("auth-description").textContent = next === "signup"
       ? "Choose a unique username and verify your email to create your Otavelle account."
       : "Sign in with your email address or username and password.";
