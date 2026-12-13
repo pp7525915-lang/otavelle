@@ -9191,6 +9191,1021 @@
       ],
       "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1280&url=https%3A%2F%2Fmetadata-static.plex.tv%2Ff%2Fgracenote%2Ffc2d30ac34ae4e9c8940e747184c0241.jpg",
       "releaseStatus": "completed"
+    },
+    {
+      "id": "assassination-classroom-365-days-time",
+      "title": "Assassination Classroom the Movie: 365 Days' Time",
+      "kind": "movie",
+      "searchTerms": [
+        "Assassination Classroom the Movie: 365 Days' Time"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "assassination-classroom",
+      "franchiseTitle": "Assassination Classroom",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.crunchyroll.com/news/latest/2016/9/25/2nd-key-visual-for-assassination-classroom-compilation-film-featuring-nagisa-karma-posted",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/news/latest/2016/9/25/2nd-key-visual-for-assassination-classroom-compilation-film-featuring-nagisa-karma-posted",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.crunchyroll.com/news/latest/2016/9/25/2nd-key-visual-for-assassination-classroom-compilation-film-featuring-nagisa-karma-posted",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A recap film revisiting the Class 3-E story, with an epilogue framing the events years after graduation.",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "posterUrl": "https://4.bp.blogspot.com/-lN7y466r7b0/WS5AAINhh_I/AAAAAAAAjWc/JJjHT9-VMWQaHp4MfdzxvQTM515P67lRwCLcB/s1600/AssassinationClassroom_keyart.jpg",
+      "year": 2016
+    },
+    {
+      "id": "assassination-classroom-our-time",
+      "title": "Assassination Classroom the Movie: Our Time",
+      "kind": "movie",
+      "searchTerms": [
+        "Assassination Classroom the Movie: Our Time"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "assassination-classroom",
+      "franchiseTitle": "Assassination Classroom",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://animetv-jp.net/assassination-classroom-the-movie-our-time-reveals-main-trailer-and-poster-visual/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://animetv-jp.net/assassination-classroom-the-movie-our-time-reveals-main-trailer-and-poster-visual/",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://animetv-jp.net/assassination-classroom-the-movie-our-time-reveals-main-trailer-and-poster-visual/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A tenth-anniversary theatrical project featuring previously unadapted episodes and new material from the Class 3-E story.",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "posterUrl": "https://4.bp.blogspot.com/-lN7y466r7b0/WS5AAINhh_I/AAAAAAAAjWc/JJjHT9-VMWQaHp4MfdzxvQTM515P67lRwCLcB/s1600/AssassinationClassroom_keyart.jpg",
+      "year": 2026
+    },
+    {
+      "id": "psycho-pass-the-movie",
+      "title": "Psycho-Pass: The Movie",
+      "kind": "movie",
+      "searchTerms": [
+        "Psycho-Pass: The Movie"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "psycho-pass",
+      "franchiseTitle": "Psycho-Pass",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://psycho-pass.com/archive/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://psycho-pass.com/archive/",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://psycho-pass.com/archive/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Akane travels beyond Japan and confronts the Sibyl System's influence abroad.",
+      "genres": [
+        "Animation",
+        "Crime",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "posterUrl": "https://cdns.klimg.com/kapanlagi.com/p/psychopass2012sdfi5ns00ntdjltlkywmtmwmzz.jpg",
+      "year": 2015
+    },
+    {
+      "id": "psycho-pass-sinners-case-1",
+      "title": "Psycho-Pass: Sinners of the System – Case.1 Crime and Punishment",
+      "kind": "movie",
+      "searchTerms": [
+        "Psycho-Pass: Sinners of the System – Case.1 Crime and Punishment"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "psycho-pass",
+      "franchiseTitle": "Psycho-Pass",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://psycho-pass.com/archive/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://psycho-pass.com/archive/",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://psycho-pass.com/archive/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "An anthology film following events involving Mika Shimotsuki and Nobuchika Ginoza.",
+      "genres": [
+        "Animation",
+        "Crime",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "posterUrl": "https://cdns.klimg.com/kapanlagi.com/p/psychopass2012sdfi5ns00ntdjltlkywmtmwmzz.jpg",
+      "year": 2019
+    },
+    {
+      "id": "psycho-pass-sinners-case-2",
+      "title": "Psycho-Pass: Sinners of the System – Case.2 First Guardian",
+      "kind": "movie",
+      "searchTerms": [
+        "Psycho-Pass: Sinners of the System – Case.2 First Guardian"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "psycho-pass",
+      "franchiseTitle": "Psycho-Pass",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://psycho-pass.com/archive/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://psycho-pass.com/archive/",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://psycho-pass.com/archive/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "An anthology film exploring Teppei Sugo's past.",
+      "genres": [
+        "Animation",
+        "Crime",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "posterUrl": "https://cdns.klimg.com/kapanlagi.com/p/psychopass2012sdfi5ns00ntdjltlkywmtmwmzz.jpg",
+      "year": 2019
+    },
+    {
+      "id": "psycho-pass-sinners-case-3",
+      "title": "Psycho-Pass: Sinners of the System – Case.3 On the Other Side of Love and Hate",
+      "kind": "movie",
+      "searchTerms": [
+        "Psycho-Pass: Sinners of the System – Case.3 On the Other Side of Love and Hate"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "psycho-pass",
+      "franchiseTitle": "Psycho-Pass",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://psycho-pass.com/archive/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://psycho-pass.com/archive/",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://psycho-pass.com/archive/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "An anthology film following Shinya Kogami on a mission overseas.",
+      "genres": [
+        "Animation",
+        "Crime",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "posterUrl": "https://cdns.klimg.com/kapanlagi.com/p/psychopass2012sdfi5ns00ntdjltlkywmtmwmzz.jpg",
+      "year": 2019
+    },
+    {
+      "id": "psycho-pass-first-inspector",
+      "title": "Psycho-Pass 3: First Inspector",
+      "kind": "movie",
+      "searchTerms": [
+        "Psycho-Pass 3: First Inspector"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "psycho-pass",
+      "franchiseTitle": "Psycho-Pass",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://psycho-pass.com/archive/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://psycho-pass.com/archive/",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://psycho-pass.com/archive/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A feature-length continuation concluding the central conflict of Psycho-Pass 3.",
+      "genres": [
+        "Animation",
+        "Crime",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "posterUrl": "https://cdns.klimg.com/kapanlagi.com/p/psychopass2012sdfi5ns00ntdjltlkywmtmwmzz.jpg",
+      "year": 2020
+    },
+    {
+      "id": "psycho-pass-providence",
+      "title": "Psycho-Pass: Providence",
+      "kind": "movie",
+      "searchTerms": [
+        "Psycho-Pass: Providence"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "psycho-pass",
+      "franchiseTitle": "Psycho-Pass",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://psycho-pass.com/archive/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://psycho-pass.com/archive/",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://psycho-pass.com/archive/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A prequel film connecting the events of Sinners of the System and the third television season.",
+      "genres": [
+        "Animation",
+        "Crime",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "posterUrl": "https://cdns.klimg.com/kapanlagi.com/p/psychopass2012sdfi5ns00ntdjltlkywmtmwmzz.jpg",
+      "year": 2023
+    },
+    {
+      "id": "seven-deadly-sins-prisoners-of-the-sky",
+      "title": "The Seven Deadly Sins the Movie: Prisoners of the Sky",
+      "kind": "movie",
+      "searchTerms": [
+        "The Seven Deadly Sins the Movie: Prisoners of the Sky"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "the-seven-deadly-sins",
+      "franchiseTitle": "The Seven Deadly Sins",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://anilist.org/franchises/20789-nanatsu-no-taizai",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.org/franchises/20789-nanatsu-no-taizai",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://anilist.org/franchises/20789-nanatsu-no-taizai",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A standalone adventure in which the Seven Deadly Sins face a threat in the Sky Temple.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTQ0OTY3NjAxMF5BMl5BanBnXkFtZTgwMzE4NDAzNzE%40._V1_.jpg",
+      "year": 2018
+    },
+    {
+      "id": "seven-deadly-sins-cursed-by-light",
+      "title": "The Seven Deadly Sins: Cursed by Light",
+      "kind": "movie",
+      "searchTerms": [
+        "The Seven Deadly Sins: Cursed by Light"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "the-seven-deadly-sins",
+      "franchiseTitle": "The Seven Deadly Sins",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://anilist.org/franchises/20789-nanatsu-no-taizai",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.org/franchises/20789-nanatsu-no-taizai",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://anilist.org/franchises/20789-nanatsu-no-taizai",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A sequel film set after the television series finale.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTQ0OTY3NjAxMF5BMl5BanBnXkFtZTgwMzE4NDAzNzE%40._V1_.jpg",
+      "year": 2021
+    },
+    {
+      "id": "seven-deadly-sins-grudge-edinburgh-part-1",
+      "title": "The Seven Deadly Sins: Grudge of Edinburgh Part 1",
+      "kind": "movie",
+      "searchTerms": [
+        "The Seven Deadly Sins: Grudge of Edinburgh Part 1"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "the-seven-deadly-sins",
+      "franchiseTitle": "The Seven Deadly Sins",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://anilist.org/franchises/20789-nanatsu-no-taizai",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.org/franchises/20789-nanatsu-no-taizai",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://anilist.org/franchises/20789-nanatsu-no-taizai",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "The first part of a two-part 3D animated story following Tristan, the son of Meliodas and Elizabeth.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTQ0OTY3NjAxMF5BMl5BanBnXkFtZTgwMzE4NDAzNzE%40._V1_.jpg",
+      "year": 2022
+    },
+    {
+      "id": "seven-deadly-sins-grudge-edinburgh-part-2",
+      "title": "The Seven Deadly Sins: Grudge of Edinburgh Part 2",
+      "kind": "movie",
+      "searchTerms": [
+        "The Seven Deadly Sins: Grudge of Edinburgh Part 2"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "the-seven-deadly-sins",
+      "franchiseTitle": "The Seven Deadly Sins",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://anilist.org/franchises/20789-nanatsu-no-taizai",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.org/franchises/20789-nanatsu-no-taizai",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://anilist.org/franchises/20789-nanatsu-no-taizai",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "The second part of Tristan's two-part adventure.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTQ0OTY3NjAxMF5BMl5BanBnXkFtZTgwMzE4NDAzNzE%40._V1_.jpg",
+      "year": 2023
+    },
+    {
+      "id": "k-on-the-movie",
+      "title": "K-On! The Movie",
+      "kind": "movie",
+      "searchTerms": [
+        "K-On! The Movie"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "k-on",
+      "franchiseTitle": "K-On!",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://myanimetracker.com/watch-order/k-on",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://myanimetracker.com/watch-order/k-on",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://myanimetracker.com/watch-order/k-on",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "The Light Music Club travels to London for a graduation trip in this feature-length story set near the end of the television series.",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Music",
+        "Slice of Life"
+      ],
+      "posterUrl": "https://so1.360tres.com/t01895ce27a5c064e2f.png",
+      "year": 2011
+    },
+    {
+      "id": "quintessential-quintuplets-movie",
+      "title": "The Quintessential Quintuplets Movie",
+      "kind": "movie",
+      "searchTerms": [
+        "The Quintessential Quintuplets Movie"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "the-quintessential-quintuplets",
+      "franchiseTitle": "The Quintessential Quintuplets",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.crunchyroll.com/news/announcements/2026/4/22/the-quintessential-quintuplets-anime-specials-stream-crunchyroll",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/news/announcements/2026/4/22/the-quintessential-quintuplets-anime-specials-stream-crunchyroll",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.crunchyroll.com/news/announcements/2026/4/22/the-quintessential-quintuplets-anime-specials-stream-crunchyroll",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "The feature-film conclusion to Fuutarou's story with the five Nakano sisters.",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Romance"
+      ],
+      "posterUrl": "https://images.justwatch.com/poster/234460216/s718/season-1.jpg",
+      "year": 2022
+    },
+    {
+      "id": "quintessential-quintuplets-specials-2023",
+      "title": "The Quintessential Quintuplets∽",
+      "kind": "movie",
+      "searchTerms": [
+        "The Quintessential Quintuplets∽"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "the-quintessential-quintuplets",
+      "franchiseTitle": "The Quintessential Quintuplets",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.crunchyroll.com/news/announcements/2026/4/22/the-quintessential-quintuplets-anime-specials-stream-crunchyroll",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/news/announcements/2026/4/22/the-quintessential-quintuplets-anime-specials-stream-crunchyroll",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.crunchyroll.com/news/announcements/2026/4/22/the-quintessential-quintuplets-anime-specials-stream-crunchyroll",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A two-part television special adapting stories omitted from the main television run; originally released in 2023.",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Romance"
+      ],
+      "posterUrl": "https://images.justwatch.com/poster/234460216/s718/season-1.jpg",
+      "year": 2023
+    },
+    {
+      "id": "quintessential-quintuplets-special-2024",
+      "title": "The Quintessential Quintuplets＊",
+      "kind": "movie",
+      "searchTerms": [
+        "The Quintessential Quintuplets＊"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "the-quintessential-quintuplets",
+      "franchiseTitle": "The Quintessential Quintuplets",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.crunchyroll.com/news/announcements/2026/4/22/the-quintessential-quintuplets-anime-specials-stream-crunchyroll",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/news/announcements/2026/4/22/the-quintessential-quintuplets-anime-specials-stream-crunchyroll",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.crunchyroll.com/news/announcements/2026/4/22/the-quintessential-quintuplets-anime-specials-stream-crunchyroll",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A separate 2024 television special featuring additional stories about the Nakano sisters.",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Romance"
+      ],
+      "posterUrl": "https://images.justwatch.com/poster/234460216/s718/season-1.jpg",
+      "year": 2024
+    },
+    {
+      "id": "made-in-abyss-journeys-dawn",
+      "title": "Made in Abyss: Journey's Dawn",
+      "kind": "movie",
+      "searchTerms": [
+        "Made in Abyss: Journey's Dawn"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "made-in-abyss",
+      "franchiseTitle": "Made in Abyss",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.animechrono.com/franchise/made-in-abyss",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.animechrono.com/franchise/made-in-abyss",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.animechrono.com/franchise/made-in-abyss",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A recap film covering the first part of Season 1; optional if watching the television season.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "posterUrl": "https://user-assets.unbounce.com/6ba6383f-f04f-4308-a404-a233e12be903/9d55b893-4bfc-4ec8-9339-fd52c22fa23a/mia-01-1040x1560-original.original.webp",
+      "year": 2019
+    },
+    {
+      "id": "made-in-abyss-wandering-twilight",
+      "title": "Made in Abyss: Wandering Twilight",
+      "kind": "movie",
+      "searchTerms": [
+        "Made in Abyss: Wandering Twilight"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "made-in-abyss",
+      "franchiseTitle": "Made in Abyss",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.animechrono.com/franchise/made-in-abyss",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.animechrono.com/franchise/made-in-abyss",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.animechrono.com/franchise/made-in-abyss",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A recap film covering the second part of Season 1; optional if watching the television season.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "posterUrl": "https://user-assets.unbounce.com/6ba6383f-f04f-4308-a404-a233e12be903/9d55b893-4bfc-4ec8-9339-fd52c22fa23a/mia-01-1040x1560-original.original.webp",
+      "year": 2019
+    },
+    {
+      "id": "made-in-abyss-dawn-of-the-deep-soul",
+      "title": "Made in Abyss: Dawn of the Deep Soul",
+      "kind": "movie",
+      "searchTerms": [
+        "Made in Abyss: Dawn of the Deep Soul"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "made-in-abyss",
+      "franchiseTitle": "Made in Abyss",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.animechrono.com/franchise/made-in-abyss",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.animechrono.com/franchise/made-in-abyss",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.animechrono.com/franchise/made-in-abyss",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A canon sequel film continuing the story after Season 1 and before Season 2.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "posterUrl": "https://user-assets.unbounce.com/6ba6383f-f04f-4308-a404-a233e12be903/9d55b893-4bfc-4ec8-9339-fd52c22fa23a/mia-01-1040x1560-original.original.webp",
+      "year": 2020
+    },
+    {
+      "id": "made-in-abyss-awakening-mystery",
+      "title": "Made in Abyss: Awakening Mystery",
+      "kind": "movie",
+      "searchTerms": [
+        "Made in Abyss: Awakening Mystery"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "made-in-abyss",
+      "franchiseTitle": "Made in Abyss",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.animechrono.com/franchise/made-in-abyss",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.animechrono.com/franchise/made-in-abyss",
+          "fields": [
+            "title",
+            "release_year",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.animechrono.com/franchise/made-in-abyss",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "The first film in a new story arc, continuing after The Golden City of the Scorching Sun.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "posterUrl": "https://user-assets.unbounce.com/6ba6383f-f04f-4308-a404-a233e12be903/9d55b893-4bfc-4ec8-9339-fd52c22fa23a/mia-01-1040x1560-original.original.webp",
+      "year": 2026
     }
   ]
 }
