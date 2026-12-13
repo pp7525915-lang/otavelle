@@ -286,3 +286,7 @@
 #account-view .account-favourite-anime strong{overflow-wrap:anywhere;color:#f1eaff;font-size:11px;font-weight:800}
 #account-view .account-profile-editor label:nth-child(4){grid-column:1/-1}
 @media(max-width:700px){#account-view .account-profile-editor label:nth-child(4){grid-column:auto}#account-view .account-favourite-anime{margin-top:10px}}
+
+/* Locked anime achievement titles remain visible before they are earned. */
+.detail-earned-title.is-locked{border-color:#8e9bb866;background:linear-gradient(110deg,#252b40,#1b2030);box-shadow:0 0 18px #8e9bb81a}
+.detail-earned-title.is-locked small{color:#b4c0d6}
