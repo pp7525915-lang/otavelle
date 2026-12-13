@@ -35,6 +35,8 @@
   const renderSession = (session) => {
     const user = session?.user;
     byId("auth-state-badge").textContent = user ? "Signed in" : "Guest";
+    byId("account-auth-title").textContent = user ? "Your Otavelle account" : "Sign in or create an account";
+    byId("auth-description").textContent = user ? "Your account is connected. Your watch collection remains safely on this device until cloud sync is added." : "Create an account to prepare for secure cloud backup. Your existing local collection will not be changed by signing in.";
     signedInPanel.hidden = !user;
     signInForm.hidden = Boolean(user) || mode !== "signin";
     signUpForm.hidden = Boolean(user) || mode !== "signup";
