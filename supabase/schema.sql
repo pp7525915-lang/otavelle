@@ -80,3 +80,7 @@ revoke all on public.profiles from anon;
 grant select on public.profiles to authenticated;
 -- Users may change their username, but only Auth may change the private email column.
 grant update (username) on public.profiles to authenticated;
+
+-- Trigger functions are called by their owning triggers, not directly through the public API.
+revoke execute on function public.otavelle_create_profile() from public, anon, authenticated;
+revoke execute on function public.otavelle_sync_profile_email() from public, anon, authenticated;
