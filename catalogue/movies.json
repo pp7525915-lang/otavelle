@@ -8881,6 +8881,316 @@
       ],
       "posterUrl": "https://img.youtube.com/vi/9KO6l9rjZto/maxresdefault.jpg",
       "releaseStatus": "upcoming"
+    },
+    {
+      "id": "blue-lock-episode-nagi",
+      "title": "Blue Lock the Movie: Episode Nagi",
+      "kind": "movie",
+      "searchTerms": [
+        "Blue Lock the Movie: Episode Nagi"
+      ],
+      "year": 2024,
+      "meta": "Anime Film · 2024",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-bluelock",
+      "franchiseTitle": "Blue Lock",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://movie.bluelock-pr.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://movie.bluelock-pr.com/",
+          "fields": [
+            "title",
+            "release_year",
+            "description",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://movie.bluelock-pr.com/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "The story follows Seishiro Nagi as Reo discovers his extraordinary soccer talent and brings him into the Blue Lock project.",
+      "genres": [
+        "Animation",
+        "Sports",
+        "Drama"
+      ],
+      "posterUrl": "https://pbs.twimg.com/media/GU8SIlQWkAENKAR.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "kaguya-sama-the-first-kiss-that-never-ends",
+      "title": "Kaguya-sama: Love Is War — The First Kiss That Never Ends",
+      "kind": "movie",
+      "searchTerms": [
+        "Kaguya-sama: Love Is War — The First Kiss That Never Ends"
+      ],
+      "year": 2022,
+      "meta": "Anime Film · 2022",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-kaguyasama",
+      "franchiseTitle": "Kaguya-sama: Love Is War",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://kaguyasama-anime.com/firstkiss/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://kaguyasama-anime.com/firstkiss/",
+          "fields": [
+            "title",
+            "release_year",
+            "description",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://kaguyasama-anime.com/firstkiss/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "After their first kiss, Kaguya and Miyuki face Christmas and the uncertain next step in their relationship.",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Romance"
+      ],
+      "posterUrl": "https://kaguyasama-anime.com/firstkiss/assets/4th/img/img_kv2.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "the-first-slam-dunk",
+      "title": "The First Slam Dunk",
+      "kind": "movie",
+      "searchTerms": [
+        "The First Slam Dunk"
+      ],
+      "year": 2022,
+      "meta": "Anime Film · 2022",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-slamdunk",
+      "franchiseTitle": "Slam Dunk",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://slamdunk-movie.jp/en/news/2022070601.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://slamdunk-movie.jp/en/news/2022070601.html",
+          "fields": [
+            "title",
+            "release_year",
+            "description",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://slamdunk-movie.jp/en/news/2022070601.html",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Ryota Miyagi and the Shohoku basketball team take on Sannoh in a high-stakes national championship game.",
+      "genres": [
+        "Animation",
+        "Sports",
+        "Drama"
+      ],
+      "posterUrl": "https://press.moviewalker.jp/api/resizeimage/news/article/1107080/11182736?w=1200",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "black-butler-book-of-the-atlantic",
+      "title": "Black Butler: Book of the Atlantic",
+      "kind": "movie",
+      "searchTerms": [
+        "Black Butler: Book of the Atlantic"
+      ],
+      "year": 2017,
+      "meta": "Anime Film · 2017",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "local-anime-blackbutler",
+      "franchiseTitle": "Black Butler",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.justwatch.com/cz/film/black-butler-book-of-the-atlantic",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "third_party",
+          "url": "https://www.justwatch.com/cz/film/black-butler-book-of-the-atlantic",
+          "fields": [
+            "title",
+            "release_year",
+            "description",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.justwatch.com/cz/film/black-butler-book-of-the-atlantic",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Ciel and Sebastian board the luxury liner Campania to investigate the Aurora Society and its experiments with bringing the dead back to life.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy",
+        "Mystery"
+      ],
+      "posterUrl": "https://images.justwatch.com/poster/147846620/s718/black-butler-book-of-the-atlantic.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "belle-2021",
+      "title": "Belle",
+      "kind": "movie",
+      "searchTerms": [
+        "Belle"
+      ],
+      "year": 2021,
+      "meta": "Anime Film · 2021",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.imdb.com/title/tt13651628/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "third_party",
+          "url": "https://www.imdb.com/title/tt13651628/",
+          "fields": [
+            "title",
+            "release_year",
+            "description",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.imdb.com/title/tt13651628/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A shy teenager rediscovers her voice as Belle, a celebrated singer in a vast virtual world, and encounters a mysterious dragon.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Fantasy",
+        "Music"
+      ],
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BZGNlZDg3NjEtMGQwNy00NDc5LWIxNmUtMTgxM2M4MWZlMWUxXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "maquia-when-the-promised-flower-blooms",
+      "title": "Maquia: When the Promised Flower Blooms",
+      "kind": "movie",
+      "searchTerms": [
+        "Maquia: When the Promised Flower Blooms"
+      ],
+      "year": 2018,
+      "meta": "Anime Film · 2018",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://sayoasa.jp/en/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://sayoasa.jp/en/",
+          "fields": [
+            "title",
+            "release_year",
+            "description",
+            "franchise"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://sayoasa.jp/en/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "An immortal young woman from the Iorph people finds an orphaned baby and raises him, discovering the joys and pain of a life that moves faster than her own.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Fantasy"
+      ],
+      "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1280&url=https%3A%2F%2Fmetadata-static.plex.tv%2Ff%2Fgracenote%2Ffc2d30ac34ae4e9c8940e747184c0241.jpg",
+      "releaseStatus": "completed"
     }
   ]
 }
