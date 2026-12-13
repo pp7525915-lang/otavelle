@@ -154,6 +154,13 @@
     activeUserId = nextUserId;
     if (!user) currentUsername = "";
     byId("auth-state-badge").textContent = user ? "Signed in" : "Guest";
+    const verification = byId("account-email-verification");
+    if (verification) {
+      const verified = Boolean(user?.email_confirmed_at || user?.confirmed_at);
+      verification.textContent = verified ? "Verified" : "Not verified";
+      verification.classList.toggle("is-verified", verified);
+      verification.classList.toggle("is-unverified", !verified);
+    }
     byId("account-auth-title").textContent = user ? "Your Otavelle account" : "Sign in or create an account";
     byId("auth-description").textContent = user ? "Your account is connected. Your profile details sync across devices; your anime and movie collection remains local for now." : "Create an account to prepare for secure cloud backup. Your existing local collection will not be changed by signing in.";
     signedInPanel.hidden = !user;
@@ -261,6 +268,34 @@
       setMessage("If an account exists for that email, a password reset link has been sent.");
     } catch (error) {
       setMessage(error.message || "Could not request a password reset.", true);
+    }
+  });
+
+  const changePasswordForm = byId("auth-change-password-form");
+  changePasswordForm.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    const data = new FormData(changePasswordForm);
+    const password = String(data.get("password") || "");
+    const confirmation = String(data.get("confirmPassword") || "");
+    if (password.length < 8) {
+      setMessage("Your new password must be at least 8 characters.", true);
+      return;
+    }
+    if (password !== confirmation) {
+      setMessage("The passwords do not match. Please try again.", true);
+      return;
+    }
+    setBusy(changePasswordForm, true);
+    setMessage("Updating your password…");
+    try {
+      const { error } = await client.auth.updateUser({ password });
+      if (error) throw error;
+      changePasswordForm.reset();
+      setMessage("Your password has been updated successfully.");
+    } catch (error) {
+      setMessage(error.message || "Could not update your password. Please try again.", true);
+    } finally {
+      setBusy(changePasswordForm, false);
     }
   });
 
