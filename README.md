@@ -36,3 +36,16 @@ The current branch is a frontend foundation. Progress is temporarily stored in t
 
 ## Local preview
 Serve this folder with any static HTTP server (for example, `python -m http.server 8000`) and open the local address. Catalogue JSON is fetched as files, so opening `index.html` directly with a file URL may not work.
+
+
+## Secure account foundation (setup required)
+The account interface is being introduced separately from collection syncing. Existing `otavelle-v2-progress` and `otavelle-v2-profile` browser data are not modified by authentication.
+
+Before enabling sign-up:
+1. Create a Supabase project.
+2. Run `supabase/schema.sql` in the Supabase SQL Editor.
+3. Deploy the `username-login` Edge Function and set its server-side secrets: `SUPABASE_URL`, `SUPABASE_ANON_KEY`, and `SUPABASE_SERVICE_ROLE_KEY`. Never put the service-role key in the website.
+4. Set the project URL and publishable/anon key in `assets/js/supabase-config.js`.
+5. Enable email confirmation and configure the Auth email templates and allowed redirect URLs for the Otavelle site.
+
+Email sign-in uses Supabase Auth directly. Username sign-in is routed through the Edge Function so the user's private email address is never exposed to the browser. The profile table uses row-level security. This first stage does not yet upload or sync watch progress; that will be a separate migration with an explicit local-to-cloud import flow.
