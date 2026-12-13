@@ -302,3 +302,24 @@
 .mark-up-to-form input:focus{outline:2px solid #9b7bff;outline-offset:2px}
 .mark-up-to-form .primary-button{justify-content:center;white-space:nowrap;margin:0;padding:11px 14px;font-size:10px}
 @media(max-width:700px){.mark-up-to-form{grid-template-columns:1fr 1fr;gap:10px;padding:13px}.mark-up-to-form>div{grid-column:1/-1}.mark-up-to-form .primary-button{grid-column:1/-1;width:100%}}
+
+/* Supabase account sign-in and registration */
+.account-auth-panel{margin:20px 0;padding:22px;border:1px solid #65528c;border-radius:16px;background:linear-gradient(135deg,#1d1933,#11111f 78%);box-shadow:0 12px 30px #05040d33}
+.account-auth-panel .journey-section-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.auth-state-badge{padding:6px 10px;border:1px solid #76639c;border-radius:999px;background:#76639c20;color:#d9c8ff;font-size:9px;font-weight:800}
+.auth-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.auth-form[hidden],.auth-signed-in[hidden]{display:none!important}
+.auth-form label{display:grid;gap:7px;color:#b8afd0;font-size:10px;font-weight:700}
+.auth-form input{width:100%;min-width:0;padding:11px 12px;border:1px solid #39334f;border-radius:9px;background:#19182b;color:#f4f1ff;font:inherit;font-size:12px}
+.auth-form input:focus{outline:2px solid #9b7bff;outline-offset:2px;border-color:#b49aff}
+.auth-form .primary-button{align-self:end;justify-self:start;margin:0}
+.auth-form .auth-switch{justify-self:start;margin:0;padding:7px 0;font-size:10px}
+.auth-field-note{grid-column:1/-1;margin-top:-7px;color:#9288aa;font-size:9px}
+.auth-message{display:none;margin:12px 0;padding:10px 12px;border:1px solid #66538b;border-radius:9px;background:#7657bd18;color:#e7dcff;font-size:11px;line-height:1.5}
+.auth-message.is-visible{display:block}
+.auth-message.is-error{border-color:#b76b7b88;background:#8f334018;color:#ffc8d0}
+.auth-signed-in{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;padding:14px;border:1px solid #594b76;border-radius:10px;background:#171528}
+.auth-signed-in p{margin:0;color:#c8bddf;font-size:11px;overflow-wrap:anywhere}
+.auth-signed-in strong{color:#f5edff}
+.auth-signed-in .secondary-button{padding:9px 13px;border:1px solid #7657bd;border-radius:9px;background:#241b3b;color:#e6d8ff;font-size:10px;font-weight:800}
+@media(max-width:700px){.account-auth-panel{padding:16px}.auth-form{grid-template-columns:1fr}.auth-form .primary-button{width:100%}.auth-field-note{grid-column:auto}.auth-signed-in{align-items:flex-start;flex-direction:column}.auth-signed-in .secondary-button{width:100%}}
