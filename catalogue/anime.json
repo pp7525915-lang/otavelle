@@ -5890,7 +5890,7 @@
         "status": "third_party_poster_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://kaguyasama-anime.com/",
+        "sourceUrl": "https://www.justwatch.com/in/tv-show/kaguya-sama-love-is-war",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -5900,12 +5900,12 @@
           "title": "Season 1",
           "episodeCount": 12,
           "episodeStart": 1,
-          "posterUrl": "https://mudae.net/covers/4320280/cwGOTfA~ZEb8Cn05R.png",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/kdaHx20oZ0vRfVjON53qNMLKkSc.jpg",
           "artwork": {
             "status": "third_party_poster_reference",
             "creator": null,
             "license": null,
-            "sourceUrl": "https://kaguyasama-anime.com/",
+            "sourceUrl": "https://www.justwatch.com/in/tv-show/kaguya-sama-love-is-war",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -5915,12 +5915,12 @@
           "title": "Season 2",
           "episodeCount": 12,
           "episodeStart": 13,
-          "posterUrl": "https://mudae.net/covers/4320280/cwGOTfA~ZEb8Cn05R.png",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/kdaHx20oZ0vRfVjON53qNMLKkSc.jpg",
           "artwork": {
             "status": "third_party_poster_reference",
             "creator": null,
             "license": null,
-            "sourceUrl": "https://kaguyasama-anime.com/",
+            "sourceUrl": "https://www.justwatch.com/in/tv-show/kaguya-sama-love-is-war",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -5930,12 +5930,12 @@
           "title": "Season 3 — Ultra Romantic",
           "episodeCount": 13,
           "episodeStart": 25,
-          "posterUrl": "https://mudae.net/covers/4320280/cwGOTfA~ZEb8Cn05R.png",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/kdaHx20oZ0vRfVjON53qNMLKkSc.jpg",
           "artwork": {
             "status": "third_party_poster_reference",
             "creator": null,
             "license": null,
-            "sourceUrl": "https://kaguyasama-anime.com/",
+            "sourceUrl": "https://www.justwatch.com/in/tv-show/kaguya-sama-love-is-war",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -5970,7 +5970,7 @@
         "Romance",
         "Psychological"
       ],
-      "posterUrl": "https://mudae.net/covers/4320280/cwGOTfA~ZEb8Cn05R.png",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/kdaHx20oZ0vRfVjON53qNMLKkSc.jpg",
       "releaseStatus": "completed"
     },
     {
@@ -6329,10 +6329,10 @@
       "tone": "orange",
       "essential": true,
       "artwork": {
-        "status": "official_site_image_link",
+        "status": "third_party_poster_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://www.toei-animation.com/catalog/slam-dunk/",
+        "sourceUrl": "https://www.afisha.ru/movie/slem-dank-263334/",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -6342,12 +6342,12 @@
           "title": "Series",
           "episodeCount": 101,
           "episodeStart": 1,
-          "posterUrl": "https://www.toei-animation.com/wp-content/uploads/2019/02/slam_dunk_product-540x432.jpg",
+          "posterUrl": "https://images.justwatch.com/poster/240480090/s718/temporada-1.jpg",
           "artwork": {
-            "status": "official_site_image_link",
+            "status": "third_party_poster_reference",
             "creator": null,
             "license": null,
-            "sourceUrl": "https://www.toei-animation.com/catalog/slam-dunk/",
+            "sourceUrl": "https://www.afisha.ru/movie/slem-dank-263334/",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -6378,7 +6378,7 @@
         "Drama",
         "Comedy"
       ],
-      "posterUrl": "https://www.toei-animation.com/wp-content/uploads/2019/02/slam_dunk_product-540x432.jpg",
+      "posterUrl": "https://images.justwatch.com/poster/240480090/s718/temporada-1.jpg",
       "releaseStatus": "completed"
     }
   ]
