@@ -290,3 +290,15 @@
 /* Locked anime achievement titles remain visible before they are earned. */
 .detail-earned-title.is-locked{border-color:#8e9bb866;background:linear-gradient(110deg,#252b40,#1b2030);box-shadow:0 0 18px #8e9bb81a}
 .detail-earned-title.is-locked small{color:#b4c0d6}
+
+
+/* Universal mark-watched-up-to control for every anime. */
+.mark-up-to-form{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(120px,.7fr) auto;align-items:end;gap:12px;margin:16px 0 20px;padding:16px;border:1px solid #8065bd88;border-radius:14px;background:linear-gradient(115deg,#211a35,#171528)}
+.mark-up-to-form>div{display:grid;gap:5px;align-self:center}
+.mark-up-to-form>div strong{font:800 13px Manrope;color:#f1eaff}
+.mark-up-to-form>div small{color:#aaa1c0;font-size:10px;line-height:1.55}
+.mark-up-to-form label{display:grid;gap:6px;color:#bcb2d5;font-size:9px;font-weight:800}
+.mark-up-to-form input{width:100%;min-width:0;padding:11px 12px;border:1px solid #51436f;border-radius:9px;background:#11101e;color:#f7f2ff;font:700 13px Manrope}
+.mark-up-to-form input:focus{outline:2px solid #9b7bff;outline-offset:2px}
+.mark-up-to-form .primary-button{justify-content:center;white-space:nowrap;margin:0;padding:11px 14px;font-size:10px}
+@media(max-width:700px){.mark-up-to-form{grid-template-columns:1fr 1fr;gap:10px;padding:13px}.mark-up-to-form>div{grid-column:1/-1}.mark-up-to-form .primary-button{grid-column:1/-1;width:100%}}
