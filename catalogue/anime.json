@@ -6380,6 +6380,548 @@
       ],
       "posterUrl": "https://images.justwatch.com/poster/240480090/s718/temporada-1.jpg",
       "releaseStatus": "completed"
+    },
+    {
+      "id": "assassination-classroom",
+      "title": "Assassination Classroom",
+      "kind": "anime",
+      "searchTerms": [
+        "Assassination Classroom"
+      ],
+      "meta": "Anime Series",
+      "episodes": 47,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.crunchyroll.com/news/latest/2014/6/29/key-visual-for-assassination-classroom-tv-anime-unveiled",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "assassination-classroom-season-1",
+          "title": "Season 1",
+          "episodeCount": 22,
+          "episodeStart": 1,
+          "posterUrl": "https://4.bp.blogspot.com/-lN7y466r7b0/WS5AAINhh_I/AAAAAAAAjWc/JJjHT9-VMWQaHp4MfdzxvQTM515P67lRwCLcB/s1600/AssassinationClassroom_keyart.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "assassination-classroom-season-2",
+          "title": "Season 2",
+          "episodeCount": 25,
+          "episodeStart": 23,
+          "posterUrl": "https://4.bp.blogspot.com/-lN7y466r7b0/WS5AAINhh_I/AAAAAAAAjWc/JJjHT9-VMWQaHp4MfdzxvQTM515P67lRwCLcB/s1600/AssassinationClassroom_keyart.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "third_party",
+          "url": "https://www.crunchyroll.com/news/latest/2014/6/29/key-visual-for-assassination-classroom-tv-anime-unveiled",
+          "fields": [
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://en.wikipedia.org/wiki/List_of_Assassination_Classroom_episodes",
+          "fields": [
+            "episode_count",
+            "description",
+            "genres"
+          ]
+        }
+      ],
+      "description": "Class 3-E is tasked with assassinating their extraordinary teacher, Koro-sensei, before he destroys Earth—while discovering what it means to learn and grow together.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Science Fiction",
+        "School"
+      ],
+      "posterUrl": "https://4.bp.blogspot.com/-lN7y466r7b0/WS5AAINhh_I/AAAAAAAAjWc/JJjHT9-VMWQaHp4MfdzxvQTM515P67lRwCLcB/s1600/AssassinationClassroom_keyart.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "psycho-pass",
+      "title": "Psycho-Pass",
+      "kind": "anime",
+      "searchTerms": [
+        "Psycho-Pass"
+      ],
+      "meta": "Anime Series",
+      "episodes": 41,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.justwatch.com/in/tv-show/psycho-pass",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "psycho-pass-season-1",
+          "title": "Season 1",
+          "episodeCount": 22,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/318774834/s718/psycho-pass.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.justwatch.com/in/tv-show/psycho-pass",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "psycho-pass-season-2",
+          "title": "Season 2",
+          "episodeCount": 11,
+          "episodeStart": 23,
+          "posterUrl": "https://images.justwatch.com/poster/318774834/s718/psycho-pass.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.justwatch.com/in/tv-show/psycho-pass",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "psycho-pass-season-3",
+          "title": "Season 3",
+          "episodeCount": 8,
+          "episodeStart": 34,
+          "posterUrl": "https://images.justwatch.com/poster/318774834/s718/psycho-pass.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.justwatch.com/in/tv-show/psycho-pass",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "third_party",
+          "url": "https://psycho-pass.com/archive/",
+          "fields": [
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://thetvdb.com/series/psycho-pass",
+          "fields": [
+            "episode_count",
+            "description",
+            "genres"
+          ]
+        }
+      ],
+      "description": "In a future society governed by the Sibyl System, inspectors and enforcers investigate crimes by measuring citizens' psychological states and potential for criminality.",
+      "genres": [
+        "Action",
+        "Crime",
+        "Cyberpunk",
+        "Psychological",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "posterUrl": "https://images.justwatch.com/poster/318774834/s718/psycho-pass.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "the-seven-deadly-sins",
+      "title": "The Seven Deadly Sins",
+      "kind": "anime",
+      "searchTerms": [
+        "The Seven Deadly Sins"
+      ],
+      "meta": "Anime Series",
+      "episodes": 100,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://anilist.org/franchises/20789-nanatsu-no-taizai",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "seven-deadly-sins-season-1",
+          "title": "Season 1",
+          "episodeCount": 24,
+          "episodeStart": 1,
+          "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTQ0OTY3NjAxMF5BMl5BanBnXkFtZTgwMzE4NDAzNzE%40._V1_.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "seven-deadly-sins-signs-of-holy-war",
+          "title": "Signs of the Holy War",
+          "episodeCount": 4,
+          "episodeStart": 25,
+          "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTQ0OTY3NjAxMF5BMl5BanBnXkFtZTgwMzE4NDAzNzE%40._V1_.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "seven-deadly-sins-revival-of-commandments",
+          "title": "Revival of the Commandments",
+          "episodeCount": 24,
+          "episodeStart": 29,
+          "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTQ0OTY3NjAxMF5BMl5BanBnXkFtZTgwMzE4NDAzNzE%40._V1_.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "seven-deadly-sins-wrath-of-gods",
+          "title": "Wrath of the Gods",
+          "episodeCount": 24,
+          "episodeStart": 53,
+          "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTQ0OTY3NjAxMF5BMl5BanBnXkFtZTgwMzE4NDAzNzE%40._V1_.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "seven-deadly-sins-dragons-judgement",
+          "title": "Dragon's Judgement",
+          "episodeCount": 24,
+          "episodeStart": 77,
+          "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTQ0OTY3NjAxMF5BMl5BanBnXkFtZTgwMzE4NDAzNzE%40._V1_.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "third_party",
+          "url": "https://anilist.org/franchises/20789-nanatsu-no-taizai",
+          "fields": [
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.org/franchises/20789-nanatsu-no-taizai",
+          "fields": [
+            "episode_count",
+            "description",
+            "genres"
+          ]
+        }
+      ],
+      "description": "A band of legendary knights reunites to protect the Kingdom of Liones and uncover the truth behind a kingdom-wide conspiracy.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTQ0OTY3NjAxMF5BMl5BanBnXkFtZTgwMzE4NDAzNzE%40._V1_.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "k-on",
+      "title": "K-On!",
+      "kind": "anime",
+      "searchTerms": [
+        "K-On!"
+      ],
+      "meta": "Anime Series",
+      "episodes": 39,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://animationdigitalnetwork.com/video/62-k-on",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "k-on-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://image.animationdigitalnetwork.fr/license/kon/tv/web/affiche_600x856.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "k-on-season-2",
+          "title": "K-On!! (Season 2)",
+          "episodeCount": 26,
+          "episodeStart": 14,
+          "posterUrl": "https://image.animationdigitalnetwork.fr/license/kon/tv/web/affiche_600x856.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "third_party",
+          "url": "https://animationdigitalnetwork.com/video/62-k-on",
+          "fields": [
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://myanimetracker.com/watch-order/k-on",
+          "fields": [
+            "episode_count",
+            "description",
+            "genres"
+          ]
+        }
+      ],
+      "description": "A group of high-school girls joins the light music club, forms a band, and finds friendship and joy in their everyday school life.",
+      "genres": [
+        "Comedy",
+        "Music",
+        "Slice of Life",
+        "School"
+      ],
+      "posterUrl": "https://image.animationdigitalnetwork.fr/license/kon/tv/web/affiche_600x856.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "the-quintessential-quintuplets",
+      "title": "The Quintessential Quintuplets",
+      "kind": "anime",
+      "searchTerms": [
+        "The Quintessential Quintuplets"
+      ],
+      "meta": "Anime Series",
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.crunchyroll.com/news/announcements/2026/4/22/the-quintessential-quintuplets-anime-specials-stream-crunchyroll",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "quintessential-quintuplets-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/234460216/s718/season-1.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "quintessential-quintuplets-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 13,
+          "posterUrl": "https://images.justwatch.com/poster/234460216/s718/season-1.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "third_party",
+          "url": "https://www.crunchyroll.com/news/announcements/2026/4/22/the-quintessential-quintuplets-anime-specials-stream-crunchyroll",
+          "fields": [
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://thetvdb.com/series/the-quintessential-quintuplets",
+          "fields": [
+            "episode_count",
+            "description",
+            "genres"
+          ]
+        }
+      ],
+      "description": "A hardworking student becomes a tutor to five identical sisters with very different personalities, hoping to help them graduate while earning their trust.",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Harem",
+        "School"
+      ],
+      "posterUrl": "https://images.justwatch.com/poster/234460216/s718/season-1.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "made-in-abyss",
+      "title": "Made in Abyss",
+      "kind": "anime",
+      "searchTerms": [
+        "Made in Abyss"
+      ],
+      "meta": "Anime Series",
+      "episodes": 25,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.animechrono.com/franchise/made-in-abyss",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "made-in-abyss-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://user-assets.unbounce.com/6ba6383f-f04f-4308-a404-a233e12be903/9d55b893-4bfc-4ec8-9339-fd52c22fa23a/mia-01-1040x1560-original.original.webp",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "made-in-abyss-golden-city",
+          "title": "The Golden City of the Scorching Sun (Season 2)",
+          "episodeCount": 12,
+          "episodeStart": 14,
+          "posterUrl": "https://user-assets.unbounce.com/6ba6383f-f04f-4308-a404-a233e12be903/9d55b893-4bfc-4ec8-9339-fd52c22fa23a/mia-01-1040x1560-original.original.webp",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "third_party",
+          "url": "https://www.animechrono.com/franchise/made-in-abyss",
+          "fields": [
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.animechrono.com/franchise/made-in-abyss",
+          "fields": [
+            "episode_count",
+            "description",
+            "genres"
+          ]
+        }
+      ],
+      "description": "A young girl and a mysterious robot boy descend into a vast, dangerous chasm in search of her mother and the secrets hidden at its depths.",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://user-assets.unbounce.com/6ba6383f-f04f-4308-a404-a233e12be903/9d55b893-4bfc-4ec8-9339-fd52c22fa23a/mia-01-1040x1560-original.original.webp",
+      "releaseStatus": "completed"
     }
   ]
 }
