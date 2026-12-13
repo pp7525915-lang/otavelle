@@ -45,3 +45,12 @@ Before opening registration to users:
 3. Test a new account with an email address you control, verify it, and test both email and username sign-in plus password recovery.
 
 The username-login Edge Function resolves usernames server-side and does not return private email addresses. The service-role key is used only in the Edge Function environment and must never be placed in website files. This first stage does not upload or sync watch progress; cloud backup will be a separate migration with an explicit local-to-cloud import flow.
+
+
+## Account profile sync (Phase 1)
+
+Signed-in users have their profile details synced through the row-secured `public.profiles` row: display name, bio, profile icon, favourite anime ID, and up to three equipped anime titles. The username shown in the account identity is read from the protected profile row.
+
+The browser can only read and update the authenticated user's own profile. The private email field is not selected by the profile UI. Existing local profile data is used to seed an empty cloud profile on first sign-in; an already-populated cloud profile is restored to the device.
+
+**Anime/movie watch progress and collection data remain local-only.** This phase does not upload, migrate, reset, or overwrite `otavelle-v2-progress`.
