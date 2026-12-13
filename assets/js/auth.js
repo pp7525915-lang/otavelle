@@ -271,6 +271,39 @@
     }
   });
 
+  const securityToggle = byId("account-security-toggle");
+  const securityControls = byId("account-security-controls");
+  securityToggle?.addEventListener("click", () => {
+    const opening = securityControls.hidden;
+    securityControls.hidden = !opening;
+    securityToggle.setAttribute("aria-expanded", String(opening));
+    securityToggle.setAttribute("aria-label", opening ? "Close email and password settings" : "Open email and password settings");
+    securityToggle.title = opening ? "Close security settings" : "Manage email and password";
+    securityToggle.textContent = opening ? "×" : "⚙";
+  });
+
+  const changeEmailForm = byId("auth-change-email-form");
+  changeEmailForm?.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    const email = String(new FormData(changeEmailForm).get("email") || "").trim();
+    if (!email || !email.includes("@")) {
+      setMessage("Enter a valid email address.", true);
+      return;
+    }
+    setBusy(changeEmailForm, true);
+    setMessage("Requesting email change…");
+    try {
+      const { error } = await client.auth.updateUser({ email });
+      if (error) throw error;
+      changeEmailForm.reset();
+      setMessage("Email change requested. Check your inbox for the confirmation link from Supabase.");
+    } catch (error) {
+      setMessage(error.message || "Could not request an email change. Please try again.", true);
+    } finally {
+      setBusy(changeEmailForm, false);
+    }
+  });
+
   const changePasswordForm = byId("auth-change-password-form");
   changePasswordForm.addEventListener("submit", async (event) => {
     event.preventDefault();
