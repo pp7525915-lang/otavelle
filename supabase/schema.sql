@@ -84,3 +84,15 @@ grant update (username) on public.profiles to authenticated;
 -- Trigger functions are called by their owning triggers, not directly through the public API.
 revoke execute on function public.otavelle_create_profile() from public, anon, authenticated;
 revoke execute on function public.otavelle_sync_profile_email() from public, anon, authenticated;
+
+
+-- Phase 1: account-wide profile fields. Collection progress remains local.
+alter table public.profiles
+  add column if not exists display_name text,
+  add column if not exists bio text,
+  add column if not exists avatar text,
+  add column if not exists favorite_anime_id text,
+  add column if not exists equipped_titles jsonb;
+
+grant update (display_name, bio, avatar, favorite_anime_id, equipped_titles)
+  on public.profiles to authenticated;
