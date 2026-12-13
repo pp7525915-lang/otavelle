@@ -246,9 +246,21 @@
       }
     } catch (error) {
       const raw = String(error.message || "");
-      setMessage(/duplicate|already|unique/i.test(raw)
-        ? "That username or email may already be registered. Try signing in or choose another username."
-        : raw || "Account creation failed. Please try again.", true);
+      const diagnostic = [raw, error.code, error.details, error.hint].filter(Boolean).join(" ").toLowerCase();
+      const usernameConflict = /profiles_username_lower_unique|username.{0,40}(duplicate|already|taken|unique)|duplicate key.{0,80}username/i.test(diagnostic);
+      const emailConflict = /email_exists|user_already_exists|email.{0,40}(already|registered|exists)/i.test(diagnostic);
+      const genericConflict = /duplicate|already|unique/i.test(diagnostic);
+      const genericSignupFailure = /database error saving new user/i.test(diagnostic);
+      const friendlyMessage = usernameConflict
+        ? "That username is already taken. Please choose another one."
+        : emailConflict
+          ? "An account may already exist with this email. Try signing in or use another email."
+          : genericConflict
+            ? "That username or email may already be registered. Try signing in or choose another username."
+            : genericSignupFailure
+              ? "We couldn't create the account. The username may already be taken—try another one. If it still fails, check your email or try again shortly."
+              : raw || "Account creation failed. Please try again.";
+      setMessage(friendlyMessage, true);
     } finally {
       setBusy(signUpForm, false);
     }
