@@ -142,6 +142,10 @@
             <button class="text-button auth-switch" type="button" data-auth-mode="signin">Already have an account? Sign in</button>
           </form>
           <div id="auth-signed-in" class="auth-signed-in" hidden><p>Signed in as <strong id="auth-user-label"></strong></p><button id="auth-signout" class="secondary-button" type="button">Sign out</button></div>
+          <form id="auth-update-password-form" class="auth-form" hidden>
+            <label>New password<input name="password" type="password" minlength="8" autocomplete="new-password" placeholder="At least 8 characters" required></label>
+            <button class="primary-button" type="submit">Update password <span>→</span></button>
+          </form>
           <p class="account-profile-note">Your email is private. Your username is your public Otavelle identity. Passwords are handled by Supabase Authentication.</p>
         </section>
         <nav class="account-tabs" aria-label="Account sections">
