@@ -32,32 +32,119 @@
     button.addEventListener("click", () => showMode(button.dataset.authMode));
   });
 
-  const renderSession = (session) => {
-    const user = session?.user;
-    byId("auth-state-badge").textContent = user ? "Signed in" : "Guest";
-    byId("account-auth-title").textContent = user ? "Your Otavelle account" : "Sign in or create an account";
-    byId("auth-description").textContent = user ? "Your account is connected. Your watch collection remains safely on this device until cloud sync is added." : "Create an account to prepare for secure cloud backup. Your existing local collection will not be changed by signing in.";
-    signedInPanel.hidden = !user;
-    signInForm.hidden = Boolean(user) || mode !== "signin";
-    signUpForm.hidden = Boolean(user) || mode !== "signup";
-    const username = user?.user_metadata?.username || "";
+  let currentUsername = "";
+  let activeUserId = "";
+  let profileSyncBusy = false;
+  const PROFILE_KEY = "otavelle-v2-profile";
+  const defaultProfile = () => ({displayName:"Guest profile",bio:"Your personal space in the Otavelle universe.",avatar:"✦",equippedTitles:[],favoriteAnimeId:""});
+  const readLocalProfile = () => { try { return {...defaultProfile(), ...(JSON.parse(localStorage.getItem(PROFILE_KEY) || "{}") || {})}; } catch { return defaultProfile(); } };
+  const writeLocalProfile = (profile) => { localStorage.setItem(PROFILE_KEY, JSON.stringify({...defaultProfile(), ...profile})); };
+  const hasLocalCustomProfile = (p) => Boolean((p.displayName && p.displayName !== "Guest profile") || (p.bio && p.bio !== "Your personal space in the Otavelle universe.") || (p.avatar && p.avatar !== "✦") || p.favoriteAnimeId || (Array.isArray(p.equippedTitles) && p.equippedTitles.length));
+  const renderIdentity = (user) => {
+    const profile = readLocalProfile();
     const profileName = byId("account-display-name");
     const profileBio = byId("account-bio");
     const profileAvatar = byId("account-avatar");
     const profileMode = document.querySelector("#account-view .account-mode");
-    let localProfile = {};
-    try { localProfile = JSON.parse(localStorage.getItem("otavelle-v2-profile") || "{}") || {}; } catch {}
-    const hasCustomName = Boolean(localProfile.displayName && localProfile.displayName !== "Guest profile");
-    if (profileName && !hasCustomName) profileName.textContent = user ? (username ? "@" + username : "Otavelle member") : "Guest profile";
-    if (profileBio && !localProfile.bio) profileBio.textContent = "Your personal space in the Otavelle universe.";
-    if (profileAvatar && !localProfile.avatar) profileAvatar.textContent = "✦";
+    if (profileName) profileName.textContent = profile.displayName && profile.displayName !== "Guest profile" ? profile.displayName : (user ? (currentUsername ? "@" + currentUsername : "Otavelle member") : "Guest profile");
+    if (profileBio) profileBio.textContent = profile.bio || "Your personal space in the Otavelle universe.";
+    if (profileAvatar) profileAvatar.textContent = profile.avatar || "✦";
     if (profileMode) profileMode.innerHTML = user ? "<i></i> OTAVELLE ACCOUNT · SIGNED IN" : "<i></i> LOCAL PROFILE · THIS DEVICE";
-    if (user) {
-      byId("auth-user-label").textContent = username ? "@" + username : "Otavelle member";
-      setMessage("You're signed in. Your collection is still stored locally on this device; cloud backup will be added in a separate step.");
-    } else {
-      setMessage("");
+    const label = byId("auth-user-label");
+    if (label) label.textContent = currentUsername ? "@" + currentUsername : "Otavelle member";
+  };
+  const loadCloudProfile = async (user) => {
+    if (!user || profileSyncBusy) return;
+    profileSyncBusy = true;
+    try {
+      const {data, error} = await client.from("profiles")
+        .select("username, display_name, bio, avatar, favorite_anime_id, equipped_titles")
+        .eq("id", user.id).maybeSingle();
+      if (error) throw error;
+      if (!data) throw new Error("Your account profile record is missing. Please contact Otavelle support.");
+      currentUsername = String(data.username || "").trim();
+      const local = readLocalProfile();
+      const cloudHasProfile = data.display_name !== null || data.bio !== null || data.avatar !== null || data.favorite_anime_id !== null || data.equipped_titles !== null;
+      let merged;
+      if (cloudHasProfile) {
+        merged = {
+          ...local,
+          displayName: data.display_name ?? "Guest profile",
+          bio: data.bio ?? "Your personal space in the Otavelle universe.",
+          avatar: data.avatar ?? "✦",
+          favoriteAnimeId: data.favorite_anime_id ?? "",
+          equippedTitles: Array.isArray(data.equipped_titles) ? data.equipped_titles.filter(x => typeof x === "string").slice(0,3) : []
+        };
+      } else {
+        merged = local;
+        const hasCustom = hasLocalCustomProfile(local);
+        if (hasCustom) {
+          const {error:saveError} = await client.from("profiles").update({
+            display_name: local.displayName === "Guest profile" ? null : local.displayName,
+            bio: local.bio === "Your personal space in the Otavelle universe." ? null : local.bio,
+            avatar: local.avatar === "✦" ? null : local.avatar,
+            favorite_anime_id: local.favoriteAnimeId || null,
+            equipped_titles: local.equippedTitles?.length ? local.equippedTitles.slice(0,3) : null,
+            updated_at: new Date().toISOString()
+          }).eq("id", user.id);
+          if (saveError) throw saveError;
+        }
+      }
+      writeLocalProfile(merged);
+      window.dispatchEvent(new CustomEvent("otavelle:cloud-profile-loaded"));
+      renderIdentity(user);
+      if (window.renderAccountProfile) window.renderAccountProfile();
+    } catch (error) {
+      console.error("Otavelle profile sync failed:", error);
+      setMessage("You're signed in, but your profile couldn't be loaded from the cloud. Your saved profile on this device is safe. " + (error.message || ""), true);
+      renderIdentity(user);
+    } finally {
+      profileSyncBusy = false;
     }
+  };
+  const syncLocalProfile = async () => {
+    const userId = activeUserId;
+    if (!userId || !client || profileSyncBusy) return;
+    profileSyncBusy = true;
+    try {
+      const p = readLocalProfile();
+      const {error} = await client.from("profiles").update({
+        display_name: p.displayName === "Guest profile" ? null : p.displayName,
+        bio: p.bio === "Your personal space in the Otavelle universe." ? null : p.bio,
+        avatar: p.avatar === "✦" ? null : p.avatar,
+        favorite_anime_id: p.favoriteAnimeId || null,
+        equipped_titles: p.equippedTitles?.length ? p.equippedTitles.slice(0,3) : null,
+        updated_at: new Date().toISOString()
+      }).eq("id", userId);
+      if (error) throw error;
+      setMessage("Profile saved to your Otavelle account.");
+    } catch (error) {
+      setMessage("Your profile is saved on this device, but cloud sync failed: " + (error.message || "Please try again."), true);
+    } finally {
+      profileSyncBusy = false;
+    }
+  };
+  window.OtavelleAuth = {
+    getUsername: () => currentUsername,
+    syncProfile: syncLocalProfile,
+    getUser: () => activeUserId
+  };
+  window.addEventListener("otavelle:profile-updated", () => { if (activeUserId) syncLocalProfile(); });
+  const renderSession = (session) => {
+    const user = session?.user;
+    activeUserId = user?.id || "";
+    if (!user) currentUsername = "";
+    byId("auth-state-badge").textContent = user ? "Signed in" : "Guest";
+    byId("account-auth-title").textContent = user ? "Your Otavelle account" : "Sign in or create an account";
+    byId("auth-description").textContent = user ? "Your account is connected. Your profile details sync across devices; your anime and movie collection remains local for now." : "Create an account to prepare for secure cloud backup. Your existing local collection will not be changed by signing in.";
+    signedInPanel.hidden = !user;
+    signInForm.hidden = Boolean(user) || mode !== "signin";
+    signUpForm.hidden = Boolean(user) || mode !== "signup";
+    renderIdentity(user);
+    if (user) {
+      setMessage("You're signed in. Your profile syncs with your account; your watch collection remains safely on this device for now.");
+      queueMicrotask(() => loadCloudProfile(user));
+    } else setMessage("");
   };
 
   if (!url || !anonKey || !window.supabase?.createClient) {
