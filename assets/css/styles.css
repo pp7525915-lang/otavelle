@@ -15,6 +15,7 @@
 .detail-poster span{font-size:65px;color:#eadcff;text-shadow:0 0 35px #d0a8ff99}
 .detail-poster.movie{background:radial-gradient(circle at 50% 40%,#74507c,#30213f 55%,#171626)}
 .detail-copy h2{font:800 clamp(25px,4vw,39px)/1.15 Manrope;margin:10px 0}
+.detail-earned-title{display:inline-flex;align-items:center;gap:10px;margin:2px 0 12px;padding:9px 13px;border:1px solid #9b7bff66;border-radius:12px;background:linear-gradient(110deg,#30234c,#1b1830);box-shadow:0 0 18px #8e70d51a;color:#e8d9ff}.detail-earned-title>span:first-child{font-size:19px}.detail-earned-title>span:last-child{display:grid;gap:3px}.detail-earned-title small{font-size:7px;font-weight:800;letter-spacing:.14em;color:#bda5ef}.detail-earned-title strong{font:700 12px/1.4 Manrope;color:#f2eaff}
 .detail-copy p,.detail-help{color:#b7b0cc;font-size:12px;line-height:1.75;max-width:650px}
 .detail-status-label,.episode-form label{display:block;margin:18px 0 8px;color:#a99bcf;font-size:10px;font-weight:700;letter-spacing:.08em}
 .detail-copy .status-select{max-width:240px}
