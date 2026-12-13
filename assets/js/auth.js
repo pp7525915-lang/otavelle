@@ -35,6 +35,7 @@
   let currentUsername = "";
   let activeUserId = "";
   let profileSyncBusy = false;
+  let profileSyncPending = false;
   const PROFILE_KEY = "otavelle-v2-profile";
   const defaultProfile = () => ({displayName:"Guest profile",bio:"Your personal space in the Otavelle universe.",avatar:"✦",equippedTitles:[],favoriteAnimeId:""});
   const readLocalProfile = () => { try { return {...defaultProfile(), ...(JSON.parse(localStorage.getItem(PROFILE_KEY) || "{}") || {})}; } catch { return defaultProfile(); } };
@@ -61,6 +62,7 @@
         .select("username, display_name, bio, avatar, favorite_anime_id, equipped_titles")
         .eq("id", user.id).maybeSingle();
       if (error) throw error;
+      if (activeUserId !== user.id) return;
       if (!data) throw new Error("Your account profile record is missing. Please contact Otavelle support.");
       currentUsername = String(data.username || "").trim();
       const local = readLocalProfile();
@@ -104,7 +106,8 @@
   };
   const syncLocalProfile = async () => {
     const userId = activeUserId;
-    if (!userId || !client || profileSyncBusy) return;
+    if (!userId || !client) return;
+    if (profileSyncBusy) { profileSyncPending = true; return; }
     profileSyncBusy = true;
     try {
       const p = readLocalProfile();
@@ -122,6 +125,7 @@
       setMessage("Your profile is saved on this device, but cloud sync failed: " + (error.message || "Please try again."), true);
     } finally {
       profileSyncBusy = false;
+      if (profileSyncPending) { profileSyncPending = false; queueMicrotask(syncLocalProfile); }
     }
   };
   window.OtavelleAuth = {
