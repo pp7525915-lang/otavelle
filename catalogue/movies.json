@@ -8953,7 +8953,7 @@
         "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://kaguyasama-anime.com/firstkiss/",
+        "sourceUrl": "https://kaguya.love/",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -8970,8 +8970,8 @@
           ]
         },
         {
-          "type": "third_party",
-          "url": "https://kaguyasama-anime.com/firstkiss/",
+          "type": "official",
+          "url": "https://kaguya.love/",
           "fields": [
             "poster"
           ]
@@ -8983,7 +8983,7 @@
         "Comedy",
         "Romance"
       ],
-      "posterUrl": "https://kaguyasama-anime.com/firstkiss/assets/4th/img/img_kv2.jpg",
+      "posterUrl": "https://kaguya.love/assets/4th/img/img_kv.jpg",
       "releaseStatus": "completed"
     },
     {
