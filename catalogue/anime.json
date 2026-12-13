@@ -5900,7 +5900,7 @@
           "title": "Season 1",
           "episodeCount": 12,
           "episodeStart": 1,
-          "posterUrl": "https://images.justwatch.com/poster/245232152/s718/kaguya-sama-love-is-war.jpg",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/kdaHx20oZ0vRfVjON53qNMLKkSc.jpg",
           "artwork": {
             "status": "third_party_poster_reference",
             "creator": null,
@@ -5915,7 +5915,7 @@
           "title": "Season 2",
           "episodeCount": 12,
           "episodeStart": 13,
-          "posterUrl": "https://images.justwatch.com/poster/245232152/s718/kaguya-sama-love-is-war.jpg",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/kdaHx20oZ0vRfVjON53qNMLKkSc.jpg",
           "artwork": {
             "status": "third_party_poster_reference",
             "creator": null,
@@ -5930,7 +5930,7 @@
           "title": "Season 3 — Ultra Romantic",
           "episodeCount": 13,
           "episodeStart": 25,
-          "posterUrl": "https://images.justwatch.com/poster/245232152/s718/kaguya-sama-love-is-war.jpg",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/kdaHx20oZ0vRfVjON53qNMLKkSc.jpg",
           "artwork": {
             "status": "third_party_poster_reference",
             "creator": null,
@@ -5970,7 +5970,7 @@
         "Romance",
         "Psychological"
       ],
-      "posterUrl": "https://images.justwatch.com/poster/245232152/s718/kaguya-sama-love-is-war.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/kdaHx20oZ0vRfVjON53qNMLKkSc.jpg",
       "releaseStatus": "completed"
     },
     {
@@ -6342,7 +6342,7 @@
           "title": "Series",
           "episodeCount": 101,
           "episodeStart": 1,
-          "posterUrl": "https://s1.afisha.ru/mediastorage/07/d0/87132a2d3cac4ed99016758cd007.jpg",
+          "posterUrl": "https://images.justwatch.com/poster/240480090/s718/temporada-1.jpg",
           "artwork": {
             "status": "third_party_poster_reference",
             "creator": null,
@@ -6378,7 +6378,7 @@
         "Drama",
         "Comedy"
       ],
-      "posterUrl": "https://s1.afisha.ru/mediastorage/07/d0/87132a2d3cac4ed99016758cd007.jpg",
+      "posterUrl": "https://images.justwatch.com/poster/240480090/s718/temporada-1.jpg",
       "releaseStatus": "completed"
     }
   ]
