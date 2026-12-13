@@ -145,7 +145,15 @@
   window.addEventListener("otavelle:profile-updated", () => { if (activeUserId) syncLocalProfile(); });
   const renderSession = (session) => {
     const user = session?.user;
-    activeUserId = user?.id || "";
+    const nextUserId = user?.id || "";
+    if (nextUserId !== activeUserId) {
+      currentUsername = "";
+      if (user) {
+        const owner = localStorage.getItem("otavelle-v2-profile-owner");
+        if (owner && owner !== user.id) writeLocalProfile(defaultProfile());
+      }
+    }
+    activeUserId = nextUserId;
     if (!user) currentUsername = "";
     byId("auth-state-badge").textContent = user ? "Signed in" : "Guest";
     byId("account-auth-title").textContent = user ? "Your Otavelle account" : "Sign in or create an account";
