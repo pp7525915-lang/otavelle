@@ -122,14 +122,24 @@
           <div id="auth-signed-in" class="auth-signed-in" hidden>
             <p>Signed in as <strong id="auth-user-label"></strong></p>
             <section class="account-security-panel" aria-labelledby="account-security-title">
-              <div class="journey-section-heading"><div><span class="eyebrow">ACCOUNT PROTECTION</span><h3 id="account-security-title">Security settings</h3></div></div>
+              <div class="security-heading-row">
+                <div><span class="eyebrow">ACCOUNT PROTECTION</span><h3 id="account-security-title">Security settings</h3></div>
+                <button id="account-security-toggle" class="security-toggle-button" type="button" aria-expanded="false" aria-controls="account-security-controls" aria-label="Open email and password settings" title="Manage email and password">⚙</button>
+              </div>
               <p class="security-status-line">Email verification: <strong id="account-email-verification">Checking…</strong></p>
-              <form id="auth-change-password-form" class="auth-form security-password-form">
-                <label>New password<input name="password" type="password" minlength="8" autocomplete="new-password" placeholder="At least 8 characters" required></label>
-                <label>Confirm new password<input name="confirmPassword" type="password" minlength="8" autocomplete="new-password" placeholder="Enter it again" required></label>
-                <button class="secondary-button" type="submit">Change password</button>
-              </form>
-              <p class="account-profile-note">Forgot your password? Sign out and use “Forgot password?” on the sign-in form to receive a reset link.</p>
+              <div id="account-security-controls" class="security-controls" hidden>
+                <form id="auth-change-email-form" class="auth-form security-password-form">
+                  <label>New email address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+                  <button class="secondary-button" type="submit">Change email</button>
+                  <small class="security-help">Supabase will send a confirmation link to complete the email change.</small>
+                </form>
+                <form id="auth-change-password-form" class="auth-form security-password-form">
+                  <label>New password<input name="password" type="password" minlength="8" autocomplete="new-password" placeholder="At least 8 characters" required></label>
+                  <label>Confirm new password<input name="confirmPassword" type="password" minlength="8" autocomplete="new-password" placeholder="Enter it again" required></label>
+                  <button class="secondary-button" type="submit">Change password</button>
+                </form>
+                <p class="account-profile-note">Forgot your password? Sign out and use “Forgot password?” on the sign-in form to receive a reset link.</p>
+              </div>
             </section>
             <button id="auth-signout" class="secondary-button" type="button">Sign out</button>
           </div>
