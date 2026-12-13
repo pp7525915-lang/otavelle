@@ -77,4 +77,6 @@ create trigger otavelle_auth_email_updated
   for each row execute procedure public.otavelle_sync_profile_email();
 
 revoke all on public.profiles from anon;
-grant select, update on public.profiles to authenticated;
+grant select on public.profiles to authenticated;
+-- Users may change their username, but only Auth may change the private email column.
+grant update (username) on public.profiles to authenticated;
