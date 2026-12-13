@@ -13,7 +13,7 @@ Otavelle is being rebuilt as an independent anime and anime-movie journey platfo
 - Keep the quick action to mark episodes 1 through a chosen number as watched.
 - Season-aware catalogue support: each season can have its own title, poster, episode count and separately saved watch progress.
 - Artwork URLs are displayed only when the catalogue record supplies them; placeholders remain when no rights-cleared image is available.
-- Episode progress and status remain in the current browser's local storage; cloud accounts and cross-device sync are not implemented.
+- Watch progress and status remain in this browser until the separate cloud-sync phase is implemented.
 - Mobile-first responsive interface.
 
 Manga is not part of Version 1.
@@ -23,8 +23,7 @@ Manga is not part of Version 1.
 - `assets/css/styles.css`: visual system and responsive layout.
 - `assets/js/app.js`: navigation, catalogue loading and prototype progress.
 - `catalogue/anime.json` and `catalogue/movies.json`: Otavelle-owned data files.
-
-The current branch is a frontend foundation. Progress is temporarily stored in this browser only. It is not a user account or cloud backup. The next stage will introduce the independently operated backend, database and secure account system before enabling cross-device sync.
+- Supabase Auth and a private `profiles` table provide the first account foundation; collection syncing is not included yet.
 
 ## Data and rights principles
 - No AniList or third-party anime catalogue API.
@@ -36,3 +35,13 @@ The current branch is a frontend foundation. Progress is temporarily stored in t
 
 ## Local preview
 Serve this folder with any static HTTP server (for example, `python -m http.server 8000`) and open the local address. Catalogue JSON is fetched as files, so opening `index.html` directly with a file URL may not work.
+
+## Secure account foundation
+The account interface supports email/password registration, email or username sign-in, email verification, password reset and sign-out. The Supabase project and `public.profiles` table are provisioned; Row Level Security is enabled and the username-login Edge Function is deployed. Existing `otavelle-v2-progress` and `otavelle-v2-profile` browser data are not modified by authentication.
+
+Before opening registration to users:
+1. In Supabase Authentication URL Configuration, set the Site URL to `https://pp7525915-lang.github.io/otavelle/` and add that exact URL to the Redirect URLs allow list.
+2. Ensure email confirmations are enabled and configure the confirmation and password-recovery email templates to redirect back to the Otavelle site.
+3. Test a new account with an email address you control, verify it, and test both email and username sign-in plus password recovery.
+
+The username-login Edge Function resolves usernames server-side and does not return private email addresses. The service-role key is used only in the Edge Function environment and must never be placed in website files. This first stage does not upload or sync watch progress; cloud backup will be a separate migration with an explicit local-to-cloud import flow.

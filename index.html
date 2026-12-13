@@ -6,8 +6,11 @@
   <meta name="theme-color" content="#0b0a18">
   <meta name="description" content="Otavelle — Your Journey. Your Worlds. Your Story.">
   <title>Otavelle — Your Journey, Your Worlds, Your Story</title>
-  <link rel="stylesheet" href="./assets/css/styles.css?v=20261213-account-profile">
+  <link rel="stylesheet" href="./assets/css/styles.css?v=20261213-account-auth">
+  <script src="./assets/js/supabase-config.js?v=20261213-accounts" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js" defer></script>
   <script src="./assets/js/app.js?v=20261213-mark-watched-up-to" defer></script>
+  <script src="./assets/js/auth.js?v=20261213-accounts" defer></script>
 </head>
 <body>
   <div class="app-shell">
@@ -119,7 +122,32 @@
           </form>
           <p class="account-profile-note">Your profile is saved on this device. Your watch progress and equipped titles stay unchanged.</p>
         </section>
-        <div class="account-notice"><span aria-hidden="true">☁</span><p><strong>Your progress is currently stored on this device.</strong><br>Sign-in and secure cloud sync will be added in a later step. Your existing watch progress is not being moved or reset.</p></div>
+        <section class="account-auth-panel" aria-labelledby="account-auth-title">
+          <div class="journey-section-heading"><div><span class="eyebrow">YOUR OTAVELLE ACCOUNT</span><h3 id="account-auth-title">Sign in or create an account</h3></div><span id="auth-state-badge" class="auth-state-badge">Guest</span></div>
+          <p id="auth-description" class="account-profile-note">Create an account to prepare for secure cloud backup. Your existing local collection will not be changed by signing in.</p>
+          <div id="auth-message" class="auth-message" role="status" aria-live="polite"></div>
+          <form id="auth-signin-form" class="auth-form">
+            <label>Email or username<input name="identifier" type="text" autocomplete="username" placeholder="Email address or username" required></label>
+            <label>Password<input name="password" type="password" autocomplete="current-password" minlength="8" required></label>
+            <button class="primary-button" type="submit">Sign in <span>→</span></button>
+            <button class="text-button auth-switch" type="button" data-auth-mode="signup">Create a new account</button>
+            <button class="text-button auth-switch" type="button" id="auth-forgot-password">Forgot password?</button>
+          </form>
+          <form id="auth-signup-form" class="auth-form" hidden>
+            <label>Username<input name="username" type="text" minlength="3" maxlength="20" pattern="[A-Za-z0-9_]{3,20}" autocomplete="username" placeholder="Choose a unique username" required></label>
+            <small class="auth-field-note">3–20 characters. Letters, numbers and underscores only.</small>
+            <label>Email address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+            <label>Password<input name="password" type="password" minlength="8" autocomplete="new-password" placeholder="At least 8 characters" required></label>
+            <button class="primary-button" type="submit">Create account <span>→</span></button>
+            <button class="text-button auth-switch" type="button" data-auth-mode="signin">Already have an account? Sign in</button>
+          </form>
+          <div id="auth-signed-in" class="auth-signed-in" hidden><p>Signed in as <strong id="auth-user-label"></strong></p><button id="auth-signout" class="secondary-button" type="button">Sign out</button></div>
+          <form id="auth-update-password-form" class="auth-form" hidden>
+            <label>New password<input name="password" type="password" minlength="8" autocomplete="new-password" placeholder="At least 8 characters" required></label>
+            <button class="primary-button" type="submit">Update password <span>→</span></button>
+          </form>
+          <p class="account-profile-note">Your email is private. Your username is your public Otavelle identity. Passwords are handled by Supabase Authentication.</p>
+        </section>
         <nav class="account-tabs" aria-label="Account sections">
           <button type="button" class="account-tab-button active" data-account-tab="overview" aria-selected="true">Overview</button>
           <button type="button" class="account-tab-button" data-account-tab="titles" aria-selected="false">Anime Titles <span id="account-ultimate-count" class="account-tab-count">0 / 0</span></button>
