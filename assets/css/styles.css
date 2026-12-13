@@ -376,3 +376,16 @@
  #account-view .profile-editor-actions{width:100%}
  #account-view .profile-editor-actions button{flex:1}
 }
+
+/* Account security settings */
+.account-security-panel{margin:18px 0;padding:18px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,#17162a,#11111f)}
+.account-security-panel h3{margin:6px 0 0;font:700 18px Manrope}
+.security-status-line{display:flex;align-items:center;gap:7px;flex-wrap:wrap;color:#aaa1c0;font-size:11px}
+.security-status-line strong{padding:5px 9px;border-radius:20px;font-size:10px}
+.security-status-line .is-verified{background:#183b30;color:#9ce0bf}
+.security-status-line .is-unverified{background:#49351e;color:#f0c27c}
+.security-password-form{max-width:420px;display:grid;gap:10px;margin-top:16px}
+.security-password-form label{display:grid;gap:6px;color:#b9b1cc;font-size:11px}
+.security-password-form input{width:100%;padding:11px;border:1px solid #34304b;border-radius:9px;background:#19182b;color:#fff}
+.security-password-form .secondary-button{justify-self:start}
+@media(max-width:700px){.account-security-panel{padding:14px}.security-password-form .secondary-button{width:100%}}
