@@ -8,6 +8,7 @@
 .card-open{display:block;width:100%;padding:0;border:0;background:transparent;color:inherit;text-align:left;text-decoration:none}
 .card-open:focus-visible,.text-button:focus-visible,.episode-chip button:focus-visible{outline:2px solid var(--purple);outline-offset:3px}
 .card-progress{display:block;color:#a99bcf;font-size:9px;margin-top:-7px;margin-bottom:8px}
+.card-earned-title{display:block;width:fit-content;max-width:100%;margin:2px 0 8px;padding:5px 8px;border:1px solid #9b7bff66;border-radius:7px;background:linear-gradient(110deg,#30234c,#1b1830);color:#e8d9ff;font-size:9px;line-height:1.4;overflow-wrap:anywhere}
 .card-status{padding:0 12px 12px}
 .back-button{margin:0 0 18px;padding:8px 0;font-size:12px}
 .detail-hero{display:grid;grid-template-columns:minmax(170px,260px) minmax(0,1fr);gap:28px;align-items:center;padding:26px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(115deg,#1a1730,#141322)}
