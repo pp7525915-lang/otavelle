@@ -6922,6 +6922,1029 @@
       ],
       "posterUrl": "https://user-assets.unbounce.com/6ba6383f-f04f-4308-a404-a233e12be903/9d55b893-4bfc-4ec8-9339-fd52c22fa23a/mia-01-1040x1560-original.original.webp",
       "releaseStatus": "completed"
+    },
+    {
+      "id": "fate-stay-night",
+      "title": "Fate/stay night",
+      "kind": "anime",
+      "searchTerms": [
+        "Fate/stay night",
+        "Fate stay night"
+      ],
+      "meta": "Anime Series",
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://typemoon.com/anime/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "fate-stay-night-season-1",
+          "title": "TV Series",
+          "episodeCount": 24,
+          "episodeStart": 1,
+          "posterUrl": null,
+          "artwork": {
+            "status": "unpublished_placeholder",
+            "creator": null,
+            "license": null,
+            "sourceUrl": null,
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://typemoon.com/anime/",
+          "fields": [
+            "title",
+            "release_information",
+            "description"
+          ]
+        }
+      ],
+      "description": "A young magus becomes involved in the Holy Grail War, a secret contest in which mages summon heroic spirits to fight for a wish-granting relic.",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Supernatural"
+      ],
+      "posterUrl": null,
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "fate-zero",
+      "title": "Fate/Zero",
+      "kind": "anime",
+      "searchTerms": [
+        "Fate/Zero"
+      ],
+      "meta": "Anime Series",
+      "episodes": 25,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://typemoon.com/anime/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "fate-zero-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": null,
+          "artwork": {
+            "status": "unpublished_placeholder",
+            "creator": null,
+            "license": null,
+            "sourceUrl": null,
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "fate-zero-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 14,
+          "posterUrl": null,
+          "artwork": {
+            "status": "unpublished_placeholder",
+            "creator": null,
+            "license": null,
+            "sourceUrl": null,
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://typemoon.com/anime/",
+          "fields": [
+            "title",
+            "release_information",
+            "description"
+          ]
+        }
+      ],
+      "description": "A decade before the Fifth Holy Grail War, seven mages and their summoned heroes compete in a brutal contest for the Grail.",
+      "genres": [
+        "Action",
+        "Dark Fantasy",
+        "Supernatural"
+      ],
+      "posterUrl": null,
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "fate-unlimited-blade-works",
+      "title": "Fate/stay night [Unlimited Blade Works]",
+      "kind": "anime",
+      "searchTerms": [
+        "Fate/stay night [Unlimited Blade Works]",
+        "Unlimited Blade Works",
+        "Fate UBW"
+      ],
+      "meta": "Anime Series",
+      "episodes": 26,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://typemoon.com/anime/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "fate-ubw-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": null,
+          "artwork": {
+            "status": "unpublished_placeholder",
+            "creator": null,
+            "license": null,
+            "sourceUrl": null,
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "fate-ubw-season-2",
+          "title": "Season 2",
+          "episodeCount": 13,
+          "episodeStart": 14,
+          "posterUrl": null,
+          "artwork": {
+            "status": "unpublished_placeholder",
+            "creator": null,
+            "license": null,
+            "sourceUrl": null,
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://typemoon.com/anime/",
+          "fields": [
+            "title",
+            "release_information",
+            "description"
+          ]
+        }
+      ],
+      "description": "Rin Tohsaka and Shirou Emiya are drawn into the Fifth Holy Grail War, where ideals and the nature of heroism are tested.",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Supernatural"
+      ],
+      "posterUrl": null,
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "fate-apocrypha",
+      "title": "Fate/Apocrypha",
+      "kind": "anime",
+      "searchTerms": [
+        "Fate/Apocrypha"
+      ],
+      "meta": "Anime Series",
+      "episodes": 25,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://typemoon.com/anime/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "fate-apocrypha-season-1",
+          "title": "Season 1",
+          "episodeCount": 25,
+          "episodeStart": 1,
+          "posterUrl": null,
+          "artwork": {
+            "status": "unpublished_placeholder",
+            "creator": null,
+            "license": null,
+            "sourceUrl": null,
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://typemoon.com/anime/",
+          "fields": [
+            "title",
+            "release_information",
+            "description"
+          ]
+        }
+      ],
+      "description": "In an alternate timeline, two rival factions summon teams of heroic spirits for a large-scale Holy Grail conflict.",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Supernatural"
+      ],
+      "posterUrl": null,
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "fate-extra-last-encore",
+      "title": "Fate/Extra: Last Encore",
+      "kind": "anime",
+      "searchTerms": [
+        "Fate/Extra: Last Encore"
+      ],
+      "meta": "Anime Series",
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://typemoon.com/anime/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "fate-extra-last-encore-season-1",
+          "title": "Season 1",
+          "episodeCount": 10,
+          "episodeStart": 1,
+          "posterUrl": null,
+          "artwork": {
+            "status": "unpublished_placeholder",
+            "creator": null,
+            "license": null,
+            "sourceUrl": null,
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "fate-extra-last-encore-illustrias",
+          "title": "Illustrias Tendousetsu",
+          "episodeCount": 3,
+          "episodeStart": 11,
+          "posterUrl": null,
+          "artwork": {
+            "status": "unpublished_placeholder",
+            "creator": null,
+            "license": null,
+            "sourceUrl": null,
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://typemoon.com/anime/",
+          "fields": [
+            "title",
+            "release_information",
+            "description"
+          ]
+        }
+      ],
+      "description": "In a strange digital world, Hakuno Kishinami awakens with no memories and must fight through a deadly tournament to uncover the truth.",
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "posterUrl": null,
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "lord-el-melloi-ii-case-files",
+      "title": "The Case Files of Lord El-Melloi II",
+      "kind": "anime",
+      "searchTerms": [
+        "The Case Files of Lord El-Melloi II"
+      ],
+      "meta": "Anime Series",
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://typemoon.com/anime/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "lord-el-melloi-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": null,
+          "artwork": {
+            "status": "unpublished_placeholder",
+            "creator": null,
+            "license": null,
+            "sourceUrl": null,
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://typemoon.com/anime/",
+          "fields": [
+            "title",
+            "release_information",
+            "description"
+          ]
+        }
+      ],
+      "description": "Waver Velvet, now known as Lord El-Melloi II, investigates mysterious magical incidents in the Clock Tower.",
+      "genres": [
+        "Mystery",
+        "Fantasy",
+        "Supernatural"
+      ],
+      "posterUrl": null,
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "fate-grand-order-babylonia",
+      "title": "Fate/Grand Order: Absolute Demonic Front - Babylonia",
+      "kind": "anime",
+      "searchTerms": [
+        "Fate/Grand Order: Absolute Demonic Front - Babylonia"
+      ],
+      "meta": "Anime Series",
+      "episodes": 21,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://typemoon.com/anime/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "fate-grand-order-babylonia-season-1",
+          "title": "Season 1",
+          "episodeCount": 21,
+          "episodeStart": 1,
+          "posterUrl": null,
+          "artwork": {
+            "status": "unpublished_placeholder",
+            "creator": null,
+            "license": null,
+            "sourceUrl": null,
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://typemoon.com/anime/",
+          "fields": [
+            "title",
+            "release_information",
+            "description"
+          ]
+        }
+      ],
+      "description": "A mission to restore humanity's future sends Chaldea's team to ancient Mesopotamia, where they face powerful goddesses and the threat of extinction.",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Adventure"
+      ],
+      "posterUrl": null,
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "neon-genesis-evangelion",
+      "title": "Neon Genesis Evangelion",
+      "kind": "anime",
+      "searchTerms": [
+        "Neon Genesis Evangelion"
+      ],
+      "meta": "Anime Series",
+      "episodes": 26,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.evangelion.jp/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "evangelion-season-1",
+          "title": "TV Series",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "posterUrl": null,
+          "artwork": {
+            "status": "unpublished_placeholder",
+            "creator": null,
+            "license": null,
+            "sourceUrl": null,
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.evangelion.jp/",
+          "fields": [
+            "title",
+            "release_information",
+            "description"
+          ]
+        }
+      ],
+      "description": "When mysterious beings threaten humanity, teenager Shinji Ikari is recruited to pilot a giant bio-machine and defend the city of Tokyo-3.",
+      "genres": [
+        "Action",
+        "Drama",
+        "Science Fiction",
+        "Psychological"
+      ],
+      "posterUrl": null,
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "puella-magi-madoka-magica",
+      "title": "Puella Magi Madoka Magica",
+      "kind": "anime",
+      "searchTerms": [
+        "Puella Magi Madoka Magica"
+      ],
+      "meta": "Anime Series",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://madokamagicausa.com/tv/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "madoka-season-1",
+          "title": "TV Series",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": null,
+          "artwork": {
+            "status": "unpublished_placeholder",
+            "creator": null,
+            "license": null,
+            "sourceUrl": null,
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://madokamagicausa.com/tv/",
+          "fields": [
+            "title",
+            "release_information",
+            "description"
+          ]
+        }
+      ],
+      "description": "Madoka Kaname is offered the chance to become a magical girl, but the wishes and battles that follow reveal a far darker reality than she imagined.",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Psychological",
+        "Thriller"
+      ],
+      "posterUrl": null,
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "bungo-stray-dogs",
+      "title": "Bungo Stray Dogs",
+      "kind": "anime",
+      "searchTerms": [
+        "Bungo Stray Dogs"
+      ],
+      "meta": "Anime Series",
+      "episodes": 61,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://bungosd.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "bungo-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": null,
+          "artwork": {
+            "status": "unpublished_placeholder",
+            "creator": null,
+            "license": null,
+            "sourceUrl": null,
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "bungo-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 13,
+          "posterUrl": null,
+          "artwork": {
+            "status": "unpublished_placeholder",
+            "creator": null,
+            "license": null,
+            "sourceUrl": null,
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "bungo-season-3",
+          "title": "Season 3",
+          "episodeCount": 12,
+          "episodeStart": 25,
+          "posterUrl": null,
+          "artwork": {
+            "status": "unpublished_placeholder",
+            "creator": null,
+            "license": null,
+            "sourceUrl": null,
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "bungo-season-4",
+          "title": "Season 4",
+          "episodeCount": 13,
+          "episodeStart": 37,
+          "posterUrl": null,
+          "artwork": {
+            "status": "unpublished_placeholder",
+            "creator": null,
+            "license": null,
+            "sourceUrl": null,
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "bungo-season-5",
+          "title": "Season 5",
+          "episodeCount": 11,
+          "episodeStart": 50,
+          "posterUrl": null,
+          "artwork": {
+            "status": "unpublished_placeholder",
+            "creator": null,
+            "license": null,
+            "sourceUrl": null,
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "bungo-stray-dogs-ova",
+          "title": "OVA Special",
+          "episodeCount": 1,
+          "episodeStart": 61,
+          "posterUrl": null,
+          "artwork": {
+            "status": "unpublished_placeholder",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.crunchyroll.com/news/guides/2024/4/7/bungo-stray-dogs-watch-order-timeline",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://bungosd.com/",
+          "fields": [
+            "title",
+            "release_information",
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/news/guides/2024/4/7/bungo-stray-dogs-watch-order-timeline",
+          "fields": [
+            "season_episode_counts",
+            "ova_episode_count",
+            "main_series_episode_order"
+          ]
+        }
+      ],
+      "description": "Atsushi Nakajima joins an armed detective agency whose members possess supernatural abilities and solve dangerous cases across Yokohama.",
+      "genres": [
+        "Action",
+        "Mystery",
+        "Supernatural",
+        "Comedy"
+      ],
+      "posterUrl": null,
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "rascal-does-not-dream",
+      "title": "Rascal Does Not Dream",
+      "kind": "anime",
+      "searchTerms": [
+        "Rascal Does Not Dream"
+      ],
+      "meta": "Anime Series",
+      "episodes": 26,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://rascaldoesnotdream.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "rascal-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": null,
+          "artwork": {
+            "status": "unpublished_placeholder",
+            "creator": null,
+            "license": null,
+            "sourceUrl": null,
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "rascal-season-2",
+          "title": "Rascal Does Not Dream of Santa Claus",
+          "episodeCount": 13,
+          "episodeStart": 14,
+          "posterUrl": null,
+          "artwork": {
+            "status": "unpublished_placeholder",
+            "creator": null,
+            "license": null,
+            "sourceUrl": null,
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://rascaldoesnotdream.com/",
+          "fields": [
+            "title",
+            "release_information",
+            "description"
+          ]
+        }
+      ],
+      "description": "Sakuta Azusagawa encounters unusual phenomena known as Puberty Syndrome while helping teenagers whose hidden struggles take extraordinary forms.",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Supernatural"
+      ],
+      "posterUrl": null,
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "free-iwatobi-swim-club",
+      "title": "Free!",
+      "kind": "anime",
+      "searchTerms": [
+        "Free!"
+      ],
+      "meta": "Anime Series",
+      "episodes": 37,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "free-season-1",
+          "title": "Free! - Iwatobi Swim Club",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": null,
+          "artwork": {
+            "status": "unpublished_placeholder",
+            "creator": null,
+            "license": null,
+            "sourceUrl": null,
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "free-season-2",
+          "title": "Free! - Eternal Summer",
+          "episodeCount": 13,
+          "episodeStart": 13,
+          "posterUrl": null,
+          "artwork": {
+            "status": "unpublished_placeholder",
+            "creator": null,
+            "license": null,
+            "sourceUrl": null,
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "free-season-3",
+          "title": "Free! - Dive to the Future",
+          "episodeCount": 12,
+          "episodeStart": 26,
+          "posterUrl": null,
+          "artwork": {
+            "status": "unpublished_placeholder",
+            "creator": null,
+            "license": null,
+            "sourceUrl": null,
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.kyotoanimation.co.jp/en/works/",
+          "fields": [
+            "title",
+            "release_information",
+            "description"
+          ]
+        }
+      ],
+      "description": "Haruka Nanase and his friends reconnect through competitive swimming, friendship and the challenges of growing up.",
+      "genres": [
+        "Sports",
+        "Drama",
+        "Slice of Life"
+      ],
+      "posterUrl": null,
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "sound-euphonium",
+      "title": "Sound! Euphonium",
+      "kind": "anime",
+      "searchTerms": [
+        "Sound! Euphonium"
+      ],
+      "meta": "Anime Series",
+      "episodes": 39,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "euphonium-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": null,
+          "artwork": {
+            "status": "unpublished_placeholder",
+            "creator": null,
+            "license": null,
+            "sourceUrl": null,
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "euphonium-season-2",
+          "title": "Season 2",
+          "episodeCount": 13,
+          "episodeStart": 14,
+          "posterUrl": null,
+          "artwork": {
+            "status": "unpublished_placeholder",
+            "creator": null,
+            "license": null,
+            "sourceUrl": null,
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "euphonium-season-3",
+          "title": "Season 3",
+          "episodeCount": 13,
+          "episodeStart": 27,
+          "posterUrl": null,
+          "artwork": {
+            "status": "unpublished_placeholder",
+            "creator": null,
+            "license": null,
+            "sourceUrl": null,
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.kyotoanimation.co.jp/en/works/",
+          "fields": [
+            "title",
+            "release_information",
+            "description"
+          ]
+        }
+      ],
+      "description": "At Kitauji High School, euphonium player Kumiko Oumae and the concert band work toward their goal of reaching the national competition.",
+      "genres": [
+        "Drama",
+        "Music",
+        "Slice of Life"
+      ],
+      "posterUrl": null,
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "miss-kobayashis-dragon-maid",
+      "title": "Miss Kobayashi's Dragon Maid",
+      "kind": "anime",
+      "searchTerms": [
+        "Miss Kobayashi's Dragon Maid"
+      ],
+      "meta": "Anime Series",
+      "episodes": 25,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "dragon-maid-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": null,
+          "artwork": {
+            "status": "unpublished_placeholder",
+            "creator": null,
+            "license": null,
+            "sourceUrl": null,
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "dragon-maid-season-2",
+          "title": "Miss Kobayashi's Dragon Maid S",
+          "episodeCount": 12,
+          "episodeStart": 14,
+          "posterUrl": null,
+          "artwork": {
+            "status": "unpublished_placeholder",
+            "creator": null,
+            "license": null,
+            "sourceUrl": null,
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.kyotoanimation.co.jp/en/works/",
+          "fields": [
+            "title",
+            "release_information",
+            "description"
+          ]
+        }
+      ],
+      "description": "Office worker Kobayashi's quiet routine changes when a dragon named Tohru becomes her maid, bringing a lively group of dragons into her home.",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "posterUrl": null,
+      "releaseStatus": "completed"
     }
   ]
 }
