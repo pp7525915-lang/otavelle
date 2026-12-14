@@ -7007,14 +7007,7 @@
           "title": "Season 1",
           "episodeCount": 13,
           "episodeStart": 1,
-          "posterUrl": "assets/posters/pr129/fate-zero-season-1.svg",
-          "artwork": {
-            "status": "otavelle_original_artwork",
-            "creator": "Otavelle",
-            "license": "Original artwork created for Otavelle",
-            "sourceUrl": null,
-            "permissionEvidence": "Created in the Otavelle repository."
-          },
+          "posterUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file:FatezeroNovelCover.jpg",
           "releaseStatus": "completed"
         },
         {
