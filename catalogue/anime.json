@@ -7283,11 +7283,11 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "otavelle_original_artwork",
+        "status": "third_party_poster_reference",
         "creator": "Otavelle",
-        "license": "Original artwork created for Otavelle",
-        "sourceUrl": null,
-        "permissionEvidence": "Created in the Otavelle repository."
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://elmelloi-anime.com/news/?id=51354",
+        "permissionEvidence": null
       },
       "verificationStatus": "verified",
       "seasons": [
@@ -7298,11 +7298,11 @@
           "episodeStart": 1,
           "posterUrl": "https://artworks.thetvdb.com/banners/v4/season/805194/posters/604c8728d4a40.jpg",
           "artwork": {
-            "status": "otavelle_original_artwork",
+            "status": "third_party_poster_reference",
             "creator": "Otavelle",
-            "license": "Original artwork created for Otavelle",
-            "sourceUrl": null,
-            "permissionEvidence": "Created in the Otavelle repository."
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://thetvdb.com/series/the-case-files-of-lord-elmelloi-ii",
+            "permissionEvidence": null
           },
           "releaseStatus": "completed"
         }
@@ -7324,7 +7324,7 @@
         "Fantasy",
         "Supernatural"
       ],
-      "posterUrl": "assets/posters/pr129/lord-el-melloi-season-1.svg",
+      "posterUrl": "https://elmelloi-anime.com/news/SYS/CONTENTS/2019080702532713742843/w600",
       "releaseStatus": "completed"
     },
     {
@@ -7340,11 +7340,11 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "otavelle_original_artwork",
+        "status": "third_party_poster_reference",
         "creator": "Otavelle",
-        "license": "Original artwork created for Otavelle",
-        "sourceUrl": null,
-        "permissionEvidence": "Created in the Otavelle repository."
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.tvmaze.com/shows/43239/fate-grand-order-absolute-demonic-front-babylonia",
+        "permissionEvidence": null
       },
       "verificationStatus": "verified",
       "seasons": [
@@ -7355,11 +7355,11 @@
           "episodeStart": 1,
           "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/607/1517740.jpg",
           "artwork": {
-            "status": "otavelle_original_artwork",
+            "status": "third_party_poster_reference",
             "creator": "Otavelle",
-            "license": "Original artwork created for Otavelle",
-            "sourceUrl": null,
-            "permissionEvidence": "Created in the Otavelle repository."
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.tvmaze.com/shows/43239/fate-grand-order-absolute-demonic-front-babylonia",
+            "permissionEvidence": null
           },
           "releaseStatus": "completed"
         }
@@ -7381,7 +7381,7 @@
         "Fantasy",
         "Adventure"
       ],
-      "posterUrl": "assets/posters/pr129/fate-grand-order-babylonia-season-1.svg",
+      "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/607/1517740.jpg",
       "releaseStatus": "completed"
     },
     {
@@ -7397,11 +7397,11 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "otavelle_original_artwork",
+        "status": "third_party_poster_reference",
         "creator": "Otavelle",
-        "license": "Original artwork created for Otavelle",
-        "sourceUrl": null,
-        "permissionEvidence": "Created in the Otavelle repository."
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.justwatch.com/us/tv-show/neon-genesis-evangelion/season-1",
+        "permissionEvidence": null
       },
       "verificationStatus": "verified",
       "seasons": [
@@ -7410,13 +7410,13 @@
           "title": "TV Series",
           "episodeCount": 26,
           "episodeStart": 1,
-          "posterUrl": "assets/posters/pr129/evangelion-season-1.svg",
+          "posterUrl": "https://images.justwatch.com/poster/322701501/s718/season-1.jpg",
           "artwork": {
-            "status": "otavelle_original_artwork",
+            "status": "third_party_poster_reference",
             "creator": "Otavelle",
-            "license": "Original artwork created for Otavelle",
-            "sourceUrl": null,
-            "permissionEvidence": "Created in the Otavelle repository."
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.justwatch.com/us/tv-show/neon-genesis-evangelion/season-1",
+            "permissionEvidence": null
           },
           "releaseStatus": "completed"
         }
@@ -7439,7 +7439,7 @@
         "Science Fiction",
         "Psychological"
       ],
-      "posterUrl": "assets/posters/pr129/evangelion-season-1.svg",
+      "posterUrl": "https://images.justwatch.com/poster/322701501/s718/season-1.jpg",
       "releaseStatus": "completed"
     },
     {
@@ -7455,11 +7455,11 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "otavelle_original_artwork",
+        "status": "third_party_poster_reference",
         "creator": "Otavelle",
-        "license": "Original artwork created for Otavelle",
-        "sourceUrl": null,
-        "permissionEvidence": "Created in the Otavelle repository."
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.themoviedb.org/tv/39218-puella-magi-madoka-magica/season/1/images/posters",
+        "permissionEvidence": null
       },
       "verificationStatus": "verified",
       "seasons": [
@@ -7468,13 +7468,13 @@
           "title": "TV Series",
           "episodeCount": 12,
           "episodeStart": 1,
-          "posterUrl": "assets/posters/pr129/madoka-season-1.svg",
+          "posterUrl": "https://image.tmdb.org/t/p/original/9EWoSj1B2PO0Hh8gpSW7j3rCar5.jpg",
           "artwork": {
-            "status": "otavelle_original_artwork",
+            "status": "third_party_poster_reference",
             "creator": "Otavelle",
-            "license": "Original artwork created for Otavelle",
-            "sourceUrl": null,
-            "permissionEvidence": "Created in the Otavelle repository."
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.themoviedb.org/tv/39218-puella-magi-madoka-magica/season/1/images/posters",
+            "permissionEvidence": null
           },
           "releaseStatus": "completed"
         }
@@ -7497,7 +7497,7 @@
         "Psychological",
         "Thriller"
       ],
-      "posterUrl": "assets/posters/pr129/madoka-season-1.svg",
+      "posterUrl": "https://image.tmdb.org/t/p/original/9EWoSj1B2PO0Hh8gpSW7j3rCar5.jpg",
       "releaseStatus": "completed"
     },
     {
@@ -7513,11 +7513,11 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "otavelle_original_artwork",
+        "status": "third_party_poster_reference",
         "creator": "Otavelle",
-        "license": "Original artwork created for Otavelle",
-        "sourceUrl": null,
-        "permissionEvidence": "Created in the Otavelle repository."
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.allocine.fr/series/ficheserie-23898/photos/detail/?cmediafile=21638149",
+        "permissionEvidence": null
       },
       "verificationStatus": "verified",
       "seasons": [
@@ -7526,13 +7526,13 @@
           "title": "Season 1",
           "episodeCount": 12,
           "episodeStart": 1,
-          "posterUrl": "assets/posters/pr129/bungo-season-1.svg",
+          "posterUrl": "https://fr.web.img5.acsta.net/r_1280_720/pictures/19/07/02/17/25/0852049.jpg",
           "artwork": {
-            "status": "otavelle_original_artwork",
+            "status": "third_party_poster_reference",
             "creator": "Otavelle",
-            "license": "Original artwork created for Otavelle",
-            "sourceUrl": null,
-            "permissionEvidence": "Created in the Otavelle repository."
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.allocine.fr/series/ficheserie-23898/photos/detail/?cmediafile=21638149",
+            "permissionEvidence": null
           },
           "releaseStatus": "completed"
         },
@@ -7541,13 +7541,13 @@
           "title": "Season 2",
           "episodeCount": 12,
           "episodeStart": 13,
-          "posterUrl": "assets/posters/pr129/bungo-season-2.svg",
+          "posterUrl": "https://fr.web.img5.acsta.net/r_1280_720/pictures/19/07/02/17/25/0852049.jpg",
           "artwork": {
-            "status": "otavelle_original_artwork",
+            "status": "third_party_poster_reference",
             "creator": "Otavelle",
-            "license": "Original artwork created for Otavelle",
-            "sourceUrl": null,
-            "permissionEvidence": "Created in the Otavelle repository."
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.allocine.fr/series/ficheserie-23898/photos/detail/?cmediafile=21638149",
+            "permissionEvidence": null
           },
           "releaseStatus": "completed"
         },
@@ -7556,13 +7556,13 @@
           "title": "Season 3",
           "episodeCount": 12,
           "episodeStart": 25,
-          "posterUrl": "assets/posters/pr129/bungo-season-3.svg",
+          "posterUrl": "https://fr.web.img5.acsta.net/r_1280_720/pictures/19/07/02/17/25/0852049.jpg",
           "artwork": {
-            "status": "otavelle_original_artwork",
+            "status": "third_party_poster_reference",
             "creator": "Otavelle",
-            "license": "Original artwork created for Otavelle",
-            "sourceUrl": null,
-            "permissionEvidence": "Created in the Otavelle repository."
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.allocine.fr/series/ficheserie-23898/photos/detail/?cmediafile=21638149",
+            "permissionEvidence": null
           },
           "releaseStatus": "completed"
         },
@@ -7571,13 +7571,13 @@
           "title": "Season 4",
           "episodeCount": 13,
           "episodeStart": 37,
-          "posterUrl": "assets/posters/pr129/bungo-season-4.svg",
+          "posterUrl": "https://fr.web.img5.acsta.net/r_1280_720/pictures/19/07/02/17/25/0852049.jpg",
           "artwork": {
-            "status": "otavelle_original_artwork",
+            "status": "third_party_poster_reference",
             "creator": "Otavelle",
-            "license": "Original artwork created for Otavelle",
-            "sourceUrl": null,
-            "permissionEvidence": "Created in the Otavelle repository."
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.allocine.fr/series/ficheserie-23898/photos/detail/?cmediafile=21638149",
+            "permissionEvidence": null
           },
           "releaseStatus": "completed"
         },
@@ -7586,13 +7586,13 @@
           "title": "Season 5",
           "episodeCount": 11,
           "episodeStart": 50,
-          "posterUrl": "assets/posters/pr129/bungo-season-5.svg",
+          "posterUrl": "https://fr.web.img5.acsta.net/r_1280_720/pictures/19/07/02/17/25/0852049.jpg",
           "artwork": {
-            "status": "otavelle_original_artwork",
+            "status": "third_party_poster_reference",
             "creator": "Otavelle",
-            "license": "Original artwork created for Otavelle",
-            "sourceUrl": null,
-            "permissionEvidence": "Created in the Otavelle repository."
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.allocine.fr/series/ficheserie-23898/photos/detail/?cmediafile=21638149",
+            "permissionEvidence": null
           },
           "releaseStatus": "completed"
         },
@@ -7601,13 +7601,13 @@
           "title": "OVA Special",
           "episodeCount": 1,
           "episodeStart": 61,
-          "posterUrl": "assets/posters/pr129/bungo-stray-dogs-ova.svg",
+          "posterUrl": "https://fr.web.img5.acsta.net/r_1280_720/pictures/19/07/02/17/25/0852049.jpg",
           "artwork": {
-            "status": "otavelle_original_artwork",
+            "status": "third_party_poster_reference",
             "creator": "Otavelle",
-            "license": "Original artwork created for Otavelle",
-            "sourceUrl": null,
-            "permissionEvidence": "Created in the Otavelle repository."
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.allocine.fr/series/ficheserie-23898/photos/detail/?cmediafile=21638149",
+            "permissionEvidence": null
           },
           "releaseStatus": "completed"
         }
@@ -7639,7 +7639,7 @@
         "Supernatural",
         "Comedy"
       ],
-      "posterUrl": "assets/posters/pr129/bungo-season-1.svg",
+      "posterUrl": "https://fr.web.img5.acsta.net/r_1280_720/pictures/19/07/02/17/25/0852049.jpg",
       "releaseStatus": "completed"
     },
     {
@@ -7655,11 +7655,11 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "otavelle_original_artwork",
+        "status": "third_party_poster_reference",
         "creator": "Otavelle",
-        "license": "Original artwork created for Otavelle",
-        "sourceUrl": null,
-        "permissionEvidence": "Created in the Otavelle repository."
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.crunchyroll.com/news/latest/2018/10/21/rascal-does-not-dream-of-bunny-girl-senpai-main-visual-inspires-heroine-mais-new-figure",
+        "permissionEvidence": null
       },
       "verificationStatus": "verified",
       "seasons": [
@@ -7668,13 +7668,13 @@
           "title": "Season 1",
           "episodeCount": 13,
           "episodeStart": 1,
-          "posterUrl": "assets/posters/pr129/rascal-season-1.svg",
+          "posterUrl": "https://a.storyblok.com/f/178900/640x960/1ca950f281/e8c99bbc6d65c0ec5b0b5b4b4a8729f41540173657_full.jpg/m/640x960",
           "artwork": {
-            "status": "otavelle_original_artwork",
+            "status": "third_party_poster_reference",
             "creator": "Otavelle",
-            "license": "Original artwork created for Otavelle",
-            "sourceUrl": null,
-            "permissionEvidence": "Created in the Otavelle repository."
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.crunchyroll.com/news/latest/2018/10/21/rascal-does-not-dream-of-bunny-girl-senpai-main-visual-inspires-heroine-mais-new-figure",
+            "permissionEvidence": null
           },
           "releaseStatus": "completed"
         },
@@ -7683,13 +7683,13 @@
           "title": "Rascal Does Not Dream of Santa Claus",
           "episodeCount": 13,
           "episodeStart": 14,
-          "posterUrl": "assets/posters/pr129/rascal-season-2.svg",
+          "posterUrl": "https://a.storyblok.com/f/178900/640x960/1ca950f281/e8c99bbc6d65c0ec5b0b5b4b4a8729f41540173657_full.jpg/m/640x960",
           "artwork": {
-            "status": "otavelle_original_artwork",
+            "status": "third_party_poster_reference",
             "creator": "Otavelle",
-            "license": "Original artwork created for Otavelle",
-            "sourceUrl": null,
-            "permissionEvidence": "Created in the Otavelle repository."
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.crunchyroll.com/news/latest/2018/10/21/rascal-does-not-dream-of-bunny-girl-senpai-main-visual-inspires-heroine-mais-new-figure",
+            "permissionEvidence": null
           },
           "releaseStatus": "completed"
         }
@@ -7711,7 +7711,7 @@
         "Romance",
         "Supernatural"
       ],
-      "posterUrl": "assets/posters/pr129/rascal-season-1.svg",
+      "posterUrl": "https://a.storyblok.com/f/178900/640x960/1ca950f281/e8c99bbc6d65c0ec5b0b5b4b4a8729f41540173657_full.jpg/m/640x960",
       "releaseStatus": "completed"
     },
     {
@@ -7727,11 +7727,11 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "otavelle_original_artwork",
+        "status": "third_party_poster_reference",
         "creator": "Otavelle",
-        "license": "Original artwork created for Otavelle",
-        "sourceUrl": null,
-        "permissionEvidence": "Created in the Otavelle repository."
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://thetvdb.com/series/free-iwatobi-swim-club",
+        "permissionEvidence": null
       },
       "verificationStatus": "verified",
       "seasons": [
@@ -7740,13 +7740,13 @@
           "title": "Free! - Iwatobi Swim Club",
           "episodeCount": 12,
           "episodeStart": 1,
-          "posterUrl": "assets/posters/pr129/free-season-1.svg",
+          "posterUrl": "https://artworks.thetvdb.com/banners/posters/270065-4.jpg",
           "artwork": {
-            "status": "otavelle_original_artwork",
+            "status": "third_party_poster_reference",
             "creator": "Otavelle",
-            "license": "Original artwork created for Otavelle",
-            "sourceUrl": null,
-            "permissionEvidence": "Created in the Otavelle repository."
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://thetvdb.com/series/free-iwatobi-swim-club",
+            "permissionEvidence": null
           },
           "releaseStatus": "completed"
         },
@@ -7755,13 +7755,13 @@
           "title": "Free! - Eternal Summer",
           "episodeCount": 13,
           "episodeStart": 13,
-          "posterUrl": "assets/posters/pr129/free-season-2.svg",
+          "posterUrl": "https://artworks.thetvdb.com/banners/posters/270065-4.jpg",
           "artwork": {
-            "status": "otavelle_original_artwork",
+            "status": "third_party_poster_reference",
             "creator": "Otavelle",
-            "license": "Original artwork created for Otavelle",
-            "sourceUrl": null,
-            "permissionEvidence": "Created in the Otavelle repository."
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://thetvdb.com/series/free-iwatobi-swim-club",
+            "permissionEvidence": null
           },
           "releaseStatus": "completed"
         },
@@ -7770,13 +7770,13 @@
           "title": "Free! - Dive to the Future",
           "episodeCount": 12,
           "episodeStart": 26,
-          "posterUrl": "assets/posters/pr129/free-season-3.svg",
+          "posterUrl": "https://artworks.thetvdb.com/banners/posters/270065-4.jpg",
           "artwork": {
-            "status": "otavelle_original_artwork",
+            "status": "third_party_poster_reference",
             "creator": "Otavelle",
-            "license": "Original artwork created for Otavelle",
-            "sourceUrl": null,
-            "permissionEvidence": "Created in the Otavelle repository."
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://thetvdb.com/series/free-iwatobi-swim-club",
+            "permissionEvidence": null
           },
           "releaseStatus": "completed"
         }
@@ -7798,7 +7798,7 @@
         "Drama",
         "Slice of Life"
       ],
-      "posterUrl": "assets/posters/pr129/free-season-1.svg",
+      "posterUrl": "https://artworks.thetvdb.com/banners/posters/270065-4.jpg",
       "releaseStatus": "completed"
     },
     {
@@ -7814,11 +7814,11 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "otavelle_original_artwork",
+        "status": "third_party_poster_reference",
         "creator": "Otavelle",
-        "license": "Original artwork created for Otavelle",
-        "sourceUrl": null,
-        "permissionEvidence": "Created in the Otavelle repository."
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.tvtime.com/show/289884",
+        "permissionEvidence": null
       },
       "verificationStatus": "verified",
       "seasons": [
@@ -7827,13 +7827,13 @@
           "title": "Season 1",
           "episodeCount": 13,
           "episodeStart": 1,
-          "posterUrl": "assets/posters/pr129/euphonium-season-1.svg",
+          "posterUrl": "https://artworks.thetvdb.com/banners/v4/series/289884/posters/64a793b4c2b9b.jpg",
           "artwork": {
-            "status": "otavelle_original_artwork",
+            "status": "third_party_poster_reference",
             "creator": "Otavelle",
-            "license": "Original artwork created for Otavelle",
-            "sourceUrl": null,
-            "permissionEvidence": "Created in the Otavelle repository."
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.tvtime.com/show/289884",
+            "permissionEvidence": null
           },
           "releaseStatus": "completed"
         },
@@ -7842,13 +7842,13 @@
           "title": "Season 2",
           "episodeCount": 13,
           "episodeStart": 14,
-          "posterUrl": "assets/posters/pr129/euphonium-season-2.svg",
+          "posterUrl": "https://artworks.thetvdb.com/banners/v4/series/289884/posters/64a793b4c2b9b.jpg",
           "artwork": {
-            "status": "otavelle_original_artwork",
+            "status": "third_party_poster_reference",
             "creator": "Otavelle",
-            "license": "Original artwork created for Otavelle",
-            "sourceUrl": null,
-            "permissionEvidence": "Created in the Otavelle repository."
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.tvtime.com/show/289884",
+            "permissionEvidence": null
           },
           "releaseStatus": "completed"
         },
@@ -7857,13 +7857,13 @@
           "title": "Season 3",
           "episodeCount": 13,
           "episodeStart": 27,
-          "posterUrl": "assets/posters/pr129/euphonium-season-3.svg",
+          "posterUrl": "https://artworks.thetvdb.com/banners/v4/series/289884/posters/64a793b4c2b9b.jpg",
           "artwork": {
-            "status": "otavelle_original_artwork",
+            "status": "third_party_poster_reference",
             "creator": "Otavelle",
-            "license": "Original artwork created for Otavelle",
-            "sourceUrl": null,
-            "permissionEvidence": "Created in the Otavelle repository."
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.tvtime.com/show/289884",
+            "permissionEvidence": null
           },
           "releaseStatus": "completed"
         }
@@ -7885,7 +7885,7 @@
         "Music",
         "Slice of Life"
       ],
-      "posterUrl": "assets/posters/pr129/euphonium-season-1.svg",
+      "posterUrl": "https://artworks.thetvdb.com/banners/v4/series/289884/posters/64a793b4c2b9b.jpg",
       "releaseStatus": "completed"
     },
     {
@@ -7901,11 +7901,11 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "otavelle_original_artwork",
+        "status": "third_party_poster_reference",
         "creator": "Otavelle",
-        "license": "Original artwork created for Otavelle",
-        "sourceUrl": null,
-        "permissionEvidence": "Created in the Otavelle repository."
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.themoviedb.org/tv/69291/images/posters",
+        "permissionEvidence": null
       },
       "verificationStatus": "verified",
       "seasons": [
@@ -7914,13 +7914,13 @@
           "title": "Season 1",
           "episodeCount": 13,
           "episodeStart": 1,
-          "posterUrl": "assets/posters/pr129/dragon-maid-season-1.svg",
+          "posterUrl": "https://image.tmdb.org/t/p/original/9ckY54hRM3zwJLcaOuvP0X3meOe.jpg",
           "artwork": {
-            "status": "otavelle_original_artwork",
+            "status": "third_party_poster_reference",
             "creator": "Otavelle",
-            "license": "Original artwork created for Otavelle",
-            "sourceUrl": null,
-            "permissionEvidence": "Created in the Otavelle repository."
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.themoviedb.org/tv/69291/images/posters",
+            "permissionEvidence": null
           },
           "releaseStatus": "completed"
         },
@@ -7929,13 +7929,13 @@
           "title": "Miss Kobayashi's Dragon Maid S",
           "episodeCount": 12,
           "episodeStart": 14,
-          "posterUrl": "assets/posters/pr129/dragon-maid-season-2.svg",
+          "posterUrl": "https://image.tmdb.org/t/p/original/9ckY54hRM3zwJLcaOuvP0X3meOe.jpg",
           "artwork": {
-            "status": "otavelle_original_artwork",
+            "status": "third_party_poster_reference",
             "creator": "Otavelle",
-            "license": "Original artwork created for Otavelle",
-            "sourceUrl": null,
-            "permissionEvidence": "Created in the Otavelle repository."
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.themoviedb.org/tv/69291/images/posters",
+            "permissionEvidence": null
           },
           "releaseStatus": "completed"
         }
@@ -7957,7 +7957,7 @@
         "Fantasy",
         "Slice of Life"
       ],
-      "posterUrl": "assets/posters/pr129/dragon-maid-season-1.svg",
+      "posterUrl": "https://image.tmdb.org/t/p/original/9ckY54hRM3zwJLcaOuvP0X3meOe.jpg",
       "releaseStatus": "completed"
     }
   ]
