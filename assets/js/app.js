@@ -39,7 +39,7 @@ function journeyEpisodeTotals(anime){
   const known=Number(item.episodes)>0?Number(item.episodes):ranges.reduce((sum,range)=>sum+range.count,0);
   total+=known;
  });
- return {watched,total};
+ return {watched,total,"overlord":"The Supreme Ruler of Nazarick","blue-exorcist":"The Azure Flame Exorcist","kurokos-basketball":"The Phantom Sixth Man","irregular-at-magic-high-school":"The Ultimate Strategic Magician"};
 }
 function animeTitleCompletion(item){
  const record=progressFor(item.id);

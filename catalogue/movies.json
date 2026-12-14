@@ -12297,7 +12297,7 @@
         "status": "third_party_poster_reference",
         "creator": null,
         "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://www.filmaffinity.com/us/movieimage.php?imageId=302421562",
+        "sourceUrl": "https://ciatr.jp/topics/233172",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -12313,7 +12313,7 @@
         },
         {
           "type": "reference",
-          "url": "https://www.filmaffinity.com/us/movieimage.php?imageId=302421562",
+          "url": "https://ciatr.jp/topics/233172",
           "fields": [
             "poster"
           ]
@@ -12324,7 +12324,7 @@
         "Sports",
         "Drama"
       ],
-      "posterUrl": "https://pics.filmaffinity.com/kuroko_no_basket_movie_3_winter_cup-302421562-large.jpg",
+      "posterUrl": "https://images.ciatr.jp/2016/11/03053525/81yE3Gh7miL._SL1500_-552x640.jpg",
       "releaseStatus": "completed",
       "year": 2016,
       "franchiseId": "kurokos-basketball",
