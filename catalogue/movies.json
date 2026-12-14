@@ -12009,7 +12009,7 @@
       "sources": [
         {
           "type": "official",
-          "url": "https://natalie.mu/eiga/film/172017",
+          "url": "https://overlord-anime.com/_season1/movie.html",
           "fields": [
             "title",
             "release_information"
@@ -12029,7 +12029,8 @@
         "Fantasy"
       ],
       "posterUrl": "https://ogre.natalie.mu/media/ex/film/172017/flyer_1.jpg?imdensity=1&imwidth=640",
-      "releaseStatus": "completed"
+      "releaseStatus": "completed",
+      "year": 2017
     },
     {
       "id": "overlord-the-dark-hero",
@@ -12055,7 +12056,7 @@
       "sources": [
         {
           "type": "official",
-          "url": "https://www.primevideo.com/detail/0NZT5O05UFQ2ID2790PJAZRMAZ/",
+          "url": "https://overlord-anime.com/_season1/movie.html",
           "fields": [
             "title",
             "release_information"
@@ -12075,7 +12076,8 @@
         "Fantasy"
       ],
       "posterUrl": "https://m.media-amazon.com/images/S/pv-target-images/a253b91fe68f7186bfcf6654a8a02a5b4004d5f9c258203a9e412af8fe0b6229.jpg",
-      "releaseStatus": "completed"
+      "releaseStatus": "completed",
+      "year": 2017
     },
     {
       "id": "overlord-the-sacred-kingdom",
@@ -12122,7 +12124,8 @@
         "Fantasy"
       ],
       "posterUrl": "https://m.media-amazon.com/images/S/pv-target-images/860c29f125a95a72e9f87384b35e3c470ba0e77c274e4682d4b7452d5446d2c9.jpg",
-      "releaseStatus": "completed"
+      "releaseStatus": "completed",
+      "year": 2024
     },
     {
       "id": "blue-exorcist-the-movie",
@@ -12169,7 +12172,8 @@
         "Supernatural"
       ],
       "posterUrl": "https://fr.web.img5.acsta.net/pictures/210/579/21057989_20131114170722637.jpg",
-      "releaseStatus": "completed"
+      "releaseStatus": "completed",
+      "year": 2012
     },
     {
       "id": "kurokos-basketball-winter-cup-shadow-and-light",
@@ -12215,7 +12219,8 @@
         "Drama"
       ],
       "posterUrl": "https://m.media-amazon.com/images/S/pv-target-images/478d7947d24efb0bd6177ce7cc2421509e7d4614a09c8241a2face1a15595ec7.jpg",
-      "releaseStatus": "completed"
+      "releaseStatus": "completed",
+      "year": 2016
     },
     {
       "id": "kurokos-basketball-winter-cup-beyond-the-tears",
@@ -12261,7 +12266,8 @@
         "Drama"
       ],
       "posterUrl": "https://image.tmdb.org/t/p/original/xt44vpeYkt8ECe00JcheKVe36h6.jpg",
-      "releaseStatus": "completed"
+      "releaseStatus": "completed",
+      "year": 2016
     },
     {
       "id": "kurokos-basketball-winter-cup-crossing-the-door",
@@ -12287,7 +12293,7 @@
       "sources": [
         {
           "type": "official",
-          "url": "https://www.scifijapan.com/anime-animation/kurokos-basketball-winter-cup-omnibus-info-and-high-res-images-from-shochiku",
+          "url": "https://www.adkem.jp/works-en/kurokos-basketball-series/",
           "fields": [
             "title",
             "release_information"
@@ -12307,7 +12313,8 @@
         "Drama"
       ],
       "posterUrl": "https://www.scifijapan.com/images/shochiku/kuroko305.jpg",
-      "releaseStatus": "completed"
+      "releaseStatus": "completed",
+      "year": 2016
     },
     {
       "id": "kurokos-basketball-last-game",
@@ -12333,7 +12340,7 @@
       "sources": [
         {
           "type": "official",
-          "url": "https://press.moviewalker.jp/mv61407/gallery/2/",
+          "url": "https://www.adkem.jp/works-en/kurokos-basketball-series/",
           "fields": [
             "title",
             "release_information"
@@ -12353,7 +12360,8 @@
         "Drama"
       ],
       "posterUrl": "https://press.moviewalker.jp/api/resizeimage/flyer/poster/mv61407_9928098ff055200e7843cff3db6ef7de60a5f.jpg?w=750",
-      "releaseStatus": "completed"
+      "releaseStatus": "completed",
+      "year": 2017
     },
     {
       "id": "irregular-magic-high-school-the-girl-who-summons-the-stars",
@@ -12379,7 +12387,7 @@
       "sources": [
         {
           "type": "official",
-          "url": "https://natalie.mu/eiga/gallery/news/237163/670754",
+          "url": "https://mahouka.jp/",
           "fields": [
             "title",
             "release_information"
@@ -12400,7 +12408,8 @@
         "Science Fiction"
       ],
       "posterUrl": "https://ogre.natalie.mu/media/news/eiga/2017/0312/mahouka_key_201703_01.jpg?imdensity=1&imwidth=750",
-      "releaseStatus": "completed"
+      "releaseStatus": "completed",
+      "year": 2017
     },
     {
       "id": "irregular-magic-high-school-yotsuba-succession-arc",
@@ -12447,7 +12456,8 @@
         "Science Fiction"
       ],
       "posterUrl": "https://times-abema.ismcdn.jp/mwimgs/f/2/1200w/img_f29f45addaef35164d21dabb4c5cbbd8986692.jpg",
-      "releaseStatus": "completed"
+      "releaseStatus": "completed",
+      "year": 2026
     }
   ]
 }
