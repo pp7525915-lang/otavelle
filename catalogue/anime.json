@@ -7029,13 +7029,13 @@
           "title": "Season 2",
           "episodeCount": 12,
           "episodeStart": 14,
-          "posterUrl": "assets/posters/pr129/fate-zero-season-2.svg",
+          "posterUrl": "https://cdn.bingebase.com/seasons/64478/posters/qRN0Gow4Ht0ScQMTfGXjqjS5HiF.webp",
           "artwork": {
-            "status": "otavelle_original_artwork",
-            "creator": "Otavelle",
-            "license": "Original artwork created for Otavelle",
-            "sourceUrl": null,
-            "permissionEvidence": "Created in the Otavelle repository."
+            "status": "third_party_image_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bingebase.com/tv/fate-zero-2011/season/1",
+            "permissionEvidence": null
           },
           "releaseStatus": "completed"
         }
@@ -7154,11 +7154,11 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "otavelle_original_artwork",
-        "creator": "Otavelle",
-        "license": "Original artwork created for Otavelle",
-        "sourceUrl": null,
-        "permissionEvidence": "Created in the Otavelle repository."
+        "status": "third_party_image_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://fate-apocrypha.com/special/gallery/",
+        "permissionEvidence": null
       },
       "verificationStatus": "verified",
       "seasons": [
@@ -7167,13 +7167,13 @@
           "title": "Season 1",
           "episodeCount": 25,
           "episodeStart": 1,
-          "posterUrl": "assets/posters/pr129/fate-apocrypha-season-1.svg",
+          "posterUrl": "https://fate-apocrypha.com/assets/img/special/gallery/kv1.jpg",
           "artwork": {
-            "status": "otavelle_original_artwork",
-            "creator": "Otavelle",
-            "license": "Original artwork created for Otavelle",
-            "sourceUrl": null,
-            "permissionEvidence": "Created in the Otavelle repository."
+            "status": "third_party_image_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://fate-apocrypha.com/special/gallery/",
+            "permissionEvidence": null
           },
           "releaseStatus": "completed"
         }
@@ -7195,7 +7195,7 @@
         "Fantasy",
         "Supernatural"
       ],
-      "posterUrl": "assets/posters/pr129/fate-apocrypha-season-1.svg",
+      "posterUrl": "https://fate-apocrypha.com/assets/img/special/gallery/kv1.jpg",
       "releaseStatus": "completed"
     },
     {
