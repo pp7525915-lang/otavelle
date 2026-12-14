@@ -11984,6 +11984,470 @@
       ],
       "posterUrl": "https://media.kg-portal.ru/anime/f/fatestaynightmovie/posters/fatestaynightmovie_1.jpg",
       "year": 2010
+    },
+    {
+      "id": "overlord-the-undead-king",
+      "title": "Overlord: The Undead King",
+      "kind": "movie",
+      "searchTerms": [
+        "Overlord: The Undead King"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://natalie.mu/eiga/film/172017",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://natalie.mu/eiga/film/172017",
+          "fields": [
+            "title",
+            "release_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://natalie.mu/eiga/film/172017",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Overlord's first theatrical compilation retells the opening season and follows Ainz as he begins to explore the world beyond Nazarick.",
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "posterUrl": "https://ogre.natalie.mu/media/ex/film/172017/flyer_1.jpg?imdensity=1&imwidth=640",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "overlord-the-dark-hero",
+      "title": "Overlord: The Dark Hero",
+      "kind": "movie",
+      "searchTerms": [
+        "Overlord: The Dark Hero"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.primevideo.com/detail/0NZT5O05UFQ2ID2790PJAZRMAZ/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.primevideo.com/detail/0NZT5O05UFQ2ID2790PJAZRMAZ/",
+          "fields": [
+            "title",
+            "release_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.primevideo.com/detail/0NZT5O05UFQ2ID2790PJAZRMAZ/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "The second Overlord compilation film continues the season-one recap through Ainz's adventures outside his tomb.",
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "posterUrl": "https://m.media-amazon.com/images/S/pv-target-images/a253b91fe68f7186bfcf6654a8a02a5b4004d5f9c258203a9e412af8fe0b6229.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "overlord-the-sacred-kingdom",
+      "title": "Overlord: The Sacred Kingdom",
+      "kind": "movie",
+      "searchTerms": [
+        "Overlord: The Sacred Kingdom"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://overlord-anime.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://overlord-anime.com/",
+          "fields": [
+            "title",
+            "release_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://overlord-anime.com/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A crisis in the Holy Kingdom brings Ainz and the Sorcerer Kingdom into a conflict against a powerful invading force.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://m.media-amazon.com/images/S/pv-target-images/860c29f125a95a72e9f87384b35e3c470ba0e77c274e4682d4b7452d5446d2c9.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "blue-exorcist-the-movie",
+      "title": "Blue Exorcist: The Movie",
+      "kind": "movie",
+      "searchTerms": [
+        "Blue Exorcist: The Movie"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://blueexorcist.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://blueexorcist.com/",
+          "fields": [
+            "title",
+            "release_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://blueexorcist.com/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Rin and his friends are drawn into a strange festival incident involving a young demon and a powerful phantom train.",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Supernatural"
+      ],
+      "posterUrl": "https://fr.web.img5.acsta.net/pictures/210/579/21057989_20131114170722637.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "kurokos-basketball-winter-cup-shadow-and-light",
+      "title": "Kuroko's Basketball: Winter Cup Highlights – Shadow and Light",
+      "kind": "movie",
+      "searchTerms": [
+        "Kuroko's Basketball: Winter Cup Highlights – Shadow and Light"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.adkem.jp/works-en/kurokos-basketball-series/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.adkem.jp/works-en/kurokos-basketball-series/",
+          "fields": [
+            "title",
+            "release_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.adkem.jp/works-en/kurokos-basketball-series/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "The first Winter Cup compilation revisits Seirin's tournament journey and the rivalry between Kuroko and the Generation of Miracles.",
+      "genres": [
+        "Sports",
+        "Drama"
+      ],
+      "posterUrl": "https://m.media-amazon.com/images/S/pv-target-images/478d7947d24efb0bd6177ce7cc2421509e7d4614a09c8241a2face1a15595ec7.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "kurokos-basketball-winter-cup-beyond-the-tears",
+      "title": "Kuroko's Basketball: Winter Cup Highlights – Beyond the Tears",
+      "kind": "movie",
+      "searchTerms": [
+        "Kuroko's Basketball: Winter Cup Highlights – Beyond the Tears"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.adkem.jp/works-en/kurokos-basketball-series/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.adkem.jp/works-en/kurokos-basketball-series/",
+          "fields": [
+            "title",
+            "release_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.adkem.jp/works-en/kurokos-basketball-series/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "The second Winter Cup compilation follows the emotional turning points and hard-fought games of the tournament.",
+      "genres": [
+        "Sports",
+        "Drama"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/xt44vpeYkt8ECe00JcheKVe36h6.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "kurokos-basketball-winter-cup-crossing-the-door",
+      "title": "Kuroko's Basketball: Winter Cup Highlights – Crossing the Door",
+      "kind": "movie",
+      "searchTerms": [
+        "Kuroko's Basketball: Winter Cup Highlights – Crossing the Door"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.scifijapan.com/anime-animation/kurokos-basketball-winter-cup-omnibus-info-and-high-res-images-from-shochiku",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.scifijapan.com/anime-animation/kurokos-basketball-winter-cup-omnibus-info-and-high-res-images-from-shochiku",
+          "fields": [
+            "title",
+            "release_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.scifijapan.com/anime-animation/kurokos-basketball-winter-cup-omnibus-info-and-high-res-images-from-shochiku",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "The final Winter Cup compilation brings the tournament's decisive matchups and rivalries to their conclusion.",
+      "genres": [
+        "Sports",
+        "Drama"
+      ],
+      "posterUrl": "https://www.scifijapan.com/images/shochiku/kuroko305.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "kurokos-basketball-last-game",
+      "title": "Kuroko's Basketball The Movie: Last Game",
+      "kind": "movie",
+      "searchTerms": [
+        "Kuroko's Basketball The Movie: Last Game"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://press.moviewalker.jp/mv61407/gallery/2/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://press.moviewalker.jp/mv61407/gallery/2/",
+          "fields": [
+            "title",
+            "release_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://press.moviewalker.jp/mv61407/gallery/2/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Kuroko and the Generation of Miracles reunite as a dream team to face a formidable visiting basketball squad.",
+      "genres": [
+        "Sports",
+        "Drama"
+      ],
+      "posterUrl": "https://press.moviewalker.jp/api/resizeimage/flyer/poster/mv61407_9928098ff055200e7843cff3db6ef7de60a5f.jpg?w=750",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "irregular-magic-high-school-the-girl-who-summons-the-stars",
+      "title": "The Irregular at Magic High School The Movie: The Girl Who Summons the Stars",
+      "kind": "movie",
+      "searchTerms": [
+        "The Irregular at Magic High School The Movie: The Girl Who Summons the Stars"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://natalie.mu/eiga/gallery/news/237163/670754",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://natalie.mu/eiga/gallery/news/237163/670754",
+          "fields": [
+            "title",
+            "release_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://natalie.mu/eiga/gallery/news/237163/670754",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "During summer vacation, Tatsuya and Miyuki encounter a young girl whose wish draws them into a new magical conflict.",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://ogre.natalie.mu/media/news/eiga/2017/0312/mahouka_key_201703_01.jpg?imdensity=1&imwidth=750",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "irregular-magic-high-school-yotsuba-succession-arc",
+      "title": "The Irregular at Magic High School The Movie: Yotsuba Succession Arc",
+      "kind": "movie",
+      "searchTerms": [
+        "The Irregular at Magic High School The Movie: Yotsuba Succession Arc"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://mahouka.jp/yotsuba/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://mahouka.jp/yotsuba/",
+          "fields": [
+            "title",
+            "release_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://mahouka.jp/yotsuba/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A family gathering forces Miyuki to confront the future of the Yotsuba clan and changes the position of Tatsuya within it.",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://times-abema.ismcdn.jp/mwimgs/f/2/1200w/img_f29f45addaef35164d21dabb4c5cbbd8986692.jpg",
+      "releaseStatus": "completed"
     }
   ]
 }
