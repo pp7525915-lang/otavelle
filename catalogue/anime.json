@@ -8196,7 +8196,7 @@
         "KuroBas"
       ],
       "meta": "Anime Series",
-      "episodes": 78,
+      "episodes": 75,
       "emoji": "✦",
       "tone": "blue",
       "essential": true,
@@ -8211,8 +8211,8 @@
       "seasons": [
         {
           "id": "kurokos-basketball-season-1",
-          "title": "Season 1 (including OVA)",
-          "episodeCount": 26,
+          "title": "Season 1",
+          "episodeCount": 25,
           "episodeStart": 1,
           "posterUrl": "https://images.justwatch.com/poster/189605763/s718/season-1.jpg",
           "artwork": {
@@ -8226,9 +8226,9 @@
         },
         {
           "id": "kurokos-basketball-season-2",
-          "title": "Season 2 (including OVA)",
-          "episodeCount": 26,
-          "episodeStart": 27,
+          "title": "Season 2",
+          "episodeCount": 25,
+          "episodeStart": 26,
           "posterUrl": "https://static.kinoafisha.info/k/series_posters/480/upload/series/seasons/870238678179.jpg",
           "artwork": {
             "status": "third_party_poster_reference",
@@ -8241,9 +8241,9 @@
         },
         {
           "id": "kurokos-basketball-season-3",
-          "title": "Season 3 (including OVA)",
-          "episodeCount": 26,
-          "episodeStart": 53,
+          "title": "Season 3",
+          "episodeCount": 25,
+          "episodeStart": 51,
           "posterUrl": "https://cdns.klimg.com/kapanlagi.com/p/003kurokonobasketseason32015ntnlxkeyxkfq240842.jpg",
           "artwork": {
             "status": "third_party_poster_reference",
