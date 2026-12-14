@@ -12297,7 +12297,7 @@
         "status": "third_party_poster_reference",
         "creator": null,
         "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://www.scifijapan.com/anime-animation/kurokos-basketball-winter-cup-omnibus-info-and-high-res-images-from-shochiku",
+        "sourceUrl": "https://www.filmaffinity.com/us/movieimage.php?imageId=302421562",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -12313,7 +12313,7 @@
         },
         {
           "type": "reference",
-          "url": "https://www.scifijapan.com/anime-animation/kurokos-basketball-winter-cup-omnibus-info-and-high-res-images-from-shochiku",
+          "url": "https://www.filmaffinity.com/us/movieimage.php?imageId=302421562",
           "fields": [
             "poster"
           ]
@@ -12324,7 +12324,7 @@
         "Sports",
         "Drama"
       ],
-      "posterUrl": "https://www.scifijapan.com/images/shochiku/kuroko305.jpg",
+      "posterUrl": "https://pics.filmaffinity.com/kuroko_no_basket_movie_3_winter_cup-302421562-large.jpg",
       "releaseStatus": "completed",
       "year": 2016,
       "franchiseId": "kurokos-basketball",
@@ -12346,7 +12346,7 @@
         "status": "third_party_poster_reference",
         "creator": null,
         "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://press.moviewalker.jp/mv61407/gallery/2/",
+        "sourceUrl": "https://www.crank-in.net/gallery/news/46990/1",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -12362,7 +12362,7 @@
         },
         {
           "type": "reference",
-          "url": "https://press.moviewalker.jp/mv61407/gallery/2/",
+          "url": "https://www.crank-in.net/gallery/news/46990/1",
           "fields": [
             "poster"
           ]
@@ -12373,7 +12373,7 @@
         "Sports",
         "Drama"
       ],
-      "posterUrl": "https://press.moviewalker.jp/api/resizeimage/flyer/poster/mv61407_9928098ff055200e7843cff3db6ef7de60a5f.jpg?w=750",
+      "posterUrl": "https://www.crank-in.net/img/db/1187795_650.jpg",
       "releaseStatus": "completed",
       "year": 2017,
       "franchiseId": "kurokos-basketball",
