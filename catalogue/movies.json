@@ -12030,7 +12030,9 @@
       ],
       "posterUrl": "https://ogre.natalie.mu/media/ex/film/172017/flyer_1.jpg?imdensity=1&imwidth=640",
       "releaseStatus": "completed",
-      "year": 2017
+      "year": 2017,
+      "franchiseId": "overlord",
+      "franchiseTitle": "Overlord"
     },
     {
       "id": "overlord-the-dark-hero",
@@ -12077,7 +12079,9 @@
       ],
       "posterUrl": "https://m.media-amazon.com/images/S/pv-target-images/a253b91fe68f7186bfcf6654a8a02a5b4004d5f9c258203a9e412af8fe0b6229.jpg",
       "releaseStatus": "completed",
-      "year": 2017
+      "year": 2017,
+      "franchiseId": "overlord",
+      "franchiseTitle": "Overlord"
     },
     {
       "id": "overlord-the-sacred-kingdom",
@@ -12125,7 +12129,9 @@
       ],
       "posterUrl": "https://m.media-amazon.com/images/S/pv-target-images/860c29f125a95a72e9f87384b35e3c470ba0e77c274e4682d4b7452d5446d2c9.jpg",
       "releaseStatus": "completed",
-      "year": 2024
+      "year": 2024,
+      "franchiseId": "overlord",
+      "franchiseTitle": "Overlord"
     },
     {
       "id": "blue-exorcist-the-movie",
@@ -12173,7 +12179,9 @@
       ],
       "posterUrl": "https://fr.web.img5.acsta.net/pictures/210/579/21057989_20131114170722637.jpg",
       "releaseStatus": "completed",
-      "year": 2012
+      "year": 2012,
+      "franchiseId": "blue-exorcist",
+      "franchiseTitle": "Blue Exorcist"
     },
     {
       "id": "kurokos-basketball-winter-cup-shadow-and-light",
@@ -12220,7 +12228,9 @@
       ],
       "posterUrl": "https://m.media-amazon.com/images/S/pv-target-images/478d7947d24efb0bd6177ce7cc2421509e7d4614a09c8241a2face1a15595ec7.jpg",
       "releaseStatus": "completed",
-      "year": 2016
+      "year": 2016,
+      "franchiseId": "kurokos-basketball",
+      "franchiseTitle": "Kuroko's Basketball"
     },
     {
       "id": "kurokos-basketball-winter-cup-beyond-the-tears",
@@ -12267,7 +12277,9 @@
       ],
       "posterUrl": "https://image.tmdb.org/t/p/original/xt44vpeYkt8ECe00JcheKVe36h6.jpg",
       "releaseStatus": "completed",
-      "year": 2016
+      "year": 2016,
+      "franchiseId": "kurokos-basketball",
+      "franchiseTitle": "Kuroko's Basketball"
     },
     {
       "id": "kurokos-basketball-winter-cup-crossing-the-door",
@@ -12314,7 +12326,9 @@
       ],
       "posterUrl": "https://www.scifijapan.com/images/shochiku/kuroko305.jpg",
       "releaseStatus": "completed",
-      "year": 2016
+      "year": 2016,
+      "franchiseId": "kurokos-basketball",
+      "franchiseTitle": "Kuroko's Basketball"
     },
     {
       "id": "kurokos-basketball-last-game",
@@ -12361,7 +12375,9 @@
       ],
       "posterUrl": "https://press.moviewalker.jp/api/resizeimage/flyer/poster/mv61407_9928098ff055200e7843cff3db6ef7de60a5f.jpg?w=750",
       "releaseStatus": "completed",
-      "year": 2017
+      "year": 2017,
+      "franchiseId": "kurokos-basketball",
+      "franchiseTitle": "Kuroko's Basketball"
     },
     {
       "id": "irregular-magic-high-school-the-girl-who-summons-the-stars",
@@ -12409,7 +12425,9 @@
       ],
       "posterUrl": "https://ogre.natalie.mu/media/news/eiga/2017/0312/mahouka_key_201703_01.jpg?imdensity=1&imwidth=750",
       "releaseStatus": "completed",
-      "year": 2017
+      "year": 2017,
+      "franchiseId": "irregular-at-magic-high-school",
+      "franchiseTitle": "The Irregular at Magic High School"
     },
     {
       "id": "irregular-magic-high-school-yotsuba-succession-arc",
@@ -12457,7 +12475,9 @@
       ],
       "posterUrl": "https://times-abema.ismcdn.jp/mwimgs/f/2/1200w/img_f29f45addaef35164d21dabb4c5cbbd8986692.jpg",
       "releaseStatus": "completed",
-      "year": 2026
+      "year": 2026,
+      "franchiseId": "irregular-at-magic-high-school",
+      "franchiseTitle": "The Irregular at Magic High School"
     }
   ]
 }
