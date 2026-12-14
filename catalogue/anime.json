@@ -7494,7 +7494,7 @@
         "Bungo Stray Dogs"
       ],
       "meta": "Anime Series",
-      "episodes": 60,
+      "episodes": 61,
       "emoji": "✦",
       "tone": "blue",
       "essential": true,
@@ -7581,6 +7581,21 @@
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
+        },
+        {
+          "id": "bungo-stray-dogs-ova",
+          "title": "OVA Special",
+          "episodeCount": 1,
+          "episodeStart": 61,
+          "posterUrl": null,
+          "artwork": {
+            "status": "unpublished_placeholder",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.crunchyroll.com/news/guides/2024/4/7/bungo-stray-dogs-watch-order-timeline",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
         }
       ],
       "sources": [
@@ -7591,6 +7606,15 @@
             "title",
             "release_information",
             "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/news/guides/2024/4/7/bungo-stray-dogs-watch-order-timeline",
+          "fields": [
+            "season_episode_counts",
+            "ova_episode_count",
+            "main_series_episode_order"
           ]
         }
       ],
