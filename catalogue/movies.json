@@ -11327,6 +11327,565 @@
       ],
       "posterUrl": null,
       "year": 2025
+    },
+    {
+      "id": "fate-prisma-illya-vow-in-the-snow",
+      "title": "Fate/kaleid liner Prisma☆Illya: Vow in the Snow",
+      "kind": "movie",
+      "searchTerms": [
+        "Fate/kaleid liner Prisma☆Illya: Vow in the Snow"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "fate-stay-night",
+      "franchiseTitle": "Fate Series",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.fate-kaleidliner.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.fate-kaleidliner.com/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "A feature-length story revealing the events behind Miyu's past and the choices that shaped her world.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy"
+      ],
+      "posterUrl": null,
+      "year": 2017
+    },
+    {
+      "id": "fate-camelot-wandering-agateram",
+      "title": "Fate/Grand Order - Divine Realm of the Round Table: Camelot - Wandering; Agateram",
+      "kind": "movie",
+      "searchTerms": [
+        "Fate/Grand Order - Divine Realm of the Round Table: Camelot - Wandering; Agateram"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "fate-stay-night",
+      "franchiseTitle": "Fate Series",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://anime.fate-go.jp/ep6-movie/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://anime.fate-go.jp/ep6-movie/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "The first part of the Camelot story follows the Chaldean team as they enter a kingdom ruled by a mysterious king.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy"
+      ],
+      "posterUrl": null,
+      "year": 2020
+    },
+    {
+      "id": "fate-camelot-paladin-agateram",
+      "title": "Fate/Grand Order - Divine Realm of the Round Table: Camelot - Paladin; Agateram",
+      "kind": "movie",
+      "searchTerms": [
+        "Fate/Grand Order - Divine Realm of the Round Table: Camelot - Paladin; Agateram"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "fate-stay-night",
+      "franchiseTitle": "Fate Series",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://anime.fate-go.jp/ep6-movie/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://anime.fate-go.jp/ep6-movie/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "The second part brings the Camelot conflict toward its conclusion as the knights and their opponents face their final choices.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy"
+      ],
+      "posterUrl": null,
+      "year": 2021
+    },
+    {
+      "id": "fate-grand-order-solomon",
+      "title": "Fate/Grand Order: Final Singularity - Grand Temple of Time: Solomon",
+      "kind": "movie",
+      "searchTerms": [
+        "Fate/Grand Order: Final Singularity - Grand Temple of Time: Solomon"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "fate-stay-night",
+      "franchiseTitle": "Fate Series",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://anime.fate-go.jp/ep7-tv/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://anime.fate-go.jp/ep7-tv/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "The final operation takes the Chaldean team to the source of the singularities for a decisive confrontation.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy"
+      ],
+      "posterUrl": null,
+      "year": 2021
+    },
+    {
+      "id": "fate-prisma-illya-licht",
+      "title": "Fate/kaleid liner Prisma☆Illya: Licht - The Nameless Girl",
+      "kind": "movie",
+      "searchTerms": [
+        "Fate/kaleid liner Prisma☆Illya: Licht - The Nameless Girl"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "fate-stay-night",
+      "franchiseTitle": "Fate Series",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.fate-kaleidliner.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.fate-kaleidliner.com/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "Illya and her allies face a new crisis as the story of the Ainsworth family reaches a turning point.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy"
+      ],
+      "posterUrl": null,
+      "year": 2021
+    },
+    {
+      "id": "evangelion-death-and-rebirth",
+      "title": "Neon Genesis Evangelion: Death and Rebirth",
+      "kind": "movie",
+      "searchTerms": [
+        "Neon Genesis Evangelion: Death and Rebirth"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "neon-genesis-evangelion",
+      "franchiseTitle": "Neon Genesis Evangelion",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.evangelion.jp/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.evangelion.jp/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "A theatrical presentation combining a recap of the television story with the opening portion of its original film conclusion.",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Psychological"
+      ],
+      "posterUrl": null,
+      "year": 1997
+    },
+    {
+      "id": "evangelion-revival-of-evangelion",
+      "title": "Revival of Evangelion",
+      "kind": "movie",
+      "searchTerms": [
+        "Revival of Evangelion"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "neon-genesis-evangelion",
+      "franchiseTitle": "Neon Genesis Evangelion",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.evangelion.jp/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.evangelion.jp/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "A theatrical programme combining the revised Death(True)² presentation with The End of Evangelion.",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Psychological"
+      ],
+      "posterUrl": null,
+      "year": 1998
+    },
+    {
+      "id": "free-timeless-medley-bond",
+      "title": "Free! the Movie -Timeless Medley- The Bond",
+      "kind": "movie",
+      "searchTerms": [
+        "Free! the Movie -Timeless Medley- The Bond"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "free-iwatobi-swim-club",
+      "franchiseTitle": "Free!",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.kyotoanimation.co.jp/en/works/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "A compilation film revisiting the Iwatobi swim club's journey and the bonds formed through competition.",
+      "genres": [
+        "Animation",
+        "Sports",
+        "Drama"
+      ],
+      "posterUrl": null,
+      "year": 2017
+    },
+    {
+      "id": "free-timeless-medley-promise",
+      "title": "Free! the Movie -Timeless Medley- The Promise",
+      "kind": "movie",
+      "searchTerms": [
+        "Free! the Movie -Timeless Medley- The Promise"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "free-iwatobi-swim-club",
+      "franchiseTitle": "Free!",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.kyotoanimation.co.jp/en/works/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "A companion compilation film focusing on Rin and the swimmers whose paths shape his ambitions.",
+      "genres": [
+        "Animation",
+        "Sports",
+        "Drama"
+      ],
+      "posterUrl": null,
+      "year": 2017
+    },
+    {
+      "id": "free-road-to-the-world-dream",
+      "title": "Free! -Road to the World- the Dream",
+      "kind": "movie",
+      "searchTerms": [
+        "Free! -Road to the World- the Dream"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "free-iwatobi-swim-club",
+      "franchiseTitle": "Free!",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.kyotoanimation.co.jp/en/works/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "A theatrical recap that revisits the Dive to the Future story and leads toward the swimmers' next challenge.",
+      "genres": [
+        "Animation",
+        "Sports",
+        "Drama"
+      ],
+      "posterUrl": null,
+      "year": 2019
+    },
+    {
+      "id": "sound-euphonium-welcome-kitauji",
+      "title": "Sound! Euphonium: Welcome to the Kitauji High School Concert Band",
+      "kind": "movie",
+      "searchTerms": [
+        "Sound! Euphonium: Welcome to the Kitauji High School Concert Band"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "sound-euphonium",
+      "franchiseTitle": "Sound! Euphonium",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.kyotoanimation.co.jp/en/works/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "A theatrical compilation introducing Kumiko and her classmates as the Kitauji concert band begins its journey.",
+      "genres": [
+        "Animation",
+        "Music",
+        "Drama"
+      ],
+      "posterUrl": null,
+      "year": 2016
+    },
+    {
+      "id": "sound-euphonium-may-melody-reach-you",
+      "title": "Sound! Euphonium: May the Melody Reach You!",
+      "kind": "movie",
+      "searchTerms": [
+        "Sound! Euphonium: May the Melody Reach You!"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "sound-euphonium",
+      "franchiseTitle": "Sound! Euphonium",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.kyotoanimation.co.jp/en/works/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "A theatrical compilation following the band through its second season and its pursuit of a place at nationals.",
+      "genres": [
+        "Animation",
+        "Music",
+        "Drama"
+      ],
+      "posterUrl": null,
+      "year": 2017
+    },
+    {
+      "id": "sound-euphonium-chikai-no-finale",
+      "title": "Sound! Euphonium the Movie: Our Promise - A Brand New Day",
+      "kind": "movie",
+      "searchTerms": [
+        "Sound! Euphonium the Movie: Our Promise - A Brand New Day"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "sound-euphonium",
+      "franchiseTitle": "Sound! Euphonium",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.kyotoanimation.co.jp/en/works/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "Kumiko begins her second year and helps guide new members as the concert band works toward another national competition.",
+      "genres": [
+        "Animation",
+        "Music",
+        "Drama"
+      ],
+      "posterUrl": null,
+      "year": 2019
     }
   ]
 }
