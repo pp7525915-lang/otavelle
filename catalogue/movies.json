@@ -10206,6 +10206,1127 @@
       ],
       "posterUrl": "https://cimg.kgl-systems.io/camion/files/famitsu/49356/a4243bf08e9ccaf232edca3034a023fb1.jpg",
       "year": 2026
+    },
+    {
+      "id": "fate-heavens-feel-presage-flower",
+      "title": "Fate/stay night [Heaven's Feel] I. presage flower",
+      "kind": "movie",
+      "searchTerms": [
+        "Fate/stay night [Heaven's Feel] I. presage flower"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "fate-stay-night",
+      "franchiseTitle": "Fate/stay night",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://typemoon.com/anime/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://typemoon.com/anime/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "The first chapter of the Heaven's Feel route, as Shirou Emiya fights to protect Sakura Matou during the Holy Grail War.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy"
+      ],
+      "posterUrl": null,
+      "year": 2017
+    },
+    {
+      "id": "fate-heavens-feel-lost-butterfly",
+      "title": "Fate/stay night [Heaven's Feel] II. lost butterfly",
+      "kind": "movie",
+      "searchTerms": [
+        "Fate/stay night [Heaven's Feel] II. lost butterfly"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "fate-stay-night",
+      "franchiseTitle": "Fate/stay night",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://typemoon.com/anime/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://typemoon.com/anime/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "The second chapter of the Heaven's Feel trilogy, following Shirou as the conflict around Sakura deepens.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy"
+      ],
+      "posterUrl": null,
+      "year": 2019
+    },
+    {
+      "id": "fate-heavens-feel-spring-song",
+      "title": "Fate/stay night [Heaven's Feel] III. spring song",
+      "kind": "movie",
+      "searchTerms": [
+        "Fate/stay night [Heaven's Feel] III. spring song"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "fate-stay-night",
+      "franchiseTitle": "Fate/stay night",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://typemoon.com/anime/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://typemoon.com/anime/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "The final chapter of the Heaven's Feel trilogy brings the story of Shirou and Sakura's route to its conclusion.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy"
+      ],
+      "posterUrl": null,
+      "year": 2020
+    },
+    {
+      "id": "evangelion-end-of-evangelion",
+      "title": "The End of Evangelion",
+      "kind": "movie",
+      "searchTerms": [
+        "The End of Evangelion"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "neon-genesis-evangelion",
+      "franchiseTitle": "Neon Genesis Evangelion",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.eva-info.jp/works",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.eva-info.jp/works",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "A feature-length alternate conclusion to the original television series, depicting the final events of the Human Instrumentality Project.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Science Fiction"
+      ],
+      "posterUrl": null,
+      "year": 1997
+    },
+    {
+      "id": "evangelion-rebuild-1",
+      "title": "Evangelion: 1.0 You Are (Not) Alone",
+      "kind": "movie",
+      "searchTerms": [
+        "Evangelion: 1.0 You Are (Not) Alone"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "neon-genesis-evangelion",
+      "franchiseTitle": "Neon Genesis Evangelion",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.evangelion.jp/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.evangelion.jp/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "The first Rebuild film reintroduces Shinji Ikari and the struggle to defend humanity from the Angels.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Science Fiction"
+      ],
+      "posterUrl": null,
+      "year": 2007
+    },
+    {
+      "id": "evangelion-rebuild-2",
+      "title": "Evangelion: 2.0 You Can (Not) Advance",
+      "kind": "movie",
+      "searchTerms": [
+        "Evangelion: 2.0 You Can (Not) Advance"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "neon-genesis-evangelion",
+      "franchiseTitle": "Neon Genesis Evangelion",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.evangelion.jp/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.evangelion.jp/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "The second Rebuild film expands the conflict as new pilots and unexpected changes reshape the battle against the Angels.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Science Fiction"
+      ],
+      "posterUrl": null,
+      "year": 2009
+    },
+    {
+      "id": "evangelion-rebuild-3",
+      "title": "Evangelion: 3.0 You Can (Not) Redo",
+      "kind": "movie",
+      "searchTerms": [
+        "Evangelion: 3.0 You Can (Not) Redo"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "neon-genesis-evangelion",
+      "franchiseTitle": "Neon Genesis Evangelion",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.evangelion.jp/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.evangelion.jp/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "After a long absence, Shinji awakens in a changed world and faces the consequences of events beyond his understanding.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Science Fiction"
+      ],
+      "posterUrl": null,
+      "year": 2012
+    },
+    {
+      "id": "evangelion-rebuild-3-0-1-0",
+      "title": "Evangelion: 3.0+1.0 Thrice Upon a Time",
+      "kind": "movie",
+      "searchTerms": [
+        "Evangelion: 3.0+1.0 Thrice Upon a Time"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "neon-genesis-evangelion",
+      "franchiseTitle": "Neon Genesis Evangelion",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.evangelion.jp/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.evangelion.jp/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "The final Rebuild film brings Shinji's journey and the conflict surrounding the Evangelions to a conclusion.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Science Fiction"
+      ],
+      "posterUrl": null,
+      "year": 2021
+    },
+    {
+      "id": "madoka-beginnings",
+      "title": "Puella Magi Madoka Magica the Movie Part 1: Beginnings",
+      "kind": "movie",
+      "searchTerms": [
+        "Puella Magi Madoka Magica the Movie Part 1: Beginnings"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "puella-magi-madoka-magica",
+      "franchiseTitle": "Puella Magi Madoka Magica",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://madokamagicausa.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://madokamagicausa.com/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "A feature-film retelling of the opening portion of the television series.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Fantasy"
+      ],
+      "posterUrl": null,
+      "year": 2012
+    },
+    {
+      "id": "madoka-eternal",
+      "title": "Puella Magi Madoka Magica the Movie Part 2: Eternal",
+      "kind": "movie",
+      "searchTerms": [
+        "Puella Magi Madoka Magica the Movie Part 2: Eternal"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "puella-magi-madoka-magica",
+      "franchiseTitle": "Puella Magi Madoka Magica",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://madokamagicausa.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://madokamagicausa.com/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "The second feature-film retelling completes the television story's original film adaptation.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Fantasy"
+      ],
+      "posterUrl": null,
+      "year": 2012
+    },
+    {
+      "id": "madoka-rebellion",
+      "title": "Puella Magi Madoka Magica the Movie: Rebellion",
+      "kind": "movie",
+      "searchTerms": [
+        "Puella Magi Madoka Magica the Movie: Rebellion"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "puella-magi-madoka-magica",
+      "franchiseTitle": "Puella Magi Madoka Magica",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://madokamagicausa.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://madokamagicausa.com/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "A new story following the events of the television series, as the magical girls encounter a mysterious new world.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Fantasy",
+        "Psychological"
+      ],
+      "posterUrl": null,
+      "year": 2013
+    },
+    {
+      "id": "madoka-walpurgisnacht-rising",
+      "title": "Puella Magi Madoka Magica the Movie: Walpurgisnacht: Rising",
+      "kind": "movie",
+      "searchTerms": [
+        "Puella Magi Madoka Magica the Movie: Walpurgisnacht: Rising"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "puella-magi-madoka-magica",
+      "franchiseTitle": "Puella Magi Madoka Magica",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://madokamagicausa.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://madokamagicausa.com/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "The theatrical continuation of Rebellion, returning to Madoka and Homura's unresolved story.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Fantasy",
+        "Psychological"
+      ],
+      "posterUrl": null,
+      "year": 2026
+    },
+    {
+      "id": "bungo-stray-dogs-dead-apple",
+      "title": "Bungo Stray Dogs: Dead Apple",
+      "kind": "movie",
+      "searchTerms": [
+        "Bungo Stray Dogs: Dead Apple"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "bungo-stray-dogs",
+      "franchiseTitle": "Bungo Stray Dogs",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://bungosd.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://bungosd.com/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "A mysterious fog causes ability users to turn their powers against themselves, drawing the Armed Detective Agency into a dangerous investigation.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Mystery",
+        "Supernatural"
+      ],
+      "posterUrl": null,
+      "year": 2018
+    },
+    {
+      "id": "rascal-dreaming-girl",
+      "title": "Rascal Does Not Dream of a Dreaming Girl",
+      "kind": "movie",
+      "searchTerms": [
+        "Rascal Does Not Dream of a Dreaming Girl"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "rascal-does-not-dream",
+      "franchiseTitle": "Rascal Does Not Dream",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://ao-buta.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://ao-buta.com/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "Sakuta faces a crisis involving Shoko Makinohara and the strange phenomena that have shaped their lives.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Romance"
+      ],
+      "posterUrl": null,
+      "year": 2019
+    },
+    {
+      "id": "rascal-sister-venturing-out",
+      "title": "Rascal Does Not Dream of a Sister Venturing Out",
+      "kind": "movie",
+      "searchTerms": [
+        "Rascal Does Not Dream of a Sister Venturing Out"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "rascal-does-not-dream",
+      "franchiseTitle": "Rascal Does Not Dream",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://rascaldoesnotdream.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://rascaldoesnotdream.com/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "Kaede takes an important step toward her future as the family navigates the changes after her recovery.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Romance"
+      ],
+      "posterUrl": null,
+      "year": 2023
+    },
+    {
+      "id": "rascal-knapsack-kid",
+      "title": "Rascal Does Not Dream of a Knapsack Kid",
+      "kind": "movie",
+      "searchTerms": [
+        "Rascal Does Not Dream of a Knapsack Kid"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "rascal-does-not-dream",
+      "franchiseTitle": "Rascal Does Not Dream",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://rascaldoesnotdream.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://rascaldoesnotdream.com/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "Sakuta faces a new emotional challenge as graduation approaches and an unexpected visitor appears.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Romance"
+      ],
+      "posterUrl": null,
+      "year": 2023
+    },
+    {
+      "id": "rascal-dear-friend",
+      "title": "Rascal Does Not Dream of a Dear Friend",
+      "kind": "movie",
+      "searchTerms": [
+        "Rascal Does Not Dream of a Dear Friend"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "rascal-does-not-dream",
+      "franchiseTitle": "Rascal Does Not Dream",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://rascaldoesnotdream.com/dearfriend/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://rascaldoesnotdream.com/dearfriend/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "The concluding film adapts the final part of Sakuta's story as the characters confront the mystery of Puberty Syndrome.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Romance"
+      ],
+      "posterUrl": null,
+      "year": 2026
+    },
+    {
+      "id": "free-high-speed-starting-days",
+      "title": "High Speed! -Free! Starting Days-",
+      "kind": "movie",
+      "searchTerms": [
+        "High Speed! -Free! Starting Days-"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "free-iwatobi-swim-club",
+      "franchiseTitle": "Free!",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.kyotoanimation.co.jp/en/works/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "A prequel following Haruka and Makoto during their middle-school swimming years.",
+      "genres": [
+        "Animation",
+        "Sports",
+        "Drama"
+      ],
+      "posterUrl": null,
+      "year": 2015
+    },
+    {
+      "id": "free-take-your-marks",
+      "title": "Free! -Take Your Marks-",
+      "kind": "movie",
+      "searchTerms": [
+        "Free! -Take Your Marks-"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "free-iwatobi-swim-club",
+      "franchiseTitle": "Free!",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.kyotoanimation.co.jp/en/works/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "Four connected stories follow the Iwatobi swimmers as they prepare for the next stage of their lives.",
+      "genres": [
+        "Animation",
+        "Sports",
+        "Drama"
+      ],
+      "posterUrl": null,
+      "year": 2017
+    },
+    {
+      "id": "free-final-stroke-first",
+      "title": "Free! the Final Stroke - The First Volume",
+      "kind": "movie",
+      "searchTerms": [
+        "Free! the Final Stroke - The First Volume"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "free-iwatobi-swim-club",
+      "franchiseTitle": "Free!",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.kyotoanimation.co.jp/en/works/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "The first part of the theatrical finale follows Haruka as he competes on the world stage.",
+      "genres": [
+        "Animation",
+        "Sports",
+        "Drama"
+      ],
+      "posterUrl": null,
+      "year": 2021
+    },
+    {
+      "id": "free-final-stroke-second",
+      "title": "Free! the Final Stroke - The Second Volume",
+      "kind": "movie",
+      "searchTerms": [
+        "Free! the Final Stroke - The Second Volume"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "free-iwatobi-swim-club",
+      "franchiseTitle": "Free!",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.kyotoanimation.co.jp/en/works/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "The second part concludes the swimmers' journey and their pursuit of their personal goals.",
+      "genres": [
+        "Animation",
+        "Sports",
+        "Drama"
+      ],
+      "posterUrl": null,
+      "year": 2022
+    },
+    {
+      "id": "sound-euphonium-liz-blue-bird",
+      "title": "Liz and the Blue Bird",
+      "kind": "movie",
+      "searchTerms": [
+        "Liz and the Blue Bird"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "sound-euphonium",
+      "franchiseTitle": "Sound! Euphonium",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.kyotoanimation.co.jp/en/works/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "Two classmates in the concert band prepare a duet while navigating the changing nature of their friendship.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Music"
+      ],
+      "posterUrl": null,
+      "year": 2018
+    },
+    {
+      "id": "sound-euphonium-our-promise",
+      "title": "Sound! Euphonium: Our Promise - A Brand New Day",
+      "kind": "movie",
+      "searchTerms": [
+        "Sound! Euphonium: Our Promise - A Brand New Day"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "sound-euphonium",
+      "franchiseTitle": "Sound! Euphonium",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.kyotoanimation.co.jp/en/works/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "Kumiko begins her second year and helps guide a new group of students as the band aims for the national competition.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Music"
+      ],
+      "posterUrl": null,
+      "year": 2019
+    },
+    {
+      "id": "sound-euphonium-final-part-1",
+      "title": "Sound! Euphonium: The Final Movie Part 1",
+      "kind": "movie",
+      "searchTerms": [
+        "Sound! Euphonium: The Final Movie Part 1"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "sound-euphonium",
+      "franchiseTitle": "Sound! Euphonium",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/eupho09/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.kyotoanimation.co.jp/en/works/eupho09/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "The first part of the theatrical finale revisits the final year of Kitauji's concert band.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Music"
+      ],
+      "posterUrl": null,
+      "year": 2026
+    },
+    {
+      "id": "sound-euphonium-final-part-2",
+      "title": "Sound! Euphonium: The Final Movie Part 2",
+      "kind": "movie",
+      "searchTerms": [
+        "Sound! Euphonium: The Final Movie Part 2"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "sound-euphonium",
+      "franchiseTitle": "Sound! Euphonium",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.kyotoanimation.co.jp/en/works/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "The second part completes the theatrical finale of Kumiko's story with the Kitauji concert band.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Music"
+      ],
+      "posterUrl": null,
+      "year": 2026
+    },
+    {
+      "id": "miss-kobayashi-dragon-maid-lonely-dragon",
+      "title": "Miss Kobayashi's Dragon Maid: A Lonely Dragon Wants to Be Loved",
+      "kind": "movie",
+      "searchTerms": [
+        "Miss Kobayashi's Dragon Maid: A Lonely Dragon Wants to Be Loved"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "miss-kobayashis-dragon-maid",
+      "franchiseTitle": "Miss Kobayashi's Dragon Maid",
+      "artwork": {
+        "status": "unpublished_placeholder",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.kyotoanimation.co.jp/en/works/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        }
+      ],
+      "description": "A feature film continuing the story of Kobayashi, Tohru and their dragon family as a new conflict tests their bonds.",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Fantasy"
+      ],
+      "posterUrl": null,
+      "year": 2025
     }
   ]
 }
