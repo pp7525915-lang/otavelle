@@ -7284,9 +7284,8 @@
       "essential": true,
       "artwork": {
         "status": "third_party_poster_reference",
-        "creator": "Otavelle",
-        "license": "Third-party artwork; usage rights not verified",
         "sourceUrl": "https://elmelloi-anime.com/news/?id=51354",
+        "license": "Third-party artwork; usage rights not verified",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -7324,7 +7323,7 @@
         "Fantasy",
         "Supernatural"
       ],
-      "posterUrl": "https://elmelloi-anime.com/news/SYS/CONTENTS/2019080702532713742843/w600",
+      "posterUrl": "https://elmelloi-anime.com/news/SYS/CONTENTS/2019051803383879674570/w550",
       "releaseStatus": "completed"
     },
     {
@@ -7514,9 +7513,8 @@
       "essential": true,
       "artwork": {
         "status": "third_party_poster_reference",
-        "creator": "Otavelle",
+        "sourceUrl": "https://bungosd.com/10th-anniversary/",
         "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://www.allocine.fr/series/ficheserie-23898/photos/detail/?cmediafile=21638149",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -7526,12 +7524,11 @@
           "title": "Season 1",
           "episodeCount": 12,
           "episodeStart": 1,
-          "posterUrl": "https://fr.web.img5.acsta.net/r_1280_720/pictures/19/07/02/17/25/0852049.jpg",
+          "posterUrl": "https://bungosd.com/10th-anniversary/images/visual/visual_02_thumb.jpg",
           "artwork": {
             "status": "third_party_poster_reference",
-            "creator": "Otavelle",
+            "sourceUrl": "https://bungosd.com/10th-anniversary/",
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://www.allocine.fr/series/ficheserie-23898/photos/detail/?cmediafile=21638149",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -7541,12 +7538,11 @@
           "title": "Season 2",
           "episodeCount": 12,
           "episodeStart": 13,
-          "posterUrl": "https://fr.web.img5.acsta.net/r_1280_720/pictures/19/07/02/17/25/0852049.jpg",
+          "posterUrl": "https://bungosd.com/10th-anniversary/images/visual/visual_05_thumb.jpg",
           "artwork": {
             "status": "third_party_poster_reference",
-            "creator": "Otavelle",
+            "sourceUrl": "https://bungosd.com/10th-anniversary/",
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://www.allocine.fr/series/ficheserie-23898/photos/detail/?cmediafile=21638149",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -7556,12 +7552,11 @@
           "title": "Season 3",
           "episodeCount": 12,
           "episodeStart": 25,
-          "posterUrl": "https://fr.web.img5.acsta.net/r_1280_720/pictures/19/07/02/17/25/0852049.jpg",
+          "posterUrl": "https://bungosd.com/10th-anniversary/images/visual/visual_11_thumb.jpg",
           "artwork": {
             "status": "third_party_poster_reference",
-            "creator": "Otavelle",
+            "sourceUrl": "https://bungosd.com/10th-anniversary/",
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://www.allocine.fr/series/ficheserie-23898/photos/detail/?cmediafile=21638149",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -7571,12 +7566,11 @@
           "title": "Season 4",
           "episodeCount": 13,
           "episodeStart": 37,
-          "posterUrl": "https://fr.web.img5.acsta.net/r_1280_720/pictures/19/07/02/17/25/0852049.jpg",
+          "posterUrl": "https://bungosd.com/10th-anniversary/images/visual/visual_15_thumb.jpg",
           "artwork": {
             "status": "third_party_poster_reference",
-            "creator": "Otavelle",
+            "sourceUrl": "https://bungosd.com/10th-anniversary/",
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://www.allocine.fr/series/ficheserie-23898/photos/detail/?cmediafile=21638149",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -7586,12 +7580,11 @@
           "title": "Season 5",
           "episodeCount": 11,
           "episodeStart": 50,
-          "posterUrl": "https://fr.web.img5.acsta.net/r_1280_720/pictures/19/07/02/17/25/0852049.jpg",
+          "posterUrl": "https://bungosd.com/10th-anniversary/images/visual/visual_16_thumb.jpg",
           "artwork": {
             "status": "third_party_poster_reference",
-            "creator": "Otavelle",
+            "sourceUrl": "https://bungosd.com/10th-anniversary/",
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://www.allocine.fr/series/ficheserie-23898/photos/detail/?cmediafile=21638149",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -7601,12 +7594,11 @@
           "title": "OVA Special",
           "episodeCount": 1,
           "episodeStart": 61,
-          "posterUrl": "https://fr.web.img5.acsta.net/r_1280_720/pictures/19/07/02/17/25/0852049.jpg",
+          "posterUrl": "https://bungosd.com/10th-anniversary/images/visual/visual_02_thumb.jpg",
           "artwork": {
             "status": "third_party_poster_reference",
-            "creator": "Otavelle",
+            "sourceUrl": "https://bungosd.com/10th-anniversary/",
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://www.allocine.fr/series/ficheserie-23898/photos/detail/?cmediafile=21638149",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -7639,7 +7631,7 @@
         "Supernatural",
         "Comedy"
       ],
-      "posterUrl": "https://fr.web.img5.acsta.net/r_1280_720/pictures/19/07/02/17/25/0852049.jpg",
+      "posterUrl": "https://bungosd.com/10th-anniversary/images/visual/visual_02_thumb.jpg",
       "releaseStatus": "completed"
     },
     {
@@ -7728,9 +7720,8 @@
       "essential": true,
       "artwork": {
         "status": "third_party_poster_reference",
-        "creator": "Otavelle",
+        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/free/",
         "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://thetvdb.com/series/free-iwatobi-swim-club",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -7740,12 +7731,11 @@
           "title": "Free! - Iwatobi Swim Club",
           "episodeCount": 12,
           "episodeStart": 1,
-          "posterUrl": "https://artworks.thetvdb.com/banners/posters/270065-4.jpg",
+          "posterUrl": "https://www.kyotoanimation.co.jp/img/works/key_visual/free.jpg",
           "artwork": {
             "status": "third_party_poster_reference",
-            "creator": "Otavelle",
+            "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/free/",
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://thetvdb.com/series/free-iwatobi-swim-club",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -7755,12 +7745,11 @@
           "title": "Free! - Eternal Summer",
           "episodeCount": 13,
           "episodeStart": 13,
-          "posterUrl": "https://artworks.thetvdb.com/banners/posters/270065-4.jpg",
+          "posterUrl": "https://www.kyotoanimation.co.jp/img/works/key_visual/free02.jpg",
           "artwork": {
             "status": "third_party_poster_reference",
-            "creator": "Otavelle",
+            "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/free02/",
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://thetvdb.com/series/free-iwatobi-swim-club",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -7770,12 +7759,11 @@
           "title": "Free! - Dive to the Future",
           "episodeCount": 12,
           "episodeStart": 26,
-          "posterUrl": "https://artworks.thetvdb.com/banners/posters/270065-4.jpg",
+          "posterUrl": "https://www.kyotoanimation.co.jp/img/works/key_visual/free07.jpg",
           "artwork": {
             "status": "third_party_poster_reference",
-            "creator": "Otavelle",
+            "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/freeDF/",
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://thetvdb.com/series/free-iwatobi-swim-club",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -7798,7 +7786,7 @@
         "Drama",
         "Slice of Life"
       ],
-      "posterUrl": "https://artworks.thetvdb.com/banners/posters/270065-4.jpg",
+      "posterUrl": "https://www.kyotoanimation.co.jp/img/works/key_visual/free.jpg",
       "releaseStatus": "completed"
     },
     {
@@ -7815,9 +7803,8 @@
       "essential": true,
       "artwork": {
         "status": "third_party_poster_reference",
-        "creator": "Otavelle",
+        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/eupho/",
         "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://www.tvtime.com/show/289884",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -7827,12 +7814,11 @@
           "title": "Season 1",
           "episodeCount": 13,
           "episodeStart": 1,
-          "posterUrl": "https://artworks.thetvdb.com/banners/v4/series/289884/posters/64a793b4c2b9b.jpg",
+          "posterUrl": "https://www.kyotoanimation.co.jp/img/works/key_visual/eupho.jpg",
           "artwork": {
             "status": "third_party_poster_reference",
-            "creator": "Otavelle",
+            "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/eupho/",
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://www.tvtime.com/show/289884",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -7842,12 +7828,11 @@
           "title": "Season 2",
           "episodeCount": 13,
           "episodeStart": 14,
-          "posterUrl": "https://artworks.thetvdb.com/banners/v4/series/289884/posters/64a793b4c2b9b.jpg",
+          "posterUrl": "https://www.kyotoanimation.co.jp/img/works/key_visual/eupho03.jpg",
           "artwork": {
             "status": "third_party_poster_reference",
-            "creator": "Otavelle",
+            "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/eupho03/",
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://www.tvtime.com/show/289884",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -7857,12 +7842,11 @@
           "title": "Season 3",
           "episodeCount": 13,
           "episodeStart": 27,
-          "posterUrl": "https://artworks.thetvdb.com/banners/v4/series/289884/posters/64a793b4c2b9b.jpg",
+          "posterUrl": "https://www.kyotoanimation.co.jp/img/works/key_visual/eupho08.jpg",
           "artwork": {
             "status": "third_party_poster_reference",
-            "creator": "Otavelle",
+            "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/eupho08/",
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://www.tvtime.com/show/289884",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -7885,7 +7869,7 @@
         "Music",
         "Slice of Life"
       ],
-      "posterUrl": "https://artworks.thetvdb.com/banners/v4/series/289884/posters/64a793b4c2b9b.jpg",
+      "posterUrl": "https://www.kyotoanimation.co.jp/img/works/key_visual/eupho.jpg",
       "releaseStatus": "completed"
     },
     {
@@ -7902,9 +7886,8 @@
       "essential": true,
       "artwork": {
         "status": "third_party_poster_reference",
-        "creator": "Otavelle",
+        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/maidragon/",
         "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://www.themoviedb.org/tv/69291/images/posters",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -7914,12 +7897,11 @@
           "title": "Season 1",
           "episodeCount": 13,
           "episodeStart": 1,
-          "posterUrl": "https://image.tmdb.org/t/p/original/9ckY54hRM3zwJLcaOuvP0X3meOe.jpg",
+          "posterUrl": "https://www.kyotoanimation.co.jp/img/works/key_visual/maidragon.jpg",
           "artwork": {
             "status": "third_party_poster_reference",
-            "creator": "Otavelle",
+            "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/maidragon/",
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://www.themoviedb.org/tv/69291/images/posters",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -7929,12 +7911,11 @@
           "title": "Miss Kobayashi's Dragon Maid S",
           "episodeCount": 12,
           "episodeStart": 14,
-          "posterUrl": "https://image.tmdb.org/t/p/original/9ckY54hRM3zwJLcaOuvP0X3meOe.jpg",
+          "posterUrl": "https://www.kyotoanimation.co.jp/img/works/key_visual/maidragon02.jpg",
           "artwork": {
             "status": "third_party_poster_reference",
-            "creator": "Otavelle",
+            "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/maidragon02/",
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://www.themoviedb.org/tv/69291/images/posters",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -7957,7 +7938,7 @@
         "Fantasy",
         "Slice of Life"
       ],
-      "posterUrl": "https://image.tmdb.org/t/p/original/9ckY54hRM3zwJLcaOuvP0X3meOe.jpg",
+      "posterUrl": "https://www.kyotoanimation.co.jp/img/works/key_visual/maidragon.jpg",
       "releaseStatus": "completed"
     }
   ]
