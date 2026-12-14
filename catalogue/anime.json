@@ -6937,11 +6937,11 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://typemoon.com/anime/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [
@@ -6950,13 +6950,13 @@
           "title": "TV Series",
           "episodeCount": 24,
           "episodeStart": 1,
-          "posterUrl": null,
+          "posterUrl": "assets/posters/pr129/fate-stay-night-season-1.svg",
           "artwork": {
-            "status": "unpublished_placeholder",
-            "creator": null,
-            "license": null,
+            "status": "otavelle_original_artwork",
+            "creator": "Otavelle",
+            "license": "Original artwork created for Otavelle",
             "sourceUrl": null,
-            "permissionEvidence": null
+            "permissionEvidence": "Created in the Otavelle repository."
           },
           "releaseStatus": "completed"
         }
@@ -6978,7 +6978,7 @@
         "Fantasy",
         "Supernatural"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/fate-stay-night-season-1.svg",
       "releaseStatus": "completed"
     },
     {
@@ -6994,11 +6994,11 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://typemoon.com/anime/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [
@@ -7007,13 +7007,13 @@
           "title": "Season 1",
           "episodeCount": 13,
           "episodeStart": 1,
-          "posterUrl": null,
+          "posterUrl": "assets/posters/pr129/fate-zero-season-1.svg",
           "artwork": {
-            "status": "unpublished_placeholder",
-            "creator": null,
-            "license": null,
+            "status": "otavelle_original_artwork",
+            "creator": "Otavelle",
+            "license": "Original artwork created for Otavelle",
             "sourceUrl": null,
-            "permissionEvidence": null
+            "permissionEvidence": "Created in the Otavelle repository."
           },
           "releaseStatus": "completed"
         },
@@ -7022,13 +7022,13 @@
           "title": "Season 2",
           "episodeCount": 12,
           "episodeStart": 14,
-          "posterUrl": null,
+          "posterUrl": "assets/posters/pr129/fate-zero-season-2.svg",
           "artwork": {
-            "status": "unpublished_placeholder",
-            "creator": null,
-            "license": null,
+            "status": "otavelle_original_artwork",
+            "creator": "Otavelle",
+            "license": "Original artwork created for Otavelle",
             "sourceUrl": null,
-            "permissionEvidence": null
+            "permissionEvidence": "Created in the Otavelle repository."
           },
           "releaseStatus": "completed"
         }
@@ -7050,7 +7050,7 @@
         "Dark Fantasy",
         "Supernatural"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/fate-zero-season-1.svg",
       "releaseStatus": "completed"
     },
     {
@@ -7068,11 +7068,11 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://typemoon.com/anime/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [
@@ -7081,13 +7081,13 @@
           "title": "Season 1",
           "episodeCount": 13,
           "episodeStart": 1,
-          "posterUrl": null,
+          "posterUrl": "assets/posters/pr129/fate-ubw-season-1.svg",
           "artwork": {
-            "status": "unpublished_placeholder",
-            "creator": null,
-            "license": null,
+            "status": "otavelle_original_artwork",
+            "creator": "Otavelle",
+            "license": "Original artwork created for Otavelle",
             "sourceUrl": null,
-            "permissionEvidence": null
+            "permissionEvidence": "Created in the Otavelle repository."
           },
           "releaseStatus": "completed"
         },
@@ -7096,13 +7096,13 @@
           "title": "Season 2",
           "episodeCount": 13,
           "episodeStart": 14,
-          "posterUrl": null,
+          "posterUrl": "assets/posters/pr129/fate-ubw-season-2.svg",
           "artwork": {
-            "status": "unpublished_placeholder",
-            "creator": null,
-            "license": null,
+            "status": "otavelle_original_artwork",
+            "creator": "Otavelle",
+            "license": "Original artwork created for Otavelle",
             "sourceUrl": null,
-            "permissionEvidence": null
+            "permissionEvidence": "Created in the Otavelle repository."
           },
           "releaseStatus": "completed"
         }
@@ -7124,7 +7124,7 @@
         "Fantasy",
         "Supernatural"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/fate-ubw-season-1.svg",
       "releaseStatus": "completed"
     },
     {
@@ -7140,11 +7140,11 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://typemoon.com/anime/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [
@@ -7153,13 +7153,13 @@
           "title": "Season 1",
           "episodeCount": 25,
           "episodeStart": 1,
-          "posterUrl": null,
+          "posterUrl": "assets/posters/pr129/fate-apocrypha-season-1.svg",
           "artwork": {
-            "status": "unpublished_placeholder",
-            "creator": null,
-            "license": null,
+            "status": "otavelle_original_artwork",
+            "creator": "Otavelle",
+            "license": "Original artwork created for Otavelle",
             "sourceUrl": null,
-            "permissionEvidence": null
+            "permissionEvidence": "Created in the Otavelle repository."
           },
           "releaseStatus": "completed"
         }
@@ -7181,7 +7181,7 @@
         "Fantasy",
         "Supernatural"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/fate-apocrypha-season-1.svg",
       "releaseStatus": "completed"
     },
     {
@@ -7197,11 +7197,11 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://typemoon.com/anime/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [
@@ -7210,13 +7210,13 @@
           "title": "Season 1",
           "episodeCount": 10,
           "episodeStart": 1,
-          "posterUrl": null,
+          "posterUrl": "assets/posters/pr129/fate-extra-last-encore-season-1.svg",
           "artwork": {
-            "status": "unpublished_placeholder",
-            "creator": null,
-            "license": null,
+            "status": "otavelle_original_artwork",
+            "creator": "Otavelle",
+            "license": "Original artwork created for Otavelle",
             "sourceUrl": null,
-            "permissionEvidence": null
+            "permissionEvidence": "Created in the Otavelle repository."
           },
           "releaseStatus": "completed"
         },
@@ -7225,13 +7225,13 @@
           "title": "Illustrias Tendousetsu",
           "episodeCount": 3,
           "episodeStart": 11,
-          "posterUrl": null,
+          "posterUrl": "assets/posters/pr129/fate-extra-last-encore-illustrias.svg",
           "artwork": {
-            "status": "unpublished_placeholder",
-            "creator": null,
-            "license": null,
+            "status": "otavelle_original_artwork",
+            "creator": "Otavelle",
+            "license": "Original artwork created for Otavelle",
             "sourceUrl": null,
-            "permissionEvidence": null
+            "permissionEvidence": "Created in the Otavelle repository."
           },
           "releaseStatus": "completed"
         }
@@ -7253,7 +7253,7 @@
         "Science Fiction",
         "Fantasy"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/fate-extra-last-encore-season-1.svg",
       "releaseStatus": "completed"
     },
     {
@@ -7269,11 +7269,11 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://typemoon.com/anime/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [
@@ -7282,13 +7282,13 @@
           "title": "Season 1",
           "episodeCount": 13,
           "episodeStart": 1,
-          "posterUrl": null,
+          "posterUrl": "assets/posters/pr129/lord-el-melloi-season-1.svg",
           "artwork": {
-            "status": "unpublished_placeholder",
-            "creator": null,
-            "license": null,
+            "status": "otavelle_original_artwork",
+            "creator": "Otavelle",
+            "license": "Original artwork created for Otavelle",
             "sourceUrl": null,
-            "permissionEvidence": null
+            "permissionEvidence": "Created in the Otavelle repository."
           },
           "releaseStatus": "completed"
         }
@@ -7310,7 +7310,7 @@
         "Fantasy",
         "Supernatural"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/lord-el-melloi-season-1.svg",
       "releaseStatus": "completed"
     },
     {
@@ -7326,11 +7326,11 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://typemoon.com/anime/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [
@@ -7339,13 +7339,13 @@
           "title": "Season 1",
           "episodeCount": 21,
           "episodeStart": 1,
-          "posterUrl": null,
+          "posterUrl": "assets/posters/pr129/fate-grand-order-babylonia-season-1.svg",
           "artwork": {
-            "status": "unpublished_placeholder",
-            "creator": null,
-            "license": null,
+            "status": "otavelle_original_artwork",
+            "creator": "Otavelle",
+            "license": "Original artwork created for Otavelle",
             "sourceUrl": null,
-            "permissionEvidence": null
+            "permissionEvidence": "Created in the Otavelle repository."
           },
           "releaseStatus": "completed"
         }
@@ -7367,7 +7367,7 @@
         "Fantasy",
         "Adventure"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/fate-grand-order-babylonia-season-1.svg",
       "releaseStatus": "completed"
     },
     {
@@ -7383,11 +7383,11 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://www.evangelion.jp/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [
@@ -7396,13 +7396,13 @@
           "title": "TV Series",
           "episodeCount": 26,
           "episodeStart": 1,
-          "posterUrl": null,
+          "posterUrl": "assets/posters/pr129/evangelion-season-1.svg",
           "artwork": {
-            "status": "unpublished_placeholder",
-            "creator": null,
-            "license": null,
+            "status": "otavelle_original_artwork",
+            "creator": "Otavelle",
+            "license": "Original artwork created for Otavelle",
             "sourceUrl": null,
-            "permissionEvidence": null
+            "permissionEvidence": "Created in the Otavelle repository."
           },
           "releaseStatus": "completed"
         }
@@ -7425,7 +7425,7 @@
         "Science Fiction",
         "Psychological"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/evangelion-season-1.svg",
       "releaseStatus": "completed"
     },
     {
@@ -7441,11 +7441,11 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://madokamagicausa.com/tv/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [
@@ -7454,13 +7454,13 @@
           "title": "TV Series",
           "episodeCount": 12,
           "episodeStart": 1,
-          "posterUrl": null,
+          "posterUrl": "assets/posters/pr129/madoka-season-1.svg",
           "artwork": {
-            "status": "unpublished_placeholder",
-            "creator": null,
-            "license": null,
+            "status": "otavelle_original_artwork",
+            "creator": "Otavelle",
+            "license": "Original artwork created for Otavelle",
             "sourceUrl": null,
-            "permissionEvidence": null
+            "permissionEvidence": "Created in the Otavelle repository."
           },
           "releaseStatus": "completed"
         }
@@ -7483,7 +7483,7 @@
         "Psychological",
         "Thriller"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/madoka-season-1.svg",
       "releaseStatus": "completed"
     },
     {
@@ -7499,11 +7499,11 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://bungosd.com/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [
@@ -7512,13 +7512,13 @@
           "title": "Season 1",
           "episodeCount": 12,
           "episodeStart": 1,
-          "posterUrl": null,
+          "posterUrl": "assets/posters/pr129/bungo-season-1.svg",
           "artwork": {
-            "status": "unpublished_placeholder",
-            "creator": null,
-            "license": null,
+            "status": "otavelle_original_artwork",
+            "creator": "Otavelle",
+            "license": "Original artwork created for Otavelle",
             "sourceUrl": null,
-            "permissionEvidence": null
+            "permissionEvidence": "Created in the Otavelle repository."
           },
           "releaseStatus": "completed"
         },
@@ -7527,13 +7527,13 @@
           "title": "Season 2",
           "episodeCount": 12,
           "episodeStart": 13,
-          "posterUrl": null,
+          "posterUrl": "assets/posters/pr129/bungo-season-2.svg",
           "artwork": {
-            "status": "unpublished_placeholder",
-            "creator": null,
-            "license": null,
+            "status": "otavelle_original_artwork",
+            "creator": "Otavelle",
+            "license": "Original artwork created for Otavelle",
             "sourceUrl": null,
-            "permissionEvidence": null
+            "permissionEvidence": "Created in the Otavelle repository."
           },
           "releaseStatus": "completed"
         },
@@ -7542,13 +7542,13 @@
           "title": "Season 3",
           "episodeCount": 12,
           "episodeStart": 25,
-          "posterUrl": null,
+          "posterUrl": "assets/posters/pr129/bungo-season-3.svg",
           "artwork": {
-            "status": "unpublished_placeholder",
-            "creator": null,
-            "license": null,
+            "status": "otavelle_original_artwork",
+            "creator": "Otavelle",
+            "license": "Original artwork created for Otavelle",
             "sourceUrl": null,
-            "permissionEvidence": null
+            "permissionEvidence": "Created in the Otavelle repository."
           },
           "releaseStatus": "completed"
         },
@@ -7557,13 +7557,13 @@
           "title": "Season 4",
           "episodeCount": 13,
           "episodeStart": 37,
-          "posterUrl": null,
+          "posterUrl": "assets/posters/pr129/bungo-season-4.svg",
           "artwork": {
-            "status": "unpublished_placeholder",
-            "creator": null,
-            "license": null,
+            "status": "otavelle_original_artwork",
+            "creator": "Otavelle",
+            "license": "Original artwork created for Otavelle",
             "sourceUrl": null,
-            "permissionEvidence": null
+            "permissionEvidence": "Created in the Otavelle repository."
           },
           "releaseStatus": "completed"
         },
@@ -7572,13 +7572,13 @@
           "title": "Season 5",
           "episodeCount": 11,
           "episodeStart": 50,
-          "posterUrl": null,
+          "posterUrl": "assets/posters/pr129/bungo-season-5.svg",
           "artwork": {
-            "status": "unpublished_placeholder",
-            "creator": null,
-            "license": null,
+            "status": "otavelle_original_artwork",
+            "creator": "Otavelle",
+            "license": "Original artwork created for Otavelle",
             "sourceUrl": null,
-            "permissionEvidence": null
+            "permissionEvidence": "Created in the Otavelle repository."
           },
           "releaseStatus": "completed"
         },
@@ -7587,13 +7587,13 @@
           "title": "OVA Special",
           "episodeCount": 1,
           "episodeStart": 61,
-          "posterUrl": null,
+          "posterUrl": "assets/posters/pr129/bungo-stray-dogs-ova.svg",
           "artwork": {
-            "status": "unpublished_placeholder",
-            "creator": null,
-            "license": null,
-            "sourceUrl": "https://www.crunchyroll.com/news/guides/2024/4/7/bungo-stray-dogs-watch-order-timeline",
-            "permissionEvidence": null
+            "status": "otavelle_original_artwork",
+            "creator": "Otavelle",
+            "license": "Original artwork created for Otavelle",
+            "sourceUrl": null,
+            "permissionEvidence": "Created in the Otavelle repository."
           },
           "releaseStatus": "completed"
         }
@@ -7625,7 +7625,7 @@
         "Supernatural",
         "Comedy"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/bungo-season-1.svg",
       "releaseStatus": "completed"
     },
     {
@@ -7641,11 +7641,11 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://rascaldoesnotdream.com/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [
@@ -7654,13 +7654,13 @@
           "title": "Season 1",
           "episodeCount": 13,
           "episodeStart": 1,
-          "posterUrl": null,
+          "posterUrl": "assets/posters/pr129/rascal-season-1.svg",
           "artwork": {
-            "status": "unpublished_placeholder",
-            "creator": null,
-            "license": null,
+            "status": "otavelle_original_artwork",
+            "creator": "Otavelle",
+            "license": "Original artwork created for Otavelle",
             "sourceUrl": null,
-            "permissionEvidence": null
+            "permissionEvidence": "Created in the Otavelle repository."
           },
           "releaseStatus": "completed"
         },
@@ -7669,13 +7669,13 @@
           "title": "Rascal Does Not Dream of Santa Claus",
           "episodeCount": 13,
           "episodeStart": 14,
-          "posterUrl": null,
+          "posterUrl": "assets/posters/pr129/rascal-season-2.svg",
           "artwork": {
-            "status": "unpublished_placeholder",
-            "creator": null,
-            "license": null,
+            "status": "otavelle_original_artwork",
+            "creator": "Otavelle",
+            "license": "Original artwork created for Otavelle",
             "sourceUrl": null,
-            "permissionEvidence": null
+            "permissionEvidence": "Created in the Otavelle repository."
           },
           "releaseStatus": "completed"
         }
@@ -7697,7 +7697,7 @@
         "Romance",
         "Supernatural"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/rascal-season-1.svg",
       "releaseStatus": "completed"
     },
     {
@@ -7713,11 +7713,11 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [
@@ -7726,13 +7726,13 @@
           "title": "Free! - Iwatobi Swim Club",
           "episodeCount": 12,
           "episodeStart": 1,
-          "posterUrl": null,
+          "posterUrl": "assets/posters/pr129/free-season-1.svg",
           "artwork": {
-            "status": "unpublished_placeholder",
-            "creator": null,
-            "license": null,
+            "status": "otavelle_original_artwork",
+            "creator": "Otavelle",
+            "license": "Original artwork created for Otavelle",
             "sourceUrl": null,
-            "permissionEvidence": null
+            "permissionEvidence": "Created in the Otavelle repository."
           },
           "releaseStatus": "completed"
         },
@@ -7741,13 +7741,13 @@
           "title": "Free! - Eternal Summer",
           "episodeCount": 13,
           "episodeStart": 13,
-          "posterUrl": null,
+          "posterUrl": "assets/posters/pr129/free-season-2.svg",
           "artwork": {
-            "status": "unpublished_placeholder",
-            "creator": null,
-            "license": null,
+            "status": "otavelle_original_artwork",
+            "creator": "Otavelle",
+            "license": "Original artwork created for Otavelle",
             "sourceUrl": null,
-            "permissionEvidence": null
+            "permissionEvidence": "Created in the Otavelle repository."
           },
           "releaseStatus": "completed"
         },
@@ -7756,13 +7756,13 @@
           "title": "Free! - Dive to the Future",
           "episodeCount": 12,
           "episodeStart": 26,
-          "posterUrl": null,
+          "posterUrl": "assets/posters/pr129/free-season-3.svg",
           "artwork": {
-            "status": "unpublished_placeholder",
-            "creator": null,
-            "license": null,
+            "status": "otavelle_original_artwork",
+            "creator": "Otavelle",
+            "license": "Original artwork created for Otavelle",
             "sourceUrl": null,
-            "permissionEvidence": null
+            "permissionEvidence": "Created in the Otavelle repository."
           },
           "releaseStatus": "completed"
         }
@@ -7784,7 +7784,7 @@
         "Drama",
         "Slice of Life"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/free-season-1.svg",
       "releaseStatus": "completed"
     },
     {
@@ -7800,11 +7800,11 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [
@@ -7813,13 +7813,13 @@
           "title": "Season 1",
           "episodeCount": 13,
           "episodeStart": 1,
-          "posterUrl": null,
+          "posterUrl": "assets/posters/pr129/euphonium-season-1.svg",
           "artwork": {
-            "status": "unpublished_placeholder",
-            "creator": null,
-            "license": null,
+            "status": "otavelle_original_artwork",
+            "creator": "Otavelle",
+            "license": "Original artwork created for Otavelle",
             "sourceUrl": null,
-            "permissionEvidence": null
+            "permissionEvidence": "Created in the Otavelle repository."
           },
           "releaseStatus": "completed"
         },
@@ -7828,13 +7828,13 @@
           "title": "Season 2",
           "episodeCount": 13,
           "episodeStart": 14,
-          "posterUrl": null,
+          "posterUrl": "assets/posters/pr129/euphonium-season-2.svg",
           "artwork": {
-            "status": "unpublished_placeholder",
-            "creator": null,
-            "license": null,
+            "status": "otavelle_original_artwork",
+            "creator": "Otavelle",
+            "license": "Original artwork created for Otavelle",
             "sourceUrl": null,
-            "permissionEvidence": null
+            "permissionEvidence": "Created in the Otavelle repository."
           },
           "releaseStatus": "completed"
         },
@@ -7843,13 +7843,13 @@
           "title": "Season 3",
           "episodeCount": 13,
           "episodeStart": 27,
-          "posterUrl": null,
+          "posterUrl": "assets/posters/pr129/euphonium-season-3.svg",
           "artwork": {
-            "status": "unpublished_placeholder",
-            "creator": null,
-            "license": null,
+            "status": "otavelle_original_artwork",
+            "creator": "Otavelle",
+            "license": "Original artwork created for Otavelle",
             "sourceUrl": null,
-            "permissionEvidence": null
+            "permissionEvidence": "Created in the Otavelle repository."
           },
           "releaseStatus": "completed"
         }
@@ -7871,7 +7871,7 @@
         "Music",
         "Slice of Life"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/euphonium-season-1.svg",
       "releaseStatus": "completed"
     },
     {
@@ -7887,11 +7887,11 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [
@@ -7900,13 +7900,13 @@
           "title": "Season 1",
           "episodeCount": 13,
           "episodeStart": 1,
-          "posterUrl": null,
+          "posterUrl": "assets/posters/pr129/dragon-maid-season-1.svg",
           "artwork": {
-            "status": "unpublished_placeholder",
-            "creator": null,
-            "license": null,
+            "status": "otavelle_original_artwork",
+            "creator": "Otavelle",
+            "license": "Original artwork created for Otavelle",
             "sourceUrl": null,
-            "permissionEvidence": null
+            "permissionEvidence": "Created in the Otavelle repository."
           },
           "releaseStatus": "completed"
         },
@@ -7915,13 +7915,13 @@
           "title": "Miss Kobayashi's Dragon Maid S",
           "episodeCount": 12,
           "episodeStart": 14,
-          "posterUrl": null,
+          "posterUrl": "assets/posters/pr129/dragon-maid-season-2.svg",
           "artwork": {
-            "status": "unpublished_placeholder",
-            "creator": null,
-            "license": null,
+            "status": "otavelle_original_artwork",
+            "creator": "Otavelle",
+            "license": "Original artwork created for Otavelle",
             "sourceUrl": null,
-            "permissionEvidence": null
+            "permissionEvidence": "Created in the Otavelle repository."
           },
           "releaseStatus": "completed"
         }
@@ -7943,7 +7943,7 @@
         "Fantasy",
         "Slice of Life"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/dragon-maid-season-1.svg",
       "releaseStatus": "completed"
     }
   ]
