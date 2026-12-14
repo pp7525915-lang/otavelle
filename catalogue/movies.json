@@ -10222,11 +10222,11 @@
       "franchiseId": "fate-stay-night",
       "franchiseTitle": "Fate Series",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://typemoon.com/anime/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -10247,7 +10247,7 @@
         "Action",
         "Fantasy"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/fate-heavens-feel-presage-flower.svg",
       "year": 2017
     },
     {
@@ -10265,11 +10265,11 @@
       "franchiseId": "fate-stay-night",
       "franchiseTitle": "Fate Series",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://typemoon.com/anime/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -10290,7 +10290,7 @@
         "Action",
         "Fantasy"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/fate-heavens-feel-lost-butterfly.svg",
       "year": 2019
     },
     {
@@ -10308,11 +10308,11 @@
       "franchiseId": "fate-stay-night",
       "franchiseTitle": "Fate Series",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://typemoon.com/anime/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -10333,7 +10333,7 @@
         "Action",
         "Fantasy"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/fate-heavens-feel-spring-song.svg",
       "year": 2020
     },
     {
@@ -10351,11 +10351,11 @@
       "franchiseId": "neon-genesis-evangelion",
       "franchiseTitle": "Neon Genesis Evangelion",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://www.eva-info.jp/works",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -10376,7 +10376,7 @@
         "Drama",
         "Science Fiction"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/evangelion-end-of-evangelion.svg",
       "year": 1997
     },
     {
@@ -10394,11 +10394,11 @@
       "franchiseId": "neon-genesis-evangelion",
       "franchiseTitle": "Neon Genesis Evangelion",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://www.evangelion.jp/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -10419,7 +10419,7 @@
         "Action",
         "Science Fiction"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/evangelion-rebuild-1.svg",
       "year": 2007
     },
     {
@@ -10437,11 +10437,11 @@
       "franchiseId": "neon-genesis-evangelion",
       "franchiseTitle": "Neon Genesis Evangelion",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://www.evangelion.jp/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -10462,7 +10462,7 @@
         "Action",
         "Science Fiction"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/evangelion-rebuild-2.svg",
       "year": 2009
     },
     {
@@ -10480,11 +10480,11 @@
       "franchiseId": "neon-genesis-evangelion",
       "franchiseTitle": "Neon Genesis Evangelion",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://www.evangelion.jp/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -10505,7 +10505,7 @@
         "Drama",
         "Science Fiction"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/evangelion-rebuild-3.svg",
       "year": 2012
     },
     {
@@ -10523,11 +10523,11 @@
       "franchiseId": "neon-genesis-evangelion",
       "franchiseTitle": "Neon Genesis Evangelion",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://www.evangelion.jp/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -10548,7 +10548,7 @@
         "Drama",
         "Science Fiction"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/evangelion-rebuild-3-0-1-0.svg",
       "year": 2021
     },
     {
@@ -10566,11 +10566,11 @@
       "franchiseId": "puella-magi-madoka-magica",
       "franchiseTitle": "Puella Magi Madoka Magica",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://madokamagicausa.com/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -10591,7 +10591,7 @@
         "Drama",
         "Fantasy"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/madoka-beginnings.svg",
       "year": 2012
     },
     {
@@ -10609,11 +10609,11 @@
       "franchiseId": "puella-magi-madoka-magica",
       "franchiseTitle": "Puella Magi Madoka Magica",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://madokamagicausa.com/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -10634,7 +10634,7 @@
         "Drama",
         "Fantasy"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/madoka-eternal.svg",
       "year": 2012
     },
     {
@@ -10652,11 +10652,11 @@
       "franchiseId": "puella-magi-madoka-magica",
       "franchiseTitle": "Puella Magi Madoka Magica",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://madokamagicausa.com/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -10678,7 +10678,7 @@
         "Fantasy",
         "Psychological"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/madoka-rebellion.svg",
       "year": 2013
     },
     {
@@ -10696,11 +10696,11 @@
       "franchiseId": "puella-magi-madoka-magica",
       "franchiseTitle": "Puella Magi Madoka Magica",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://madokamagicausa.com/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -10722,7 +10722,7 @@
         "Fantasy",
         "Psychological"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/madoka-walpurgisnacht-rising.svg",
       "year": 2026
     },
     {
@@ -10740,11 +10740,11 @@
       "franchiseId": "bungo-stray-dogs",
       "franchiseTitle": "Bungo Stray Dogs",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://bungosd.com/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -10766,7 +10766,7 @@
         "Mystery",
         "Supernatural"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/bungo-stray-dogs-dead-apple.svg",
       "year": 2018
     },
     {
@@ -10784,11 +10784,11 @@
       "franchiseId": "rascal-does-not-dream",
       "franchiseTitle": "Rascal Does Not Dream",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://ao-buta.com/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -10809,7 +10809,7 @@
         "Drama",
         "Romance"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/rascal-dreaming-girl.svg",
       "year": 2019
     },
     {
@@ -10827,11 +10827,11 @@
       "franchiseId": "rascal-does-not-dream",
       "franchiseTitle": "Rascal Does Not Dream",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://rascaldoesnotdream.com/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -10852,7 +10852,7 @@
         "Drama",
         "Romance"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/rascal-sister-venturing-out.svg",
       "year": 2023
     },
     {
@@ -10870,11 +10870,11 @@
       "franchiseId": "rascal-does-not-dream",
       "franchiseTitle": "Rascal Does Not Dream",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://rascaldoesnotdream.com/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -10895,7 +10895,7 @@
         "Drama",
         "Romance"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/rascal-knapsack-kid.svg",
       "year": 2023
     },
     {
@@ -10913,11 +10913,11 @@
       "franchiseId": "rascal-does-not-dream",
       "franchiseTitle": "Rascal Does Not Dream",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://rascaldoesnotdream.com/dearfriend/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -10938,7 +10938,7 @@
         "Drama",
         "Romance"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/rascal-dear-friend.svg",
       "year": 2026
     },
     {
@@ -10956,11 +10956,11 @@
       "franchiseId": "free-iwatobi-swim-club",
       "franchiseTitle": "Free!",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -10981,7 +10981,7 @@
         "Sports",
         "Drama"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/free-high-speed-starting-days.svg",
       "year": 2015
     },
     {
@@ -10999,11 +10999,11 @@
       "franchiseId": "free-iwatobi-swim-club",
       "franchiseTitle": "Free!",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -11024,7 +11024,7 @@
         "Sports",
         "Drama"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/free-take-your-marks.svg",
       "year": 2017
     },
     {
@@ -11042,11 +11042,11 @@
       "franchiseId": "free-iwatobi-swim-club",
       "franchiseTitle": "Free!",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -11067,7 +11067,7 @@
         "Sports",
         "Drama"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/free-final-stroke-first.svg",
       "year": 2021
     },
     {
@@ -11085,11 +11085,11 @@
       "franchiseId": "free-iwatobi-swim-club",
       "franchiseTitle": "Free!",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -11110,7 +11110,7 @@
         "Sports",
         "Drama"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/free-final-stroke-second.svg",
       "year": 2022
     },
     {
@@ -11128,11 +11128,11 @@
       "franchiseId": "sound-euphonium",
       "franchiseTitle": "Sound! Euphonium",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -11153,7 +11153,7 @@
         "Drama",
         "Music"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/sound-euphonium-liz-blue-bird.svg",
       "year": 2018
     },
     {
@@ -11171,11 +11171,11 @@
       "franchiseId": "sound-euphonium",
       "franchiseTitle": "Sound! Euphonium",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -11196,7 +11196,7 @@
         "Drama",
         "Music"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/sound-euphonium-our-promise.svg",
       "year": 2019
     },
     {
@@ -11214,11 +11214,11 @@
       "franchiseId": "sound-euphonium",
       "franchiseTitle": "Sound! Euphonium",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/eupho09/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -11239,7 +11239,7 @@
         "Drama",
         "Music"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/sound-euphonium-final-part-1.svg",
       "year": 2026
     },
     {
@@ -11257,11 +11257,11 @@
       "franchiseId": "sound-euphonium",
       "franchiseTitle": "Sound! Euphonium",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -11282,7 +11282,7 @@
         "Drama",
         "Music"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/sound-euphonium-final-part-2.svg",
       "year": 2026
     },
     {
@@ -11300,11 +11300,11 @@
       "franchiseId": "miss-kobayashis-dragon-maid",
       "franchiseTitle": "Miss Kobayashi's Dragon Maid",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -11325,7 +11325,7 @@
         "Comedy",
         "Fantasy"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/miss-kobayashi-dragon-maid-lonely-dragon.svg",
       "year": 2025
     },
     {
@@ -11343,11 +11343,11 @@
       "franchiseId": "fate-stay-night",
       "franchiseTitle": "Fate Series",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://www.fate-kaleidliner.com/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -11368,7 +11368,7 @@
         "Action",
         "Fantasy"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/fate-prisma-illya-vow-in-the-snow.svg",
       "year": 2017
     },
     {
@@ -11386,11 +11386,11 @@
       "franchiseId": "fate-stay-night",
       "franchiseTitle": "Fate Series",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://anime.fate-go.jp/ep6-movie/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -11411,7 +11411,7 @@
         "Action",
         "Fantasy"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/fate-camelot-wandering-agateram.svg",
       "year": 2020
     },
     {
@@ -11429,11 +11429,11 @@
       "franchiseId": "fate-stay-night",
       "franchiseTitle": "Fate Series",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://anime.fate-go.jp/ep6-movie/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -11454,7 +11454,7 @@
         "Action",
         "Fantasy"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/fate-camelot-paladin-agateram.svg",
       "year": 2021
     },
     {
@@ -11472,11 +11472,11 @@
       "franchiseId": "fate-stay-night",
       "franchiseTitle": "Fate Series",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://anime.fate-go.jp/ep7-tv/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -11497,7 +11497,7 @@
         "Action",
         "Fantasy"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/fate-grand-order-solomon.svg",
       "year": 2021
     },
     {
@@ -11515,11 +11515,11 @@
       "franchiseId": "fate-stay-night",
       "franchiseTitle": "Fate Series",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://www.fate-kaleidliner.com/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -11540,7 +11540,7 @@
         "Action",
         "Fantasy"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/fate-prisma-illya-licht.svg",
       "year": 2021
     },
     {
@@ -11558,11 +11558,11 @@
       "franchiseId": "neon-genesis-evangelion",
       "franchiseTitle": "Neon Genesis Evangelion",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://www.evangelion.jp/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -11583,7 +11583,7 @@
         "Science Fiction",
         "Psychological"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/evangelion-death-and-rebirth.svg",
       "year": 1997
     },
     {
@@ -11601,11 +11601,11 @@
       "franchiseId": "neon-genesis-evangelion",
       "franchiseTitle": "Neon Genesis Evangelion",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://www.evangelion.jp/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -11626,7 +11626,7 @@
         "Science Fiction",
         "Psychological"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/evangelion-revival-of-evangelion.svg",
       "year": 1998
     },
     {
@@ -11644,11 +11644,11 @@
       "franchiseId": "free-iwatobi-swim-club",
       "franchiseTitle": "Free!",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -11669,7 +11669,7 @@
         "Sports",
         "Drama"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/free-timeless-medley-bond.svg",
       "year": 2017
     },
     {
@@ -11687,11 +11687,11 @@
       "franchiseId": "free-iwatobi-swim-club",
       "franchiseTitle": "Free!",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -11712,7 +11712,7 @@
         "Sports",
         "Drama"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/free-timeless-medley-promise.svg",
       "year": 2017
     },
     {
@@ -11730,11 +11730,11 @@
       "franchiseId": "free-iwatobi-swim-club",
       "franchiseTitle": "Free!",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -11755,7 +11755,7 @@
         "Sports",
         "Drama"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/free-road-to-the-world-dream.svg",
       "year": 2019
     },
     {
@@ -11773,11 +11773,11 @@
       "franchiseId": "sound-euphonium",
       "franchiseTitle": "Sound! Euphonium",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -11798,7 +11798,7 @@
         "Music",
         "Drama"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/sound-euphonium-welcome-kitauji.svg",
       "year": 2016
     },
     {
@@ -11816,11 +11816,11 @@
       "franchiseId": "sound-euphonium",
       "franchiseTitle": "Sound! Euphonium",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -11841,7 +11841,7 @@
         "Music",
         "Drama"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/sound-euphonium-may-melody-reach-you.svg",
       "year": 2017
     },
     {
@@ -11860,11 +11860,11 @@
       "franchiseId": "sound-euphonium",
       "franchiseTitle": "Sound! Euphonium",
       "artwork": {
-        "status": "unpublished_placeholder",
-        "creator": null,
-        "license": null,
-        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/",
-        "permissionEvidence": null
+        "status": "otavelle_original_artwork",
+        "creator": "Otavelle",
+        "license": "Original artwork created for Otavelle",
+        "sourceUrl": null,
+        "permissionEvidence": "Created in the Otavelle repository."
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -11885,7 +11885,7 @@
         "Music",
         "Drama"
       ],
-      "posterUrl": null,
+      "posterUrl": "assets/posters/pr129/sound-euphonium-ensemble-contest.svg",
       "year": 2023
     }
   ]
