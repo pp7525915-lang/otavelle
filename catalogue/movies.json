@@ -10222,11 +10222,11 @@
       "franchiseId": "fate-stay-night",
       "franchiseTitle": "Fate Series",
       "artwork": {
-        "status": "otavelle_original_artwork",
-        "creator": "Otavelle",
-        "license": "Original artwork created for Otavelle",
-        "sourceUrl": null,
-        "permissionEvidence": "Created in the Otavelle repository."
+        "status": "external_poster_reference",
+        "creator": null,
+        "license": "Third-party poster artwork; usage rights not verified",
+        "sourceUrl": "https://media-cache.cinematerial.com/p/500x/aovrw0am/gekijouban-fatestay-night-heavens-feel-japanese-movie-poster.jpg?v=1514207061",
+        "permissionEvidence": null
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -10239,6 +10239,13 @@
             "release_year",
             "release_information"
           ]
+        },
+        {
+          "type": "poster_reference",
+          "url": "https://www.cinematerial.com/movies/gekijouban-fatestay-night-heavens-feel-i4054952/p/aovrw0am",
+          "fields": [
+            "poster_artwork"
+          ]
         }
       ],
       "description": "The first chapter of the Heaven's Feel route, as Shirou Emiya fights to protect Sakura Matou during the Holy Grail War.",
@@ -10247,7 +10254,7 @@
         "Action",
         "Fantasy"
       ],
-      "posterUrl": "assets/posters/pr129/fate-heavens-feel-presage-flower.svg",
+      "posterUrl": "https://media-cache.cinematerial.com/p/500x/aovrw0am/gekijouban-fatestay-night-heavens-feel-japanese-movie-poster.jpg?v=1514207061",
       "year": 2017
     },
     {
@@ -10265,11 +10272,11 @@
       "franchiseId": "fate-stay-night",
       "franchiseTitle": "Fate Series",
       "artwork": {
-        "status": "otavelle_original_artwork",
-        "creator": "Otavelle",
-        "license": "Original artwork created for Otavelle",
-        "sourceUrl": null,
-        "permissionEvidence": "Created in the Otavelle repository."
+        "status": "external_poster_reference",
+        "creator": null,
+        "license": "Third-party poster artwork; usage rights not verified",
+        "sourceUrl": "https://www.fatestaynightusa.com/assets/img/special/kv/kv01.jpg",
+        "permissionEvidence": null
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -10282,6 +10289,13 @@
             "release_year",
             "release_information"
           ]
+        },
+        {
+          "type": "poster_reference",
+          "url": "https://www.fatestaynightusa.com/2nd/special/kv/",
+          "fields": [
+            "poster_artwork"
+          ]
         }
       ],
       "description": "The second chapter of the Heaven's Feel trilogy, following Shirou as the conflict around Sakura deepens.",
@@ -10290,7 +10304,7 @@
         "Action",
         "Fantasy"
       ],
-      "posterUrl": "assets/posters/pr129/fate-heavens-feel-lost-butterfly.svg",
+      "posterUrl": "https://www.fatestaynightusa.com/assets/img/special/kv/kv01.jpg",
       "year": 2019
     },
     {
@@ -10308,11 +10322,11 @@
       "franchiseId": "fate-stay-night",
       "franchiseTitle": "Fate Series",
       "artwork": {
-        "status": "otavelle_original_artwork",
-        "creator": "Otavelle",
-        "license": "Original artwork created for Otavelle",
-        "sourceUrl": null,
-        "permissionEvidence": "Created in the Otavelle repository."
+        "status": "external_poster_reference",
+        "creator": null,
+        "license": "Third-party poster artwork; usage rights not verified",
+        "sourceUrl": "https://eiga-chirashi.jp/190910/sumimg/190910000004-0.jpg",
+        "permissionEvidence": null
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -10325,6 +10339,13 @@
             "release_year",
             "release_information"
           ]
+        },
+        {
+          "type": "poster_reference",
+          "url": "https://eiga-chirashi.jp/view_item.php?titleid=11851",
+          "fields": [
+            "poster_artwork"
+          ]
         }
       ],
       "description": "The final chapter of the Heaven's Feel trilogy brings the story of Shirou and Sakura's route to its conclusion.",
@@ -10333,7 +10354,7 @@
         "Action",
         "Fantasy"
       ],
-      "posterUrl": "assets/posters/pr129/fate-heavens-feel-spring-song.svg",
+      "posterUrl": "https://eiga-chirashi.jp/190910/sumimg/190910000004-0.jpg",
       "year": 2020
     },
     {
@@ -11343,11 +11364,11 @@
       "franchiseId": "fate-stay-night",
       "franchiseTitle": "Fate Series",
       "artwork": {
-        "status": "otavelle_original_artwork",
-        "creator": "Otavelle",
-        "license": "Original artwork created for Otavelle",
-        "sourceUrl": null,
-        "permissionEvidence": "Created in the Otavelle repository."
+        "status": "external_poster_reference",
+        "creator": null,
+        "license": "Third-party poster artwork; usage rights not verified",
+        "sourceUrl": "https://pics.filmaffinity.com/gekijouban_fate_kaleid_liner_purizuma_iriya_sekka_no_chikai-646577704-large.jpg",
+        "permissionEvidence": null
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -11360,6 +11381,13 @@
             "release_year",
             "release_information"
           ]
+        },
+        {
+          "type": "poster_reference",
+          "url": "https://www.filmaffinity.com/us/film911020.html",
+          "fields": [
+            "poster_artwork"
+          ]
         }
       ],
       "description": "A feature-length story revealing the events behind Miyu's past and the choices that shaped her world.",
@@ -11368,7 +11396,7 @@
         "Action",
         "Fantasy"
       ],
-      "posterUrl": "assets/posters/pr129/fate-prisma-illya-vow-in-the-snow.svg",
+      "posterUrl": "https://pics.filmaffinity.com/gekijouban_fate_kaleid_liner_purizuma_iriya_sekka_no_chikai-646577704-large.jpg",
       "year": 2017
     },
     {
@@ -11386,11 +11414,11 @@
       "franchiseId": "fate-stay-night",
       "franchiseTitle": "Fate Series",
       "artwork": {
-        "status": "otavelle_original_artwork",
-        "creator": "Otavelle",
-        "license": "Original artwork created for Otavelle",
-        "sourceUrl": null,
-        "permissionEvidence": "Created in the Otavelle repository."
+        "status": "external_poster_reference",
+        "creator": null,
+        "license": "Third-party poster artwork; usage rights not verified",
+        "sourceUrl": "https://image.pmgstatic.com/cache/resized/w936/files/images/film/posters/165/741/165741058_0dd003.jpg",
+        "permissionEvidence": null
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -11403,6 +11431,13 @@
             "release_year",
             "release_information"
           ]
+        },
+        {
+          "type": "poster_reference",
+          "url": "https://www.csfd.cz/en/film/1096185-fate-grand-order-divine-realm-of-the-round-table-camelot-wandering-agateram/overview/",
+          "fields": [
+            "poster_artwork"
+          ]
         }
       ],
       "description": "The first part of the Camelot story follows the Chaldean team as they enter a kingdom ruled by a mysterious king.",
@@ -11411,7 +11446,7 @@
         "Action",
         "Fantasy"
       ],
-      "posterUrl": "assets/posters/pr129/fate-camelot-wandering-agateram.svg",
+      "posterUrl": "https://image.pmgstatic.com/cache/resized/w936/files/images/film/posters/165/741/165741058_0dd003.jpg",
       "year": 2020
     },
     {
@@ -11429,11 +11464,11 @@
       "franchiseId": "fate-stay-night",
       "franchiseTitle": "Fate Series",
       "artwork": {
-        "status": "otavelle_original_artwork",
-        "creator": "Otavelle",
-        "license": "Original artwork created for Otavelle",
-        "sourceUrl": null,
-        "permissionEvidence": "Created in the Otavelle repository."
+        "status": "external_poster_reference",
+        "creator": null,
+        "license": "Third-party poster artwork; usage rights not verified",
+        "sourceUrl": "https://anime.fate-go.jp/ep6-movie/news/SYS/CONTENTS/2021032715002551305196/w707",
+        "permissionEvidence": null
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -11446,6 +11481,13 @@
             "release_year",
             "release_information"
           ]
+        },
+        {
+          "type": "poster_reference",
+          "url": "https://anime.fate-go.jp/ep6-movie/news/?id=56951",
+          "fields": [
+            "poster_artwork"
+          ]
         }
       ],
       "description": "The second part brings the Camelot conflict toward its conclusion as the knights and their opponents face their final choices.",
@@ -11454,7 +11496,7 @@
         "Action",
         "Fantasy"
       ],
-      "posterUrl": "assets/posters/pr129/fate-camelot-paladin-agateram.svg",
+      "posterUrl": "https://anime.fate-go.jp/ep6-movie/news/SYS/CONTENTS/2021032715002551305196/w707",
       "year": 2021
     },
     {
@@ -11472,11 +11514,11 @@
       "franchiseId": "fate-stay-night",
       "franchiseTitle": "Fate Series",
       "artwork": {
-        "status": "otavelle_original_artwork",
-        "creator": "Otavelle",
-        "license": "Original artwork created for Otavelle",
-        "sourceUrl": null,
-        "permissionEvidence": "Created in the Otavelle repository."
+        "status": "external_poster_reference",
+        "creator": null,
+        "license": "Third-party poster artwork; usage rights not verified",
+        "sourceUrl": "https://a.storyblok.com/f/178900/2899x4096/7190aa0651/c1f29d58299b1ab68de407fab546518c1621081838_main.jpg/m/filters%3Aquality%2895%29format%28webp%29",
+        "permissionEvidence": null
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -11489,6 +11531,13 @@
             "release_year",
             "release_information"
           ]
+        },
+        {
+          "type": "poster_reference",
+          "url": "https://www.crunchyroll.com/de/news/latest/2021/7/25/servants-aus-fategrand-order-solomon-prsentieren-sich-in-neuem-trailer",
+          "fields": [
+            "poster_artwork"
+          ]
         }
       ],
       "description": "The final operation takes the Chaldean team to the source of the singularities for a decisive confrontation.",
@@ -11497,7 +11546,7 @@
         "Action",
         "Fantasy"
       ],
-      "posterUrl": "assets/posters/pr129/fate-grand-order-solomon.svg",
+      "posterUrl": "https://a.storyblok.com/f/178900/2899x4096/7190aa0651/c1f29d58299b1ab68de407fab546518c1621081838_main.jpg/m/filters%3Aquality%2895%29format%28webp%29",
       "year": 2021
     },
     {
@@ -11515,11 +11564,11 @@
       "franchiseId": "fate-stay-night",
       "franchiseTitle": "Fate Series",
       "artwork": {
-        "status": "otavelle_original_artwork",
-        "creator": "Otavelle",
-        "license": "Original artwork created for Otavelle",
-        "sourceUrl": null,
-        "permissionEvidence": "Created in the Otavelle repository."
+        "status": "external_poster_reference",
+        "creator": null,
+        "license": "Third-party poster artwork; usage rights not verified",
+        "sourceUrl": "https://images.justwatch.com/poster/327346558/s718/fate-kaleid-liner-prisma-illya.jpg",
+        "permissionEvidence": null
       },
       "verificationStatus": "verified",
       "seasons": [],
@@ -11532,6 +11581,13 @@
             "release_year",
             "release_information"
           ]
+        },
+        {
+          "type": "poster_reference",
+          "url": "https://www.justwatch.com/us/movie/fate-kaleid-liner-prisma-illya",
+          "fields": [
+            "poster_artwork"
+          ]
         }
       ],
       "description": "Illya and her allies face a new crisis as the story of the Ainsworth family reaches a turning point.",
@@ -11540,7 +11596,7 @@
         "Action",
         "Fantasy"
       ],
-      "posterUrl": "assets/posters/pr129/fate-prisma-illya-licht.svg",
+      "posterUrl": "https://images.justwatch.com/poster/327346558/s718/fate-kaleid-liner-prisma-illya.jpg",
       "year": 2021
     },
     {
@@ -11887,6 +11943,58 @@
       ],
       "posterUrl": "assets/posters/pr129/sound-euphonium-ensemble-contest.svg",
       "year": 2023
+    },
+    {
+      "id": "fate-unlimited-blade-works-movie",
+      "title": "Fate/stay night: Unlimited Blade Works",
+      "kind": "movie",
+      "searchTerms": [
+        "Fate/stay night: Unlimited Blade Works",
+        "Fate/stay night Unlimited Blade Works 2010",
+        "Unlimited Blade Works movie"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "fate-stay-night",
+      "franchiseTitle": "Fate Series",
+      "artwork": {
+        "status": "external_poster_reference",
+        "creator": null,
+        "license": "Third-party poster artwork; usage rights not verified",
+        "sourceUrl": "https://media.kg-portal.ru/anime/f/fatestaynightmovie/posters/fatestaynightmovie_1.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.fatestaynight.jp/index.html",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        },
+        {
+          "type": "poster_reference",
+          "url": "https://kg-portal.ru/anime/fatestaynightmovie/posters/1/",
+          "fields": [
+            "poster_artwork"
+          ]
+        }
+      ],
+      "description": "The 2010 theatrical adaptation follows Shirou Emiya and Rin Tohsaka through the Unlimited Blade Works route of the Holy Grail War.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy"
+      ],
+      "posterUrl": "https://media.kg-portal.ru/anime/f/fatestaynightmovie/posters/fatestaynightmovie_1.jpg",
+      "year": 2010
     }
   ]
 }
