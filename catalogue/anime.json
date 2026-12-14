@@ -7001,10 +7001,10 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "user_supplied_image_reference",
+        "status": "third_party_image_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://en.wikipedia.org/wiki/File:FatezeroNovelCover.jpg",
+        "sourceUrl": "https://bingebase.com/tv/fate-zero-2011/season/1",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -7014,8 +7014,15 @@
           "title": "Season 1",
           "episodeCount": 13,
           "episodeStart": 1,
-          "posterUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file:FatezeroNovelCover.jpg",
-          "releaseStatus": "completed"
+          "posterUrl": "https://cdn.bingebase.com/seasons/64478/posters/qRN0Gow4Ht0ScQMTfGXjqjS5HiF.webp",
+          "releaseStatus": "completed",
+          "artwork": {
+            "status": "third_party_image_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bingebase.com/tv/fate-zero-2011/season/1",
+            "permissionEvidence": null
+          }
         },
         {
           "id": "fate-zero-season-2",
@@ -7057,7 +7064,7 @@
         "Dark Fantasy",
         "Supernatural"
       ],
-      "posterUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file:FatezeroNovelCover.jpg",
+      "posterUrl": "https://cdn.bingebase.com/seasons/64478/posters/qRN0Gow4Ht0ScQMTfGXjqjS5HiF.webp",
       "releaseStatus": "completed"
     },
     {
@@ -7075,11 +7082,11 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "otavelle_original_artwork",
-        "creator": "Otavelle",
-        "license": "Original artwork created for Otavelle",
-        "sourceUrl": null,
-        "permissionEvidence": "Created in the Otavelle repository."
+        "status": "third_party_image_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://bingebase.com/tv/fate-stay-night-unlimited-blade-works-2014/season/1",
+        "permissionEvidence": null
       },
       "verificationStatus": "verified",
       "seasons": [
@@ -7088,13 +7095,13 @@
           "title": "Season 1",
           "episodeCount": 13,
           "episodeStart": 1,
-          "posterUrl": "assets/posters/pr129/fate-ubw-season-1.svg",
+          "posterUrl": "https://cdn.bingebase.com/seasons/64499/posters/ituw0pLNRC41C2BjZMgDgDvBfbd.webp",
           "artwork": {
-            "status": "otavelle_original_artwork",
-            "creator": "Otavelle",
-            "license": "Original artwork created for Otavelle",
-            "sourceUrl": null,
-            "permissionEvidence": "Created in the Otavelle repository."
+            "status": "third_party_image_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bingebase.com/tv/fate-stay-night-unlimited-blade-works-2014/season/1",
+            "permissionEvidence": null
           },
           "releaseStatus": "completed"
         },
@@ -7103,13 +7110,13 @@
           "title": "Season 2",
           "episodeCount": 13,
           "episodeStart": 14,
-          "posterUrl": "assets/posters/pr129/fate-ubw-season-2.svg",
+          "posterUrl": "https://cdn.bingebase.com/seasons/350536/posters/uhcg2xL85y32NUdpVA4kkBO4Zh.webp",
           "artwork": {
-            "status": "otavelle_original_artwork",
-            "creator": "Otavelle",
-            "license": "Original artwork created for Otavelle",
-            "sourceUrl": null,
-            "permissionEvidence": "Created in the Otavelle repository."
+            "status": "third_party_image_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bingebase.com/tv/fate-stay-night-unlimited-blade-works-2014/season/2",
+            "permissionEvidence": null
           },
           "releaseStatus": "completed"
         }
@@ -7131,7 +7138,7 @@
         "Fantasy",
         "Supernatural"
       ],
-      "posterUrl": "assets/posters/pr129/fate-ubw-season-1.svg",
+      "posterUrl": "https://cdn.bingebase.com/seasons/64499/posters/ituw0pLNRC41C2BjZMgDgDvBfbd.webp",
       "releaseStatus": "completed"
     },
     {
@@ -7204,11 +7211,11 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "otavelle_original_artwork",
-        "creator": "Otavelle",
-        "license": "Original artwork created for Otavelle",
-        "sourceUrl": null,
-        "permissionEvidence": "Created in the Otavelle repository."
+        "status": "third_party_image_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://bingebase.com/tv/fate-extra-last-encore-2018/season/1",
+        "permissionEvidence": null
       },
       "verificationStatus": "verified",
       "seasons": [
@@ -7217,13 +7224,13 @@
           "title": "Season 1",
           "episodeCount": 10,
           "episodeStart": 1,
-          "posterUrl": "assets/posters/pr129/fate-extra-last-encore-season-1.svg",
+          "posterUrl": "https://cdn.bingebase.com/seasons/6846/posters/idHcjZ3vsuI7rYbknEGAkP8ZDzQ.webp",
           "artwork": {
-            "status": "otavelle_original_artwork",
-            "creator": "Otavelle",
-            "license": "Original artwork created for Otavelle",
-            "sourceUrl": null,
-            "permissionEvidence": "Created in the Otavelle repository."
+            "status": "third_party_image_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bingebase.com/tv/fate-extra-last-encore-2018/season/1",
+            "permissionEvidence": null
           },
           "releaseStatus": "completed"
         },
@@ -7232,13 +7239,13 @@
           "title": "Illustrias Tendousetsu",
           "episodeCount": 3,
           "episodeStart": 11,
-          "posterUrl": "assets/posters/pr129/fate-extra-last-encore-illustrias.svg",
+          "posterUrl": "https://cdn.bingebase.com/tv_shows/2273/posters/5qveZHKo8RatUbZDzgGG9QEj558.webp",
           "artwork": {
-            "status": "otavelle_original_artwork",
-            "creator": "Otavelle",
-            "license": "Original artwork created for Otavelle",
-            "sourceUrl": null,
-            "permissionEvidence": "Created in the Otavelle repository."
+            "status": "third_party_image_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bingebase.com/tv/fate-extra-last-encore-2018/season/2",
+            "permissionEvidence": null
           },
           "releaseStatus": "completed"
         }
@@ -7260,7 +7267,7 @@
         "Science Fiction",
         "Fantasy"
       ],
-      "posterUrl": "assets/posters/pr129/fate-extra-last-encore-season-1.svg",
+      "posterUrl": "https://cdn.bingebase.com/seasons/6846/posters/idHcjZ3vsuI7rYbknEGAkP8ZDzQ.webp",
       "releaseStatus": "completed"
     },
     {
