@@ -10220,7 +10220,7 @@
       "tone": "blue",
       "essential": true,
       "franchiseId": "fate-stay-night",
-      "franchiseTitle": "Fate/stay night",
+      "franchiseTitle": "Fate Series",
       "artwork": {
         "status": "unpublished_placeholder",
         "creator": null,
@@ -10263,7 +10263,7 @@
       "tone": "blue",
       "essential": true,
       "franchiseId": "fate-stay-night",
-      "franchiseTitle": "Fate/stay night",
+      "franchiseTitle": "Fate Series",
       "artwork": {
         "status": "unpublished_placeholder",
         "creator": null,
@@ -10306,7 +10306,7 @@
       "tone": "blue",
       "essential": true,
       "franchiseId": "fate-stay-night",
-      "franchiseTitle": "Fate/stay night",
+      "franchiseTitle": "Fate Series",
       "artwork": {
         "status": "unpublished_placeholder",
         "creator": null,
@@ -11845,11 +11845,12 @@
       "year": 2017
     },
     {
-      "id": "sound-euphonium-chikai-no-finale",
-      "title": "Sound! Euphonium the Movie: Our Promise - A Brand New Day",
+      "id": "sound-euphonium-ensemble-contest",
+      "title": "Sound! Euphonium: Ensemble Contest Arc",
       "kind": "movie",
       "searchTerms": [
-        "Sound! Euphonium the Movie: Our Promise - A Brand New Day"
+        "Sound! Euphonium: Ensemble Contest Arc",
+        "Sound! Euphonium: Ensemble Contest-hen"
       ],
       "meta": "Anime Film",
       "episodes": null,
@@ -11878,14 +11879,14 @@
           ]
         }
       ],
-      "description": "Kumiko begins her second year and helps guide new members as the concert band works toward another national competition.",
+      "description": "A theatrical side story follows the concert band as it prepares for the ensemble contest and new members find their place.",
       "genres": [
         "Animation",
         "Music",
         "Drama"
       ],
       "posterUrl": null,
-      "year": 2019
+      "year": 2023
     }
   ]
 }
