@@ -7296,12 +7296,12 @@
           "title": "Season 1",
           "episodeCount": 13,
           "episodeStart": 1,
-          "posterUrl": "https://elmelloi-anime.com/news/SYS/CONTENTS/2019080702532713742843/w600",
+          "posterUrl": "https://artworks.thetvdb.com/banners/v4/season/805194/posters/604c8728d4a40.jpg",
           "artwork": {
             "status": "third_party_poster_reference",
             "creator": "Otavelle",
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://elmelloi-anime.com/news/?id=51354",
+            "sourceUrl": "https://thetvdb.com/series/the-case-files-of-lord-elmelloi-ii",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
