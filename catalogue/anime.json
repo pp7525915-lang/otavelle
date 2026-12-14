@@ -7940,6 +7940,462 @@
       ],
       "posterUrl": "https://www.kyotoanimation.co.jp/img/works/key_visual/maidragon.jpg",
       "releaseStatus": "completed"
+    },
+    {
+      "id": "overlord",
+      "title": "Overlord",
+      "kind": "anime",
+      "searchTerms": [
+        "Overlord",
+        "Overlord I"
+      ],
+      "meta": "Anime Series",
+      "episodes": 52,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://overlord-anime.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "overlord-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/176335879/s718",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.justwatch.com/de/Serie/Overlord",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "overlord-season-2",
+          "title": "Season 2",
+          "episodeCount": 13,
+          "episodeStart": 14,
+          "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2Fo7ecQcjEOld3Rp9nb48jERBwINM.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://watch.plex.tv/show/overlord/season/2",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "overlord-season-3",
+          "title": "Season 3",
+          "episodeCount": 13,
+          "episodeStart": 27,
+          "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2Fcvb5TA54NT6yL6eoS95zCB6lVcH.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://watch.plex.tv/show/overlord/season/3",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "overlord-season-4",
+          "title": "Season 4",
+          "episodeCount": 13,
+          "episodeStart": 40,
+          "posterUrl": "https://images.justwatch.com/poster/269712455/s718/season-4.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.justwatch.com/us/tv-show/overlord/season-4",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://overlord-anime.com/",
+          "fields": [
+            "title",
+            "series_information"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://overlord-anime.com/_season1/movie.html",
+          "fields": [
+            "compilation_movie_titles"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/hi/news/guides/2024/11/8/overlord-watch-order",
+          "fields": [
+            "four_seasons",
+            "episode_counts",
+            "movie_order"
+          ]
+        }
+      ],
+      "description": "After a virtual world shuts down, a player remains inside his powerful avatar and begins building a new kingdom with the beings who once served him in the game.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Isekai"
+      ],
+      "posterUrl": "https://images.justwatch.com/poster/176335879/s718",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "blue-exorcist",
+      "title": "Blue Exorcist",
+      "kind": "anime",
+      "searchTerms": [
+        "Blue Exorcist",
+        "Ao no Exorcist"
+      ],
+      "meta": "Anime Series",
+      "episodes": 73,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://blueexorcist.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "blue-exorcist-season-1",
+          "title": "Season 1",
+          "episodeCount": 25,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/kpNoqNmElzGUEcEoZyfFwvYXMsR.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.themoviedb.org/tv/38464/images/posters",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "blue-exorcist-season-2",
+          "title": "Kyoto Saga",
+          "episodeCount": 12,
+          "episodeStart": 26,
+          "posterUrl": "https://image.tmdb.org/t/p/original/sC3eWUpWDZSywEFUnpiFpWFYxxh.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.themoviedb.org/tv/38464/season/2/images/posters",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "blue-exorcist-season-3",
+          "title": "Shimane Illuminati Saga",
+          "episodeCount": 12,
+          "episodeStart": 38,
+          "posterUrl": "https://fr.web.img3.acsta.net/pictures/24/01/04/09/18/1225929.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.allocine.fr/series/ficheserie-11544/saison-52587/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "blue-exorcist-season-4",
+          "title": "Beyond the Snow Saga",
+          "episodeCount": 12,
+          "episodeStart": 50,
+          "posterUrl": "https://m.media-amazon.com/images/M/MV5BMzEwYjI0NGItNzBjMi00OTJiLTljYzYtM2FjZDcyYWFlNzU1XkEyXkFqcGc%40._V1_.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.imdb.com/title/tt32460380/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "blue-exorcist-season-5",
+          "title": "The Blue Night Saga",
+          "episodeCount": 12,
+          "episodeStart": 62,
+          "posterUrl": "https://shahid.mbc.net/mediaObject/304120ab-66d6-4a1b-b52f-6ce8ac1400c5",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://blueexorcist.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://blueexorcist.com/",
+          "fields": [
+            "series_overview",
+            "movie_release",
+            "season_story_arcs"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://thetvdb.com/series/blue-exorcist",
+          "fields": [
+            "season_episode_counts"
+          ]
+        }
+      ],
+      "description": "Rin Okumura discovers that he is the son of Satan and trains as an exorcist, determined to fight the demonic forces connected to his origins.",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Supernatural",
+        "Drama"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/kpNoqNmElzGUEcEoZyfFwvYXMsR.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "kurokos-basketball",
+      "title": "Kuroko's Basketball",
+      "kind": "anime",
+      "searchTerms": [
+        "Kuroko's Basketball",
+        "Kuroko no Basket",
+        "KuroBas"
+      ],
+      "meta": "Anime Series",
+      "episodes": 75,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.adkem.jp/works-en/kurokos-basketball-series/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "kurokos-basketball-season-1",
+          "title": "Season 1",
+          "episodeCount": 25,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/189605763/s718/season-1.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.justwatch.com/us/tv-show/kurokos-basketball/season-1",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "kurokos-basketball-season-2",
+          "title": "Season 2",
+          "episodeCount": 25,
+          "episodeStart": 26,
+          "posterUrl": "https://static.kinoafisha.info/k/series_posters/480/upload/series/seasons/870238678179.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.kinoafisha.info/series/kuroko-no-basuke/seasons/s2/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "kurokos-basketball-season-3",
+          "title": "Season 3",
+          "episodeCount": 25,
+          "episodeStart": 51,
+          "posterUrl": "https://cdns.klimg.com/kapanlagi.com/p/003kurokonobasketseason32015ntnlxkeyxkfq240842.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://en.kapanlagi.com/plus/correct-order-to-watch-kuroko-no-basket-anime-exciting-basketball-battle-story.html",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.adkem.jp/works-en/kurokos-basketball-series/",
+          "fields": [
+            "three_tv_seasons",
+            "episode_counts",
+            "ova_counts",
+            "movie_titles",
+            "movie_release_years"
+          ]
+        }
+      ],
+      "description": "Quiet and nearly invisible on the court, Tetsuya Kuroko joins Seirin High's basketball team and helps challenge the former stars of the legendary Generation of Miracles.",
+      "genres": [
+        "Sports",
+        "Comedy",
+        "Drama"
+      ],
+      "posterUrl": "https://images.justwatch.com/poster/189605763/s718/season-1.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "irregular-at-magic-high-school",
+      "title": "The Irregular at Magic High School",
+      "kind": "anime",
+      "searchTerms": [
+        "The Irregular at Magic High School",
+        "Mahouka Koukou no Rettousei",
+        "Mahouka"
+      ],
+      "meta": "Anime Series",
+      "episodes": 53,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://mahouka.jp/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "irregular-magic-high-school-season-1",
+          "title": "Season 1",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/201749396/s718/season-1.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.justwatch.com/uk/tv-series/the-irregular-at-magic-high-school/season-1",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "irregular-magic-high-school-season-2",
+          "title": "Visitor Arc",
+          "episodeCount": 13,
+          "episodeStart": 27,
+          "posterUrl": "https://fr.web.img2.acsta.net/pictures/20/09/15/12/00/5564594.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.allocine.fr/series/ficheserie-26561/saison-39631/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "irregular-magic-high-school-season-3",
+          "title": "Season 3",
+          "episodeCount": 13,
+          "episodeStart": 40,
+          "posterUrl": "https://contents.oricon.co.jp/upimg/news/2318000/2317960/20231231_125946_p_o_97652475.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.oricon.co.jp/news/2317960/full/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "irregular-magic-high-school-reminiscence-arc",
+          "title": "Reminiscence Arc (Special)",
+          "episodeCount": 1,
+          "episodeStart": 53,
+          "posterUrl": "https://images.justwatch.com/poster/201749396/s718/season-1.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://mahouka.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://mahouka.jp/yotsuba/",
+          "fields": [
+            "series_overview",
+            "three_seasons",
+            "movie_information"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://mahouka.us/2nd/",
+          "fields": [
+            "visitor_arc"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/news/latest/2026/6/5/the-irregular-at-magic-high-school-anime-announces-part-2-in-production",
+          "fields": [
+            "season_and_movie_release_context",
+            "special_information"
+          ]
+        }
+      ],
+      "description": "At a school where magic is treated as a technical discipline, siblings Tatsuya and Miyuki navigate a divided student system while uncovering conflicts that reach far beyond campus.",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Science Fiction",
+        "Romance"
+      ],
+      "posterUrl": "https://images.justwatch.com/poster/201749396/s718/season-1.jpg",
+      "releaseStatus": "completed"
     }
   ]
 }
