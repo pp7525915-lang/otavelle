@@ -6937,11 +6937,11 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "otavelle_original_artwork",
-        "creator": "Otavelle",
-        "license": "Original artwork created for Otavelle",
-        "sourceUrl": null,
-        "permissionEvidence": "Created in the Otavelle repository."
+        "status": "third_party_image_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://bingebase.com/tv/fate-stay-night-2006/season/1",
+        "permissionEvidence": null
       },
       "verificationStatus": "verified",
       "seasons": [
@@ -6950,13 +6950,13 @@
           "title": "TV Series",
           "episodeCount": 24,
           "episodeStart": 1,
-          "posterUrl": "assets/posters/pr129/fate-stay-night-season-1.svg",
+          "posterUrl": "https://cdn.bingebase.com/seasons/64444/posters/vqtFngZPfsLeUfziplvlVGRcQ4n.webp",
           "artwork": {
-            "status": "otavelle_original_artwork",
-            "creator": "Otavelle",
-            "license": "Original artwork created for Otavelle",
-            "sourceUrl": null,
-            "permissionEvidence": "Created in the Otavelle repository."
+            "status": "third_party_image_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bingebase.com/tv/fate-stay-night-2006/season/1",
+            "permissionEvidence": null
           },
           "releaseStatus": "completed"
         }
@@ -6970,6 +6970,13 @@
             "release_information",
             "description"
           ]
+        },
+        {
+          "type": "reference",
+          "url": "https://bingebase.com/tv/fate-stay-night-2006/season/1",
+          "fields": [
+            "season_poster"
+          ]
         }
       ],
       "description": "A young magus becomes involved in the Holy Grail War, a secret contest in which mages summon heroic spirits to fight for a wish-granting relic.",
@@ -6978,7 +6985,7 @@
         "Fantasy",
         "Supernatural"
       ],
-      "posterUrl": "assets/posters/pr129/fate-stay-night-season-1.svg",
+      "posterUrl": "https://cdn.bingebase.com/seasons/64444/posters/vqtFngZPfsLeUfziplvlVGRcQ4n.webp",
       "releaseStatus": "completed"
     },
     {
@@ -6994,11 +7001,11 @@
       "tone": "blue",
       "essential": true,
       "artwork": {
-        "status": "otavelle_original_artwork",
-        "creator": "Otavelle",
-        "license": "Original artwork created for Otavelle",
-        "sourceUrl": null,
-        "permissionEvidence": "Created in the Otavelle repository."
+        "status": "user_supplied_image_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://en.wikipedia.org/wiki/File:FatezeroNovelCover.jpg",
+        "permissionEvidence": null
       },
       "verificationStatus": "verified",
       "seasons": [
@@ -7035,6 +7042,13 @@
             "release_information",
             "description"
           ]
+        },
+        {
+          "type": "reference",
+          "url": "https://en.wikipedia.org/wiki/File:FatezeroNovelCover.jpg",
+          "fields": [
+            "poster_image"
+          ]
         }
       ],
       "description": "A decade before the Fifth Holy Grail War, seven mages and their summoned heroes compete in a brutal contest for the Grail.",
@@ -7043,7 +7057,7 @@
         "Dark Fantasy",
         "Supernatural"
       ],
-      "posterUrl": "assets/posters/pr129/fate-zero-season-1.svg",
+      "posterUrl": "https://en.wikipedia.org/wiki/Special:Redirect/file:FatezeroNovelCover.jpg",
       "releaseStatus": "completed"
     },
     {
