@@ -9817,6 +9817,580 @@
       ],
       "posterUrl": "https://cdn.ixbt.site/ixbt-data/universal_publication/369148/g6wka-gbwaecflo-1-6929aff3821e0.jpg",
       "releaseStatus": "completed"
+    },
+    {
+      "id": "mashle-magic-and-muscles",
+      "title": "MASHLE: Magic and Muscles",
+      "kind": "anime",
+      "searchTerms": [
+        "MASHLE: Magic and Muscles",
+        "Mashle"
+      ],
+      "meta": "Anime Series",
+      "episodes": 25,
+      "emoji": "✦",
+      "tone": "green",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://mashle.pw/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "mashle-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://cdn.myanimelist.net/images/anime/1155/138578.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://mashle.pw/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "mashle-special-1",
+          "title": "Special: The Mysterious Letter",
+          "episodeCount": 1,
+          "episodeStart": 13,
+          "posterUrl": "https://cdn.myanimelist.net/images/anime/1155/138578.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://mashle.pw/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "mashle-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 14,
+          "posterUrl": "https://cdn.myanimelist.net/images/anime/1155/138578.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://mashle.pw/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "mashle-season-3",
+          "title": "Season 3",
+          "episodeCount": null,
+          "episodeStart": 26,
+          "posterUrl": "https://cdn.myanimelist.net/images/anime/1155/138578.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://mashle.pw/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://mashle.pw/",
+          "fields": [
+            "series_information",
+            "season_3_announcement"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://mashleanime.com/episode/",
+          "fields": [
+            "season_2_episode_range",
+            "season_1_episode_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anitsugi.com/en/articles/mashle-watch-order/",
+          "fields": [
+            "special_episode",
+            "season_episode_counts"
+          ]
+        }
+      ],
+      "description": "Mash Burnedead lives in a world ruled by magic despite being unable to use it, relying on extraordinary physical strength to challenge the magical elite.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1155/138578.jpg",
+      "releaseStatus": "airing"
+    },
+    {
+      "id": "tower-of-god",
+      "title": "Tower of God",
+      "kind": "anime",
+      "searchTerms": [
+        "Tower of God",
+        "Kami no Tou"
+      ],
+      "meta": "Anime Series",
+      "episodes": 39,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://tog-anime.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "tower-of-god-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://cdn.myanimelist.net/images/anime/1702/106229.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://tog-anime.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "tower-of-god-season-2",
+          "title": "Season 2",
+          "episodeCount": 26,
+          "episodeStart": 14,
+          "posterUrl": "https://cdn.myanimelist.net/images/anime/1702/106229.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://tog-anime.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://tog-anime.com/",
+          "fields": [
+            "series_information",
+            "season_2_release_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://thetvdb.com/series/tower-of-god",
+          "fields": [
+            "season_episode_counts"
+          ]
+        }
+      ],
+      "description": "A boy named Bam enters a mysterious Tower in search of Rachel, facing dangerous tests and forming alliances with other climbers.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Mystery"
+      ],
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1702/106229.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "the-eminence-in-shadow",
+      "title": "The Eminence in Shadow",
+      "kind": "anime",
+      "searchTerms": [
+        "The Eminence in Shadow",
+        "Kage no Jitsuryokusha ni Naritakute"
+      ],
+      "meta": "Anime Series",
+      "episodes": 32,
+      "emoji": "✦",
+      "tone": "purple",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://shadow-garden.jp/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "eminence-in-shadow-season-1",
+          "title": "Season 1",
+          "episodeCount": 20,
+          "episodeStart": 1,
+          "posterUrl": "https://cdn.myanimelist.net/images/anime/1091/128729.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://shadow-garden.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "eminence-in-shadow-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 21,
+          "posterUrl": "https://cdn.myanimelist.net/images/anime/1091/128729.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://shadow-garden.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://shadow-garden.jp/",
+          "fields": [
+            "series_information",
+            "franchise_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/news/latest/2026/11/28/the-eminence-in-shadow-lost-echoes-anime-film-may-2027-cast-addition-visual-trailer",
+          "fields": [
+            "season_episode_counts",
+            "movie_announcement"
+          ]
+        }
+      ],
+      "description": "Cid Kagenou is reincarnated in another world and secretly builds a shadow organization, unaware that the imaginary conspiracy he invented is real.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy",
+        "Isekai"
+      ],
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1091/128729.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "erased",
+      "title": "ERASED",
+      "kind": "anime",
+      "searchTerms": [
+        "ERASED",
+        "Boku dake ga Inai Machi"
+      ],
+      "meta": "Anime Series",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://bokumachi-anime.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "erased-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://cdn.myanimelist.net/images/anime/10/77957.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://bokumachi-anime.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://bokumachi-anime.com/",
+          "fields": [
+            "series_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.animefillerlist.com/shows/erased",
+          "fields": [
+            "episode_count",
+            "episode_range"
+          ]
+        }
+      ],
+      "description": "After a strange power sends him back in time, Satoru tries to prevent a series of tragedies and uncover the truth behind a classmate's disappearance.",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Supernatural",
+        "Thriller"
+      ],
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/10/77957.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "the-disastrous-life-of-saiki-k",
+      "title": "The Disastrous Life of Saiki K.",
+      "kind": "anime",
+      "searchTerms": [
+        "The Disastrous Life of Saiki K.",
+        "Saiki Kusuo no Psi Nan",
+        "Saiki K"
+      ],
+      "meta": "Anime Series",
+      "episodes": 56,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.saikikusuo.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "saiki-k-season-1",
+          "title": "Season 1",
+          "episodeCount": 24,
+          "episodeStart": 1,
+          "posterUrl": "https://cdn.myanimelist.net/images/anime/11/80167.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.saikikusuo.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "saiki-k-season-2",
+          "title": "Season 2",
+          "episodeCount": 24,
+          "episodeStart": 25,
+          "posterUrl": "https://cdn.myanimelist.net/images/anime/11/80167.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.saikikusuo.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "saiki-k-conclusion-special",
+          "title": "Conclusion Special",
+          "episodeCount": 2,
+          "episodeStart": 49,
+          "posterUrl": "https://cdn.myanimelist.net/images/anime/11/80167.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.saikikusuo.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "saiki-k-reawakened",
+          "title": "Reawakened",
+          "episodeCount": 6,
+          "episodeStart": 51,
+          "posterUrl": "https://cdn.myanimelist.net/images/anime/11/80167.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.saikikusuo.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/news/latest/2026/4/27/the-disastrous-life-of-saiki-k-anime-10th-anniversary-visual",
+          "fields": [
+            "series_episode_format",
+            "franchise_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.justwatch.com/in/tv-show/the-disastrous-life-of-saiki-k",
+          "fields": [
+            "season_episode_counts"
+          ]
+        }
+      ],
+      "description": "Kusuo Saiki is a psychic high-school student who only wants a quiet, ordinary life, but his eccentric classmates constantly turn that goal into chaos.",
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/11/80167.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "the-ancient-magus-bride",
+      "title": "The Ancient Magus' Bride",
+      "kind": "anime",
+      "searchTerms": [
+        "The Ancient Magus' Bride",
+        "Mahoutsukai no Yome"
+      ],
+      "meta": "Anime Series",
+      "episodes": 54,
+      "emoji": "✦",
+      "tone": "purple",
+      "essential": true,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://mahoyome.jp/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "ancient-magus-bride-those-awaiting-a-star",
+          "title": "Those Awaiting a Star (OVA)",
+          "episodeCount": 3,
+          "episodeStart": 1,
+          "posterUrl": "https://mahoyome.jp/assets/img/common/visual3.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://mahoyome.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "ancient-magus-bride-season-1",
+          "title": "Season 1",
+          "episodeCount": 24,
+          "episodeStart": 4,
+          "posterUrl": "https://mahoyome.jp/assets/img/common/visual3.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://mahoyome.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "ancient-magus-bride-boy-from-west-oad",
+          "title": "The Boy from the West and the Knight of the Blue Storm (OAD)",
+          "episodeCount": 3,
+          "episodeStart": 28,
+          "posterUrl": "https://mahoyome.jp/assets/img/common/visual3.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://mahoyome.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "ancient-magus-bride-season-2",
+          "title": "Season 2",
+          "episodeCount": 24,
+          "episodeStart": 31,
+          "posterUrl": "https://mahoyome.jp/assets/img/common/visual3.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://mahoyome.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://mahoyome.jp/",
+          "fields": [
+            "season_2_information",
+            "series_description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.thetvdb.com/series/the-ancient-magus-bride",
+          "fields": [
+            "season_episode_counts"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.dekuswisdom.com/ancient-magus-bride-watch-order",
+          "fields": [
+            "ova_and_oad_release_order",
+            "episode_counts"
+          ]
+        }
+      ],
+      "description": "Chise Hatori, a young woman with an unusual gift, becomes the apprentice and future bride of Elias Ainsworth, a mysterious magus who introduces her to a hidden world of magic.",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Supernatural"
+      ],
+      "posterUrl": "https://mahoyome.jp/assets/img/common/visual3.jpg",
+      "releaseStatus": "completed"
     }
   ]
 }

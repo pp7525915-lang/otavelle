@@ -12631,6 +12631,59 @@
       "posterUrl": "https://img.onnada.com/2025/0715/1994052142_dd154dcb_AAfyRc.jpg",
       "year": 2026,
       "releaseStatus": "completed"
+    },
+    {
+      "id": "the-eminence-in-shadow-lost-echoes",
+      "title": "The Eminence in Shadow: Lost Echoes",
+      "kind": "movie",
+      "searchTerms": [
+        "The Eminence in Shadow: Lost Echoes",
+        "The Eminence in Shadow movie",
+        "Kage no Jitsuryokusha ni Naritakute! Zankyou-hen"
+      ],
+      "year": 2027,
+      "meta": "Upcoming · May 2027",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "purple",
+      "essential": true,
+      "franchiseId": "the-eminence-in-shadow",
+      "franchiseTitle": "The Eminence in Shadow",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": "Official promotional artwork; reuse permissions not confirmed",
+        "sourceUrl": "https://shadow-garden.jp/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "officially_announced",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://shadow-garden.jp/",
+          "fields": [
+            "movie_title",
+            "story",
+            "official_visual"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/news/latest/2026/11/28/the-eminence-in-shadow-lost-echoes-anime-film-may-2027-cast-addition-visual-trailer",
+          "fields": [
+            "release_window"
+          ]
+        }
+      ],
+      "description": "The first theatrical film in The Eminence in Shadow franchise. After a mysterious gate opens, Shadow and Beta arrive in a devastated version of modern Japan. Officially scheduled for a May 2027 Japanese premiere.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy"
+      ],
+      "posterUrl": "https://shadow-garden.jp/assets/img/common/visual/movie_visual_m1.jpg",
+      "releaseStatus": "upcoming"
     }
   ]
 }
