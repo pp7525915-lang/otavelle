@@ -9827,7 +9827,7 @@
         "Mashle"
       ],
       "meta": "Anime Series",
-      "episodes": 25,
+      "episodes": 24,
       "emoji": "✦",
       "tone": "green",
       "essential": true,
@@ -9856,25 +9856,10 @@
           "releaseStatus": "completed"
         },
         {
-          "id": "mashle-special-1",
-          "title": "Special: The Mysterious Letter",
-          "episodeCount": 1,
-          "episodeStart": 13,
-          "posterUrl": "https://mashleanime.com/1st/teaser/img/add/01.jpg",
-          "artwork": {
-            "status": "third_party_poster_reference",
-            "creator": null,
-            "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://mashle.pw/",
-            "permissionEvidence": null
-          },
-          "releaseStatus": "completed"
-        },
-        {
           "id": "mashle-season-2",
           "title": "Season 2",
           "episodeCount": 12,
-          "episodeStart": 14,
+          "episodeStart": 13,
           "posterUrl": "https://mashleanime.com/1st/teaser/img/add/01.jpg",
           "artwork": {
             "status": "third_party_poster_reference",
@@ -9889,7 +9874,7 @@
           "id": "mashle-season-3",
           "title": "Season 3",
           "episodeCount": null,
-          "episodeStart": 26,
+          "episodeStart": 25,
           "posterUrl": "https://mashleanime.com/1st/teaser/img/add/01.jpg",
           "artwork": {
             "status": "third_party_poster_reference",
@@ -10174,7 +10159,7 @@
         "Saiki K"
       ],
       "meta": "Anime Series",
-      "episodes": 56,
+      "episodes": 54,
       "emoji": "✦",
       "tone": "pink",
       "essential": true,
@@ -10218,25 +10203,10 @@
           "releaseStatus": "completed"
         },
         {
-          "id": "saiki-k-conclusion-special",
-          "title": "Conclusion Special",
-          "episodeCount": 2,
-          "episodeStart": 49,
-          "posterUrl": "https://cdn.myanimelist.net/images/anime/11/80167.jpg",
-          "artwork": {
-            "status": "third_party_poster_reference",
-            "creator": null,
-            "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://www.saikikusuo.com/",
-            "permissionEvidence": null
-          },
-          "releaseStatus": "completed"
-        },
-        {
           "id": "saiki-k-reawakened",
           "title": "Reawakened",
           "episodeCount": 6,
-          "episodeStart": 51,
+          "episodeStart": 49,
           "posterUrl": "https://cdn.myanimelist.net/images/anime/11/80167.jpg",
           "artwork": {
             "status": "third_party_poster_reference",
@@ -10283,7 +10253,7 @@
         "Mahoutsukai no Yome"
       ],
       "meta": "Anime Series",
-      "episodes": 54,
+      "episodes": 48,
       "emoji": "✦",
       "tone": "purple",
       "essential": true,
@@ -10297,40 +10267,10 @@
       "verificationStatus": "verified",
       "seasons": [
         {
-          "id": "ancient-magus-bride-those-awaiting-a-star",
-          "title": "Those Awaiting a Star (OVA)",
-          "episodeCount": 3,
-          "episodeStart": 1,
-          "posterUrl": "https://mahoyome.jp/assets/img/common/visual3.jpg",
-          "artwork": {
-            "status": "official_site_image_link",
-            "creator": null,
-            "license": null,
-            "sourceUrl": "https://mahoyome.jp/",
-            "permissionEvidence": null
-          },
-          "releaseStatus": "completed"
-        },
-        {
           "id": "ancient-magus-bride-season-1",
           "title": "Season 1",
           "episodeCount": 24,
-          "episodeStart": 4,
-          "posterUrl": "https://mahoyome.jp/assets/img/common/visual3.jpg",
-          "artwork": {
-            "status": "official_site_image_link",
-            "creator": null,
-            "license": null,
-            "sourceUrl": "https://mahoyome.jp/",
-            "permissionEvidence": null
-          },
-          "releaseStatus": "completed"
-        },
-        {
-          "id": "ancient-magus-bride-boy-from-west-oad",
-          "title": "The Boy from the West and the Knight of the Blue Storm (OAD)",
-          "episodeCount": 3,
-          "episodeStart": 28,
+          "episodeStart": 1,
           "posterUrl": "https://mahoyome.jp/assets/img/common/visual3.jpg",
           "artwork": {
             "status": "official_site_image_link",
@@ -10345,7 +10285,7 @@
           "id": "ancient-magus-bride-season-2",
           "title": "Season 2",
           "episodeCount": 24,
-          "episodeStart": 31,
+          "episodeStart": 25,
           "posterUrl": "https://mahoyome.jp/assets/img/common/visual3.jpg",
           "artwork": {
             "status": "official_site_image_link",
@@ -10389,6 +10329,293 @@
         "Romance",
         "Supernatural"
       ],
+      "posterUrl": "https://mahoyome.jp/assets/img/common/visual3.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "mashle-the-mysterious-letter-special",
+      "title": "MASHLE: The Mysterious Letter (Special)",
+      "kind": "anime",
+      "searchTerms": [
+        "MASHLE: The Mysterious Letter (Special)"
+      ],
+      "meta": "Anime Special",
+      "episodes": 1,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://mashle.pw/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "mashle-the-mysterious-letter-special-episodes",
+          "title": "Special Episodes",
+          "episodeCount": 1,
+          "episodeStart": 1,
+          "posterUrl": "https://cdn.myanimelist.net/images/anime/1155/138578.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://mashle.pw/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://mashle.pw/",
+          "fields": [
+            "series_information",
+            "season_3_announcement"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://mashleanime.com/episode/",
+          "fields": [
+            "season_2_episode_range",
+            "season_1_episode_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anitsugi.com/en/articles/mashle-watch-order/",
+          "fields": [
+            "special_episode",
+            "season_episode_counts"
+          ]
+        }
+      ],
+      "description": "A standalone special episode featuring a mysterious letter in the MASHLE world.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
+      "parentAnimeId": "mashle-magic-and-muscles",
+      "relationType": "Special",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1155/138578.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "saiki-k-conclusion-special",
+      "title": "The Disastrous Life of Saiki K.: Conclusion (Special)",
+      "kind": "anime",
+      "searchTerms": [
+        "The Disastrous Life of Saiki K.: Conclusion (Special)"
+      ],
+      "meta": "Anime Special",
+      "episodes": 2,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.saikikusuo.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "saiki-k-conclusion-special-episodes",
+          "title": "Special Episodes",
+          "episodeCount": 2,
+          "episodeStart": 1,
+          "posterUrl": "https://cdn.myanimelist.net/images/anime/11/80167.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.saikikusuo.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/news/latest/2026/4/27/the-disastrous-life-of-saiki-k-anime-10th-anniversary-visual",
+          "fields": [
+            "series_episode_format",
+            "franchise_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.justwatch.com/in/tv-show/the-disastrous-life-of-saiki-k",
+          "fields": [
+            "season_episode_counts"
+          ]
+        }
+      ],
+      "description": "The two-part conclusion special for The Disastrous Life of Saiki K.",
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "parentAnimeId": "the-disastrous-life-of-saiki-k",
+      "relationType": "Special",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/11/80167.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "ancient-magus-bride-those-awaiting-a-star-ova",
+      "title": "The Ancient Magus' Bride: Those Awaiting a Star (OVA)",
+      "kind": "anime",
+      "searchTerms": [
+        "The Ancient Magus' Bride: Those Awaiting a Star (OVA)"
+      ],
+      "meta": "Anime OVA",
+      "episodes": 3,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://mahoyome.jp/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "ancient-magus-bride-those-awaiting-a-star-ova-episodes",
+          "title": "Special Episodes",
+          "episodeCount": 3,
+          "episodeStart": 1,
+          "posterUrl": "https://mahoyome.jp/assets/img/common/visual3.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://mahoyome.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://mahoyome.jp/",
+          "fields": [
+            "season_2_information",
+            "series_description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.thetvdb.com/series/the-ancient-magus-bride",
+          "fields": [
+            "season_episode_counts"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.dekuswisdom.com/ancient-magus-bride-watch-order",
+          "fields": [
+            "ova_and_oad_release_order",
+            "episode_counts"
+          ]
+        }
+      ],
+      "description": "Three OVA episodes that tell a side story from The Ancient Magus' Bride.",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Supernatural"
+      ],
+      "parentAnimeId": "the-ancient-magus-bride",
+      "relationType": "OVA",
+      "posterUrl": "https://mahoyome.jp/assets/img/common/visual3.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "ancient-magus-bride-boy-from-west-oad",
+      "title": "The Ancient Magus' Bride: The Boy from the West and the Knight of the Blue Storm (OAD)",
+      "kind": "anime",
+      "searchTerms": [
+        "The Ancient Magus' Bride: The Boy from the West and the Knight of the Blue Storm (OAD)"
+      ],
+      "meta": "Anime OAD",
+      "episodes": 3,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://mahoyome.jp/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "ancient-magus-bride-boy-from-west-oad-episodes",
+          "title": "Special Episodes",
+          "episodeCount": 3,
+          "episodeStart": 1,
+          "posterUrl": "https://mahoyome.jp/assets/img/common/visual3.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://mahoyome.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://mahoyome.jp/",
+          "fields": [
+            "season_2_information",
+            "series_description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.thetvdb.com/series/the-ancient-magus-bride",
+          "fields": [
+            "season_episode_counts"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.dekuswisdom.com/ancient-magus-bride-watch-order",
+          "fields": [
+            "ova_and_oad_release_order",
+            "episode_counts"
+          ]
+        }
+      ],
+      "description": "Three OAD episodes following a side story in The Ancient Magus' Bride.",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Supernatural"
+      ],
+      "parentAnimeId": "the-ancient-magus-bride",
+      "relationType": "OAD",
       "posterUrl": "https://mahoyome.jp/assets/img/common/visual3.jpg",
       "releaseStatus": "completed"
     }
