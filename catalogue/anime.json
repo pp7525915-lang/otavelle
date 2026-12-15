@@ -8743,7 +8743,9 @@
         "Fantasy"
       ],
       "posterUrl": "https://konosuba.com/3rd/news/img/20240221/01.jpg",
-      "releaseStatus": "completed"
+      "releaseStatus": "completed",
+      "parentAnimeId": "konosuba",
+      "relationType": "Spin-off"
     },
     {
       "id": "konosuba-ovas",
@@ -8800,7 +8802,9 @@
         "Fantasy"
       ],
       "posterUrl": "https://konosuba.com/3rd/news/img/20240221/01.jpg",
-      "releaseStatus": "completed"
+      "releaseStatus": "completed",
+      "parentAnimeId": "konosuba",
+      "relationType": "OVA"
     },
     {
       "id": "konosuba-bonus-stage",
@@ -8857,7 +8861,9 @@
         "Fantasy"
       ],
       "posterUrl": "https://konosuba.com/3rd/news/img/20240221/01.jpg",
-      "releaseStatus": "completed"
+      "releaseStatus": "completed",
+      "parentAnimeId": "konosuba",
+      "relationType": "Special"
     },
     {
       "id": "that-time-i-got-reincarnated-as-a-slime",
@@ -9031,7 +9037,9 @@
         "Slice of Life"
       ],
       "posterUrl": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/anime/tensura-portal-anime-tensura/assets/images/kv_4_3.jpg?v=1",
-      "releaseStatus": "completed"
+      "releaseStatus": "completed",
+      "parentAnimeId": "that-time-i-got-reincarnated-as-a-slime",
+      "relationType": "Spin-off"
     },
     {
       "id": "slime-oad",
@@ -9088,7 +9096,9 @@
         "Fantasy"
       ],
       "posterUrl": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/anime/tensura-portal-anime-tensura/assets/images/kv_4_3.jpg?v=1",
-      "releaseStatus": "completed"
+      "releaseStatus": "completed",
+      "parentAnimeId": "that-time-i-got-reincarnated-as-a-slime",
+      "relationType": "OAD"
     },
     {
       "id": "slime-visions-of-coleus",
@@ -9145,7 +9155,9 @@
         "Fantasy"
       ],
       "posterUrl": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit%3Dcontain%2Cformat%3Dauto%2Cquality%3D85%2Cwidth%3D480%2Cheight%3D720/catalog/crunchyroll/40ebbdc57fd8be315eda776a5e934aeb.png",
-      "releaseStatus": "completed"
+      "releaseStatus": "completed",
+      "parentAnimeId": "that-time-i-got-reincarnated-as-a-slime",
+      "relationType": "Spin-off"
     },
     {
       "id": "slime-clayman-revenge",
@@ -9200,7 +9212,9 @@
         "Fantasy"
       ],
       "posterUrl": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/anime/tensura-portal-anime-tensura/assets/images/kv_4_3.jpg?v=1",
-      "releaseStatus": "upcoming"
+      "releaseStatus": "upcoming",
+      "parentAnimeId": "that-time-i-got-reincarnated-as-a-slime",
+      "relationType": "Spin-off"
     },
     {
       "id": "fire-force-mini-anime",
@@ -9254,7 +9268,9 @@
         "Comedy"
       ],
       "posterUrl": "https://images.justwatch.com/poster/199469881/s718/season-1.jpg",
-      "releaseStatus": "completed"
+      "releaseStatus": "completed",
+      "parentAnimeId": "fire-force",
+      "relationType": "Shorts"
     },
     {
       "id": "classroom-of-the-elite-special",
@@ -9309,7 +9325,9 @@
         "School"
       ],
       "posterUrl": "https://resizing.flixster.com/2DJsnfIxP1xbkfTjUZlq2x30TrM%3D/68x102/v2/https%3A/resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p14357564_b_v8_aa.jpg",
-      "releaseStatus": "completed"
+      "releaseStatus": "completed",
+      "parentAnimeId": "classroom-of-the-elite",
+      "relationType": "Special"
     }
   ]
 }
