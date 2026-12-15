@@ -8413,7 +8413,7 @@
         "status": "third_party_poster_reference",
         "creator": null,
         "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://fireforce-anime.jp/",
+        "sourceUrl": "https://www.themoviedb.org/tv/88046/images/posters",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -8500,7 +8500,7 @@
         "status": "third_party_poster_reference",
         "creator": null,
         "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://www.rottentomatoes.com/tv/classroom_of_the_elite/s01",
+        "sourceUrl": "https://watch.plex.tv/show/classroom-of-the-elite",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -8515,7 +8515,7 @@
             "status": "third_party_poster_reference",
             "creator": null,
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://www.rottentomatoes.com/tv/classroom_of_the_elite/s01",
+            "sourceUrl": "https://watch.plex.tv/show/classroom-of-the-elite",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -8525,12 +8525,12 @@
           "title": "Season 2",
           "episodeCount": 13,
           "episodeStart": 13,
-          "posterUrl": "https://resizing.flixster.com/2DJsnfIxP1xbkfTjUZlq2x30TrM%3D/68x102/v2/https%3A/resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p14357564_b_v8_aa.jpg",
+          "posterUrl": "https://image.tmdb.org/t/p/original/lLD9Xg5bASKrUAp7bLCm7s8WbKW.jpg",
           "artwork": {
             "status": "third_party_poster_reference",
             "creator": null,
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://www.rottentomatoes.com/tv/classroom_of_the_elite/s01",
+            "sourceUrl": "https://watch.plex.tv/show/classroom-of-the-elite/season/2",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -8540,12 +8540,12 @@
           "title": "Season 3",
           "episodeCount": 13,
           "episodeStart": 26,
-          "posterUrl": "https://www.crank-in.net/img/db/232117154118498_1200.jpg",
+          "posterUrl": "https://image.tmdb.org/t/p/original/wyATdDDS7T6hMwtI7AnMMjVwsGA.jpg",
           "artwork": {
             "status": "third_party_poster_reference",
             "creator": null,
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://www.crank-in.net/animation/winter2024/798",
+            "sourceUrl": "https://watch.plex.tv/show/classroom-of-the-elite/season/3",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -8555,12 +8555,12 @@
           "title": "Season 4: Second Year, First Semester",
           "episodeCount": 16,
           "episodeStart": 39,
-          "posterUrl": "https://www.manga-news.com/public/images/news/classroom-of-the-elite-saison-4-visuel-2.webp",
+          "posterUrl": "https://image.tmdb.org/t/p/original/dw0NOXvhRBYk8NNmZrFEOo4UdPf.jpg",
           "artwork": {
             "status": "third_party_poster_reference",
             "creator": null,
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://kadokawa-anime.com/titles/entry-180.html",
+            "sourceUrl": "https://watch.plex.tv/show/classroom-of-the-elite/season/4",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -8704,7 +8704,7 @@
         "status": "third_party_poster_reference",
         "creator": null,
         "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://konosuba.com/3rd/",
+        "sourceUrl": "https://anmosugoi.com/konosuba-megumin-visual-explendor/",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -8719,7 +8719,7 @@
             "status": "third_party_poster_reference",
             "creator": null,
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://konosuba.com/3rd/",
+            "sourceUrl": "https://anmosugoi.com/konosuba-megumin-visual-explendor/",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -8998,7 +8998,7 @@
         "status": "third_party_poster_reference",
         "creator": null,
         "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://www.ten-sura.com/anime/tensura",
+        "sourceUrl": "https://www.crunchyroll.com/pt-pt/news/features/2021/5/19/resenha-the-slime-diaries-a-calmaria-antes-da-tempestade",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -9013,7 +9013,7 @@
             "status": "third_party_poster_reference",
             "creator": null,
             "license": "Related franchise poster; usage rights not verified",
-            "sourceUrl": "https://www.ten-sura.com/anime/tensura",
+            "sourceUrl": "https://www.crunchyroll.com/pt-pt/news/features/2021/5/19/resenha-the-slime-diaries-a-calmaria-antes-da-tempestade",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -9233,7 +9233,7 @@
         "status": "third_party_poster_reference",
         "creator": null,
         "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://licensing.kodansha.com/title/fire-force/",
+        "sourceUrl": "https://www.themoviedb.org/tv/88046/images/posters",
         "permissionEvidence": null
       },
       "verificationStatus": "partially_verified",
@@ -9288,7 +9288,7 @@
         "status": "third_party_poster_reference",
         "creator": null,
         "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://you-zitsu.com/",
+        "sourceUrl": "https://watch.plex.tv/show/classroom-of-the-elite",
         "permissionEvidence": null
       },
       "verificationStatus": "partially_verified",
