@@ -410,3 +410,16 @@
 .install-app-button[hidden]{display:none!important}
 @media(max-width:700px){.topbar-actions{gap:7px}.install-app-button{padding:9px 10px;font-size:10px}.profile-chip{padding:9px 10px}}
 @media(max-width:420px){.topbar-actions{flex-wrap:wrap}.install-app-button{padding:8px 9px}}
+
+/* Anime-inspired portrait avatar selector */
+#account-view .account-avatar{overflow:hidden;padding:0;background:#17142a}
+#account-view .account-avatar img{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.profile-icon-options{grid-template-columns:repeat(auto-fill,minmax(82px,1fr))!important;gap:9px}
+.profile-icon-options .avatar-option{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;min-height:104px;padding:9px 5px;border:1px solid #403654;border-radius:12px;background:#171528;cursor:pointer}
+.profile-icon-options .avatar-option img{width:58px;height:58px;object-fit:cover;border-radius:13px;border:1px solid #ffffff30}
+.profile-icon-options .avatar-option small{max-width:100%;color:#c9bfdc;font-size:9px;text-align:center;line-height:1.25}
+.profile-icon-options .avatar-option:has(input:checked){border-color:#b49aff;background:#7657bd35;box-shadow:0 0 0 2px #9b7bff22}
+.profile-icon-options .avatar-option input{position:absolute;width:1px;height:1px;opacity:0}
+.profile-icon-options .avatar-option:focus-within{outline:2px solid #9b7bff;outline-offset:2px}
+.profile-icon-options .founder-avatar-option[hidden]{display:none!important}
+@media(max-width:700px){.profile-icon-options{grid-template-columns:repeat(3,minmax(0,1fr))!important}.profile-icon-options .avatar-option{min-height:98px}}
