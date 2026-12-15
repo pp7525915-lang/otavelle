@@ -1,1 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="luffy inspired anime avatar"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#bd553d"/><stop offset="1" stop-color="#111321"/></linearGradient><linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f1c6a5"/><stop offset="1" stop-color="#c98f7d"/></linearGradient><linearGradient id="cloth" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#60352b"/><stop offset="1" stop-color="#171a29"/></linearGradient></defs><rect width="160" height="160" rx="27" fill="url(#bg)"/><circle cx="80" cy="76" r="66" fill="none" stroke="#f2cf79" stroke-opacity=".45" stroke-width="1.5"/><path d="M9 160Q17 112 80 109Q143 112 151 160Z" fill="url(#cloth)"/><path d="M56 111l24 22 24-22-8 49H64Z" fill="#f2cf79" opacity=".8"/><path d="M43 63Q42 37 80 34Q118 37 117 63L110 111Q80 133 50 111Z" fill="url(#skin)" stroke="#49343a" stroke-width="1.2"/><path d="M25 43Q80 23 135 43L130 54Q80 39 30 54Z" fill="#e6a63d" stroke="#292631" stroke-width="2" stroke-linejoin="round"/><path d="M28 82Q13 44 37 22L32 8 58 20 73 4 86 20 111 9 107 31Q145 38 131 88L116 67 104 78 90 56 77 71 62 54 47 79Z" fill="#e6a63d" stroke="#292631" stroke-width="2.5" stroke-linejoin="round"/><path d='M29 44Q80 27 131 44' stroke='#f2cf79' stroke-width='5' fill='none'/><path d='M45 30Q80 8 115 30L110 42Q80 28 50 42Z' fill='#c9443f' stroke='#5b2b25' stroke-width='3'/><path d="M48 78q12-8 24 0M88 78q12-8 24 0" stroke="#49343a" stroke-width="2.5" fill="none" stroke-linecap="round"/><ellipse cx="62" cy="84" rx="6" ry="7" fill="#382b32"/><ellipse cx="98" cy="84" rx="6" ry="7" fill="#382b32"/><circle cx="64" cy="82" r="2" fill="#fff"/><circle cx="100" cy="82" r="2" fill="#fff"/><path d="M79 88l-2 8 5 1M70 103q10 6 20 0" fill="none" stroke="#9d5d5b" stroke-width="2" stroke-linecap="round"/><path d="M58 119Q80 128 102 119" stroke="#fff" stroke-opacity=".35" stroke-width="2" fill="none"/><text x="80" y="153" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" font-weight="700" letter-spacing="1" fill="#fff">LUFFY</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Monkey D. Luffy avatar">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#351c2b"/><stop offset=".58" stop-color="#8b3e32"/><stop offset="1" stop-color="#171d2c"/></linearGradient>
+    <linearGradient id="skin" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#ffd8b5"/><stop offset="1" stop-color="#d99578"/></linearGradient>
+    <linearGradient id="straw" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe18a"/><stop offset="1" stop-color="#d99b37"/></linearGradient>
+    <linearGradient id="vest" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e84d42"/><stop offset="1" stop-color="#9d252c"/></linearGradient>
+    <clipPath id="round"><rect width="160" height="160" rx="28"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="160" height="160" fill="url(#bg)"/>
+    <circle cx="80" cy="78" r="67" fill="none" stroke="#f6d58b" stroke-opacity=".38" stroke-width="1.4"/>
+    <path d="M7 166Q13 117 48 111L80 126 112 111Q147 117 153 166Z" fill="#20283a"/>
+    <path d="M38 160Q42 123 55 112L80 135 105 112Q120 124 123 160Z" fill="url(#vest)" stroke="#65252c" stroke-width="2"/>
+    <path d="M67 117L80 137 93 117 99 160H61Z" fill="#f4d6ae"/>
+    <path d="M48 62Q49 39 80 37Q111 39 112 62L108 108Q80 128 52 108Z" fill="url(#skin)" stroke="#633d38" stroke-width="1.4"/>
+    <!-- hair silhouette and unmistakable messy black spikes -->
+    <path d="M42 68Q27 54 35 37L22 29 43 27 39 10 59 25 70 5 82 24 101 9 99 29 123 24 113 43Q126 55 117 72L108 61 99 72 91 57 80 69 68 56 58 73 50 61Z" fill="#171820" stroke="#090d16" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M47 52Q80 40 113 52" fill="none" stroke="#30313a" stroke-width="2" opacity=".7"/>
+    <!-- straw hat: broad brim, crown, red band -->
+    <path d="M17 48Q80 28 143 48Q139 58 128 61Q80 48 32 61Q21 58 17 48Z" fill="url(#straw)" stroke="#5b3928" stroke-width="2.6"/>
+    <path d="M49 27Q80 15 111 27L119 49Q80 43 41 49Z" fill="url(#straw)" stroke="#5b3928" stroke-width="2.5"/>
+    <path d="M43 39Q80 31 117 39L119 48Q80 42 41 48Z" fill="#c83d35" stroke="#702b2a" stroke-width="2"/>
+    <path d="M23 50Q80 34 137 50" fill="none" stroke="#fff0b7" stroke-width="2" opacity=".65"/>
+    <!-- face and expression -->
+    <path d="M57 82Q67 76 75 82M86 82Q95 76 104 82" fill="none" stroke="#382b2b" stroke-width="2.8" stroke-linecap="round"/>
+    <ellipse cx="66" cy="88" rx="4.4" ry="5.5" fill="#211e24"/>
+    <ellipse cx="95" cy="88" rx="4.4" ry="5.5" fill="#211e24"/>
+    <circle cx="67.5" cy="86.5" r="1.5" fill="#fff"/>
+    <circle cx="96.5" cy="86.5" r="1.5" fill="#fff"/>
+    <path d="M80 90L77 98 82 99" fill="none" stroke="#a86456" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M68 106Q80 115 93 106" fill="none" stroke="#7f3437" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- signature scar under left eye -->
+    <path d="M54 96L66 100" stroke="#a53b3a" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M56 94L65 98" stroke="#f0a18a" stroke-width="1" stroke-linecap="round"/>
+    <path d="M80 125Q80 136 80 143" stroke="#f7d68a" stroke-opacity=".55" stroke-width="1.5"/>
+    <text x="80" y="153" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" font-weight="800" letter-spacing="2" fill="#ffe2a0">LUFFY</text>
+  </g>
+</svg>
