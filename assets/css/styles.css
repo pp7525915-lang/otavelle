@@ -425,22 +425,3 @@
 @media(max-width:700px){.profile-icon-options{grid-template-columns:repeat(3,minmax(0,1fr))!important}.profile-icon-options .avatar-option{min-height:98px}}
 
 
-/* Otavelle profile avatar picker — circular, mobile-first preview */
-#account-view .account-avatar{border-radius:50%;border:2px solid #c9a65a;box-shadow:0 0 0 4px #a879ff22,0 0 24px #8b5cf655;background:#151126}
-#account-view .account-avatar img{border-radius:50%;}
-.avatar-selection-preview{display:flex;align-items:center;gap:13px;margin:14px 0 13px;padding:12px;border:1px solid #66502f;border-radius:14px;background:linear-gradient(120deg,#211a31,#141322 72%);box-shadow:inset 0 1px #ffffff0b}
-.avatar-selection-preview>img{width:68px;height:68px;flex:0 0 68px;object-fit:cover;border-radius:50%;border:2px solid #c9a65a;box-shadow:0 0 0 3px #8b5cf633}
-.avatar-selection-preview>div{display:grid;gap:3px;text-align:left}
-.avatar-selection-preview>div>span{color:#c7a65f;font-size:8px;font-weight:900;letter-spacing:1.5px}
-.avatar-selection-preview>div>strong{color:#f5efff;font:700 15px Manrope,sans-serif}
-.avatar-selection-preview>div>small{color:#a99fba;font-size:10px}
-#account-view .profile-icon-options{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:10px}
-#account-view .profile-icon-options .avatar-option{min-width:0;min-height:94px;gap:6px;padding:9px 4px;border:1px solid #39314d;border-radius:13px;background:linear-gradient(155deg,#211b33,#151322);transition:border-color .18s,background .18s,transform .18s,box-shadow .18s}
-#account-view .profile-icon-options .avatar-option img{width:60px;height:60px;max-width:100%;object-fit:cover;border-radius:50%;border:1.5px solid #8f75bd;background:#100e1b;transition:border-color .18s,box-shadow .18s}
-#account-view .profile-icon-options .avatar-option small{color:#cfc5e0;font-size:9px;font-weight:700;line-height:1.25}
-#account-view .profile-icon-options .avatar-option:has(input:checked){border-color:#d1ad65;background:linear-gradient(155deg,#382b45,#211a32);box-shadow:0 0 0 2px #c9a65a2b,0 7px 18px #09061166;transform:translateY(-2px)}
-#account-view .profile-icon-options .avatar-option:has(input:checked) img{border-color:#e4c57e;box-shadow:0 0 0 3px #a879ff3b,0 0 18px #a879ff55}
-#account-view .profile-icon-options .avatar-option:focus-within{outline:2px solid #d7b96f;outline-offset:3px}
-@media(max-width:700px){#account-view .profile-icon-options{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:8px}#account-view .profile-icon-options .avatar-option{min-height:88px;padding:8px 3px}#account-view .profile-icon-options .avatar-option img{width:56px;height:56px}}
-@media(max-width:360px){#account-view .profile-icon-options{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
-@media(prefers-reduced-motion:reduce){#account-view .profile-icon-options .avatar-option,#account-view .profile-icon-options .avatar-option img{transition:none}}
