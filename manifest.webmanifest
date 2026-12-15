@@ -1,0 +1,33 @@
+{
+  "id": "./",
+  "name": "Otavelle — Your Journey, Your Worlds, Your Story",
+  "short_name": "Otavelle",
+  "description": "Track the anime and anime movies you've watched and follow your personal journey.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0a18",
+  "theme_color": "#0b0a18",
+  "icons": [
+    {
+      "src": "./assets/icons/otavelle-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icons/otavelle-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icons/otavelle-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
