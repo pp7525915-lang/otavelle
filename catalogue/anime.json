@@ -8396,6 +8396,796 @@
       ],
       "posterUrl": "https://images.justwatch.com/poster/201749396/s718/season-1.jpg",
       "releaseStatus": "completed"
+    },
+    {
+      "id": "fire-force",
+      "title": "Fire Force",
+      "kind": "anime",
+      "searchTerms": [
+        "Fire Force"
+      ],
+      "meta": "Anime Series",
+      "episodes": 73,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://fireforce-anime.jp/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "fire-force-season-1",
+          "title": "Season 1",
+          "episodeCount": 24,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/199469881/s718/season-1.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.justwatch.com/in/tv-show/fire-force/season-1",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "fire-force-season-2",
+          "title": "Season 2",
+          "episodeCount": 24,
+          "episodeStart": 25,
+          "posterUrl": null,
+          "artwork": {
+            "status": "not_available",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://fireforce-anime.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "fire-force-season-3",
+          "title": "Season 3",
+          "episodeCount": 25,
+          "episodeStart": 49,
+          "posterUrl": null,
+          "artwork": {
+            "status": "not_available",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://fireforce-anime.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://fireforce-anime.jp/",
+          "fields": [
+            "series_information",
+            "season_episode_counts",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "Shinra Kusakabe joins Special Fire Force Company 8 to fight human beings transformed into Infernals and uncover the cause of spontaneous human combustion.",
+      "genres": [
+        "Action",
+        "Dark Fantasy",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://images.justwatch.com/poster/199469881/s718/season-1.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "classroom-of-the-elite",
+      "title": "Classroom of the Elite",
+      "kind": "anime",
+      "searchTerms": [
+        "Classroom of the Elite"
+      ],
+      "meta": "Anime Series",
+      "episodes": 54,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://you-zitsu.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "classroom-of-the-elite-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": null,
+          "artwork": {
+            "status": "not_available",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://you-zitsu.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "classroom-of-the-elite-season-2",
+          "title": "Season 2",
+          "episodeCount": 13,
+          "episodeStart": 13,
+          "posterUrl": null,
+          "artwork": {
+            "status": "not_available",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://you-zitsu.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "classroom-of-the-elite-season-3",
+          "title": "Season 3",
+          "episodeCount": 13,
+          "episodeStart": 26,
+          "posterUrl": "https://www.crank-in.net/img/db/232117154118498_1200.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.crank-in.net/animation/winter2024/798",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "classroom-of-the-elite-season-4",
+          "title": "Season 4: Second Year, First Semester",
+          "episodeCount": 16,
+          "episodeStart": 39,
+          "posterUrl": "https://www.manga-news.com/public/images/news/classroom-of-the-elite-saison-4-visuel-2.webp",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://kadokawa-anime.com/titles/entry-180.html",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://you-zitsu.com/",
+          "fields": [
+            "series_information",
+            "season_episode_counts",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "At an elite school governed by a strict points system, Kiyotaka Ayanokoji and his classmates compete through demanding exams and shifting alliances.",
+      "genres": [
+        "Drama",
+        "Psychological",
+        "School"
+      ],
+      "posterUrl": "https://www.manga-news.com/public/images/news/classroom-of-the-elite-saison-4-visuel-2.webp",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "konosuba",
+      "title": "KonoSuba: God's Blessing on This Wonderful World!",
+      "kind": "anime",
+      "searchTerms": [
+        "KonoSuba: God's Blessing on This Wonderful World!"
+      ],
+      "meta": "Anime Series",
+      "episodes": 31,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "not_available",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://konosuba.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "konosuba-season-1",
+          "title": "Season 1",
+          "episodeCount": 10,
+          "episodeStart": 1,
+          "posterUrl": null,
+          "artwork": {
+            "status": "not_available",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://konosuba.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "konosuba-season-2",
+          "title": "Season 2",
+          "episodeCount": 10,
+          "episodeStart": 11,
+          "posterUrl": null,
+          "artwork": {
+            "status": "not_available",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://konosuba.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "konosuba-season-3",
+          "title": "Season 3",
+          "episodeCount": 11,
+          "episodeStart": 21,
+          "posterUrl": null,
+          "artwork": {
+            "status": "not_available",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://konosuba.com/3rd/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://konosuba.com/",
+          "fields": [
+            "series_information",
+            "season_episode_counts",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "Kazuma is reincarnated in a fantasy world and forms an unpredictable adventuring party with the goddess Aqua, wizard Megumin and knight Darkness.",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "posterUrl": null,
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "konosuba-an-explosion-on-this-wonderful-world",
+      "title": "KonoSuba: An Explosion on This Wonderful World!",
+      "kind": "anime",
+      "searchTerms": [
+        "KonoSuba: An Explosion on This Wonderful World!"
+      ],
+      "meta": "Anime Series",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "not_available",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://konosuba.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "konosuba-explosion-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": null,
+          "artwork": {
+            "status": "not_available",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://konosuba.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://konosuba.com/",
+          "fields": [
+            "series_information",
+            "season_episode_counts",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "A prequel spin-off follows Megumin and her journey to master explosion magic before she meets Kazuma's party.",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "posterUrl": null,
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "konosuba-ovas",
+      "title": "KonoSuba OVAs",
+      "kind": "anime",
+      "searchTerms": [
+        "KonoSuba OVAs"
+      ],
+      "meta": "Anime Series",
+      "episodes": 2,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "not_available",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://konosuba.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "konosuba-ovas",
+          "title": "OVA Episodes",
+          "episodeCount": 2,
+          "episodeStart": 1,
+          "posterUrl": null,
+          "artwork": {
+            "status": "not_available",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://konosuba.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://konosuba.com/",
+          "fields": [
+            "series_information",
+            "season_episode_counts",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "Two original video animation episodes accompany the first two seasons of KonoSuba.",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "posterUrl": null,
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "konosuba-bonus-stage",
+      "title": "KonoSuba 3: Bonus Stage",
+      "kind": "anime",
+      "searchTerms": [
+        "KonoSuba 3: Bonus Stage"
+      ],
+      "meta": "Anime Series",
+      "episodes": 2,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "not_available",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://konosuba.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "konosuba-bonus-stage-ova",
+          "title": "Bonus Stage",
+          "episodeCount": 2,
+          "episodeStart": 1,
+          "posterUrl": null,
+          "artwork": {
+            "status": "not_available",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://konosuba.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://konosuba.com/",
+          "fields": [
+            "series_information",
+            "season_episode_counts",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "Two additional untelevised OVA episodes featuring new adventures with Kazuma and his party.",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "posterUrl": null,
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "that-time-i-got-reincarnated-as-a-slime",
+      "title": "That Time I Got Reincarnated as a Slime",
+      "kind": "anime",
+      "searchTerms": [
+        "That Time I Got Reincarnated as a Slime"
+      ],
+      "meta": "Anime Series",
+      "episodes": 96,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.ten-sura.com/anime/tensura",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "slime-season-1",
+          "title": "Season 1",
+          "episodeCount": 24,
+          "episodeStart": 1,
+          "posterUrl": null,
+          "artwork": {
+            "status": "not_available",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ten-sura.com/anime/tensura",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "slime-season-2-part-1",
+          "title": "Season 2 Part 1",
+          "episodeCount": 12,
+          "episodeStart": 25,
+          "posterUrl": null,
+          "artwork": {
+            "status": "not_available",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ten-sura.com/anime/tensura",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "slime-season-2-part-2",
+          "title": "Season 2 Part 2",
+          "episodeCount": 12,
+          "episodeStart": 37,
+          "posterUrl": null,
+          "artwork": {
+            "status": "not_available",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ten-sura.com/anime/tensura",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "slime-season-3",
+          "title": "Season 3",
+          "episodeCount": 24,
+          "episodeStart": 49,
+          "posterUrl": null,
+          "artwork": {
+            "status": "not_available",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ten-sura.com/anime/tensura",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "slime-season-4",
+          "title": "Season 4 (Cours 1–2 aired)",
+          "episodeCount": 24,
+          "episodeStart": 73,
+          "posterUrl": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/anime/tensura-portal-anime-tensura/assets/images/kv_4_3.jpg?v=1",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.ten-sura.com/anime/tensura",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "airing"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.ten-sura.com/anime/tensura",
+          "fields": [
+            "series_information",
+            "season_episode_counts",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "After being reincarnated as a slime, Rimuru Tempest builds a nation where monsters and other races can live together.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/anime/tensura-portal-anime-tensura/assets/images/kv_4_3.jpg?v=1",
+      "releaseStatus": "airing"
+    },
+    {
+      "id": "slime-diaries",
+      "title": "The Slime Diaries: That Time I Got Reincarnated as a Slime",
+      "kind": "anime",
+      "searchTerms": [
+        "The Slime Diaries: That Time I Got Reincarnated as a Slime"
+      ],
+      "meta": "Anime Series",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "not_available",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.ten-sura.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "slime-diaries-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": null,
+          "artwork": {
+            "status": "not_available",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ten-sura.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.ten-sura.com/",
+          "fields": [
+            "series_information",
+            "season_episode_counts",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "A light-hearted spin-off following Rimuru and the residents of Tempest through everyday life between major adventures.",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "posterUrl": null,
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "slime-oad",
+      "title": "That Time I Got Reincarnated as a Slime OAD",
+      "kind": "anime",
+      "searchTerms": [
+        "That Time I Got Reincarnated as a Slime OAD"
+      ],
+      "meta": "Anime Series",
+      "episodes": 5,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "not_available",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.ten-sura.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "slime-oad-episodes",
+          "title": "OAD Episodes",
+          "episodeCount": 5,
+          "episodeStart": 1,
+          "posterUrl": null,
+          "artwork": {
+            "status": "not_available",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ten-sura.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.ten-sura.com/",
+          "fields": [
+            "series_information",
+            "season_episode_counts",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "Five original animation episodes featuring additional side stories from the Tensura world.",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "posterUrl": null,
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "slime-visions-of-coleus",
+      "title": "That Time I Got Reincarnated as a Slime: Visions of Coleus",
+      "kind": "anime",
+      "searchTerms": [
+        "That Time I Got Reincarnated as a Slime: Visions of Coleus"
+      ],
+      "meta": "Anime Series",
+      "episodes": 3,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "not_available",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.ten-sura.com/anime/tensura",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "slime-visions-of-coleus-ova",
+          "title": "Visions of Coleus",
+          "episodeCount": 3,
+          "episodeStart": 1,
+          "posterUrl": null,
+          "artwork": {
+            "status": "not_available",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ten-sura.com/anime/tensura",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.ten-sura.com/anime/tensura",
+          "fields": [
+            "series_information",
+            "season_episode_counts",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "Rimuru undertakes a covert mission in the Kingdom of Coleus, where a succession struggle threatens the realm.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": null,
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "slime-clayman-revenge",
+      "title": "That Time I Got Reincarnated as a Slime: Clayman REVENGE",
+      "kind": "anime",
+      "searchTerms": [
+        "That Time I Got Reincarnated as a Slime: Clayman REVENGE"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "not_available",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.ten-sura.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "slime-clayman-revenge-season-1",
+          "title": "Season 1",
+          "episodeCount": null,
+          "episodeStart": null,
+          "posterUrl": null,
+          "artwork": {
+            "status": "not_available",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.ten-sura.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.ten-sura.com/",
+          "fields": [
+            "series_information",
+            "season_episode_counts",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "An announced television spin-off centred on Clayman; episode count and detailed release information have not yet been confirmed.",
+      "genres": [
+        "Fantasy"
+      ],
+      "posterUrl": null,
+      "releaseStatus": "upcoming"
     }
   ]
 }
