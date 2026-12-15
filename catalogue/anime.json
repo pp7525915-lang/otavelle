@@ -8642,11 +8642,11 @@
           "title": "Season 3",
           "episodeCount": 11,
           "episodeStart": 21,
-          "posterUrl": null,
+          "posterUrl": "https://konosuba.com/3rd/news/img/20240221/01.jpg",
           "artwork": {
-            "status": "not_available",
+            "status": "third_party_poster_reference",
             "creator": null,
-            "license": null,
+            "license": "Related franchise poster; usage rights not verified",
             "sourceUrl": "https://konosuba.com/3rd/",
             "permissionEvidence": null
           },
@@ -9002,12 +9002,12 @@
           "title": "Season 1",
           "episodeCount": 12,
           "episodeStart": 1,
-          "posterUrl": null,
+          "posterUrl": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/anime/tensura-portal-anime-tensura/assets/images/kv_4_3.jpg?v=1",
           "artwork": {
-            "status": "not_available",
+            "status": "third_party_poster_reference",
             "creator": null,
-            "license": null,
-            "sourceUrl": "https://www.ten-sura.com/",
+            "license": "Related franchise poster; usage rights not verified",
+            "sourceUrl": "https://www.ten-sura.com/anime/tensura",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -9059,12 +9059,12 @@
           "title": "OAD Episodes",
           "episodeCount": 5,
           "episodeStart": 1,
-          "posterUrl": null,
+          "posterUrl": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/anime/tensura-portal-anime-tensura/assets/images/kv_4_3.jpg?v=1",
           "artwork": {
-            "status": "not_available",
+            "status": "third_party_poster_reference",
             "creator": null,
-            "license": null,
-            "sourceUrl": "https://www.ten-sura.com/",
+            "license": "Related franchise poster; usage rights not verified",
+            "sourceUrl": "https://www.ten-sura.com/anime/tensura",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -9116,11 +9116,11 @@
           "title": "Visions of Coleus",
           "episodeCount": 3,
           "episodeStart": 1,
-          "posterUrl": null,
+          "posterUrl": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit%3Dcontain%2Cformat%3Dauto%2Cquality%3D85%2Cwidth%3D480%2Cheight%3D720/catalog/crunchyroll/40ebbdc57fd8be315eda776a5e934aeb.png",
           "artwork": {
-            "status": "not_available",
+            "status": "third_party_poster_reference",
             "creator": null,
-            "license": null,
+            "license": "Related franchise poster; usage rights not verified",
             "sourceUrl": "https://www.ten-sura.com/anime/tensura",
             "permissionEvidence": null
           },
@@ -9173,12 +9173,12 @@
           "title": "Season 1",
           "episodeCount": null,
           "episodeStart": null,
-          "posterUrl": null,
+          "posterUrl": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/anime/tensura-portal-anime-tensura/assets/images/kv_4_3.jpg?v=1",
           "artwork": {
-            "status": "not_available",
+            "status": "third_party_poster_reference",
             "creator": null,
-            "license": null,
-            "sourceUrl": "https://www.ten-sura.com/",
+            "license": "Related franchise poster; usage rights not verified",
+            "sourceUrl": "https://www.ten-sura.com/anime/tensura",
             "permissionEvidence": null
           },
           "releaseStatus": "upcoming"
@@ -9229,12 +9229,12 @@
           "title": "Mini Anime Shorts",
           "episodeCount": 30,
           "episodeStart": 1,
-          "posterUrl": null,
+          "posterUrl": "https://images.justwatch.com/poster/199469881/s718/season-1.jpg",
           "artwork": {
-            "status": "not_available",
+            "status": "third_party_poster_reference",
             "creator": null,
-            "license": null,
-            "sourceUrl": "https://fireforce-anime.jp/",
+            "license": "Related franchise poster; usage rights not verified",
+            "sourceUrl": "https://licensing.kodansha.com/title/fire-force/",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -9282,11 +9282,11 @@
           "title": "Special",
           "episodeCount": 1,
           "episodeStart": 1,
-          "posterUrl": null,
+          "posterUrl": "https://resizing.flixster.com/2DJsnfIxP1xbkfTjUZlq2x30TrM%3D/68x102/v2/https%3A/resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p14357564_b_v8_aa.jpg",
           "artwork": {
-            "status": "not_available",
+            "status": "third_party_poster_reference",
             "creator": null,
-            "license": null,
+            "license": "Related franchise poster; usage rights not verified",
             "sourceUrl": "https://you-zitsu.com/",
             "permissionEvidence": null
           },
