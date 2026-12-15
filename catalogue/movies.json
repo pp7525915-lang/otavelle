@@ -12497,7 +12497,7 @@
         "status": "third_party_poster_reference",
         "creator": null,
         "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://konosuba.com/",
+        "sourceUrl": "https://www.imdb.com/title/tt9239552/",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -12514,7 +12514,7 @@
         },
         {
           "type": "poster_reference",
-          "url": "https://konosuba.com/",
+          "url": "https://www.imdb.com/title/tt9239552/",
           "fields": [
             "poster_artwork"
           ]
@@ -12526,7 +12526,7 @@
         "Adventure",
         "Fantasy"
       ],
-      "posterUrl": "https://konosuba.com/3rd/news/img/20240221/01.jpg",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BNDliMDE4MDAtNjQwMC00NmZmLThhZWMtOGYwMTlhOGZkYzBjXkEyXkFqcGc%40._V1_.jpg",
       "year": 2019,
       "releaseStatus": "completed"
     },
