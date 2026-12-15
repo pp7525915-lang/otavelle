@@ -155,9 +155,10 @@ const moviesPanel=detailRoot.querySelector('[data-detail-panel="movies"]');
 const hero=detailRoot.querySelector(".detail-hero");
 if(hero){const overview=document.createElement("section");overview.className="detail-section detail-overview";overview.innerHTML='<span class="eyebrow">OVERVIEW</span>';overview.append(hero);detailRoot.insertBefore(overview,detailRoot.firstChild);}
 if(tabs)tabs.remove();
-if(seasonPanel){seasonPanel.classList.remove("detail-tab-panel");seasonPanel.removeAttribute("data-detail-panel");const seasonSection=seasonPanel.querySelector(".episode-panel > .detail-section");const tracker=seasonPanel.querySelector(".episode-panel");if(seasonSection&&tracker)seasonPanel.insertBefore(seasonSection,tracker);const extras=seasonPanel.querySelector(".related-anime");if(extras)extras.remove();}
+let extrasSection=null;
+if(seasonPanel){seasonPanel.classList.remove("detail-tab-panel");seasonPanel.removeAttribute("data-detail-panel");const seasonSection=seasonPanel.querySelector(".episode-panel > .detail-section");const tracker=seasonPanel.querySelector(".episode-panel");if(seasonSection&&tracker)seasonPanel.insertBefore(seasonSection,tracker);extrasSection=seasonPanel.querySelector(".related-anime");if(extrasSection)extrasSection.remove();}
 if(moviesPanel){moviesPanel.hidden=false;moviesPanel.classList.remove("detail-tab-panel");moviesPanel.removeAttribute("data-detail-panel");}
-const extras=detailRoot.querySelector(".related-anime");if(extras)detailRoot.append(extras);
+if(extrasSection)detailRoot.append(extrasSection);
 }
 }
 function openDetail(id){navigateView("detail",id);}
