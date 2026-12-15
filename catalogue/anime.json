@@ -10618,6 +10618,475 @@
       "relationType": "OAD",
       "posterUrl": "https://mahoyome.jp/assets/img/common/visual3.jpg",
       "releaseStatus": "completed"
+    },
+    {
+      "id": "wind-breaker",
+      "title": "WIND BREAKER",
+      "kind": "anime",
+      "searchTerms": [
+        "WIND BREAKER",
+        "Wind Breaker anime"
+      ],
+      "meta": "Anime Series",
+      "episodes": 25,
+      "emoji": "✦",
+      "tone": "green",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://windbreaker-anime.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "wind-breaker-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/8XBaug59lVB45lxo6ZUoghH1Bdj.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://windbreaker-anime.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "wind-breaker-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 14,
+          "posterUrl": "https://image.tmdb.org/t/p/original/8XBaug59lVB45lxo6ZUoghH1Bdj.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://windbreaker-anime.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://windbreaker-anime.com/",
+          "fields": [
+            "description",
+            "season_episode_counts",
+            "season_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://wb-anime.net/special/gallery/",
+          "fields": [
+            "poster_artwork"
+          ]
+        }
+      ],
+      "description": "Haruka Sakura arrives at Furin High School determined to become its strongest fighter, only to discover that its students now protect the town as Bofurin.",
+      "genres": [
+        "Action",
+        "School",
+        "Delinquents"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/8XBaug59lVB45lxo6ZUoghH1Bdj.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "blue-box",
+      "title": "Blue Box",
+      "kind": "anime",
+      "searchTerms": [
+        "Blue Box",
+        "Ao no Hako"
+      ],
+      "meta": "Anime Series",
+      "episodes": 37,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://aonohako-anime.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "blue-box-season-1",
+          "title": "Season 1",
+          "episodeCount": 25,
+          "episodeStart": 1,
+          "posterUrl": "https://static.animecorner.me/2024/07/1720294861-d12e2efd2682c76d8eb008b62d4fe992.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://aonohako-anime.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "blue-box-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 26,
+          "posterUrl": "https://static.animecorner.me/2024/07/1720294861-d12e2efd2682c76d8eb008b62d4fe992.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://aonohako-anime.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "airing"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://aonohako-anime.com/",
+          "fields": [
+            "description",
+            "season_release_information"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://about.netflix.com/en/news/romance-anime-lineup-october",
+          "fields": [
+            "season_2_release_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://animecorner.me/db/anime/blue-box-season-2",
+          "fields": [
+            "season_2_episode_count"
+          ]
+        }
+      ],
+      "description": "Badminton player Taiki Inomata trains every morning alongside basketball star Chinatsu Kano, whose unexpected move into his home brings their feelings and ambitions closer together.",
+      "genres": [
+        "Romance",
+        "Sports",
+        "Slice of Life"
+      ],
+      "posterUrl": "https://static.animecorner.me/2024/07/1720294861-d12e2efd2682c76d8eb008b62d4fe992.jpg",
+      "releaseStatus": "airing"
+    },
+    {
+      "id": "sakamoto-days",
+      "title": "SAKAMOTO DAYS",
+      "kind": "anime",
+      "searchTerms": [
+        "SAKAMOTO DAYS",
+        "Sakamoto Days anime"
+      ],
+      "meta": "Anime Series",
+      "episodes": 22,
+      "emoji": "✦",
+      "tone": "orange",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://sakamotodays.jp/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "sakamoto-days-season-1",
+          "title": "Season 1",
+          "episodeCount": 22,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/329009345/s718/temporada-1.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://sakamotodays.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "sakamoto-days-season-2",
+          "title": "Season 2",
+          "episodeCount": null,
+          "episodeStart": 23,
+          "posterUrl": "https://sakamotodays.jp/special/gallery/img/visual4.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://sakamotodays.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://sakamotodays.jp/",
+          "fields": [
+            "description",
+            "season_2_announcement"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.netflix.com/tudum/articles/sakamoto-days-season-2-release-date-news",
+          "fields": [
+            "season_1_parts",
+            "season_2_release_date"
+          ]
+        }
+      ],
+      "description": "Taro Sakamoto, once the world's greatest hitman, has retired to run a neighborhood shop with his family. When danger follows him into ordinary life, he and his allies fight to protect the peace he cherishes.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "posterUrl": "https://images.justwatch.com/poster/329009345/s718/temporada-1.jpg",
+      "releaseStatus": "upcoming"
+    },
+    {
+      "id": "delicious-in-dungeon",
+      "title": "Delicious in Dungeon",
+      "kind": "anime",
+      "searchTerms": [
+        "Delicious in Dungeon",
+        "Dungeon Meshi"
+      ],
+      "meta": "Anime Series",
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "orange",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://delicious-in-dungeon.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "delicious-in-dungeon-season-1",
+          "title": "Season 1",
+          "episodeCount": 24,
+          "episodeStart": 1,
+          "posterUrl": "https://ogre.natalie.mu/media/news/comic/2024/0328/dungeonmeshi2nd0328_30.jpg?imdensity=1&imwidth=750",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://delicious-in-dungeon.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "delicious-in-dungeon-season-2",
+          "title": "Season 2",
+          "episodeCount": null,
+          "episodeStart": 25,
+          "posterUrl": "https://delicious-in-dungeon.com/assets/news/207.webp",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://delicious-in-dungeon.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://delicious-in-dungeon.com/",
+          "fields": [
+            "description",
+            "season_1_episode_count"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://delicious-in-dungeon.com/news.html",
+          "fields": [
+            "season_2_release_window",
+            "season_2_visual"
+          ]
+        }
+      ],
+      "description": "After a disastrous encounter deep in a dungeon, Laios and his companions return to explore its depths and rescue a friend, surviving by cooking and eating the monsters they encounter.",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "posterUrl": "https://ogre.natalie.mu/media/news/comic/2024/0328/dungeonmeshi2nd0328_30.jpg?imdensity=1&imwidth=750",
+      "releaseStatus": "upcoming"
+    },
+    {
+      "id": "the-fragrant-flower-blooms-with-dignity",
+      "title": "The Fragrant Flower Blooms with Dignity",
+      "kind": "anime",
+      "searchTerms": [
+        "The Fragrant Flower Blooms with Dignity",
+        "Kaoru Hana wa Rin to Saku"
+      ],
+      "meta": "Anime Series",
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://kaoruhana-anime.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "fragrant-flower-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://i0.wp.com/anitrendz.net/news/wp-content/uploads/2025/06/The-Fragrant-Flower-Blooms-with-Dignity-key-visual-Netflix.jpeg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://kaoruhana-anime.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://kaoruhana-anime.com/",
+          "fields": [
+            "description",
+            "episode_listing"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anitsugi.com/en/articles/kaoru-hana-wa-rin-to-saku-watch-order/",
+          "fields": [
+            "season_episode_count",
+            "movie_ova_check"
+          ]
+        }
+      ],
+      "description": "Rintaro Tsumugi, a student at a rough boys' school, meets Kaoruko Waguri, a kind girl from a prestigious neighboring girls' school. Their growing bond challenges the distance between their worlds.",
+      "genres": [
+        "Romance",
+        "Drama",
+        "Slice of Life"
+      ],
+      "posterUrl": "https://i0.wp.com/anitrendz.net/news/wp-content/uploads/2025/06/The-Fragrant-Flower-Blooms-with-Dignity-key-visual-Netflix.jpeg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "gachiakuta",
+      "title": "Gachiakuta",
+      "kind": "anime",
+      "searchTerms": [
+        "Gachiakuta"
+      ],
+      "meta": "Anime Series",
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "red",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://gachiakuta-anime.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "gachiakuta-season-1",
+          "title": "Season 1",
+          "episodeCount": 24,
+          "episodeStart": 1,
+          "posterUrl": "https://gachiakuta-anime.com/assets/img/gallery/gallery_kv_2.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://gachiakuta-anime.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "gachiakuta-season-2",
+          "title": "Season 2",
+          "episodeCount": null,
+          "episodeStart": 25,
+          "posterUrl": "https://gachiakuta-anime.com/assets/img/gallery/gallery_kv_2.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://gachiakuta-anime.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://gachiakuta-anime.com/",
+          "fields": [
+            "description",
+            "season_1_episode_count"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://gachiakuta-anime.com/news/detail/?id=1137687",
+          "fields": [
+            "season_2_announcement"
+          ]
+        }
+      ],
+      "description": "Rudo, an orphan from a slum community, is falsely accused and cast into the Pit, where he discovers a brutal world of discarded objects, dangerous creatures and people fighting to survive.",
+      "genres": [
+        "Action",
+        "Dark Fantasy",
+        "Adventure"
+      ],
+      "posterUrl": "https://gachiakuta-anime.com/assets/img/gallery/gallery_kv_2.jpg",
+      "releaseStatus": "upcoming"
     }
   ]
 }
