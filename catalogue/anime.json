@@ -8651,6 +8651,21 @@
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
+        },
+        {
+          "id": "konosuba-season-4",
+          "title": "Season 4 (announced)",
+          "episodeCount": null,
+          "episodeStart": null,
+          "posterUrl": null,
+          "artwork": {
+            "status": "not_available",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://konosuba.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
         }
       ],
       "sources": [
@@ -9186,6 +9201,115 @@
       ],
       "posterUrl": null,
       "releaseStatus": "upcoming"
+    },
+    {
+      "id": "fire-force-mini-anime",
+      "title": "Fire Force Mini Anime",
+      "kind": "anime",
+      "searchTerms": [
+        "Fire Force Mini Anime",
+        "Fire Force chibi shorts"
+      ],
+      "meta": "Anime Shorts",
+      "episodes": 30,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "not_available",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://fireforce-anime.jp/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "fire-force-mini-anime-shorts",
+          "title": "Mini Anime Shorts",
+          "episodeCount": 30,
+          "episodeStart": 1,
+          "posterUrl": null,
+          "artwork": {
+            "status": "not_available",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://fireforce-anime.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://watchordr.com/series/fire-force/?order=chronological",
+          "fields": [
+            "mini_anime_short_count"
+          ]
+        }
+      ],
+      "description": "A collection of short chibi comedy clips released as promotional extras for Fire Force; kept separate from the 73-episode television story.",
+      "genres": [
+        "Comedy"
+      ],
+      "posterUrl": null,
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "classroom-of-the-elite-special",
+      "title": "Classroom of the Elite Special",
+      "kind": "anime",
+      "searchTerms": [
+        "Classroom of the Elite Special"
+      ],
+      "meta": "Anime Special",
+      "episodes": 1,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "not_available",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://you-zitsu.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "classroom-of-the-elite-special-episode",
+          "title": "Special",
+          "episodeCount": 1,
+          "episodeStart": 1,
+          "posterUrl": null,
+          "artwork": {
+            "status": "not_available",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://you-zitsu.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://thetvdb.com/series/classroom-of-the-elite",
+          "fields": [
+            "special_episode_listing"
+          ]
+        }
+      ],
+      "description": "A separately listed special associated with Classroom of the Elite; kept outside the main television-season total.",
+      "genres": [
+        "Drama",
+        "Psychological",
+        "School"
+      ],
+      "posterUrl": null,
+      "releaseStatus": "completed"
     }
   ]
 }
