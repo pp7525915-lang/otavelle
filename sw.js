@@ -4,6 +4,8 @@ const CORE_FILES=[
   "./index.html",
   "./manifest.webmanifest",
   "./assets/icons/otavelle-icon.svg",
+  "./assets/icons/otavelle-192.png",
+  "./assets/icons/otavelle-512.png",
   "./assets/css/styles.css",
   "./assets/js/app.js",
   "./assets/js/auth.js",
