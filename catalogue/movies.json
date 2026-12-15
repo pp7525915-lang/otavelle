@@ -12478,6 +12478,159 @@
       "year": 2026,
       "franchiseId": "irregular-at-magic-high-school",
       "franchiseTitle": "The Irregular at Magic High School"
+    },
+    {
+      "id": "konosuba-legend-of-crimson",
+      "title": "KonoSuba: God's Blessing on This Wonderful World! Legend of Crimson",
+      "kind": "movie",
+      "searchTerms": [
+        "KonoSuba: God's Blessing on This Wonderful World! Legend of Crimson"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "konosuba",
+      "franchiseTitle": "KonoSuba: God's Blessing on This Wonderful World!",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://konosuba.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://konosuba.com/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        },
+        {
+          "type": "poster_reference",
+          "url": "https://konosuba.com/",
+          "fields": [
+            "poster_artwork"
+          ]
+        }
+      ],
+      "description": "Kazuma and his party travel to Megumin's Crimson Demon village, where an old threat puts their home at risk.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://konosuba.com/3rd/news/img/20240221/01.jpg",
+      "year": 2019,
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "slime-scarlet-bond",
+      "title": "That Time I Got Reincarnated as a Slime the Movie: Scarlet Bond",
+      "kind": "movie",
+      "searchTerms": [
+        "That Time I Got Reincarnated as a Slime the Movie: Scarlet Bond"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "that-time-i-got-reincarnated-as-a-slime",
+      "franchiseTitle": "That Time I Got Reincarnated as a Slime",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.ten-sura.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.ten-sura.com/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        },
+        {
+          "type": "poster_reference",
+          "url": "https://www.ten-sura.com/",
+          "fields": [
+            "poster_artwork"
+          ]
+        }
+      ],
+      "description": "Rimuru and his companions become involved in a conspiracy surrounding a mysterious power in the small country of Raja.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit%3Dcontain%2Cformat%3Dauto%2Cquality%3D85%2Cwidth%3D480%2Cheight%3D720/catalog/crunchyroll/40ebbdc57fd8be315eda776a5e934aeb.png",
+      "year": 2022,
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "slime-tears-of-azure-sea",
+      "title": "That Time I Got Reincarnated as a Slime the Movie: Tears of the Azure Sea",
+      "kind": "movie",
+      "searchTerms": [
+        "That Time I Got Reincarnated as a Slime the Movie: Tears of the Azure Sea"
+      ],
+      "meta": "Anime Film",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "franchiseId": "that-time-i-got-reincarnated-as-a-slime",
+      "franchiseTitle": "That Time I Got Reincarnated as a Slime",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://movie02.ten-sura.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://movie02.ten-sura.com/",
+          "fields": [
+            "title",
+            "release_year",
+            "release_information"
+          ]
+        },
+        {
+          "type": "poster_reference",
+          "url": "https://movie02.ten-sura.com/",
+          "fields": [
+            "poster_artwork"
+          ]
+        }
+      ],
+      "description": "Rimuru and his companions visit a resort island and become involved in a conflict threatening the underwater kingdom of Kaien.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://img.onnada.com/2025/0715/1994052142_dd154dcb_AAfyRc.jpg",
+      "year": 2026,
+      "releaseStatus": "completed"
     }
   ]
 }
