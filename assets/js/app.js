@@ -1,3 +1,11 @@
+let deferredInstallPrompt=null;
+const installAppButton=document.getElementById("install-otavelle");
+function hideInstallButton(){if(installAppButton)installAppButton.hidden=true;}
+if(window.matchMedia?.("(display-mode: standalone)").matches||window.navigator.standalone===true)hideInstallButton();
+window.addEventListener("beforeinstallprompt",event=>{event.preventDefault();deferredInstallPrompt=event;if(installAppButton)installAppButton.hidden=false;});
+window.addEventListener("appinstalled",()=>{deferredInstallPrompt=null;hideInstallButton();showToast("Otavelle installed successfully");});
+installAppButton?.addEventListener("click",async()=>{if(!deferredInstallPrompt)return;deferredInstallPrompt.prompt();const choice=await deferredInstallPrompt.userChoice;deferredInstallPrompt=null;if(choice?.outcome==="accepted")hideInstallButton();});
+if("serviceWorker" in navigator){window.addEventListener("load",()=>{navigator.serviceWorker.register("./sw.js").catch(error=>console.warn("Otavelle offline support could not start:",error));});}
 const STORAGE_KEY="otavelle-v2-progress";
 const PROFILE_KEY="otavelle-v2-profile";
 function readProfile(){try{const value=JSON.parse(localStorage.getItem(PROFILE_KEY)||"{}")||{};return {displayName:typeof value.displayName==="string"?value.displayName:"Guest profile",bio:typeof value.bio==="string"?value.bio:"Your personal space in the Otavelle universe.",avatar:typeof value.avatar==="string"?value.avatar:"✦",equippedTitles:Array.isArray(value.equippedTitles)?value.equippedTitles.filter(x=>typeof x==="string").slice(0,3):[],favoriteAnimeId:typeof value.favoriteAnimeId==="string"?value.favoriteAnimeId:""};}catch{return {displayName:"Guest profile",bio:"Your personal space in the Otavelle universe.",avatar:"✦",equippedTitles:[],favoriteAnimeId:""};}}
