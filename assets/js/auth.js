@@ -39,7 +39,7 @@
   let pendingProfileUser = null;
   const PROFILE_KEY = "otavelle-v2-profile";
   const defaultProfile = () => ({displayName:"Guest profile",bio:"Your personal space in the Otavelle universe.",avatar:"default",equippedTitles:[],favoriteAnimeId:""});
-  const readLocalProfile = () => { try { return {...defaultProfile(), ...(JSON.parse(localStorage.getItem(PROFILE_KEY) || "{}") || {})}; } catch { return defaultProfile(); } };
+  const readLocalProfile = () => { try { const profile={...defaultProfile(), ...(JSON.parse(localStorage.getItem(PROFILE_KEY) || "{}") || {})}; if(["✦","🌙","⚡","🌸","🔥","🐉","🎧","✨"].includes(profile.avatar))profile.avatar="default"; return profile; } catch { return defaultProfile(); } };
   const writeLocalProfile = (profile) => { localStorage.setItem(PROFILE_KEY, JSON.stringify({...defaultProfile(), ...profile})); };
   const hasLocalCustomProfile = (p) => Boolean((p.displayName && p.displayName !== "Guest profile") || (p.bio && p.bio !== "Your personal space in the Otavelle universe.") || (p.avatar && p.avatar !== "default") || p.favoriteAnimeId || (Array.isArray(p.equippedTitles) && p.equippedTitles.length));
   const renderIdentity = (user) => {
