@@ -9328,6 +9328,495 @@
       "releaseStatus": "completed",
       "parentAnimeId": "classroom-of-the-elite",
       "relationType": "Special"
+    },
+    {
+      "id": "oshi-no-ko",
+      "title": "Oshi no Ko",
+      "kind": "anime",
+      "searchTerms": [
+        "Oshi no Ko",
+        "[Oshi no Ko]"
+      ],
+      "meta": "Anime Series",
+      "episodes": 35,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://ichigoproduction.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "oshi-no-ko-season-1",
+          "title": "Season 1",
+          "episodeCount": 11,
+          "episodeStart": 1,
+          "posterUrl": "https://pbs.twimg.com/media/FsBuJP2akAA2Kr6.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://ichigoproduction.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "oshi-no-ko-season-2",
+          "title": "Season 2",
+          "episodeCount": 13,
+          "episodeStart": 12,
+          "posterUrl": "https://pbs.twimg.com/media/FsBuJP2akAA2Kr6.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://ichigoproduction.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "oshi-no-ko-season-3",
+          "title": "Season 3",
+          "episodeCount": 11,
+          "episodeStart": 25,
+          "posterUrl": "https://pbs.twimg.com/media/FsBuJP2akAA2Kr6.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://ichigoproduction.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://ichigoproduction.com/",
+          "fields": [
+            "description",
+            "series_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://kadokawa-anime.com/titles/entry-183.html",
+          "fields": [
+            "season_3_episode_count",
+            "season_3_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/news/announcements/2026/2/25/oshi-no-ko-anime-season-1-2-streaming-crunchyroll/",
+          "fields": [
+            "season_release_information"
+          ]
+        }
+      ],
+      "description": "After being reincarnated as the child of a rising idol, Aqua Hoshino enters the entertainment industry while seeking the truth behind his mother's death.",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological"
+      ],
+      "posterUrl": "https://pbs.twimg.com/media/FsBuJP2akAA2Kr6.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "dandadan",
+      "title": "Dandadan",
+      "kind": "anime",
+      "searchTerms": [
+        "Dandadan",
+        "Dan Da Dan"
+      ],
+      "meta": "Anime Series",
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anime-dandadan.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "dandadan-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://static.wikia.nocookie.net/dandadan/images/3/3e/Dandadan_Key_Visual_4.png/revision/latest/scale-to-width-down/1200?cb=20240916153047",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anime-dandadan.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "dandadan-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 13,
+          "posterUrl": "https://static.wikia.nocookie.net/dandadan/images/3/3e/Dandadan_Key_Visual_4.png/revision/latest/scale-to-width-down/1200?cb=20240916153047",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anime-dandadan.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "dandadan-season-3",
+          "title": "Season 3",
+          "episodeCount": null,
+          "episodeStart": null,
+          "posterUrl": "https://static.wikia.nocookie.net/dandadan/images/3/3e/Dandadan_Key_Visual_4.png/revision/latest/scale-to-width-down/1200?cb=20240916153047",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anime-dandadan.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://anime-dandadan.com/",
+          "fields": [
+            "description",
+            "season_release_status"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://cpg.viz.com/brands/dandadan",
+          "fields": [
+            "season_episode_counts",
+            "season_3_release_window"
+          ]
+        }
+      ],
+      "description": "Momo and Okarun are drawn into a world of ghosts, aliens and bizarre supernatural threats, awakening powers as they fight to survive.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Supernatural"
+      ],
+      "posterUrl": "https://static.wikia.nocookie.net/dandadan/images/3/3e/Dandadan_Key_Visual_4.png/revision/latest/scale-to-width-down/1200?cb=20240916153047",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "kaiju-no-8",
+      "title": "Kaiju No. 8",
+      "kind": "anime",
+      "searchTerms": [
+        "Kaiju No. 8",
+        "Kaiju No.8"
+      ],
+      "meta": "Anime Series",
+      "episodes": 23,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://kaiju-no8.net/en/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "kaiju-no-8-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://static.nexilia.it/mangaforever/2025/09/Kaiju-No.-8-Stagione-2-Visual.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://kaiju-no8.net/en/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "kaiju-no-8-season-2",
+          "title": "Season 2",
+          "episodeCount": 11,
+          "episodeStart": 13,
+          "posterUrl": "https://static.nexilia.it/mangaforever/2025/09/Kaiju-No.-8-Stagione-2-Visual.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://kaiju-no8.net/en/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://kaiju-no8.net/en/",
+          "fields": [
+            "description",
+            "season_episode_listing"
+          ]
+        }
+      ],
+      "description": "Kafka Hibino gains the power to transform into a kaiju while pursuing his dream of joining Japan's Defense Force.",
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Adventure"
+      ],
+      "posterUrl": "https://static.nexilia.it/mangaforever/2025/09/Kaiju-No.-8-Stagione-2-Visual.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "the-promised-neverland",
+      "title": "The Promised Neverland",
+      "kind": "anime",
+      "searchTerms": [
+        "The Promised Neverland",
+        "Yakusoku no Neverland"
+      ],
+      "meta": "Anime Series",
+      "episodes": 23,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://neverland-anime.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "the-promised-neverland-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://larepublica.cronosmedia.glr.pe/migration/images/2LYKLU3TTVH5ZODVMQ6BZIF7WM.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://neverland-anime.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "the-promised-neverland-season-2",
+          "title": "Season 2",
+          "episodeCount": 11,
+          "episodeStart": 13,
+          "posterUrl": "https://larepublica.cronosmedia.glr.pe/migration/images/2LYKLU3TTVH5ZODVMQ6BZIF7WM.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://neverland-anime.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://neverland-anime.com/",
+          "fields": [
+            "series_information",
+            "season_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anitsugi.com/en/articles/yakusoku-no-neverland-watch-order/",
+          "fields": [
+            "season_episode_counts"
+          ]
+        }
+      ],
+      "description": "Emma, Norman and Ray discover the terrifying secret behind their seemingly peaceful orphanage and plan a daring escape.",
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Drama",
+        "Horror"
+      ],
+      "posterUrl": "https://larepublica.cronosmedia.glr.pe/migration/images/2LYKLU3TTVH5ZODVMQ6BZIF7WM.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "parasyte-the-maxim",
+      "title": "Parasyte: The Maxim",
+      "kind": "anime",
+      "searchTerms": [
+        "Parasyte: The Maxim",
+        "Parasyte -the maxim-",
+        "Kiseijuu: Sei no Kakuritsu"
+      ],
+      "meta": "Anime Series",
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.ntv.co.jp/english/pc/2014/07/parasyte--the-maxim-.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "parasyte-the-maxim-season-1",
+          "title": "Season 1",
+          "episodeCount": 24,
+          "episodeStart": 1,
+          "posterUrl": "https://photos.prnewswire.com/prnfull/20150604/220961",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.ntv.co.jp/english/pc/2014/07/parasyte--the-maxim-.html",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.ntv.co.jp/english/pc/2014/07/parasyte--the-maxim-.html",
+          "fields": [
+            "description",
+            "episode_count",
+            "production"
+          ]
+        }
+      ],
+      "description": "After an alien parasite takes over his right hand, high-school student Shinichi Izumi must coexist with it and confront other parasites threatening humanity.",
+      "genres": [
+        "Horror",
+        "Sci-Fi",
+        "Action",
+        "Psychological"
+      ],
+      "posterUrl": "https://photos.prnewswire.com/prnfull/20150604/220961",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "hells-paradise",
+      "title": "Hell's Paradise",
+      "kind": "anime",
+      "searchTerms": [
+        "Hell's Paradise",
+        "Hell's Paradise: Jigokuraku",
+        "Jigokuraku"
+      ],
+      "meta": "Anime Series",
+      "episodes": 25,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.jigokuraku.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "hells-paradise-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://cdn.ixbt.site/ixbt-data/universal_publication/369148/g6wka-gbwaecflo-1-6929aff3821e0.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.jigokuraku.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "hells-paradise-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 14,
+          "posterUrl": "https://cdn.ixbt.site/ixbt-data/universal_publication/369148/g6wka-gbwaecflo-1-6929aff3821e0.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.jigokuraku.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.jigokuraku.com/",
+          "fields": [
+            "series_information",
+            "season_2_release_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://en.wikipedia.org/wiki/Hell%27s_Paradise_season_2",
+          "fields": [
+            "season_2_episode_count"
+          ]
+        }
+      ],
+      "description": "The condemned ninja Gabimaru is sent to a mysterious island in search of the elixir of life, where deadly creatures and rival convicts await.",
+      "genres": [
+        "Action",
+        "Dark Fantasy",
+        "Adventure"
+      ],
+      "posterUrl": "https://cdn.ixbt.site/ixbt-data/universal_publication/369148/g6wka-gbwaecflo-1-6929aff3821e0.jpg",
+      "releaseStatus": "completed"
     }
   ]
 }
