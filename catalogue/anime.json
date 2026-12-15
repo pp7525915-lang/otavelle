@@ -9706,7 +9706,7 @@
           "title": "Season 1",
           "episodeCount": 24,
           "episodeStart": 1,
-          "posterUrl": "https://photos.prnewswire.com/prnfull/20150604/220961",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/2ngHwPQhHGPpLkLQd2MTAI3iXPq.jpg",
           "artwork": {
             "status": "third_party_poster_reference",
             "creator": null,
@@ -9735,7 +9735,7 @@
         "Action",
         "Psychological"
       ],
-      "posterUrl": "https://photos.prnewswire.com/prnfull/20150604/220961",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/2ngHwPQhHGPpLkLQd2MTAI3iXPq.jpg",
       "releaseStatus": "completed"
     },
     {
