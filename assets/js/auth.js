@@ -38,10 +38,10 @@
   let profileSyncPending = false;
   let pendingProfileUser = null;
   const PROFILE_KEY = "otavelle-v2-profile";
-  const defaultProfile = () => ({displayName:"Guest profile",bio:"Your personal space in the Otavelle universe.",avatar:"✦",equippedTitles:[],favoriteAnimeId:""});
+  const defaultProfile = () => ({displayName:"Guest profile",bio:"Your personal space in the Otavelle universe.",avatar:"default",equippedTitles:[],favoriteAnimeId:""});
   const readLocalProfile = () => { try { return {...defaultProfile(), ...(JSON.parse(localStorage.getItem(PROFILE_KEY) || "{}") || {})}; } catch { return defaultProfile(); } };
   const writeLocalProfile = (profile) => { localStorage.setItem(PROFILE_KEY, JSON.stringify({...defaultProfile(), ...profile})); };
-  const hasLocalCustomProfile = (p) => Boolean((p.displayName && p.displayName !== "Guest profile") || (p.bio && p.bio !== "Your personal space in the Otavelle universe.") || (p.avatar && p.avatar !== "✦") || p.favoriteAnimeId || (Array.isArray(p.equippedTitles) && p.equippedTitles.length));
+  const hasLocalCustomProfile = (p) => Boolean((p.displayName && p.displayName !== "Guest profile") || (p.bio && p.bio !== "Your personal space in the Otavelle universe.") || (p.avatar && p.avatar !== "default") || p.favoriteAnimeId || (Array.isArray(p.equippedTitles) && p.equippedTitles.length));
   const renderIdentity = (user) => {
     const profile = readLocalProfile();
     const profileName = byId("account-display-name");
@@ -50,7 +50,7 @@
     const profileMode = document.querySelector("#account-view .account-mode");
     if (profileName) profileName.textContent = profile.displayName && profile.displayName !== "Guest profile" ? profile.displayName : (user ? (currentUsername ? "@" + currentUsername : "Otavelle member") : "Guest profile");
     if (profileBio) profileBio.textContent = profile.bio || "Your personal space in the Otavelle universe.";
-    if (profileAvatar) profileAvatar.textContent = profile.avatar || "✦";
+    if (profileAvatar) profileAvatar.innerHTML = `<img src="./assets/avatars/${/^[a-z0-9-]+$/.test(profile.avatar||"")?profile.avatar:"default"}.svg" alt="">`;
     if (profileMode) profileMode.innerHTML = user ? "<i></i> OTAVELLE ACCOUNT · SIGNED IN" : "<i></i> LOCAL PROFILE · THIS DEVICE";
     const label = byId("auth-user-label");
     if (label) label.textContent = currentUsername ? "@" + currentUsername : "Otavelle member";
@@ -79,7 +79,7 @@
           ...local,
           displayName: data.display_name ?? "Guest profile",
           bio: data.bio ?? "Your personal space in the Otavelle universe.",
-          avatar: data.avatar ?? "✦",
+          avatar: data.avatar ?? "default",
           favoriteAnimeId: data.favorite_anime_id ?? "",
           equippedTitles: Array.isArray(data.equipped_titles) ? data.equipped_titles.filter(x => typeof x === "string").slice(0,3) : []
         };
@@ -90,7 +90,7 @@
           const {error:saveError} = await client.from("profiles").update({
             display_name: local.displayName === "Guest profile" ? null : local.displayName,
             bio: local.bio === "Your personal space in the Otavelle universe." ? null : local.bio,
-            avatar: local.avatar === "✦" ? null : local.avatar,
+            avatar: local.avatar === "default" ? null : local.avatar,
             favorite_anime_id: local.favoriteAnimeId || null,
             equipped_titles: local.equippedTitles?.length ? local.equippedTitles.slice(0,3) : null
           }).eq("id", user.id);
@@ -122,7 +122,7 @@
       const {error} = await client.from("profiles").update({
         display_name: p.displayName === "Guest profile" ? null : p.displayName,
         bio: p.bio === "Your personal space in the Otavelle universe." ? null : p.bio,
-        avatar: p.avatar === "✦" ? null : p.avatar,
+        avatar: p.avatar === "default" ? null : p.avatar,
         favorite_anime_id: p.favoriteAnimeId || null,
         equipped_titles: p.equippedTitles?.length ? p.equippedTitles.slice(0,3) : null
       }).eq("id", userId);
