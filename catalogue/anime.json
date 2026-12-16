@@ -11937,7 +11937,7 @@
           "title": "Season 1",
           "episodeCount": 25,
           "episodeStart": 1,
-          "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FxjhFYCzH9l2j3eH7TVnj4qTam2f.jpg",
+          "posterUrl": "https://image.tmdb.org/t/p/original/xjhFYCzH9l2j3eH7TVnj4qTam2f.jpg",
           "artwork": {
             "status": "third_party_catalogue_image",
             "creator": null,
@@ -11952,7 +11952,7 @@
           "title": "Season 2",
           "episodeCount": 25,
           "episodeStart": 26,
-          "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FxjhFYCzH9l2j3eH7TVnj4qTam2f.jpg",
+          "posterUrl": "https://image.tmdb.org/t/p/original/xjhFYCzH9l2j3eH7TVnj4qTam2f.jpg",
           "artwork": {
             "status": "third_party_catalogue_image",
             "creator": null,
@@ -12009,7 +12009,7 @@
         "Adventure",
         "Fantasy"
       ],
-      "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FxjhFYCzH9l2j3eH7TVnj4qTam2f.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/original/xjhFYCzH9l2j3eH7TVnj4qTam2f.jpg",
       "releaseStatus": "upcoming"
     },
     {
@@ -12106,7 +12106,7 @@
           "title": "Season 1",
           "episodeCount": 12,
           "episodeStart": 1,
-          "posterUrl": "https://images.plex.tv/photo?scale=2&size=large-720&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FsnbSV8Wpk9U6Ie2Qqc7KakHbebk.jpg",
+          "posterUrl": "https://image.tmdb.org/t/p/original/snbSV8Wpk9U6Ie2Qqc7KakHbebk.jpg",
           "artwork": {
             "status": "third_party_catalogue_image",
             "creator": null,
