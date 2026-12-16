@@ -257,7 +257,7 @@
     signUpForm.hidden = Boolean(user) || mode !== "signup";
     renderIdentity(user);
     if (user) {
-      setMessage("You're signed in. Your profile syncs with your account; your watch collection remains safely on this device for now.");
+      setMessage("You're signed in. Restoring your watchlist and episode progress from the cloud…");
       queueMicrotask(() => loadCloudProfile(user).then(() => loadCloudCollection(user)));
     } else setMessage("");
   };
