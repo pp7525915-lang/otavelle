@@ -12684,6 +12684,217 @@
       ],
       "posterUrl": "https://shadow-garden.jp/assets/img/common/visual/movie_visual_m1.jpg",
       "releaseStatus": "upcoming"
+    },
+    {
+      "id": "bocchi-the-rock-re",
+      "title": "BOCCHI THE ROCK! Re:",
+      "kind": "movie",
+      "searchTerms": [
+        "BOCCHI THE ROCK! Re:",
+        "Bocchi the Rock compilation film Part 1"
+      ],
+      "year": 2024,
+      "meta": "Anime Compilation Film · 2024",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "purple",
+      "essential": true,
+      "franchiseId": "bocchi-the-rock",
+      "franchiseTitle": "BOCCHI THE ROCK!",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.themoviedb.org/search?query=BOCCHI%20THE%20ROCK%20Re",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://bocchi.rocks/omnibus/",
+          "fields": [
+            "film_title",
+            "theatrical_release",
+            "official_visual"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anitsugi.com/en/articles/bocchi-the-rock-watch-order/",
+          "fields": [
+            "film_release_order",
+            "compilation_film_format"
+          ]
+        }
+      ],
+      "description": "The first theatrical compilation film, re-editing the 2022 BOCCHI THE ROCK! television anime for cinema.",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Music"
+      ],
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1448/127956.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "bocchi-the-rock-rere",
+      "title": "BOCCHI THE ROCK! Re:Re:",
+      "kind": "movie",
+      "searchTerms": [
+        "BOCCHI THE ROCK! Re:Re:",
+        "Bocchi the Rock compilation film Part 2"
+      ],
+      "year": 2024,
+      "meta": "Anime Compilation Film · 2024",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "purple",
+      "essential": true,
+      "franchiseId": "bocchi-the-rock",
+      "franchiseTitle": "BOCCHI THE ROCK!",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.themoviedb.org/search?query=BOCCHI%20THE%20ROCK%20ReRe",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://bocchi.rocks/omnibus/",
+          "fields": [
+            "film_title",
+            "theatrical_release",
+            "official_visual"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anitsugi.com/en/articles/bocchi-the-rock-watch-order/",
+          "fields": [
+            "film_release_order",
+            "compilation_film_format"
+          ]
+        }
+      ],
+      "description": "The second theatrical compilation film, continuing the cinema re-edit of the 2022 BOCCHI THE ROCK! television anime.",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Music"
+      ],
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1448/127956.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "bocchi-the-rock-hoshi-no-ashiato",
+      "title": "BOCCHI THE ROCK! Hoshi no Ashiato",
+      "kind": "movie",
+      "searchTerms": [
+        "BOCCHI THE ROCK! Hoshi no Ashiato",
+        "映画ぼっち・ざ・ろっく！ 星のあしあと"
+      ],
+      "year": 2027,
+      "meta": "Upcoming Anime Film · 2027",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "purple",
+      "essential": true,
+      "franchiseId": "bocchi-the-rock",
+      "franchiseTitle": "BOCCHI THE ROCK!",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://bocchi.rocks/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "officially_announced",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://bocchi.rocks/",
+          "fields": [
+            "film_announcement",
+            "official_visual",
+            "release_year"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anitsugi.com/en/articles/bocchi-the-rock-watch-order/",
+          "fields": [
+            "film_story_and_release_window"
+          ]
+        }
+      ],
+      "description": "An announced 2027 theatrical film telling a prequel story focused on Nijika Ijichi and her older sister Seika. The official Japanese title is retained because a confirmed English title has not been published.",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Music"
+      ],
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1448/127956.jpg",
+      "releaseStatus": "upcoming"
+    },
+    {
+      "id": "the-dangers-in-my-heart-the-movie",
+      "title": "The Dangers in My Heart: The Movie",
+      "kind": "movie",
+      "searchTerms": [
+        "The Dangers in My Heart: The Movie",
+        "Gekijouban Boku no Kokoro no Yabai Yatsu"
+      ],
+      "year": 2026,
+      "meta": "Anime Film · 2026",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "pink",
+      "essential": true,
+      "franchiseId": "the-dangers-in-my-heart",
+      "franchiseTitle": "The Dangers in My Heart",
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.themoviedb.org/movie/1363979",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://bokuyaba-anime.com/movie/",
+          "fields": [
+            "film_title",
+            "release_date",
+            "film_content"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anitsugi.com/en/articles/boku-no-kokoro-no-yabai-yatsu-watch-order/",
+          "fields": [
+            "film_release_date",
+            "film_format"
+          ]
+        }
+      ],
+      "description": "A theatrical special-edition film that re-edits the television story with new footage, including scenes after Season 2. It opened in Japan on February 13, 2026.",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Romance"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/8aP916aOB8gvRPrL8aY9enflu3e.jpg",
+      "releaseStatus": "completed"
     }
   ]
 }
