@@ -426,6 +426,5 @@
 
 
 
-.journey-status-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.journey-status-tab{padding:10px 7px;font-size:10px}.journey-status-tab:last-child{grid-column:1/-1}}
 
 .journey-status-groups{display:grid;gap:20px}.journey-status-group{padding:17px;border:1px solid var(--line);border-radius:15px;background:#11111f}.journey-status-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:13px}.journey-status-heading h4{margin:0;font:700 16px Manrope;color:#e8e0f7}.journey-status-group .title-grid{margin-top:0}
