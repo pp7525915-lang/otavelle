@@ -12319,6 +12319,425 @@
       ],
       "posterUrl": "https://ogre.natalie.mu/media/news/music/2023/0314/yamadalv999_kv.jpg",
       "releaseStatus": "completed"
+    },
+    {
+      "id": "the-yakuzas-guide-to-babysitting",
+      "title": "The Yakuza's Guide to Babysitting",
+      "kind": "anime",
+      "searchTerms": [
+        "The Yakuza's Guide to Babysitting",
+        "Kumichou Musume to Sewagakari"
+      ],
+      "meta": "Anime Series",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://images.justwatch.com/poster/300516105/s718/season-1.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "the-yakuzas-guide-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/300516105/s718/season-1.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.crunchyroll.com/series/G79H2300N/the-yakuzas-guide-to-babysitting",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.crunchyroll.com/series/G79H2300N/the-yakuzas-guide-to-babysitting",
+          "fields": [
+            "description",
+            "genres"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.justwatch.com/eg/tv-show/the-yakuzas-guide-to-babysitting/season-1",
+          "fields": [
+            "episode_count",
+            "poster"
+          ]
+        }
+      ],
+      "description": "A feared yakuza enforcer is assigned an unexpected responsibility: caring for his boss's young daughter, Yaeka. Their everyday life gradually becomes a warm story of trust, family and friendship.",
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "Drama"
+      ],
+      "posterUrl": "https://images.justwatch.com/poster/300516105/s718/season-1.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "black-summoner",
+      "title": "Black Summoner",
+      "kind": "anime",
+      "searchTerms": [
+        "Black Summoner",
+        "Kuro no Shoukanshi"
+      ],
+      "meta": "Anime Series",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.themoviedb.org/tv/157842/images/posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "black-summoner-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/ie1zLLjtspacRfpcVkLvNt7mUx9.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.themoviedb.org/tv/157842/images/posters",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/tv/14029-kuro-no-shoukanshi",
+          "fields": [
+            "description",
+            "genres",
+            "episode_count"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.themoviedb.org/tv/157842/images/posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Kelvin awakens in a new world after trading away most of his memories for powerful abilities. With a goddess as his first follower, he begins life as a summoner and seeks out ever-stronger opponents.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/ie1zLLjtspacRfpcVkLvNt7mUx9.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "campfire-cooking-in-another-world",
+      "title": "Campfire Cooking in Another World with My Absurd Skill",
+      "kind": "anime",
+      "searchTerms": [
+        "Campfire Cooking in Another World with My Absurd Skill",
+        "Tondemo Skill de Isekai Hourou Meshi"
+      ],
+      "meta": "Anime Series",
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.themoviedb.org/tv/213402/images/posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "campfire-cooking-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/304464710/s718/temporada-1.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.justwatch.com/es/serie/tondemo-skill-de-isekai-hourou-meshi/temporada-1",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "campfire-cooking-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 13,
+          "posterUrl": "https://image.tmdb.org/t/p/original/bkH5ioh1WU1YewUZVY8CxStqT0Z.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.themoviedb.org/tv/213402/images/posters",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.primevideo.com/detail/0HZTWKRETI52VU5YSS094Y3852",
+          "fields": [
+            "description",
+            "season_episode_ranges"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.themoviedb.org/tv/213402/images/posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Mukohda, an ordinary salaryman summoned to a fantasy world, discovers that his Online Grocery skill lets him bring modern food into his new life. His cooking attracts powerful familiars and leads to a delicious journey across the world.",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "posterUrl": "https://images.justwatch.com/poster/304464710/s718/temporada-1.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "the-magical-revolution",
+      "title": "The Magical Revolution of the Reincarnated Princess and the Genius Young Lady",
+      "kind": "anime",
+      "searchTerms": [
+        "The Magical Revolution of the Reincarnated Princess and the Genius Young Lady",
+        "Tensei Oujo to Tensai Reijou no Mahou Kakumei"
+      ],
+      "meta": "Anime Series",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "purple",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.themoviedb.org/tv/215720/images/posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "the-magical-revolution-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2F4cPzbS1vgV6GY5xiwULwxMGrFHE.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.themoviedb.org/tv/215720/images/posters",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/series/G5PHNM7J2/the-magical-revolution-of-the-reincarnated-princess-and-the-genius-young-lady",
+          "fields": [
+            "description",
+            "genres",
+            "episode_count"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.themoviedb.org/tv/215720/images/posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Princess Anisphia develops her own form of magicology despite lacking conventional magical talent. When she meets the disgraced noblewoman Euphyllia, the two begin a partnership that could change the kingdom.",
+      "genres": [
+        "Fantasy",
+        "Romance",
+        "Drama"
+      ],
+      "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2F4cPzbS1vgV6GY5xiwULwxMGrFHE.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "worlds-finest-assassin",
+      "title": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat",
+      "kind": "anime",
+      "searchTerms": [
+        "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat",
+        "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru"
+      ],
+      "meta": "Anime Series",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "red",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://cdn.cardsrealm.com/file/uploads/1577-1778790849.png",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "worlds-finest-assassin-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://cdn.cardsrealm.com/file/uploads/1577-1778790849.png",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://cdn.cardsrealm.com/file/uploads/1577-1778790849.png",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "worlds-finest-assassin-season-2",
+          "title": "Season 2",
+          "episodeCount": null,
+          "episodeStart": 13,
+          "posterUrl": "https://cdn.cardsrealm.com/file/uploads/1577-1778790849.png",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.crunchyroll.com/news/latest/2026/12/14/the-worlds-finest-assassin-gets-reincarnated-in-another-world-as-an-aristocrat-season-2-anime-january-13-2027-release-date-trailer-visual-theme-songs",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/news/latest/2026/12/14/the-worlds-finest-assassin-gets-reincarnated-in-another-world-as-an-aristocrat-season-2-anime-january-13-2027-release-date-trailer-visual-theme-songs",
+          "fields": [
+            "season_2_release_date",
+            "upcoming_status"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://en.wikipedia.org/wiki/The_World%27s_Finest_Assassin_Gets_Reincarnated_in_Another_World_as_an_Aristocrat",
+          "fields": [
+            "season_1_episode_count"
+          ]
+        }
+      ],
+      "description": "A legendary assassin is reincarnated as Lugh Tuatha Dé, heir to a family of aristocratic assassins. Given a mission by a goddess, he uses his former-world knowledge and new magical skills to prepare for the coming Hero.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Romance"
+      ],
+      "posterUrl": "https://cdn.cardsrealm.com/file/uploads/1577-1778790849.png",
+      "releaseStatus": "upcoming"
+    },
+    {
+      "id": "strongest-exorcist-isekai",
+      "title": "The Reincarnation of the Strongest Exorcist in Another World",
+      "kind": "anime",
+      "searchTerms": [
+        "The Reincarnation of the Strongest Exorcist in Another World",
+        "Saikyou Onmyouji no Isekai Tenseiki"
+      ],
+      "meta": "Anime Series",
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://fr.web.img6.acsta.net/pictures/22/12/15/11/03/2796374.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "strongest-exorcist-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://fr.web.img6.acsta.net/pictures/22/12/15/11/03/2796374.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://fr.web.img6.acsta.net/pictures/22/12/15/11/03/2796374.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.justwatch.com/in/tv-show/the-reincarnation-of-the-strongest-exorcist-in-another-world",
+          "fields": [
+            "description",
+            "genres",
+            "episode_count"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/pl/news/latest/2022/9/27/the-reincarnation-of-the-strongest-exorcist-in-another-world-anime-releases-key-visual-for-january-2023-premiere",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "After betrayal and death, a gifted exorcist reincarnates in a world of magic as Seika Lamprogue. His powerful onmyō arts give him abilities far beyond the magic known in his new world.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://fr.web.img6.acsta.net/pictures/22/12/15/11/03/2796374.jpg",
+      "releaseStatus": "completed"
     }
   ]
 }
