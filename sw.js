@@ -83,7 +83,7 @@ self.addEventListener("fetch",event=>{
     })());
     return;
   }
-  const isCoreUiAsset=/\\/(assets\\/css\\/styles\\.css|assets\\/js\\/app\\.js)$/.test(url.pathname);
+  const isCoreUiAsset=/\/(assets\/css\/styles\.css|assets\/js\/app\.js)$/.test(url.pathname);
   if(isCoreUiAsset){
     event.respondWith((async()=>{
       const cache=await caches.open(CACHE_NAME);
