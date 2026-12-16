@@ -11087,6 +11087,706 @@
       ],
       "posterUrl": "https://gachiakuta-anime.com/assets/img/gallery/gallery_kv_2.jpg",
       "releaseStatus": "upcoming"
+    },
+    {
+      "id": "my-dress-up-darling",
+      "title": "My Dress-Up Darling",
+      "kind": "anime",
+      "searchTerms": [
+        "My Dress-Up Darling",
+        "Sono Bisque Doll wa Koi wo Suru",
+        "Kisekoi"
+      ],
+      "meta": "Anime Series",
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://bisquedoll-anime.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "my-dress-up-darling-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://cdn.myanimelist.net/images/anime/1171/120042.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://myanimelist.net/anime/48736/Sono_Bisque_Doll_wa_Koi_wo_Suru",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "my-dress-up-darling-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 13,
+          "posterUrl": "https://image.tmdb.org/t/p/original/d2nrdYvLft6nq4KBL1hRRC99w3d.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.themoviedb.org/tv/123?language=en-US",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://bisquedoll-anime.com/",
+          "fields": [
+            "series_information",
+            "description",
+            "season_2_release"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anitsugi.com/en/articles/sono-bisque-doll-watch-order/",
+          "fields": [
+            "season_episode_ranges",
+            "movie_ova_check"
+          ]
+        }
+      ],
+      "description": "Wakana Gojo, a high-school student devoted to making traditional hina dolls, meets Marin Kitagawa, a popular classmate with a passion for cosplay. Their shared creative interests bring them closer as they make costumes together.",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1171/120042.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "bocchi-the-rock",
+      "title": "BOCCHI THE ROCK!",
+      "kind": "anime",
+      "searchTerms": [
+        "BOCCHI THE ROCK!",
+        "Bocchi the Rock"
+      ],
+      "meta": "Anime Series",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "purple",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://bocchi.rocks/tv/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "bocchi-the-rock-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://cdn.myanimelist.net/images/anime/1448/127956.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://myanimelist.net/anime/47917/Bocchi_the_Rock",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "bocchi-the-rock-season-2",
+          "title": "Season 2 — Upcoming",
+          "episodeCount": null,
+          "episodeStart": null,
+          "posterUrl": "https://cdn.myanimelist.net/images/anime/1448/127956.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bocchi.rocks/tv/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://bocchi.rocks/tv/",
+          "fields": [
+            "series_information",
+            "season_2_announcement"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anitsugi.com/en/articles/bocchi-the-rock-watch-order/",
+          "fields": [
+            "season_1_episode_count",
+            "compilation_films",
+            "upcoming_film"
+          ]
+        }
+      ],
+      "description": "Hitori Gotoh, a painfully shy guitarist, is invited to join Kessoku Band. Through rehearsals, performances and new friendships, she gradually finds the courage to connect with others through music.",
+      "genres": [
+        "Comedy",
+        "Music",
+        "Slice of Life"
+      ],
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1448/127956.jpg",
+      "releaseStatus": "upcoming"
+    },
+    {
+      "id": "the-dangers-in-my-heart",
+      "title": "The Dangers in My Heart",
+      "kind": "anime",
+      "searchTerms": [
+        "The Dangers in My Heart",
+        "Boku no Kokoro no Yabai Yatsu",
+        "BokuYaba"
+      ],
+      "meta": "Anime Series",
+      "episodes": 25,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": true,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://bokuyaba-anime.com/special/gallery/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "the-dangers-in-my-heart-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://bokuyaba-anime.com/assets/img/top/kv03.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bokuyaba-anime.com/special/gallery/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "the-dangers-in-my-heart-season-2",
+          "title": "Season 2",
+          "episodeCount": 13,
+          "episodeStart": 13,
+          "posterUrl": "https://bokuyaba-anime.com/assets/img/top/kv05.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bokuyaba-anime.com/special/gallery/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "the-dangers-in-my-heart-season-3",
+          "title": "Season 3 — Upcoming",
+          "episodeCount": null,
+          "episodeStart": null,
+          "posterUrl": "https://bokuyaba-anime.com/assets/img/top/3rd/kv.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://bokuyaba-anime.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://bokuyaba-anime.com/",
+          "fields": [
+            "description",
+            "season_3_release_window",
+            "season_3_visual"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anitsugi.com/en/articles/boku-no-kokoro-no-yabai-yatsu-watch-order/",
+          "fields": [
+            "season_episode_ranges",
+            "movie_release",
+            "ova_check"
+          ]
+        }
+      ],
+      "description": "Kyotaro Ichikawa, a socially withdrawn student with a vivid imagination, becomes increasingly drawn to Anna Yamada, the cheerful and popular girl in his class. Their awkward encounters gradually grow into a tender relationship.",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "posterUrl": "https://bokuyaba-anime.com/assets/img/top/kv03.jpg",
+      "releaseStatus": "upcoming"
+    },
+    {
+      "id": "oregairu",
+      "title": "My Teen Romantic Comedy SNAFU",
+      "kind": "anime",
+      "searchTerms": [
+        "My Teen Romantic Comedy SNAFU",
+        "Oregairu",
+        "Yahari Ore no Seishun Love Comedy wa Machigatteiru"
+      ],
+      "meta": "Anime Series",
+      "episodes": 38,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tbs.co.jp/anime/oregairu/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "oregairu-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://cdn.myanimelist.net/images/anime/5/67407.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://myanimelist.net/anime/14813/Yahari_Ore_no_Seishun_Love_Comedy_wa_Machigatteiru",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "oregairu-season-2",
+          "title": "Season 2 — Too!",
+          "episodeCount": 13,
+          "episodeStart": 14,
+          "posterUrl": "https://cdn.myanimelist.net/images/anime/11/75376.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://myanimelist.net/anime/23847/Yahari_Ore_no_Seishun_Love_Comedy_wa_Machigatteiru_Zoku",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "oregairu-season-3",
+          "title": "Season 3 — Climax",
+          "episodeCount": 12,
+          "episodeStart": 27,
+          "posterUrl": "https://cdn.myanimelist.net/images/anime/1981/107249.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://myanimelist.net/anime/39547/Yahari_Ore_no_Seishun_Love_Comedy_wa_Machigatteiru_Kan",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tbs.co.jp/anime/oregairu/",
+          "fields": [
+            "series_information",
+            "season_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://myanimetracker.com/watch-order/my-teen-romantic-comedy-snafu",
+          "fields": [
+            "season_episode_counts",
+            "three_ova_releases",
+            "film_check"
+          ]
+        }
+      ],
+      "description": "Hachiman Hikigaya, a cynical high-school student, is assigned to the Volunteer Service Club, where he works alongside Yukino Yukinoshita and Yui Yuigahama. Their activities challenge his views on friendship, relationships and youth.",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Drama"
+      ],
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/5/67407.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "noragami",
+      "title": "Noragami",
+      "kind": "anime",
+      "searchTerms": [
+        "Noragami",
+        "Noragami Aragoto"
+      ],
+      "meta": "Anime Series",
+      "episodes": 25,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://noragami-anime.net/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "noragami-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/7pL2wGmy92v31ceYvCVIg4ilwLr.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.themoviedb.org/tv/64710/images/posters",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "noragami-season-2",
+          "title": "Season 2 — Aragoto",
+          "episodeCount": 13,
+          "episodeStart": 13,
+          "posterUrl": "https://noragami-anime.net/common/img/nav/nav_ttl.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://noragami-anime.net/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://noragami-anime.net/",
+          "fields": [
+            "series_information",
+            "season_2_visual"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://animesensei.app/anime/noragami",
+          "fields": [
+            "season_episode_counts",
+            "four_ova_episodes"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://en.acino1.com/wiki/Noragami_Aragoto_OVA",
+          "fields": [
+            "ova_release_order",
+            "ova_episode_counts"
+          ]
+        }
+      ],
+      "description": "Yato is a minor god dreaming of having a large following. When he meets Hiyori Iki, whose life has been changed by a strange accident, the two become involved in the hidden world of gods, spirits and phantoms.",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Supernatural"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/7pL2wGmy92v31ceYvCVIg4ilwLr.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "the-elusive-samurai",
+      "title": "The Elusive Samurai",
+      "kind": "anime",
+      "searchTerms": [
+        "The Elusive Samurai",
+        "Nige Jouzu no Wakagimi"
+      ],
+      "meta": "Anime Series",
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://elusivesamurai.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "the-elusive-samurai-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/wVJjyUbns2USXo1bolF2vGanvf6.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.themoviedb.org/tv/222623/images/posters",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "the-elusive-samurai-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 13,
+          "posterUrl": "https://image.tmdb.org/t/p/original/wVJjyUbns2USXo1bolF2vGanvf6.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.themoviedb.org/tv/222623/images/posters",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://elusivesamurai.com/",
+          "fields": [
+            "series_information",
+            "season_2_release"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.screend.co/media/the-elusive-samurai-4e2251c5/season/2",
+          "fields": [
+            "season_episode_counts",
+            "season_2_episode_listing"
+          ]
+        }
+      ],
+      "description": "After the fall of the Kamakura shogunate, young heir Tokiyuki Hojo survives through his extraordinary ability to flee. Guided by the priest Suwa Yorishige, he gathers allies and works toward reclaiming his family's place in Japan.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Historical"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/wVJjyUbns2USXo1bolF2vGanvf6.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "oregairu-ovas",
+      "title": "My Teen Romantic Comedy SNAFU OVAs",
+      "kind": "anime",
+      "searchTerms": [
+        "My Teen Romantic Comedy SNAFU OVAs",
+        "Oregairu OVA"
+      ],
+      "meta": "Anime OVA",
+      "episodes": 3,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://myanimetracker.com/watch-order/my-teen-romantic-comedy-snafu",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "oregairu-ova-episodes",
+          "title": "OVA Episodes",
+          "episodeCount": 3,
+          "episodeStart": 1,
+          "posterUrl": "https://cdn.myanimelist.net/images/anime/1360/111228.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://myanimelist.net/anime/46431/Yahari_Ore_no_Seishun_Love_Comedy_wa_Machigatteiru_Kan_OVA",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://myanimetracker.com/watch-order/my-teen-romantic-comedy-snafu",
+          "fields": [
+            "three_ova_release_dates",
+            "ova_episode_counts"
+          ]
+        }
+      ],
+      "description": "Three separate OVA episodes released alongside the three television seasons, including the 2023 Climax epilogue. These are tracked separately from the 38 TV episodes.",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "parentAnimeId": "oregairu",
+      "relationType": "OVA",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1360/111228.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "noragami-ovas",
+      "title": "Noragami OVAs",
+      "kind": "anime",
+      "searchTerms": [
+        "Noragami OVAs",
+        "Noragami Aragoto OVA"
+      ],
+      "meta": "Anime OVA",
+      "episodes": 4,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://animesensei.app/anime/noragami",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "noragami-ova-episodes",
+          "title": "OVA Episodes",
+          "episodeCount": 4,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/7pL2wGmy92v31ceYvCVIg4ilwLr.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.themoviedb.org/tv/64710/images/posters",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://en.acino1.com/wiki/Noragami_Aragoto_OVA",
+          "fields": [
+            "two_ova_releases",
+            "four_ova_episode_counts"
+          ]
+        }
+      ],
+      "description": "Four optional OVA episodes released in two pairs, one pair associated with each Noragami television season. They are separate from the 25 TV episodes.",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Supernatural"
+      ],
+      "parentAnimeId": "noragami",
+      "relationType": "OVA",
+      "posterUrl": "https://image.tmdb.org/t/p/original/7pL2wGmy92v31ceYvCVIg4ilwLr.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "bocchi-the-rock-short",
+      "title": "BOCCHI THE ROCK!: Futari Gotoh's Big Sister Observation Diary",
+      "kind": "anime",
+      "searchTerms": [
+        "Futari Gotoh no Onee-chan Kansatsu Nikki",
+        "Bocchi the Rock special"
+      ],
+      "meta": "Anime Special",
+      "episodes": 1,
+      "emoji": "✦",
+      "tone": "purple",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://thetvdb.com/series/bocchi-the-rock/seasons/official/0",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "bocchi-the-rock-short-episode",
+          "title": "Special Episode",
+          "episodeCount": 1,
+          "episodeStart": 1,
+          "posterUrl": "https://cdn.myanimelist.net/images/anime/1448/127956.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://thetvdb.com/series/bocchi-the-rock/seasons/official/0",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://thetvdb.com/series/bocchi-the-rock/seasons/official/0",
+          "fields": [
+            "special_episode_listing"
+          ]
+        }
+      ],
+      "description": "A short special following Futari as she observes her big sister Hitori. It is tracked separately from the 12-episode television season.",
+      "genres": [
+        "Comedy",
+        "Music"
+      ],
+      "parentAnimeId": "bocchi-the-rock",
+      "relationType": "Special",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1448/127956.jpg",
+      "releaseStatus": "completed"
     }
   ]
 }
