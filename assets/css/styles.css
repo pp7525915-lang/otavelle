@@ -425,3 +425,5 @@
 @media(max-width:700px){.profile-icon-options{grid-template-columns:repeat(3,minmax(0,1fr))!important}.profile-icon-options .avatar-option{min-height:98px}}
 
 
+
+.journey-status-groups{display:grid;gap:20px}.journey-status-group{padding:17px;border:1px solid var(--line);border-radius:15px;background:#11111f}.journey-status-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:13px}.journey-status-heading h4{margin:0;font:700 16px Manrope;color:#e8e0f7}.journey-status-group .title-grid{margin-top:0}

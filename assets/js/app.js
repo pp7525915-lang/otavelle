@@ -124,6 +124,14 @@ function renderUltimateAnimeTitles(){
  renderEquippedTitles(entries.filter(entry=>entry.earned));
 }
 function journeyAchievement(title,detail,unlocked,icon){return `<article class="achievement-card ${unlocked?"unlocked":"locked"}"><span class="achievement-icon" aria-hidden="true">${icon}</span><div><strong>${title}</strong><p>${detail}</p></div><span class="achievement-state">${unlocked?"UNLOCKED":"IN PROGRESS"}</span></article>`;}
+function renderJourneyStatusGroups(target,items,kind){
+ const root=document.getElementById(target);if(!root)return;
+ const statuses=["Watching","Completed","Dropped","On Hold","Plan to Watch"];
+ root.innerHTML=statuses.map(status=>{
+  const matches=items.filter(item=>statusOf(item.id)===status).sort((a,b)=>a.title.localeCompare(b.title));
+  return `<section class="journey-status-group"><div class="journey-status-heading"><h4>${status}</h4><span class="result-count">${matches.length}</span></div><div class="title-grid">${matches.length?matches.map(cardMarkup).join(""):`<div class="empty-state">No ${kind==="anime"?"anime":"movies"} in this section yet.</div>`}</div></section>`;
+ }).join("");
+}
 function renderJourney(){
  const tracked=appState.catalogue.filter(item=>!isGroupedAnime(item)&&statusOf(item.id)!=="Plan to Watch");
  const anime=tracked.filter(item=>item.kind==="anime"),movies=tracked.filter(item=>item.kind==="movie");
@@ -153,12 +161,12 @@ function renderJourney(){
   journeyAchievement("Marathon spirit","Watch 100 episodes.",episodes.watched>=100,"✺")
  ].join("");
  renderUltimateAnimeTitles();
- const animeGrid=anime.slice().sort((a,b)=>a.title.localeCompare(b.title)),movieGrid=movies.slice().sort((a,b)=>a.title.localeCompare(b.title));
+ const animeLibrary=appState.catalogue.filter(item=>item.kind==="anime"&&!isGroupedAnime(item)),movieLibrary=appState.catalogue.filter(item=>item.kind==="movie");
  const animeCount=document.getElementById("journey-anime-count"),movieCount=document.getElementById("journey-movie-count");
- if(animeCount)animeCount.textContent=animeGrid.length+" tracked";
- if(movieCount)movieCount.textContent=movieGrid.length+" tracked";
- renderGrid("journey-anime-grid",animeGrid,"Your anime journey will appear here when you change an anime's status.");
- renderGrid("journey-movie-grid",movieGrid,"Your movie journey will appear here when you change a movie's status.");
+ if(animeCount)animeCount.textContent=anime.length+" tracked";
+ if(movieCount)movieCount.textContent=movies.length+" tracked";
+ renderJourneyStatusGroups("journey-anime-status-groups",animeLibrary,"anime");
+ renderJourneyStatusGroups("journey-movie-status-groups",movieLibrary,"movie");
 }
 function renderEquippedTitles(earnedEntries){const root=document.getElementById("account-equipped-titles");if(!root)return;const earned=new Map(earnedEntries.map(entry=>[entry.item.id,entry.title]));const ids=equippedTitleIds().filter(id=>earned.has(id));root.innerHTML=ids.length?ids.map(id=>`<span class="equipped-title-badge">👑 ${escapeHtml(earned.get(id))}</span>`).join(""):`<span class="equipped-title-empty">No titles equipped yet</span>`;}
 function renderAccount(){
