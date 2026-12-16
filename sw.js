@@ -1,4 +1,4 @@
-const CACHE_NAME="otavelle-shell-v11";
+const CACHE_NAME="otavelle-shell-v12";
 const CORE_FILES=[
   "./",
   "./index.html",
@@ -79,6 +79,20 @@ self.addEventListener("fetch",event=>{
         return response;
       }catch{
         return (await cache.match(request,{ignoreSearch:true}))||Response.error();
+      }
+    })());
+    return;
+  }
+  const isCoreUiAsset=/\\/(assets\\/css\\/styles\\.css|assets\\/js\\/app\\.js)$/.test(url.pathname);
+  if(isCoreUiAsset){
+    event.respondWith((async()=>{
+      const cache=await caches.open(CACHE_NAME);
+      try{
+        const response=await fetch(request,{cache:"no-cache"});
+        if(response.ok)await cache.put(request,response.clone());
+        return response;
+      }catch{
+        return (await cache.match(request,{ignoreSearch:true}))||(await caches.match(request,{ignoreSearch:true}))||Response.error();
       }
     })());
     return;
