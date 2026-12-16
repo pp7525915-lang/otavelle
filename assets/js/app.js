@@ -92,7 +92,9 @@ function animeTitleCompletion(item){
   record.ultimateTitleEarned=true;
   return {earned:true,missingData:false,total};
  }
- const total=Number(item.episodes)>0?Number(item.episodes):0;
+ const guides=animeEpisodeGuides(item);
+ const guideTotal=guides.length?guides.reduce((max,guide)=>Math.max(max,Number(guide.episodeRange?.[1])||0),0):0;
+ const total=guideTotal>0?guideTotal:(Number(item.episodes)>0?Number(item.episodes):0);
  if(!Number.isInteger(total)||total<=0)return {earned:false,missingData:true,total:0};
  const watched=new Set((record.watchedEpisodes||[]).map(Number).filter(n=>Number.isInteger(n)&&n>0));
  for(let episode=1;episode<=total;episode++)if(!watched.has(episode))return {earned:false,missingData:false,total};
