@@ -11811,6 +11811,514 @@
       "relationType": "Special",
       "posterUrl": "https://cdn.myanimelist.net/images/anime/1448/127956.jpg",
       "releaseStatus": "completed"
+    },
+    {
+      "id": "86-eighty-six",
+      "title": "86 EIGHTY-SIX",
+      "kind": "anime",
+      "searchTerms": [
+        "86 EIGHTY-SIX",
+        "Eighty-Six",
+        "86"
+      ],
+      "meta": "Anime Series",
+      "episodes": 23,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://theposterdb.com/posters/714165",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "86-eighty-six-cour-1",
+          "title": "Season 1 — Cour 1",
+          "episodeCount": 11,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/96mUvRlJBYOMBdbn30wtoh7QrpY.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://theposterdb.com/posters/714165",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "86-eighty-six-cour-2",
+          "title": "Season 1 — Cour 2",
+          "episodeCount": 12,
+          "episodeStart": 12,
+          "posterUrl": "https://image.tmdb.org/t/p/original/96mUvRlJBYOMBdbn30wtoh7QrpY.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://theposterdb.com/posters/714165",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "86-eighty-six-specials",
+          "title": "Specials & Recap Episodes",
+          "episodeCount": 3,
+          "episodeStart": 1,
+          "isExtra": true,
+          "posterUrl": "https://image.tmdb.org/t/p/original/96mUvRlJBYOMBdbn30wtoh7QrpY.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://theposterdb.com/posters/714165",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.viz.com/eighty-six",
+          "fields": [
+            "description",
+            "genres",
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/series/GVDHX8DM5/86-EIGHTY-SIX",
+          "fields": [
+            "episode_list",
+            "special_episodes"
+          ]
+        }
+      ],
+      "description": "In a world at war with autonomous machines, the Republic claims its combat drones are unmanned. In truth, they are piloted by the persecuted Eighty-Six, led by Shin, while officer Lena begins to question the system she serves.",
+      "genres": [
+        "Action",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/96mUvRlJBYOMBdbn30wtoh7QrpY.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "shangri-la-frontier",
+      "title": "Shangri-La Frontier",
+      "kind": "anime",
+      "searchTerms": [
+        "Shangri-La Frontier",
+        "ShanFro"
+      ],
+      "meta": "Anime Series",
+      "episodes": 50,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://watch.plex.tv/show/shangri-la-frontier/season/1",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "shangri-la-frontier-season-1",
+          "title": "Season 1",
+          "episodeCount": 25,
+          "episodeStart": 1,
+          "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FxjhFYCzH9l2j3eH7TVnj4qTam2f.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://watch.plex.tv/show/shangri-la-frontier/season/1",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "shangri-la-frontier-season-2",
+          "title": "Season 2",
+          "episodeCount": 25,
+          "episodeStart": 26,
+          "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FxjhFYCzH9l2j3eH7TVnj4qTam2f.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://watch.plex.tv/show/shangri-la-frontier/season/1",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "shangri-la-frontier-season-3",
+          "title": "Season 3 — Upcoming",
+          "episodeCount": null,
+          "episodeStart": 51,
+          "posterUrl": "https://anime.shangrilafrontier.com/wp/wp-content/uploads/2026/03/%E3%80%90%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%95%E3%83%AD%E3%80%913%E6%9C%9F%E3%83%86%E3%82%A3%E3%82%B6%E3%83%BC%E3%83%93%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AB_%E3%83%AD%E3%82%B4in.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://anime.shangrilafrontier.com/1st2nd/topics/2453/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://anime.shangrilafrontier.com/1st2nd/topics/2009/",
+          "fields": [
+            "season_episode_ranges"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://anime.shangrilafrontier.com/onair/",
+          "fields": [
+            "season_3_release_status",
+            "broadcast_date"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://anime.shangrilafrontier.com/1st2nd/",
+          "fields": [
+            "description",
+            "genres"
+          ]
+        }
+      ],
+      "description": "Rakuro Hizutome loves conquering notoriously bad video games. When he tries the massively popular VR game Shangri-La Frontier, his skills and instincts lead him into an enormous world of powerful monsters, rivals and unexpected challenges.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FxjhFYCzH9l2j3eH7TVnj4qTam2f.jpg",
+      "releaseStatus": "upcoming"
+    },
+    {
+      "id": "a-sign-of-affection",
+      "title": "A Sign of Affection",
+      "kind": "anime",
+      "searchTerms": [
+        "A Sign of Affection",
+        "Yubisaki to Renren",
+        "ゆびさきと恋々"
+      ],
+      "meta": "Anime Series",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": true,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://yubisaki-pr.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "a-sign-of-affection-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://yubisaki-pr.com/wp/wp-content/themes/yubisaki_honban/images/kv1.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://yubisaki-pr.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://yubisaki-pr.com/",
+          "fields": [
+            "description",
+            "poster"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://yubisaki-pr.com/story/",
+          "fields": [
+            "episode_count",
+            "episode_list"
+          ]
+        }
+      ],
+      "description": "Yuki Itose, a university student who is deaf, meets Itsuomi Nagi, a senior who opens her world to new experiences. As they grow closer, their gentle romance begins to bridge the distance between their different worlds.",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Slice of Life"
+      ],
+      "posterUrl": "https://yubisaki-pr.com/wp/wp-content/themes/yubisaki_honban/images/kv1.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "the-angel-next-door-spoils-me-rotten",
+      "title": "The Angel Next Door Spoils Me Rotten",
+      "kind": "anime",
+      "searchTerms": [
+        "The Angel Next Door Spoils Me Rotten",
+        "Otonari no Tenshi-sama",
+        "お隣の天使様"
+      ],
+      "meta": "Anime Series",
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": true,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://otonarino-tenshisama.jp/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "angel-next-door-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://images.plex.tv/photo?scale=2&size=large-720&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FsnbSV8Wpk9U6Ie2Qqc7KakHbebk.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://watch.plex.tv/es/show/the-angel-next-door-spoils-me-rotten/season/1",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "angel-next-door-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 13,
+          "posterUrl": "https://otonarino-tenshisama.jp/wordpress/wp-content/uploads/2025/12/tenshi2ki_KV_2601_A2-724x1024.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://otonarino-tenshisama.jp/news/2ndseason_kv/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://otonarino-tenshisama.jp/",
+          "fields": [
+            "description",
+            "season_2_release_status"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://otonarino-tenshisama.jp/bddvd/season2-vol4/",
+          "fields": [
+            "season_2_episode_count"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://otonarino-tenshisama.jp/story/",
+          "fields": [
+            "season_1_episode_count"
+          ]
+        }
+      ],
+      "description": "Amane Fujimiya lives a quiet life until he helps his neighbour Mahiru Shiina on a rainy day. Their small acts of kindness grow into a warm romance as they gradually become an important part of each other's lives.",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "posterUrl": "https://otonarino-tenshisama.jp/wordpress/wp-content/uploads/2025/12/tenshi2ki_KV_2601_A2-724x1024.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "the-faraway-paladin",
+      "title": "The Faraway Paladin",
+      "kind": "anime",
+      "searchTerms": [
+        "The Faraway Paladin",
+        "Saihate no Paladin",
+        "最果てのパラディン"
+      ],
+      "meta": "Anime Series",
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://farawaypaladin.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "faraway-paladin-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://animeuknews.net/app/uploads/2021/09/Faraway-Paladin-1.jpeg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.crunchyroll.com/news/latest/2021/4/17/the-faraway-paladin-begins-a-journey-as-a-tv-anime-in-fall-of-2021",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "faraway-paladin-season-2",
+          "title": "Season 2 — The Lord of Rust Mountain",
+          "episodeCount": 12,
+          "episodeStart": 13,
+          "posterUrl": "https://farawaypaladin.com/wp/wp-content/themes/farawaypaladin_v5/img/keyvisual_v6-1.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://farawaypaladin.com/news/705",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://farawaypaladin.com/",
+          "fields": [
+            "description",
+            "genres"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://farawaypaladin.com/storys1",
+          "fields": [
+            "season_1_episode_count"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://farawaypaladin.com/story",
+          "fields": [
+            "season_2_episode_count",
+            "season_2_description"
+          ]
+        }
+      ],
+      "description": "Raised in a ruined city by three undead guardians, young Will learns their skills and values before setting out into the wider world. His journey leads him toward becoming a paladin and facing the dangers of the Rust Mountains.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://farawaypaladin.com/wp/wp-content/themes/farawaypaladin_v5/img/keyvisual_v6-1.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "my-love-story-with-yamada-kun-at-lv999",
+      "title": "My Love Story with Yamada-kun at Lv999",
+      "kind": "anime",
+      "searchTerms": [
+        "My Love Story with Yamada-kun at Lv999",
+        "Loving Yamada at Lv999",
+        "Yamada-kun to Lv999 no Koi wo Suru",
+        "山田くんとLv999の恋をする"
+      ],
+      "meta": "Anime Series",
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://news.joysound.com/article/516635",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "yamada-lv999-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://ogre.natalie.mu/media/news/music/2023/0314/yamadalv999_kv.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://news.joysound.com/article/516635",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://yamadalv999-anime.com/",
+          "fields": [
+            "description",
+            "genres",
+            "poster"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://yamadalv999-anime.com/story/",
+          "fields": [
+            "episode_count",
+            "episode_list"
+          ]
+        }
+      ],
+      "description": "After being dumped by her boyfriend, college student Akane keeps playing the online game they once shared. There she meets the quiet but highly skilled Yamada, and an unexpected connection begins to grow both inside and outside the game.",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "posterUrl": "https://ogre.natalie.mu/media/news/music/2023/0314/yamadalv999_kv.jpg",
+      "releaseStatus": "completed"
     }
   ]
 }
