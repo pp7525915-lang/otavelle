@@ -35,6 +35,12 @@
   let currentUsername = "";
   let activeUserId = "";
   let profileSyncBusy = false;
+  let collectionSyncReady = false;
+  let collectionSyncBusy = false;
+  let collectionSyncPending = false;
+  let collectionSyncTimer = null;
+  let collectionReadyUserId = "";
+  let collectionLoadPromise = null;
   let profileSyncPending = false;
   let pendingProfileUser = null;
   const PROFILE_KEY = "otavelle-v2-profile";
@@ -135,9 +141,88 @@
       if (profileSyncPending) { profileSyncPending = false; queueMicrotask(syncLocalProfile); }
     }
   };
+  const COLLECTION_KEY = "otavelle-v2-progress";
+  const COLLECTION_OWNER_KEY = "otavelle-v2-progress-owner";
+  const readLocalCollection = () => {
+    try { const value = JSON.parse(localStorage.getItem(COLLECTION_KEY) || "{}"); return value && typeof value === "object" && !Array.isArray(value) ? value : {}; }
+    catch { return {}; }
+  };
+  const mergeCollection = (cloud, local) => {
+    const merged = {...(cloud || {})};
+    for (const [id, localRecord] of Object.entries(local || {})) {
+      if (!localRecord || typeof localRecord !== "object") continue;
+      const cloudRecord = merged[id];
+      if (!cloudRecord || typeof cloudRecord !== "object") { merged[id] = localRecord; continue; }
+      const watchedEpisodes = [...new Set([...(cloudRecord.watchedEpisodes || []), ...(localRecord.watchedEpisodes || [])].map(Number).filter(n => Number.isInteger(n) && n > 0))].sort((a,b)=>a-b);
+      const watchedBySeason = {...(cloudRecord.watchedBySeason || {})};
+      for (const [seasonId, episodes] of Object.entries(localRecord.watchedBySeason || {})) {
+        watchedBySeason[seasonId] = [...new Set([...(watchedBySeason[seasonId] || []), ...(Array.isArray(episodes) ? episodes : [])].map(Number).filter(n => Number.isInteger(n) && n > 0))].sort((a,b)=>a-b);
+      }
+      merged[id] = {...cloudRecord, ...localRecord, watchedEpisodes, watchedBySeason};
+    }
+    return merged;
+  };
+  const loadCloudCollection = async (user) => {
+    if (!user || !client) return;
+    if (collectionReadyUserId === user.id && collectionSyncReady) return;
+    if (collectionLoadPromise) return collectionLoadPromise;
+    collectionLoadPromise = (async () => {
+      collectionSyncReady = false;
+      const previousOwner = localStorage.getItem(COLLECTION_OWNER_KEY);
+      if (previousOwner && previousOwner !== user.id) localStorage.setItem(COLLECTION_KEY, "{}");
+      const local = readLocalCollection();
+      const {data, error} = await client.from("user_collections").select("progress").eq("user_id", user.id).maybeSingle();
+      if (error) throw error;
+      let progress;
+      if (data) {
+        const cloud = data.progress && typeof data.progress === "object" && !Array.isArray(data.progress) ? data.progress : {};
+        progress = previousOwner === user.id ? mergeCollection(cloud, local) : cloud;
+      } else { progress = local; }
+      const {error:saveError} = await client.from("user_collections").upsert({user_id:user.id, progress, updated_at:new Date().toISOString()}, {onConflict:"user_id"});
+      if (saveError) throw saveError;
+      if (activeUserId !== user.id) return;
+      localStorage.setItem(COLLECTION_KEY, JSON.stringify(progress));
+      localStorage.setItem(COLLECTION_OWNER_KEY, user.id);
+      collectionReadyUserId = user.id;
+      collectionSyncReady = true;
+      window.dispatchEvent(new CustomEvent("otavelle:cloud-progress-loaded"));
+      setMessage("Your watchlist and episode progress are backed up to your account.");
+    })().catch(error => {
+      collectionSyncReady = false;
+      console.error("Otavelle collection sync failed:", error);
+      setMessage("Your collection is still saved on this device, but cloud backup could not load: " + (error.message || "Please try again."), true);
+    }).finally(() => { collectionLoadPromise = null; });
+    return collectionLoadPromise;
+  };
+  const syncCloudCollection = async () => {
+    const userId = activeUserId;
+    if (!userId || !client || !collectionSyncReady || collectionReadyUserId !== userId) return false;
+    if (collectionSyncBusy) { collectionSyncPending = true; return false; }
+    collectionSyncBusy = true;
+    try {
+      const {error} = await client.from("user_collections").upsert({user_id:userId, progress:readLocalCollection(), updated_at:new Date().toISOString()}, {onConflict:"user_id"});
+      if (error) throw error;
+      return true;
+    } catch (error) {
+      console.error("Otavelle collection backup failed:", error);
+      setMessage("Your latest changes are saved on this device, but cloud backup failed. Keep Otavelle open and try again.", true);
+      return false;
+    } finally {
+      collectionSyncBusy = false;
+      if (collectionSyncPending) { collectionSyncPending = false; queueMicrotask(syncCloudCollection); }
+    }
+  };
+  const queueCollectionSync = () => {
+    if (!activeUserId || !collectionSyncReady) return;
+    clearTimeout(collectionSyncTimer);
+    collectionSyncTimer = setTimeout(syncCloudCollection, 500);
+  };
+  window.addEventListener("otavelle:progress-updated", queueCollectionSync);
+  window.addEventListener("online", queueCollectionSync);
   window.OtavelleAuth = {
     getUsername: () => currentUsername,
     syncProfile: syncLocalProfile,
+    syncCollection: syncCloudCollection,
     getUser: () => activeUserId
   };
   window.addEventListener("otavelle:profile-updated", () => { if (activeUserId) syncLocalProfile(); });
@@ -145,6 +230,10 @@
     const user = session?.user;
     const nextUserId = user?.id || "";
     if (nextUserId !== activeUserId) {
+      collectionSyncReady = false;
+      collectionReadyUserId = "";
+      collectionSyncPending = false;
+      clearTimeout(collectionSyncTimer);
       currentUsername = "";
       if (user) {
         const owner = localStorage.getItem("otavelle-v2-profile-owner");
@@ -162,14 +251,14 @@
       verification.classList.toggle("is-unverified", !verified);
     }
     byId("account-auth-title").textContent = user ? "Your Otavelle account" : "Sign in or create an account";
-    byId("auth-description").textContent = user ? "Your account is connected. Your profile details sync across devices; your anime and movie collection remains local for now." : "Create an account to prepare for secure cloud backup. Your existing local collection will not be changed by signing in.";
+    byId("auth-description").textContent = user ? "Your Otavelle account syncs your profile, watchlist, movie status and watched episodes across devices." : "Sign in to back up your anime and movie journey to your Otavelle account.";
     signedInPanel.hidden = !user;
     signInForm.hidden = Boolean(user) || mode !== "signin";
     signUpForm.hidden = Boolean(user) || mode !== "signup";
     renderIdentity(user);
     if (user) {
-      setMessage("You're signed in. Your profile syncs with your account; your watch collection remains safely on this device for now.");
-      queueMicrotask(() => loadCloudProfile(user));
+      setMessage("You're signed in. Restoring your watchlist and episode progress from the cloud…");
+      queueMicrotask(() => loadCloudProfile(user).then(() => loadCloudCollection(user)));
     } else setMessage("");
   };
 
@@ -239,7 +328,7 @@
       });
       if (error) throw error;
       if (result.session) {
-        setMessage("Account created and signed in. Your collection remains local until cloud backup is enabled.");
+        setMessage("Account created and signed in. Otavelle is preparing your cloud collection backup.");
       } else {
         showMode("signin");
         setMessage("Account created! Check your email and tap the verification link before signing in.");
@@ -345,11 +434,19 @@
   });
 
   byId("auth-signout").addEventListener("click", async () => {
+    if (activeUserId && !collectionSyncReady) {
+      setMessage("Please wait for your cloud collection to finish loading before signing out.", true);
+      return;
+    }
+    if (activeUserId && !(await syncCloudCollection())) {
+      setMessage("Your latest collection changes could not be backed up. Please check your connection and try signing out again.", true);
+      return;
+    }
     const { error } = await client.auth.signOut();
     if (error) setMessage(error.message || "Could not sign out.", true);
     else {
       showMode("signin");
-      setMessage("Signed out. Your saved collection on this device has not been changed.");
+      setMessage("Signed out. Your cloud-backed collection will be restored next time you sign in.");
     }
   });
 

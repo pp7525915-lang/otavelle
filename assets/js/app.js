@@ -37,7 +37,7 @@ function syncAnimeWatchStatus(item,record,episodeWasChecked=false){
  if(record.status==="Completed"){record.status=hasWatched?"Watching":"Plan to Watch";return;}
  if(episodeWasChecked&&["Plan to Watch","Dropped"].includes(record.status))record.status="Watching";
 }
-function saveProgress(){localStorage.setItem(STORAGE_KEY,JSON.stringify(appState.progress));updateStats();renderJourney();renderAccount();renderAnime();renderMovies();}
+function saveProgress(){localStorage.setItem(STORAGE_KEY,JSON.stringify(appState.progress));window.dispatchEvent(new CustomEvent("otavelle:progress-updated"));updateStats();renderJourney();renderAccount();renderAnime();renderMovies();}window.addEventListener("otavelle:cloud-progress-loaded",()=>{appState.progress=readProgress();updateStats();renderJourney();renderAccount();renderAnime();renderMovies();});
 function escapeHtml(value){return String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 function statusOf(id){return appState.progress[id]?.status||"Plan to Watch";}
 function releaseStatusBadge(status){const labels={airing:"Currently Airing",upcoming:"Upcoming",completed:"Completed"};return labels[status]?`<span class="release-status release-${status}">${labels[status]}</span>`:"";}

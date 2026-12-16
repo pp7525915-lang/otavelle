@@ -13,7 +13,7 @@ Otavelle is being rebuilt as an independent anime and anime-movie journey platfo
 - Keep the quick action to mark episodes 1 through a chosen number as watched.
 - Season-aware catalogue support: each season can have its own title, poster, episode count and separately saved watch progress.
 - Artwork URLs are displayed only when the catalogue record supplies them; placeholders remain when no rights-cleared image is available.
-- Watch progress and status remain in this browser until the separate cloud-sync phase is implemented.
+- Signed-in watch progress and statuses are backed up to the user's private Otavelle account; guest progress remains in this browser until sign-in.
 - Mobile-first responsive interface.
 
 Manga is not part of Version 1.
@@ -23,7 +23,7 @@ Manga is not part of Version 1.
 - `assets/css/styles.css`: visual system and responsive layout.
 - `assets/js/app.js`: navigation, catalogue loading and prototype progress.
 - `catalogue/anime.json` and `catalogue/movies.json`: Otavelle-owned data files.
-- Supabase Auth and a private `profiles` table provide the first account foundation; collection syncing is not included yet.
+- Supabase Auth, a private `profiles` table and a row-secured `user_collections` table provide account identity, profile sync and collection backup.
 
 ## Data and rights principles
 - No AniList or third-party anime catalogue API.
@@ -53,4 +53,11 @@ Signed-in users have their profile details synced through the row-secured `publi
 
 The browser can only read and update the authenticated user's own profile. The private email field is not selected by the profile UI. Existing local profile data is used to seed an empty cloud profile on first sign-in; an already-populated cloud profile is restored to the device.
 
-**Anime/movie watch progress and collection data remain local-only.** This phase does not upload, migrate, reset, or overwrite `otavelle-v2-progress`.
+The initial profile-sync phase left anime/movie watch progress in browser storage. The account collection backup added in Phase 2 below now imports and syncs `otavelle-v2-progress` for signed-in users.
+
+
+## Account collection backup (Phase 2)
+
+Signed-in users' anime and movie statuses, watched episode numbers and season-level progress are stored in `public.user_collections`, separately from their profile. Row Level Security restricts each row to its owning authenticated user. The app imports the current browser collection when an account has no cloud collection yet, then restores and merges local episode progress on later sign-ins. Collection changes are automatically backed up after edits. Guest collections remain local until the user signs in.
+
+If a user has cleared browser storage before cloud backup was enabled, the deleted local data cannot be reconstructed by this feature. Once cloud backup is active, clearing browser storage or changing devices will no longer erase the account's cloud copy.
