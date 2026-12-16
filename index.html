@@ -95,12 +95,31 @@
           <div id="journey-achievements-grid" class="achievement-grid"></div>
         </section>
         <section class="journey-library-section">
-          <div class="journey-section-heading"><div><span class="eyebrow">SERIES YOU'VE ENTERED</span><h3>Anime journey</h3></div><span id="journey-anime-count" class="result-count"></span></div>
-          <div id="journey-anime-status-groups" class="journey-status-groups"></div>
-        </section>
-        <section class="journey-library-section">
-          <div class="journey-section-heading"><div><span class="eyebrow">FEATURE-LENGTH STORIES</span><h3>Movie journey</h3></div><span id="journey-movie-count" class="result-count"></span></div>
-          <div id="journey-movie-status-groups" class="journey-status-groups"></div>
+          <div class="journey-library-tabs" role="group" aria-label="Choose journey library">
+            <button type="button" class="journey-library-tab active" data-journey-kind="anime" aria-pressed="true">Anime</button>
+            <button type="button" class="journey-library-tab" data-journey-kind="movie" aria-pressed="false">Movies</button>
+          </div>
+          <div class="journey-section-heading"><div><span class="eyebrow">YOUR SELECTED LIBRARY</span><h3 id="journey-library-title">Anime journey</h3></div><span id="journey-anime-count" class="result-count"></span><span id="journey-movie-count" class="result-count" hidden></span></div>
+          <div id="journey-anime-status-groups" class="journey-status-filter" data-status="Watching" data-journey-library="anime">
+            <div class="journey-status-tabs" role="group" aria-label="Filter anime by status">
+              <button type="button" data-journey-status="Watching" class="journey-status-tab active" aria-pressed="true">Watching <span class="journey-filter-count">0</span></button>
+              <button type="button" data-journey-status="Completed" class="journey-status-tab" aria-pressed="false">Completed <span class="journey-filter-count">0</span></button>
+              <button type="button" data-journey-status="On Hold" class="journey-status-tab" aria-pressed="false">On Hold <span class="journey-filter-count">0</span></button>
+              <button type="button" data-journey-status="Dropped" class="journey-status-tab" aria-pressed="false">Dropped <span class="journey-filter-count">0</span></button>
+              <button type="button" data-journey-status="Plan to Watch" class="journey-status-tab" aria-pressed="false">Plan to Watch <span class="journey-filter-count">0</span></button>
+            </div>
+            <div class="journey-filter-results title-grid"></div>
+          </div>
+          <div id="journey-movie-status-groups" class="journey-status-filter" data-status="Watching" data-journey-library="movie" hidden>
+            <div class="journey-status-tabs" role="group" aria-label="Filter movies by status">
+              <button type="button" data-journey-status="Watching" class="journey-status-tab active" aria-pressed="true">Watching <span class="journey-filter-count">0</span></button>
+              <button type="button" data-journey-status="Completed" class="journey-status-tab" aria-pressed="false">Completed <span class="journey-filter-count">0</span></button>
+              <button type="button" data-journey-status="On Hold" class="journey-status-tab" aria-pressed="false">On Hold <span class="journey-filter-count">0</span></button>
+              <button type="button" data-journey-status="Dropped" class="journey-status-tab" aria-pressed="false">Dropped <span class="journey-filter-count">0</span></button>
+              <button type="button" data-journey-status="Plan to Watch" class="journey-status-tab" aria-pressed="false">Plan to Watch <span class="journey-filter-count">0</span></button>
+            </div>
+            <div class="journey-filter-results title-grid"></div>
+          </div>
         </section>
       </section>
 
