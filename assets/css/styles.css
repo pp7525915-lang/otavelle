@@ -302,7 +302,8 @@
 .mark-up-to-form input{width:100%;min-width:0;padding:11px 12px;border:1px solid #51436f;border-radius:9px;background:#11101e;color:#f7f2ff;font:700 13px Manrope}
 .mark-up-to-form input:focus{outline:2px solid #9b7bff;outline-offset:2px}
 .mark-up-to-form .primary-button{justify-content:center;white-space:nowrap;margin:0;padding:11px 14px;font-size:10px}
-@media(max-width:900px){.mark-up-to-form{grid-template-columns:minmax(0,1fr) minmax(130px,.8fr);gap:10px;padding:14px}.mark-up-to-form>div{grid-column:1/-1}.mark-up-to-form .primary-button{grid-column:1/-1;width:100%}}\n@media(max-width:700px){.mark-up-to-form{grid-template-columns:1fr 1fr;gap:10px;padding:13px}.mark-up-to-form>div{grid-column:1/-1}.mark-up-to-form .primary-button{grid-column:1/-1;width:100%}}
+@media(max-width:900px){.mark-up-to-form{grid-template-columns:minmax(0,1fr) minmax(130px,.8fr);gap:10px;padding:14px}.mark-up-to-form>div{grid-column:1/-1}.mark-up-to-form .primary-button{grid-column:1/-1;width:100%}}
+@media(max-width:700px){.mark-up-to-form{grid-template-columns:1fr 1fr;gap:10px;padding:13px}.mark-up-to-form>div{grid-column:1/-1}.mark-up-to-form .primary-button{grid-column:1/-1;width:100%}}
 
 /* Supabase account sign-in and registration */
 .account-auth-panel{margin:20px 0;padding:22px;border:1px solid #65528c;border-radius:16px;background:linear-gradient(135deg,#1d1933,#11111f 78%);box-shadow:0 12px 30px #05040d33}
