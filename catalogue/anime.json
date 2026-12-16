@@ -2480,8 +2480,7 @@
             "status": "third_party_catalogue_or_release_artwork",
             "license": null
           },
-          "releaseStatus": "completed",
-          "isExtra": true
+          "releaseStatus": "completed"
         },
         {
           "id": "pokemon-season-17",
@@ -4606,8 +4605,7 @@
             "sourceUrl": "https://thetvdb.com/series/tokyo-ghoul",
             "permissionEvidence": null
           },
-          "releaseStatus": "completed",
-          "isExtra": true
+          "releaseStatus": "completed"
         }
       ],
       "sources": [
