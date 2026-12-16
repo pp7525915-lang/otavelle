@@ -218,6 +218,7 @@
     collectionSyncTimer = setTimeout(syncCloudCollection, 500);
   };
   window.addEventListener("otavelle:progress-updated", queueCollectionSync);
+  window.addEventListener("online", queueCollectionSync);
   window.OtavelleAuth = {
     getUsername: () => currentUsername,
     syncProfile: syncLocalProfile,
@@ -433,6 +434,14 @@
   });
 
   byId("auth-signout").addEventListener("click", async () => {
+    if (activeUserId && !collectionSyncReady) {
+      setMessage("Please wait for your cloud collection to finish loading before signing out.", true);
+      return;
+    }
+    if (activeUserId && !(await syncCloudCollection())) {
+      setMessage("Your latest collection changes could not be backed up. Please check your connection and try signing out again.", true);
+      return;
+    }
     const { error } = await client.auth.signOut();
     if (error) setMessage(error.message || "Could not sign out.", true);
     else {
