@@ -2480,7 +2480,8 @@
             "status": "third_party_catalogue_or_release_artwork",
             "license": null
           },
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "isExtra": true
         },
         {
           "id": "pokemon-season-17",
@@ -4164,7 +4165,8 @@
             "sourceUrl": "https://haikyu.jp/bddvd/season4/ova/",
             "permissionEvidence": null
           },
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "isExtra": true
         }
       ],
       "sources": [
@@ -4604,7 +4606,8 @@
             "sourceUrl": "https://thetvdb.com/series/tokyo-ghoul",
             "permissionEvidence": null
           },
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "isExtra": true
         }
       ],
       "sources": [
@@ -4978,7 +4981,8 @@
             "sourceUrl": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=340",
             "permissionEvidence": null
           },
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "isExtra": true
         },
         {
           "id": "code-geass-roze",
@@ -5092,7 +5096,8 @@
             "sourceUrl": "https://www.yourlieinapril.com/special/",
             "permissionEvidence": null
           },
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "isExtra": true
         }
       ],
       "sources": [
@@ -5193,7 +5198,8 @@
             "sourceUrl": "https://mobpsycho100.com/2nd/bluray/special.html",
             "permissionEvidence": null
           },
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "isExtra": true
         },
         {
           "id": "mob-psycho-100-season-3",
@@ -7601,7 +7607,8 @@
             "license": "Third-party artwork; usage rights not verified",
             "permissionEvidence": null
           },
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "isExtra": true
         }
       ],
       "sources": [
@@ -8781,7 +8788,8 @@
             "sourceUrl": "https://konosuba.com/3rd/",
             "permissionEvidence": null
           },
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "isExtra": true
         }
       ],
       "sources": [
@@ -8840,7 +8848,8 @@
             "sourceUrl": "https://konosuba.com/3rd/",
             "permissionEvidence": null
           },
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "isExtra": true
         }
       ],
       "sources": [
@@ -9075,7 +9084,8 @@
             "sourceUrl": "https://www.ten-sura.com/anime/tensura",
             "permissionEvidence": null
           },
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "isExtra": true
         }
       ],
       "sources": [
@@ -9134,7 +9144,8 @@
             "sourceUrl": "https://www.ten-sura.com/anime/tensura",
             "permissionEvidence": null
           },
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "isExtra": true
         }
       ],
       "sources": [
@@ -10505,7 +10516,8 @@
             "sourceUrl": "https://mahoyome.jp/",
             "permissionEvidence": null
           },
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "isExtra": true
         }
       ],
       "sources": [
@@ -10579,7 +10591,8 @@
             "sourceUrl": "https://mahoyome.jp/",
             "permissionEvidence": null
           },
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "isExtra": true
         }
       ],
       "sources": [
@@ -11649,7 +11662,8 @@
             "sourceUrl": "https://myanimelist.net/anime/46431/Yahari_Ore_no_Seishun_Love_Comedy_wa_Machigatteiru_Kan_OVA",
             "permissionEvidence": null
           },
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "isExtra": true
         }
       ],
       "sources": [
@@ -11707,7 +11721,8 @@
             "sourceUrl": "https://www.themoviedb.org/tv/64710/images/posters",
             "permissionEvidence": null
           },
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "isExtra": true
         }
       ],
       "sources": [
