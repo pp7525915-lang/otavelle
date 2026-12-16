@@ -54,3 +54,10 @@ Signed-in users have their profile details synced through the row-secured `publi
 The browser can only read and update the authenticated user's own profile. The private email field is not selected by the profile UI. Existing local profile data is used to seed an empty cloud profile on first sign-in; an already-populated cloud profile is restored to the device.
 
 **Anime/movie watch progress and collection data remain local-only.** This phase does not upload, migrate, reset, or overwrite `otavelle-v2-progress`.
+
+
+## Account collection backup (Phase 2)
+
+Signed-in users' anime and movie statuses, watched episode numbers and season-level progress are stored in `public.user_collections`, separately from their profile. Row Level Security restricts each row to its owning authenticated user. The app imports the current browser collection when an account has no cloud collection yet, then restores and merges local episode progress on later sign-ins. Collection changes are automatically backed up after edits. Guest collections remain local until the user signs in.
+
+If a user has cleared browser storage before cloud backup was enabled, the deleted local data cannot be reconstructed by this feature. Once cloud backup is active, clearing browser storage or changing devices will no longer erase the account's cloud copy.
