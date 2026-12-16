@@ -3365,7 +3365,8 @@
             "license": null,
             "sourceUrl": "https://www.animeclick.it/news/110084-gintama-ventanni-per-ladattamento-dello-studio-sunrise",
             "permissionEvidence": null
-          }
+          },
+          "isExtra": true
         }
       ],
       "sources": [
@@ -3588,7 +3589,8 @@
             "license": null,
             "sourceUrl": "https://heroaca.com/gallery/",
             "permissionEvidence": null
-          }
+          },
+          "isExtra": true
         }
       ],
       "sources": [
@@ -3720,7 +3722,8 @@
             "license": null,
             "sourceUrl": "https://www.crunchyroll.com/news/latest/2023/5/21/attack-on-titan-final-season-the-final-chapters-part-2-says-goodbye-in-new-key-visual",
             "permissionEvidence": null
-          }
+          },
+          "isExtra": true
         }
       ],
       "sources": [
@@ -4605,7 +4608,8 @@
             "sourceUrl": "https://thetvdb.com/series/tokyo-ghoul",
             "permissionEvidence": null
           },
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "isExtra": true
         }
       ],
       "sources": [
@@ -5227,7 +5231,8 @@
             "sourceUrl": "https://mobpsycho100.com/news/post-39",
             "permissionEvidence": null
           },
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "isExtra": true
         }
       ],
       "sources": [
@@ -5502,7 +5507,8 @@
             "sourceUrl": "https://dr-stone.jp/story/tv-special/",
             "permissionEvidence": null
           },
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "isExtra": true
         },
         {
           "id": "dr-stone-new-world",
@@ -8363,7 +8369,8 @@
             "sourceUrl": "https://mahouka.jp/",
             "permissionEvidence": null
           },
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "isExtra": true
         }
       ],
       "sources": [
@@ -8846,7 +8853,8 @@
             "sourceUrl": "https://konosuba.com/3rd/",
             "permissionEvidence": null
           },
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "isExtra": true
         }
       ],
       "sources": [
@@ -9258,7 +9266,8 @@
             "sourceUrl": "https://licensing.kodansha.com/title/fire-force/",
             "permissionEvidence": null
           },
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "isExtra": true
         }
       ],
       "sources": [
@@ -9313,7 +9322,8 @@
             "sourceUrl": "https://you-zitsu.com/",
             "permissionEvidence": null
           },
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "isExtra": true
         }
       ],
       "sources": [
@@ -10373,7 +10383,8 @@
             "sourceUrl": "https://mashle.pw/",
             "permissionEvidence": null
           },
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "isExtra": true
         }
       ],
       "sources": [
@@ -10447,7 +10458,8 @@
             "sourceUrl": "https://www.saikikusuo.com/",
             "permissionEvidence": null
           },
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "isExtra": true
         }
       ],
       "sources": [
@@ -10512,7 +10524,8 @@
             "sourceUrl": "https://mahoyome.jp/",
             "permissionEvidence": null
           },
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "isExtra": true
         }
       ],
       "sources": [
@@ -10586,7 +10599,8 @@
             "sourceUrl": "https://mahoyome.jp/",
             "permissionEvidence": null
           },
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "isExtra": true
         }
       ],
       "sources": [
@@ -11775,7 +11789,8 @@
             "sourceUrl": "https://thetvdb.com/series/bocchi-the-rock/seasons/official/0",
             "permissionEvidence": null
           },
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "isExtra": true
         }
       ],
       "sources": [
