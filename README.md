@@ -53,7 +53,7 @@ Signed-in users have their profile details synced through the row-secured `publi
 
 The browser can only read and update the authenticated user's own profile. The private email field is not selected by the profile UI. Existing local profile data is used to seed an empty cloud profile on first sign-in; an already-populated cloud profile is restored to the device.
 
-**Anime/movie watch progress and collection data remain local-only.** This phase does not upload, migrate, reset, or overwrite `otavelle-v2-progress`.
+The initial profile-sync phase left anime/movie watch progress in browser storage. The account collection backup added in Phase 2 below now imports and syncs `otavelle-v2-progress` for signed-in users.
 
 
 ## Account collection backup (Phase 2)
