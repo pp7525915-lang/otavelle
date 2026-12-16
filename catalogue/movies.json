@@ -12705,7 +12705,7 @@
         "status": "third_party_poster_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://www.themoviedb.org/search?query=BOCCHI%20THE%20ROCK%20Re",
+        "sourceUrl": "https://bocchi.rocks/",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -12713,7 +12713,7 @@
       "sources": [
         {
           "type": "official",
-          "url": "https://bocchi.rocks/omnibus/",
+          "url": "https://anitsugi.com/en/articles/bocchi-the-rock-watch-order/",
           "fields": [
             "film_title",
             "theatrical_release",
@@ -12758,7 +12758,7 @@
         "status": "third_party_poster_reference",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://www.themoviedb.org/search?query=BOCCHI%20THE%20ROCK%20ReRe",
+        "sourceUrl": "https://bocchi.rocks/",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -12766,7 +12766,7 @@
       "sources": [
         {
           "type": "official",
-          "url": "https://bocchi.rocks/omnibus/",
+          "url": "https://en.cloverworks.co.jp/works/btr_m_rere/",
           "fields": [
             "film_title",
             "theatrical_release",
@@ -12811,7 +12811,7 @@
         "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://bocchi.rocks/",
+        "sourceUrl": "https://en.cloverworks.co.jp/works/btr_m_hoshi/",
         "permissionEvidence": null
       },
       "verificationStatus": "officially_announced",
@@ -12819,7 +12819,7 @@
       "sources": [
         {
           "type": "official",
-          "url": "https://bocchi.rocks/",
+          "url": "https://en.cloverworks.co.jp/works/btr_m_hoshi/",
           "fields": [
             "film_announcement",
             "official_visual",
