@@ -13,7 +13,7 @@ Otavelle is being rebuilt as an independent anime and anime-movie journey platfo
 - Keep the quick action to mark episodes 1 through a chosen number as watched.
 - Season-aware catalogue support: each season can have its own title, poster, episode count and separately saved watch progress.
 - Artwork URLs are displayed only when the catalogue record supplies them; placeholders remain when no rights-cleared image is available.
-- Watch progress and status remain in this browser until the separate cloud-sync phase is implemented.
+- Signed-in watch progress and statuses are backed up to the user's private Otavelle account; guest progress remains in this browser until sign-in.
 - Mobile-first responsive interface.
 
 Manga is not part of Version 1.
@@ -23,7 +23,7 @@ Manga is not part of Version 1.
 - `assets/css/styles.css`: visual system and responsive layout.
 - `assets/js/app.js`: navigation, catalogue loading and prototype progress.
 - `catalogue/anime.json` and `catalogue/movies.json`: Otavelle-owned data files.
-- Supabase Auth and a private `profiles` table provide the first account foundation; collection syncing is not included yet.
+- Supabase Auth, a private `profiles` table and a row-secured `user_collections` table provide account identity, profile sync and collection backup.
 
 ## Data and rights principles
 - No AniList or third-party anime catalogue API.
