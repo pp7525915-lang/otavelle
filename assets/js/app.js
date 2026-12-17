@@ -219,7 +219,7 @@ function watchStatsProfileName(){
 function watchStatsData(){
  const anime=appState.catalogue.filter(item=>item.kind==="anime"&&!isGroupedAnime(item));
  const movies=appState.catalogue.filter(item=>item.kind==="movie");
- let episodes=0,animeHours=0,movieHours=0,tracked=0,completed=0,trackedEpisodeTotal=0;
+ let episodes=0,animeHours=0,movieHours=0,shortEpisodes=0,shortHours=0,tvEpisodes=0,tvHours=0,tracked=0,completed=0,trackedEpisodeTotal=0;
  const genreHours=new Map();
  const addGenres=(item,hours)=>{
   const genres=Array.isArray(item.genres)?[...new Set(item.genres.filter(Boolean))]:[];
@@ -235,6 +235,7 @@ function watchStatsData(){
   episodes+=count;
   const hours=count*watchStatsEpisodeRuntime(item)/60;
   animeHours+=hours;
+  if(/\\b(?:ona|short|web short)\\b/i.test(String(item.format||item.meta||""))){shortEpisodes+=count;shortHours+=hours;}else{tvEpisodes+=count;tvHours+=hours;}
   addGenres(item,hours);
  });
  let watchedMovies=0;
@@ -259,7 +260,7 @@ function watchStatsData(){
  else if(totalHours>=100){title="Dedicated Binger";diagnosis="The phrase “one more episode” has become a lifestyle.";}
  else if(totalHours>=25){title="Weekend Warrior";diagnosis="Your watchlist is beginning to look like a second job.";}
  else if(totalHours>=5){title="Opening Enjoyer";diagnosis="You came for one episode. The algorithm knows what happened next.";}
- return {anime,movies,episodes,watchedMovies,animeHours,movieHours,totalHours,days:totalHours/24,xp,level,xpProgress,xpPercent:xpProgress/500*100,completionRate,tracked,completed,trackedEpisodeTotal,topGenres,title,diagnosis,name:watchStatsProfileName()};
+ return {anime,movies,episodes,watchedMovies,animeHours,movieHours,shortEpisodes,shortHours,tvEpisodes,tvHours,totalHours,days:totalHours/24,xp,level,xpProgress,xpPercent:xpProgress/500*100,completionRate,tracked,completed,trackedEpisodeTotal,topGenres,title,diagnosis,name:watchStatsProfileName()};
 }
 function renderWatchStats(){
  const root=document.getElementById("watch-stats-content");
@@ -281,7 +282,8 @@ function renderWatchStats(){
   '<div class="watch-stats-main-grid">'+
    '<section class="watch-stats-profile-panel"><div class="watch-stats-avatar" aria-hidden="true">✦</div><div class="watch-stats-profile-copy"><span class="watch-stats-kicker">PLAYER PROFILE</span><h3>'+escapeHtml(data.name)+'</h3><span class="watch-stats-rank">'+escapeHtml(data.title)+'</span><p class="watch-stats-diagnosis">“'+escapeHtml(data.diagnosis)+'”</p></div><div class="watch-stats-hours"><span>ESTIMATED TIME WATCHED</span><strong>'+hours+'<small> HOURS</small></strong><p>'+data.days.toFixed(1)+' days in anime worlds · '+data.episodes.toLocaleString()+' episodes</p><em>Could have learned a new language. Chose anime instead. 😌</em></div></section>'+
    '<section class="watch-stats-runtime-panel"><div class="watch-stats-panel-heading"><div><span class="eyebrow">EPISODE LENGTH MATH</span><h3>The cold hard facts</h3></div><span class="watch-stats-equation">TIME × STORIES</span></div>'+
-    '<div class="watch-runtime-row"><span class="watch-runtime-icon">▣</span><div><strong>TV anime</strong><small>24 min estimate / episode</small></div><b>'+data.episodes.toLocaleString()+' eps</b><strong>'+(data.animeHours).toFixed(1)+'h</strong></div>'+
+    '<div class="watch-runtime-row"><span class="watch-runtime-icon">▣</span><div><strong>TV anime</strong><small>24 min estimate / episode</small></div><b>'+data.tvEpisodes.toLocaleString()+' eps</b><strong>'+data.tvHours.toFixed(1)+'h</strong></div>'+
+    '<div class="watch-runtime-row"><span class="watch-runtime-icon">◉</span><div><strong>Shorts / ONA</strong><small>12 min estimate / episode</small></div><b>'+data.shortEpisodes.toLocaleString()+' eps</b><strong>'+data.shortHours.toFixed(1)+'h</strong></div>'+
     '<div class="watch-runtime-row"><span class="watch-runtime-icon">🎬</span><div><strong>Anime movies</strong><small>110 min estimate / film</small></div><b>'+data.watchedMovies+' films</b><strong>'+data.movieHours.toFixed(1)+'h</strong></div>'+
     '<div class="watch-runtime-total"><span>TOTAL WATCH TIME</span><strong>'+hours+' hours</strong></div>'+
     '<p class="watch-stats-footnote">Runtime estimates use catalogue values when available; otherwise TV episodes default to 24 minutes and films to 110 minutes. Shorts/ONA default to 12 minutes.</p></section>'+
