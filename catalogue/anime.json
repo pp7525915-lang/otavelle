@@ -13234,6 +13234,484 @@
       ],
       "posterUrl": "https://artworks.thetvdb.com/banners/posters/337623-6.jpg",
       "releaseStatus": "completed"
+    },
+    {
+      "id": "cowboy-bebop",
+      "title": "Cowboy Bebop",
+      "kind": "anime",
+      "searchTerms": [
+        "Cowboy Bebop",
+        "Cowboy Bebop (1998)",
+        "カウボーイビバップ"
+      ],
+      "meta": "Anime Series",
+      "year": 1998,
+      "studio": "Sunrise",
+      "episodes": 26,
+      "emoji": "✦",
+      "tone": "orange",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://pics.filmaffinity.com/Cowboy_Bebop_TV_Series-232118024-large.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "cowboy-bebop-season-1",
+          "title": "Season 1",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "posterUrl": "https://pics.filmaffinity.com/Cowboy_Bebop_TV_Series-232118024-large.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://pics.filmaffinity.com/Cowboy_Bebop_TV_Series-232118024-large.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://play.google.com/store/tv/show/Cowboy_Bebop?hl=en_IN&id=5npSgbMwSXQ",
+          "fields": [
+            "episode_count",
+            "episode_list"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://en.wikipedia.org/wiki/Cowboy_Bebop",
+          "fields": [
+            "series_identity",
+            "studio",
+            "genres"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.filmaffinity.com/es/film152926.html",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A crew of bounty hunters travels through the solar system aboard the Bebop, taking dangerous jobs while each member is pursued by memories of the past.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://pics.filmaffinity.com/Cowboy_Bebop_TV_Series-232118024-large.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "horimiya",
+      "title": "Horimiya",
+      "kind": "anime",
+      "searchTerms": [
+        "Horimiya",
+        "Hori-san to Miyamura-kun",
+        "ホリミヤ"
+      ],
+      "meta": "Anime Series",
+      "year": 2021,
+      "studio": "CloverWorks",
+      "episodes": 26,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://image.tmdb.org/t/p/original/yxk74s3QHx4K3rKpiPisLLqPJ5J.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "horimiya-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/yxk74s3QHx4K3rKpiPisLLqPJ5J.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://image.tmdb.org/t/p/original/yxk74s3QHx4K3rKpiPisLLqPJ5J.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "horimiya-the-missing-pieces",
+          "title": "Season 2: The Missing Pieces",
+          "episodeCount": 13,
+          "episodeStart": 14,
+          "posterUrl": "https://image.tmdb.org/t/p/original/yxk74s3QHx4K3rKpiPisLLqPJ5J.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://image.tmdb.org/t/p/original/yxk74s3QHx4K3rKpiPisLLqPJ5J.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://en.wikipedia.org/wiki/Horimiya_(TV_series)",
+          "fields": [
+            "season_episode_counts",
+            "series_identity",
+            "studio"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.justwatch.com/in/tv-show/horimiya-the-missing-pieces",
+          "fields": [
+            "missing_pieces_episode_count"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://fanart.tv/series/388593/horimiya/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "At school, Kyoko Hori seems confident and popular, while Izumi Miyamura appears quiet and withdrawn. Away from their classmates, both reveal unexpected sides and form a close bond.",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "School"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/yxk74s3QHx4K3rKpiPisLLqPJ5J.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "toradora",
+      "title": "Toradora!",
+      "kind": "anime",
+      "searchTerms": [
+        "Toradora!",
+        "Toradora",
+        "Tiger x Dragon",
+        "とらドラ!"
+      ],
+      "meta": "Anime Series",
+      "year": 2008,
+      "studio": "J.C.STAFF",
+      "episodes": 25,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://pics.filmaffinity.com/toradora_tiger_x_dragon-335844962-large.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "toradora-season-1",
+          "title": "Season 1",
+          "episodeCount": 25,
+          "episodeStart": 1,
+          "posterUrl": "https://pics.filmaffinity.com/toradora_tiger_x_dragon-335844962-large.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://pics.filmaffinity.com/toradora_tiger_x_dragon-335844962-large.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.primevideo.com/detail/0T1QUFX58L3C74MH8Y4UWVTF3C/",
+          "fields": [
+            "episode_count",
+            "series_description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://theanimelist.net/anime/toradora",
+          "fields": [
+            "episode_count",
+            "genres",
+            "studio"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.filmaffinity.com/es/reviews/1/845203.html",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Ryuuji Takasu and Taiga Aisaka team up to help each other get closer to their respective crushes, but their unlikely partnership gradually changes their relationship.",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Slice of Life"
+      ],
+      "posterUrl": "https://pics.filmaffinity.com/toradora_tiger_x_dragon-335844962-large.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "no-game-no-life",
+      "title": "No Game No Life",
+      "kind": "anime",
+      "searchTerms": [
+        "No Game No Life",
+        "NGNL",
+        "ノーゲーム・ノーライフ"
+      ],
+      "meta": "Anime Series",
+      "year": 2014,
+      "studio": "Madhouse",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "purple",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/b3fcd6e7414e448491a9a1597382ed48~tplv-xv4ileqgde-image.image",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "no-game-no-life-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/b3fcd6e7414e448491a9a1597382ed48~tplv-xv4ileqgde-image.image",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/b3fcd6e7414e448491a9a1597382ed48~tplv-xv4ileqgde-image.image",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://play.google.com/store/tv/show/No_Game_No_Life?hl=en_US&id=D7j9uDu77x4",
+          "fields": [
+            "episode_count",
+            "episode_list"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://avdb.mov/series/9q5f51",
+          "fields": [
+            "episode_count",
+            "genres",
+            "studio"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://m.baike.com/wikiid/9131575673022041989",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Genius gamer siblings Sora and Shiro are transported to a world where every conflict is decided through games, and set out to challenge its reigning powers.",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/b3fcd6e7414e448491a9a1597382ed48~tplv-xv4ileqgde-image.image",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "akame-ga-kill",
+      "title": "Akame ga Kill!",
+      "kind": "anime",
+      "searchTerms": [
+        "Akame ga Kill!",
+        "Akame ga Kill",
+        "アカメが斬る!"
+      ],
+      "meta": "Anime Series",
+      "year": 2014,
+      "studio": "WHITE FOX",
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "red",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p11325734_b_v8_aa.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "akame-ga-kill-season-1",
+          "title": "Season 1",
+          "episodeCount": 24,
+          "episodeStart": 1,
+          "posterUrl": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p11325734_b_v8_aa.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p11325734_b_v8_aa.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://play.google.com/store/tv/show/Akame_ga_Kill?hl=en_US&id=UPv8VROGlDk.P",
+          "fields": [
+            "episode_count",
+            "episode_list"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.tvmaze.com/shows/2037/akame-ga-kill",
+          "fields": [
+            "episode_count",
+            "genres"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.rottentomatoes.com/tv/akame_ga_kill/s01",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "After arriving in the Imperial Capital to save his village, young Tatsumi discovers widespread corruption and joins Night Raid, a group determined to bring down the empire's oppressive rulers.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Dark Fantasy",
+        "Drama"
+      ],
+      "posterUrl": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p11325734_b_v8_aa.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "darling-in-the-franxx",
+      "title": "DARLING in the FRANXX",
+      "kind": "anime",
+      "searchTerms": [
+        "DARLING in the FRANXX",
+        "Darling in the Franxx",
+        "DarliFra",
+        "ダーリン・イン・ザ・フランキス"
+      ],
+      "meta": "Anime Series",
+      "year": 2018,
+      "studio": "A-1 Pictures, Trigger, CloverWorks",
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://image.tmdb.org/t/p/original/m6R8gI3brohD6izeVCXFmuGeV2m.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "darling-in-the-franxx-season-1",
+          "title": "Season 1",
+          "episodeCount": 24,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/m6R8gI3brohD6izeVCXFmuGeV2m.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://image.tmdb.org/t/p/original/m6R8gI3brohD6izeVCXFmuGeV2m.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.youtube.com/watch?v=Q4jDgDSV6Kk",
+          "fields": [
+            "series_identity",
+            "studio",
+            "promotional_visual"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/series/GY8VEQ95Y/darling-in-the-franxx",
+          "fields": [
+            "episode_count",
+            "genres"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://image.tmdb.org/t/p/original/m6R8gI3brohD6izeVCXFmuGeV2m.jpg",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "In a future where humanity lives in fortified cities, young pilots fight mysterious creatures in giant mechs. Hiro's life changes after he meets the enigmatic Zero Two.",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Romance",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/m6R8gI3brohD6izeVCXFmuGeV2m.jpg",
+      "releaseStatus": "completed"
     }
   ]
 }
