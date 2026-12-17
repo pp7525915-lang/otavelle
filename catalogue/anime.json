@@ -13712,6 +13712,513 @@
       ],
       "posterUrl": "https://image.tmdb.org/t/p/original/m6R8gI3brohD6izeVCXFmuGeV2m.jpg",
       "releaseStatus": "completed"
+    },
+    {
+      "id": "monster",
+      "title": "Monster",
+      "kind": "anime",
+      "searchTerms": [
+        "Monster",
+        "MONSTER",
+        "Naoki Urasawa's Monster",
+        "モンスター"
+      ],
+      "meta": "Anime Series",
+      "year": 2004,
+      "studio": "Madhouse",
+      "episodes": 74,
+      "emoji": "✦",
+      "tone": "red",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://anica.jp/anime/3958/monster",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "monster-season-1",
+          "title": "Season 1",
+          "episodeCount": 74,
+          "episodeStart": 1,
+          "posterUrl": "https://anica.jp/media/anime/3958/cover/conversions/3958-full.avif?v=1790393630",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://anica.jp/anime/3958/monster",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anica.jp/anime/3958/monster",
+          "fields": [
+            "episode_count",
+            "episode_list",
+            "description",
+            "genres",
+            "studio",
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anica.jp/anime/3958/monster",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A gifted Japanese surgeon saves a young boy in Germany, only to discover years later that the child has become a dangerous killer. Tenma sets out to find him and confront the consequences of his decision.",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological Thriller",
+        "Suspense"
+      ],
+      "posterUrl": "https://anica.jp/media/anime/3958/cover/conversions/3958-full.avif?v=1790393630",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "fruits-basket-2019",
+      "title": "Fruits Basket (2019)",
+      "kind": "anime",
+      "searchTerms": [
+        "Fruits Basket (2019)",
+        "Fruits Basket 2019",
+        "Furuba",
+        "フルーツバスケット"
+      ],
+      "meta": "Anime Series",
+      "year": 2019,
+      "studio": "TMS Entertainment",
+      "episodes": 63,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://thetvdb.com/series/fruits-basket-2019",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "fruits-basket-2019-season-1",
+          "title": "Season 1",
+          "episodeCount": 25,
+          "episodeStart": 1,
+          "posterUrl": "https://artworks.thetvdb.com/banners/v4/series/357488/posters/6156f8146095b.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://thetvdb.com/series/fruits-basket-2019",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "fruits-basket-2019-season-2",
+          "title": "Season 2",
+          "episodeCount": 25,
+          "episodeStart": 26,
+          "posterUrl": "https://artworks.thetvdb.com/banners/v4/series/357488/posters/6156f8146095b.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://thetvdb.com/series/fruits-basket-2019",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "fruits-basket-2019-season-3",
+          "title": "Season 3: The Final",
+          "episodeCount": 13,
+          "episodeStart": 51,
+          "posterUrl": "https://artworks.thetvdb.com/banners/v4/series/357488/posters/6156f8146095b.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://thetvdb.com/series/fruits-basket-2019",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/archives/pdf/release/2019/20190320_fruitsbasket.pdf",
+          "fields": [
+            "series_identity",
+            "studio",
+            "first_season_visual"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://thetvdb.com/series/fruits-basket-2019",
+          "fields": [
+            "season_episode_counts",
+            "episode_ranges"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anica.jp/season/2019/spring",
+          "fields": [
+            "season_1_episode_count"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anica.jp/season/2020/spring",
+          "fields": [
+            "season_2_episode_count"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anica.jp/anime/2130",
+          "fields": [
+            "season_3_episode_count"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://thetvdb.com/series/fruits-basket-2019",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Tohru Honda finds a new home with the mysterious Sohma family and learns their secret: members of the family transform into animals of the Chinese zodiac when embraced by someone of the opposite sex.",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Supernatural"
+      ],
+      "posterUrl": "https://artworks.thetvdb.com/banners/v4/series/357488/posters/6156f8146095b.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "hellsing-ultimate",
+      "title": "Hellsing Ultimate",
+      "kind": "anime",
+      "searchTerms": [
+        "Hellsing Ultimate",
+        "Hellsing OVA",
+        "ヘルシング アルティメット"
+      ],
+      "meta": "Anime Series",
+      "year": 2006,
+      "studio": "Satelight, Madhouse, Graphinica",
+      "episodes": 10,
+      "emoji": "✦",
+      "tone": "red",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://anica.jp/anime/7316/hellsing-ultimate",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "hellsing-ultimate-season-1",
+          "title": "Season 1",
+          "episodeCount": 10,
+          "episodeStart": 1,
+          "posterUrl": "https://anica.jp/media/anime/7316/cover/conversions/7316-full.avif?v=1790393599",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://anica.jp/anime/7316/hellsing-ultimate",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anica.jp/anime/7316/hellsing-ultimate",
+          "fields": [
+            "episode_count",
+            "episode_list",
+            "description",
+            "genres",
+            "studio",
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://play.google.com/store/tv/show/Hellsing_Ultimate?cdid=tvseason-Qy21yuhj6y1utwO07xIPYQ&gdid=tvepisode-Q8vmYOkxCDY&hl=en_IN&id=Gz-4LeL2EjQ",
+          "fields": [
+            "episode_count",
+            "episode_list"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anica.jp/anime/7316/hellsing-ultimate",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "The secretive Hellsing Organization protects Britain from supernatural threats with the help of Alucard, a powerful vampire whose loyalty and origins are tested by a growing war.",
+      "genres": [
+        "Action",
+        "Horror",
+        "Supernatural"
+      ],
+      "posterUrl": "https://anica.jp/media/anime/7316/cover/conversions/7316-full.avif?v=1790393599",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "the-tatami-galaxy",
+      "title": "The Tatami Galaxy",
+      "kind": "anime",
+      "searchTerms": [
+        "The Tatami Galaxy",
+        "Yojouhan Shinwa Taikei",
+        "四畳半神話大系"
+      ],
+      "meta": "Anime Series",
+      "year": 2010,
+      "studio": "Madhouse",
+      "episodes": 11,
+      "emoji": "✦",
+      "tone": "purple",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://anica.jp/anime/305/yojouhan-shinwa-taikei",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "the-tatami-galaxy-season-1",
+          "title": "Season 1",
+          "episodeCount": 11,
+          "episodeStart": 1,
+          "posterUrl": "https://anica.jp/media/anime/305/cover/conversions/305-full.avif?v=1790392019",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://anica.jp/anime/305/yojouhan-shinwa-taikei",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anica.jp/anime/305/yojouhan-shinwa-taikei",
+          "fields": [
+            "episode_count",
+            "episode_list",
+            "description",
+            "genres",
+            "studio",
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.justwatch.com/in/tv-show/the-tatami-galaxy",
+          "fields": [
+            "season_episode_count"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anica.jp/anime/305/yojouhan-shinwa-taikei",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A college student looks back on the parallel paths his university life might have taken, repeatedly encountering the same eccentric characters as he searches for the perfect youth he imagined.",
+      "genres": [
+        "Comedy",
+        "Mystery",
+        "Psychological",
+        "Romance"
+      ],
+      "posterUrl": "https://anica.jp/media/anime/305/cover/conversions/305-full.avif?v=1790392019",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "odd-taxi",
+      "title": "Odd Taxi",
+      "kind": "anime",
+      "searchTerms": [
+        "Odd Taxi",
+        "ODDTAXI",
+        "オッドタクシー"
+      ],
+      "meta": "Anime Series",
+      "year": 2021,
+      "studio": "OLM, P.I.C.S.",
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.filmaffinity.com/es/movieimage.php?imageId=498618219",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "odd-taxi-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://pics.filmaffinity.com/Odd_Taxi_Serie_de_TV-498618219-large.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.filmaffinity.com/es/movieimage.php?imageId=498618219",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anica.jp/anime/2126/odd-taxi",
+          "fields": [
+            "episode_count",
+            "description",
+            "genres",
+            "studio"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.filmaffinity.com/es/movieimage.php?imageId=498618219",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A quiet taxi driver in Tokyo spends his days talking with unusual passengers, but their seemingly ordinary conversations gradually connect to the disappearance of a young girl.",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Suspense"
+      ],
+      "posterUrl": "https://pics.filmaffinity.com/Odd_Taxi_Serie_de_TV-498618219-large.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "death-parade",
+      "title": "Death Parade",
+      "kind": "anime",
+      "searchTerms": [
+        "Death Parade",
+        "Desu Parēdo",
+        "デス・パレード"
+      ],
+      "meta": "Anime Series",
+      "year": 2015,
+      "studio": "Madhouse",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "purple",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://thetvdb.com/series/death-parade",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "death-parade-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://artworks.thetvdb.com/banners/v4/series/289177/posters/6308d8ace2aed.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://thetvdb.com/series/death-parade",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.ntv.co.jp/english/pc/2014/12/death-parade.html",
+          "fields": [
+            "episode_count",
+            "series_description",
+            "studio"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anica.jp/anime/1016/death-parade",
+          "fields": [
+            "episode_count",
+            "genres",
+            "episode_list"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://thetvdb.com/series/death-parade",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "After death, souls arrive at a mysterious bar where they must play games that reveal their true nature. The bartender Decim judges each pair, but one unusual visitor begins to challenge his certainty.",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Psychological",
+        "Supernatural"
+      ],
+      "posterUrl": "https://artworks.thetvdb.com/banners/v4/series/289177/posters/6308d8ace2aed.jpg",
+      "releaseStatus": "completed"
     }
   ]
 }
