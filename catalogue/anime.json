@@ -12738,6 +12738,502 @@
       ],
       "posterUrl": "https://fr.web.img6.acsta.net/pictures/22/12/15/11/03/2796374.jpg",
       "releaseStatus": "completed"
+    },
+    {
+      "id": "samurai-champloo",
+      "title": "Samurai Champloo",
+      "kind": "anime",
+      "searchTerms": [
+        "Samurai Champloo",
+        "Samurai Chanpurū",
+        "サムライチャンプルー"
+      ],
+      "meta": "Anime Series",
+      "episodes": 26,
+      "emoji": "✦",
+      "tone": "orange",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tvmaze.com/shows/4924/samurai-champloo",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "samurai-champloo-season-1",
+          "title": "Season 1",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "posterUrl": "https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FbOkIiOJ22cl6qQGmJiRWZpkn5HT.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.tvmaze.com/shows/4924/samurai-champloo",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.tvmaze.com/shows/4924/samurai-champloo",
+          "fields": [
+            "episode_count"
+          ]
+        },
+        {
+          "type": "official_news",
+          "url": "https://www.crunchyroll.com/news/latest/2024/7/2/samurai-champloo-20th-anniversary-video-clash-contest",
+          "fields": [
+            "series_identity",
+            "anniversary_visual"
+          ]
+        }
+      ],
+      "description": "A spirited young woman recruits two very different swordsmen, Mugen and Jin, to help her search across Edo-era Japan for a mysterious samurai who smells of sunflowers.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Historical"
+      ],
+      "posterUrl": "https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FbOkIiOJ22cl6qQGmJiRWZpkn5HT.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "great-pretender",
+      "title": "Great Pretender",
+      "kind": "anime",
+      "searchTerms": [
+        "Great Pretender",
+        "GREAT PRETENDER",
+        "グレートプリテンダー"
+      ],
+      "meta": "Anime Series",
+      "episodes": 23,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.themoviedb.org/tv/93816-great-pretender/images/posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "great-pretender-season-1",
+          "title": "Season 1",
+          "episodeCount": 23,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/1QfDlrv1QeZrtHb8Mss6d623Lw7.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.themoviedb.org/tv/93816-great-pretender/images/posters",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.production-ig.com/contents/works_sp/102_/index.html",
+          "fields": [
+            "description",
+            "studio",
+            "story"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://theanimelist.net/anime/great-pretender",
+          "fields": [
+            "episode_count",
+            "genres"
+          ]
+        }
+      ],
+      "description": "Makoto Edamura considers himself Japan's greatest swindler, but after targeting the wrong Frenchman, he is drawn into elaborate international cons alongside the charismatic Laurent Thierry.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/1QfDlrv1QeZrtHb8Mss6d623Lw7.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "hyouka",
+      "title": "Hyouka",
+      "kind": "anime",
+      "searchTerms": [
+        "Hyouka",
+        "Hyōka",
+        "氷菓"
+      ],
+      "meta": "Anime Series",
+      "episodes": 22,
+      "emoji": "✦",
+      "tone": "purple",
+      "essential": true,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/hyouka/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "hyouka-season-1",
+          "title": "Season 1",
+          "episodeCount": 22,
+          "episodeStart": 1,
+          "posterUrl": "https://www.kyotoanimation.co.jp/img/works/key_visual/hyouka.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/hyouka/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "hyouka-ova",
+          "title": "OVA",
+          "episodeCount": 1,
+          "episodeStart": 1,
+          "isExtra": true,
+          "posterUrl": "https://www.kyotoanimation.co.jp/img/works/key_visual/hyouka.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.kyotoanimation.co.jp/en/works/hyouka/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.kyotoanimation.co.jp/en/works/hyouka/",
+          "fields": [
+            "description",
+            "poster",
+            "studio"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/12189",
+          "fields": [
+            "episode_count",
+            "genres"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://en.wikipedia.org/wiki/Hyouka_(TV_series)",
+          "fields": [
+            "ova_count"
+          ]
+        }
+      ],
+      "description": "Energy-saving student Houtarou Oreki hopes for a quiet school life, but curious Eru Chitanda draws him and the Classic Literature Club into a series of intriguing everyday mysteries.",
+      "genres": [
+        "Mystery",
+        "Slice of Life",
+        "Romance",
+        "School"
+      ],
+      "posterUrl": "https://www.kyotoanimation.co.jp/img/works/key_visual/hyouka.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "durarara",
+      "title": "Durarara!!",
+      "kind": "anime",
+      "searchTerms": [
+        "Durarara!!",
+        "Durarara",
+        "DRRR!!",
+        "デュラララ!!"
+      ],
+      "meta": "Anime Series",
+      "episodes": 60,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.themoviedb.org/tv/42410-durarara/images/posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "durarara-season-1",
+          "title": "Season 1 — Durarara!!",
+          "episodeCount": 24,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/rOVSpNPFr62tFKeFuHgPdOXQx3E.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.themoviedb.org/tv/42410-durarara/images/posters",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "durarara-season-2",
+          "title": "Season 2 — x2 Shou",
+          "episodeCount": 12,
+          "episodeStart": 25,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/rOVSpNPFr62tFKeFuHgPdOXQx3E.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.themoviedb.org/tv/42410-durarara/images/posters",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "durarara-season-3",
+          "title": "Season 3 — x2 Ten",
+          "episodeCount": 12,
+          "episodeStart": 37,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/rOVSpNPFr62tFKeFuHgPdOXQx3E.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.themoviedb.org/tv/42410-durarara/images/posters",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "durarara-season-4",
+          "title": "Season 4 — x2 Ketsu",
+          "episodeCount": 12,
+          "episodeStart": 49,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/rOVSpNPFr62tFKeFuHgPdOXQx3E.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.themoviedb.org/tv/42410-durarara/images/posters",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "durarara-specials",
+          "title": "Specials & OVA Episodes",
+          "episodeCount": 5,
+          "episodeStart": 1,
+          "isExtra": true,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/rOVSpNPFr62tFKeFuHgPdOXQx3E.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.themoviedb.org/tv/42410-durarara/images/posters",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://animecca.jp/en/series/dyurarara",
+          "fields": [
+            "main_series_episode_count",
+            "season_structure"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://watchordr.com/series/durarara/?order=chronological",
+          "fields": [
+            "season_episode_ranges",
+            "special_episode_count"
+          ]
+        }
+      ],
+      "description": "In Ikebukuro, a quiet city life hides gangs, urban legends and dangerous secrets. The lives of a headless rider, information brokers and ordinary students collide in an unpredictable web of stories.",
+      "genres": [
+        "Action",
+        "Mystery",
+        "Supernatural",
+        "Thriller"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/rOVSpNPFr62tFKeFuHgPdOXQx3E.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "zom-100",
+      "title": "Zom 100: Bucket List of the Dead",
+      "kind": "anime",
+      "searchTerms": [
+        "Zom 100: Bucket List of the Dead",
+        "Zom 100",
+        "ゾン100"
+      ],
+      "meta": "Anime Series",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "red",
+      "essential": true,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://zom100.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "zom-100-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://zom100.com/assets/top/t1/vis3.jpg?v3=",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://zom100.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://zom100.com/en/",
+          "fields": [
+            "description",
+            "poster",
+            "characters"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.justwatch.com/in/tv-show/zom-100-bucket-list-of-the-dead",
+          "fields": [
+            "episode_count",
+            "season_count"
+          ]
+        }
+      ],
+      "description": "Burned out by his soul-crushing job, Akira Tendo finds an unexpected sense of freedom when a zombie outbreak transforms the world. He creates a bucket list of 100 things he wants to do before becoming a zombie.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Horror",
+        "Supernatural"
+      ],
+      "posterUrl": "https://zom100.com/assets/top/t1/vis3.jpg?v3=",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "a-place-further-than-the-universe",
+      "title": "A Place Further Than the Universe",
+      "kind": "anime",
+      "searchTerms": [
+        "A Place Further Than the Universe",
+        "Sora yori mo Tooi Basho",
+        "宇宙よりも遠い場所"
+      ],
+      "meta": "Anime Series",
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://artworks.thetvdb.com/banners/posters/337623-6.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "a-place-further-than-the-universe-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://artworks.thetvdb.com/banners/posters/337623-6.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://artworks.thetvdb.com/banners/posters/337623-6.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://yorimoi.com/",
+          "fields": [
+            "series_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://miruzen.com/en/anime/99426-sora-yori-mo-tooi-basho",
+          "fields": [
+            "episode_count",
+            "genres",
+            "episode_list"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/watch/GRDK9QM3Y/a-place-further-than-the-universe",
+          "fields": [
+            "episode_12_and_13_listing"
+          ]
+        }
+      ],
+      "description": "Determined to reach Antarctica, high-school student Mari joins Shirase, whose mother disappeared there, and two other girls on an extraordinary expedition that changes all four of their lives.",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Coming of Age"
+      ],
+      "posterUrl": "https://artworks.thetvdb.com/banners/posters/337623-6.jpg",
+      "releaseStatus": "completed"
     }
   ]
 }
