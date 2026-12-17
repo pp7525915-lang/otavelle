@@ -10415,10 +10415,10 @@
       "franchiseId": "neon-genesis-evangelion",
       "franchiseTitle": "Neon Genesis Evangelion",
       "artwork": {
-        "status": "unpublished_rights_unverified",
+        "status": "third_party_poster_reference",
         "creator": null,
-        "license": null,
-        "sourceUrl": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.filmaffinity.com/us/movieimage.php?imageId=382169562",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -10432,6 +10432,13 @@
             "release_year",
             "release_information"
           ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.filmaffinity.com/us/movieimage.php?imageId=382169562",
+          "fields": [
+            "poster"
+          ]
         }
       ],
       "description": "The first Rebuild film reintroduces Shinji Ikari and the struggle to defend humanity from the Angels.",
@@ -10440,7 +10447,8 @@
         "Action",
         "Science Fiction"
       ],
-      "year": 2007
+      "year": 2007,
+      "posterUrl": "https://pics.filmaffinity.com/Evangelion_1_0_You_Are_Not_Alone-206012874-large.jpg"
     },
     {
       "id": "evangelion-rebuild-2",
@@ -10457,10 +10465,10 @@
       "franchiseId": "neon-genesis-evangelion",
       "franchiseTitle": "Neon Genesis Evangelion",
       "artwork": {
-        "status": "unpublished_rights_unverified",
+        "status": "third_party_poster_reference",
         "creator": null,
-        "license": null,
-        "sourceUrl": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.themoviedb.org/movie/22843/images/posters",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -10474,6 +10482,13 @@
             "release_year",
             "release_information"
           ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.themoviedb.org/movie/22843/images/posters",
+          "fields": [
+            "poster"
+          ]
         }
       ],
       "description": "The second Rebuild film expands the conflict as new pilots and unexpected changes reshape the battle against the Angels.",
@@ -10482,7 +10497,8 @@
         "Action",
         "Science Fiction"
       ],
-      "year": 2009
+      "year": 2009,
+      "posterUrl": "https://image.tmdb.org/t/p/original/bL9BwUFQtfECePARYtEjUeIhKDu.jpg"
     },
     {
       "id": "evangelion-rebuild-3",
@@ -10499,10 +10515,10 @@
       "franchiseId": "neon-genesis-evangelion",
       "franchiseTitle": "Neon Genesis Evangelion",
       "artwork": {
-        "status": "unpublished_rights_unverified",
+        "status": "third_party_poster_reference",
         "creator": null,
-        "license": null,
-        "sourceUrl": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.flicks.com.au/movie/evangelion-30-you-can-not-redo/",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -10516,6 +10532,13 @@
             "release_year",
             "release_information"
           ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.flicks.com.au/movie/evangelion-30-you-can-not-redo/",
+          "fields": [
+            "poster"
+          ]
         }
       ],
       "description": "After a long absence, Shinji awakens in a changed world and faces the consequences of events beyond his understanding.",
@@ -10524,7 +10547,8 @@
         "Drama",
         "Science Fiction"
       ],
-      "year": 2012
+      "year": 2012,
+      "posterUrl": "https://d32qys9a6wm9no.cloudfront.net/images/movies/poster/29/46b15032c86cbefaa6da34e046ea47e4_original.jpg?t=1636148895"
     },
     {
       "id": "evangelion-rebuild-3-0-1-0",
@@ -10541,10 +10565,10 @@
       "franchiseId": "neon-genesis-evangelion",
       "franchiseTitle": "Neon Genesis Evangelion",
       "artwork": {
-        "status": "unpublished_rights_unverified",
+        "status": "third_party_poster_reference",
         "creator": null,
-        "license": null,
-        "sourceUrl": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.themoviedb.org/movie/283566/images/posters",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -10558,6 +10582,13 @@
             "release_year",
             "release_information"
           ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.themoviedb.org/movie/283566/images/posters",
+          "fields": [
+            "poster"
+          ]
         }
       ],
       "description": "The final Rebuild film brings Shinji's journey and the conflict surrounding the Evangelions to a conclusion.",
@@ -10566,7 +10597,8 @@
         "Drama",
         "Science Fiction"
       ],
-      "year": 2021
+      "year": 2021,
+      "posterUrl": "https://image.tmdb.org/t/p/original/9Cfj1UllhxSuV2TKErkDrIEBMEQ.jpg"
     },
     {
       "id": "madoka-beginnings",
@@ -11602,10 +11634,10 @@
       "franchiseId": "neon-genesis-evangelion",
       "franchiseTitle": "Neon Genesis Evangelion",
       "artwork": {
-        "status": "unpublished_rights_unverified",
+        "status": "third_party_poster_reference",
         "creator": null,
-        "license": null,
-        "sourceUrl": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.themoviedb.org/movie/21832/images/posters?language=ja-JP",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -11619,6 +11651,13 @@
             "release_year",
             "release_information"
           ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.themoviedb.org/movie/21832/images/posters?language=ja-JP",
+          "fields": [
+            "poster"
+          ]
         }
       ],
       "description": "A theatrical presentation combining a recap of the television story with the opening portion of its original film conclusion.",
@@ -11627,7 +11666,8 @@
         "Science Fiction",
         "Psychological"
       ],
-      "year": 1997
+      "year": 1997,
+      "posterUrl": "https://image.tmdb.org/t/p/original/N92TEfbINrYcrKiMXJ3ZHCt0tG.jpg"
     },
     {
       "id": "evangelion-revival-of-evangelion",
@@ -11644,10 +11684,10 @@
       "franchiseId": "neon-genesis-evangelion",
       "franchiseTitle": "Neon Genesis Evangelion",
       "artwork": {
-        "status": "unpublished_rights_unverified",
+        "status": "third_party_poster_reference",
         "creator": null,
-        "license": null,
-        "sourceUrl": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.themoviedb.org/movie/54270-death-true-air/images/posters",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -11661,6 +11701,13 @@
             "release_year",
             "release_information"
           ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.themoviedb.org/movie/54270-death-true-air/images/posters",
+          "fields": [
+            "poster"
+          ]
         }
       ],
       "description": "A theatrical programme combining the revised Death(True)² presentation with The End of Evangelion.",
@@ -11669,7 +11716,8 @@
         "Science Fiction",
         "Psychological"
       ],
-      "year": 1998
+      "year": 1998,
+      "posterUrl": "https://image.tmdb.org/t/p/original/iJryoxLsziUmAILfQ87rTAWdHYw.jpg"
     },
     {
       "id": "free-timeless-medley-bond",
