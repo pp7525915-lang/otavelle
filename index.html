@@ -11,10 +11,11 @@
   <link rel="apple-touch-icon" href="./assets/icons/otavelle-icon.svg">
   <meta name="description" content="Otavelle — Your Journey. Your Worlds. Your Story.">
   <title>Otavelle — Your Journey, Your Worlds, Your Story</title>
-  <link rel="stylesheet" href="./assets/css/styles.css?v=20261217-poster-fix">
+  <link rel="stylesheet" href="./assets/css/styles.css?v=20261217-watch-stats">
   <script src="./assets/js/supabase-config.js?v=20261213-accounts" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js" defer></script>
-  <script src="./assets/js/app.js?v=20261217-poster-fix" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js" defer></script>
+  <script src="./assets/js/app.js?v=20261217-watch-stats" defer></script>
   <script src="./assets/js/auth.js?v=20261216-cloud-watchlist" defer></script>
 </head>
 <body>
@@ -31,6 +32,7 @@
         <button class="nav-link" data-view="movies"><span>▣</span> Anime Movies</button>
         <button class="nav-link" data-view="genres"><span>◇</span> Genres</button>
         <button class="nav-link" data-view="journey"><span>◷</span> My Journey</button>
+        <button class="nav-link" data-view="stats"><span>✧</span> Watch Stats</button>
         <button class="nav-link" data-view="account"><span>✦</span> Account</button>
       </nav>
       <div class="sidebar-bottom"><span class="status-dot"></span> Your world. Your progress.<small>Otavelle · Growing together</small></div>
@@ -102,6 +104,14 @@
           <div class="journey-section-heading"><div><span class="eyebrow">FEATURE-LENGTH STORIES</span><h3>Movie journey</h3></div><span id="journey-movie-count" class="result-count"></span></div>
           <div id="journey-movie-status-groups" class="journey-status-groups"></div>
         </section>
+      </section>
+
+      <section id="stats-view" class="view">
+        <div class="watch-stats-page-heading">
+          <div><span class="eyebrow">YOUR WATCH HISTORY, IN NUMBERS</span><h2>Progressive Status Card</h2><p>Your anime journey, measured in episodes, hours and questionable sleep decisions.</p></div>
+          <button id="watch-stats-download" class="primary-button watch-stats-download" type="button"><span aria-hidden="true">↓</span> Download Stats PNG</button>
+        </div>
+        <div id="watch-stats-content" aria-live="polite"></div>
       </section>
 
       <section id="account-view" class="view">
