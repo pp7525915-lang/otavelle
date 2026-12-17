@@ -356,7 +356,7 @@ function watchStatsSvgMarkup(data){
  // Profile panel
  rect(58,278,510,380,"url(#panel)");rect(82,304,86,86,"#30254d","#a486e8",44);txt(125,362,"✦",48,"#f0dfff",700,"middle");
  txt(192,326,"PLAYER PROFILE",14,"#9d92b8",800,"start",2);txt(192,365,data.name,29,"#f3efff",800);rect(192,382,Math.min(330,Math.max(150,String(data.title).length*13+32)),38,"#2b2042","#865ec1",10);txt(208,408,data.title,16,"#d6b2ff",800);
- txt(192,458,"“"+data.diagnosis+"”",17,"#7ce9ff",700);
+ const diagnosisWords=String(data.diagnosis||"").split(/\\s+/);let diagnosisLine1="",diagnosisLine2="";for(const word of diagnosisWords){if((diagnosisLine1+" "+word).trim().length<=42)diagnosisLine1=(diagnosisLine1+" "+word).trim();else diagnosisLine2=(diagnosisLine2+" "+word).trim();}txt(192,452,"“"+diagnosisLine1,15,"#7ce9ff",700);if(diagnosisLine2)txt(192,474,diagnosisLine2+"”",15,"#7ce9ff",700);else txt(192,474,"”",15,"#7ce9ff",700);
  rect(82,492,462,140,"url(#cyan)","#1caccd",14);txt(106,526,"ESTIMATED TIME WATCHED",14,"#8ecde1",800,"start",2);txt(106,582,data.totalHours.toFixed(1)+" HOURS",44,"#f3efff",800);txt(106,614,data.days.toFixed(1)+" days in anime worlds · "+fmt(data.episodes)+" episodes",16,"#c4d9eb");txt(106,644,"Could have learned a new language. Chose anime instead.",13,"#a5c7d9");
  // Runtime panel
  rect(590,278,552,380,"url(#panel)");txt(624,326,"EPISODE LENGTH MATH",14,"#9d92b8",800,"start",2);txt(624,364,"The cold hard facts",26,"#f3efff",800);
@@ -391,7 +391,7 @@ async function downloadWatchStatsPng(data){
    image.onerror=()=>{clearTimeout(timeout);reject(new Error("Stats SVG could not be rendered"));};
    image.src=svgUrl;
   });
-  const canvas=document.createElement("canvas");canvas.width=2400;canvas.height=3480;
+  const canvas=document.createElement("canvas");canvas.width=1200;canvas.height=1740;
   const context=canvas.getContext("2d");if(!context)throw new Error("Canvas is unavailable");
   context.fillStyle="#0b0a18";context.fillRect(0,0,canvas.width,canvas.height);
   context.drawImage(image,0,0,canvas.width,canvas.height);
