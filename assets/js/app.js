@@ -337,31 +337,82 @@ async function loadCatalogue(){const [animeResponse,movieResponse,sagaResponse,s
 document.addEventListener("click",event=>{const equipTitle=event.target.closest("[data-equip-title]");if(equipTitle){const id=equipTitle.dataset.equipTitle,earned=[...document.querySelectorAll("#account-ultimate-titles .anime-title-card.earned [data-equip-title]")].map(button=>button.dataset.equipTitle);if(!earned.includes(id))return;let ids=equippedTitleIds();if(ids.includes(id)){ids=ids.filter(value=>value!==id);}else{if(ids.length>=3){showToast("You can equip up to 3 titles");return;}ids.push(id);}saveEquippedTitleIds(ids);renderAccount();showToast(ids.includes(id)?"Title equipped":"Title removed");}const accountTab=event.target.closest("[data-account-tab]");if(accountTab){const selected=accountTab.dataset.accountTab;document.querySelectorAll("[data-account-tab]").forEach(button=>{const active=button===accountTab;button.classList.toggle("active",active);button.setAttribute("aria-selected",String(active));});document.querySelectorAll("[data-account-panel]").forEach(panel=>{panel.hidden=panel.dataset.accountPanel!==selected;});}const nav=event.target.closest("[data-view]"),go=event.target.closest("[data-go]"),open=event.target.closest("[data-open-title]"),detailTab=event.target.closest("[data-detail-tab]"),genreOpen=event.target.closest("[data-genre]"),genreKind=event.target.closest("[data-genre-kind]"),genreBack=event.target.closest("[data-genre-back]"),remove=event.target.closest("[data-remove-episode]"),toggle=event.target.closest("[data-toggle-episode]");if(nav)navigateView(nav.dataset.view);if(go)navigateView(go.dataset.go);if(genreKind){appState.genreKind=genreKind.dataset.genreKind;appState.activeGenre=null;renderGenres();}if(genreOpen){appState.activeGenre=genreOpen.dataset.genre;renderGenres();}if(genreBack){appState.activeGenre=null;renderGenres();}if(open){event.preventDefault();openDetail(open.dataset.openTitle);}if(detailTab){const selected=detailTab.dataset.detailTab;document.querySelectorAll("[data-detail-tab]").forEach(button=>{const active=button===detailTab;button.classList.toggle("active",active);button.setAttribute("aria-selected",String(active));});document.querySelectorAll("[data-detail-panel]").forEach(panel=>{panel.hidden=panel.dataset.detailPanel!==selected;});}if(remove){const record=progressFor(appState.selectedId),item=appState.catalogue.find(entry=>entry.id===appState.selectedId);record.watchedEpisodes=record.watchedEpisodes.filter(n=>n!==Number(remove.dataset.removeEpisode));syncAnimeWatchStatus(item,record,false);saveProgress();renderDetail();showToast("Episode removed");}if(toggle){const n=Number(toggle.dataset.toggleEpisode),sid=toggle.dataset.seasonId,sagaPanel=toggle.closest("[data-saga-panel]"),sagaId=sagaPanel?.dataset.sagaPanel,list=sid?seasonProgress(appState.selectedId,sid):progressFor(appState.selectedId).watchedEpisodes;updateEpisode(appState.selectedId,sid,n,!list.includes(n));if(sid){const panel=[...document.querySelectorAll("[data-season-panel]")].find(el=>el.dataset.seasonPanel===sid);if(panel)panel.open=true;}if(sagaId){const panel=[...document.querySelectorAll("[data-saga-panel]")].find(el=>el.dataset.sagaPanel===sagaId);if(panel)panel.open=true;}showToast("Episode updated");}});
 document.addEventListener("change",event=>{const select=event.target.closest("[data-progress-id]");if(select){progressFor(select.dataset.progressId).status=select.value;saveProgress();renderJourney();showToast("Journey updated");}if(event.target.id==="detail-status"){progressFor(appState.selectedId).status=event.target.value;saveProgress();renderJourney();showToast("Journey updated");}if(event.target.matches("[data-episode-range]")){const input=event.target,range=Math.max(Number(input.min)||1,Math.min(Number(input.max)||2000,Number(input.value)||12)),sid=input.dataset.seasonId,start=Number(input.dataset.rangeStart)||1,end=input.dataset.rangeAbsolute==="true"?range:start+range-1;input.value=range;const picker=input.closest(".episode-picker"),list=sid?seasonProgress(appState.selectedId,sid):progressFor(appState.selectedId).watchedEpisodes;picker.querySelector(".episode-grid").innerHTML=Array.from({length:Math.max(0,end-start+1)},(_,i)=>{const n=start+i,yes=list.includes(n);return `<button type="button" class="episode-number ${yes?"is-watched":""}" data-toggle-episode="${n}" ${sid?`data-season-id="${escapeHtml(sid)}"`:""} aria-pressed="${yes}">${n}</button>`;}).join("");}});
 document.addEventListener("submit",event=>{const profileForm=event.target.closest("#account-profile-form");if(profileForm){event.preventDefault();const profile=readProfile();profile.displayName=(profileForm.elements.displayName.value||"").trim().slice(0,24)||"Guest profile";profile.bio=(profileForm.elements.bio.value||"").trim().slice(0,100);profile.avatar=profileForm.elements.avatar.value||"default";if(profile.avatar==="founder"&&window.OtavelleAuth?.getUser?.()!=="4da29d6d-1263-4a89-8a7f-b4b6887607d3"){profile.avatar="default";showToast("Founder avatar is reserved");}profile.favoriteAnimeId=profileForm.elements.favoriteAnimeId.value||"";saveProfile(profile);renderAccountProfile();document.getElementById("account-profile-editor").hidden=true;document.getElementById("account-edit-profile").hidden=false;showToast("Profile saved");return;}const markUpForm=event.target.closest("[data-mark-up-to-form]");if(markUpForm){event.preventDefault();const item=appState.catalogue.find(entry=>entry.id===appState.selectedId),input=markUpForm.querySelector('input[name="through"]'),through=Number(input.value),max=animeEpisodeMaximum(item||{});if(!item||!Number.isInteger(through)||through<1||through>max){showToast(`Enter an episode from 1 to ${max}`);return;}markAnimeWatchedUpTo(item,through);syncAnimeWatchStatus(item,progressFor(item.id),true);saveProgress();renderDetail();showToast(`Episodes 1–${through} marked watched`);return;}const form=event.target.closest("[data-range-form]");if(!form)return;event.preventDefault();const input=form.querySelector('input[name="through"]'),n=Number(input.value),sid=form.dataset.seasonId,start=Number(form.dataset.rangeStart)||Number(form.dataset.sagaStart)||1,end=Number(form.dataset.rangeEnd)||Number(form.dataset.sagaEnd)||2000;if(!Number.isInteger(n)||n<start||n>end){showToast(`Enter an episode from ${start} to ${end}`);return;}const record=progressFor(appState.selectedId),list=sid?seasonProgress(appState.selectedId,sid):record.watchedEpisodes;for(let i=start;i<=n;i++)if(!list.includes(i))list.push(i);list.sort((a,b)=>a-b);syncAnimeWatchStatus(appState.catalogue.find(item=>item.id===appState.selectedId),record,true);saveProgress();renderDetail();if(sid){const panel=[...document.querySelectorAll("[data-season-panel]")].find(el=>el.dataset.seasonPanel===sid);if(panel)panel.open=true;}else if(form.dataset.sagaStart){const panel=[...document.querySelectorAll("[data-saga-panel]")].find(el=>{const guides=appState.storyGuides[appState.selectedId]||appState.onePieceSagas;const range=guides.find(s=>s.id===el.dataset.sagaPanel)?.episodeRange;return range&&n>=range[0]&&n<=range[1];});if(panel)panel.open=true;}showToast(`Episodes ${start}–${n} saved`);});
+
+function watchStatsSvgMarkup(data){
+ const W=1200,H=1760,parts=[];
+ const esc=value=>String(value??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&apos;");
+ const rect=(x,y,w,h,fill,stroke="#514477",rx=20)=>parts.push('<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rx+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="2"/>');
+ const txt=(x,y,value,size=22,color="#f3efff",weight=500,anchor="start",letterSpacing=0)=>parts.push('<text x="'+x+'" y="'+y+'" fill="'+color+'" font-family="Arial,Helvetica,sans-serif" font-size="'+size+'" font-weight="'+weight+'" text-anchor="'+anchor+'" letter-spacing="'+letterSpacing+'">'+esc(value)+'</text>');
+ const line=(x1,y1,x2,y2,color="#47375e",width=2)=>parts.push('<path d="M'+x1+' '+y1+' H'+x2+'" stroke="'+color+'" stroke-width="'+width+'"/>');
+ const fmt=n=>Number(n||0).toLocaleString("en-US");
+ parts.push('<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'"><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090b19"/><stop offset=".58" stop-color="#151127"/><stop offset="1" stop-color="#0b0b19"/></linearGradient><linearGradient id="panel" x2="1" y2="1"><stop stop-color="#172038"/><stop offset="1" stop-color="#11101f"/></linearGradient><linearGradient id="cyan" x2="1"><stop stop-color="#0b2940"/><stop offset="1" stop-color="#17213a"/></linearGradient></defs>');
+ parts.push('<rect width="1200" height="1760" fill="url(#bg)"/>');
+ for(let y=28;y<H;y+=42)for(let x=28;x<W;x+=42)parts.push('<circle cx="'+x+'" cy="'+y+'" r="1.4" fill="#d8c7ff" opacity=".17"/>');
+ parts.push('<rect x="18" y="18" width="1164" height="1704" rx="28" fill="none" stroke="#5c4b83" stroke-width="2"/>');
+ txt(58,82,"✦",42,"#c9a7ff",700);txt(112,68,"OTAVELLE",28,"#f3efff",800,"start",3);txt(112,94,"YOUR WATCH STATS",13,"#9d92b8",700,"start",3);
+ rect(820,42,320,54,"#211b36","#8067b8",26);txt(980,76,"PROGRESSIVE STATUS · LV."+data.level,16,"#d3baff",800,"middle",1);
+ txt(58,168,"THE “NO LIFE” PROGRESSION",15,"#a99ac8",800,"start",2);txt(58,218,"YOUR ANIME JOURNEY",42,"#f3efff",800);
+ line(58,248,1142,248);
+ // Profile panel
+ rect(58,278,510,380,"url(#panel)");rect(82,304,86,86,"#30254d","#a486e8",44);txt(125,362,"✦",48,"#f0dfff",700,"middle");
+ txt(192,326,"PLAYER PROFILE",14,"#9d92b8",800,"start",2);txt(192,365,data.name,29,"#f3efff",800);rect(192,382,Math.min(330,Math.max(150,String(data.title).length*13+32)),38,"#2b2042","#865ec1",10);txt(208,408,data.title,16,"#d6b2ff",800);
+ const diagnosisWords=String(data.diagnosis||"").trim().split(" ");let diagnosisLine1="",diagnosisLine2="";for(const word of diagnosisWords){if((diagnosisLine1+" "+word).trim().length<=42)diagnosisLine1=(diagnosisLine1+" "+word).trim();else diagnosisLine2=(diagnosisLine2+" "+word).trim();}txt(192,452,"“"+diagnosisLine1,15,"#7ce9ff",700);if(diagnosisLine2)txt(192,474,diagnosisLine2+"”",15,"#7ce9ff",700);else txt(192,474,"”",15,"#7ce9ff",700);
+ rect(82,492,462,140,"url(#cyan)","#1caccd",14);txt(106,526,"ESTIMATED TIME WATCHED",14,"#8ecde1",800,"start",2);txt(106,582,data.totalHours.toFixed(1)+" HOURS",44,"#f3efff",800);txt(106,614,data.days.toFixed(1)+" days in anime worlds · "+fmt(data.episodes)+" episodes",16,"#c4d9eb");txt(106,644,"Could have learned a new language. Chose anime instead.",13,"#a5c7d9");
+ // Runtime panel
+ rect(590,278,552,380,"url(#panel)");txt(624,326,"EPISODE LENGTH MATH",14,"#9d92b8",800,"start",2);txt(624,364,"The cold hard facts",26,"#f3efff",800);txt(1108,364,"TIME × STORIES",13,"#9d92b8",800,"end",1);
+ const runtime=[["TV anime","24 min estimate / episode",fmt(data.tvEpisodes)+" eps",data.tvHours.toFixed(1)+"h"],["Shorts / ONA","12 min estimate / episode",fmt(data.shortEpisodes)+" eps",data.shortHours.toFixed(1)+"h"],["Anime movies","110 min estimate / film",fmt(data.watchedMovies)+" films",data.movieHours.toFixed(1)+"h"]];
+ runtime.forEach((r,i)=>{const y=404+i*56;line(624,y-22,1108,y-22,"#403653",1);txt(624,y,r[0],19,"#f3efff",700);txt(624,y+23,r[1],13,"#9d92b8");txt(930,y,r[2],16,"#c9b9e6",700,"end");txt(1108,y,r[3],20,"#7ce9ff",800,"end");});
+ line(624,558,1108,558);txt(624,584,"TOTAL WATCH TIME",13,"#9d92b8",800,"start",2);txt(1108,584,data.totalHours.toFixed(1)+" hours",20,"#f3efff",800,"end");txt(624,614,"Runtime uses catalogue values when available; otherwise TV 24 min, shorts/ONA 12 min, films 110 min.",12,"#8f84a5");
+ // XP panel
+ rect(58,700,1084,154,"url(#panel)");txt(88,744,"XP PROGRESS",14,"#9d92b8",800,"start",2);txt(88,788,"Level "+data.level,27,"#f3efff",800);txt(88,822,Math.round(data.xpPercent)+"% to Level "+(data.level+1)+" · "+(500-data.xpProgress)+" XP to go",16,"#c8b9e7");
+ rect(600,754,500,22,"#29213e","#514477",11);rect(600,754,Math.max(4,500*Math.max(0,Math.min(100,data.xpPercent))/100),22,"#a879e8","#a879e8",11);txt(600,814,fmt(data.xp)+" XP · 20 XP per episode · 50 XP per completed movie",14,"#9d92b8");
+ // Metrics grid
+ const metrics=[["EPISODES WATCHED",fmt(data.episodes),"Stories, one episode at a time"],["MOVIES WATCHED",fmt(data.watchedMovies),"Feature-length adventures"],["TITLE COMPLETION",data.completionRate.toFixed(1)+"%",data.completed+" completed of "+data.tracked+" tracked titles"],["SLEEP SACRIFICED*",(data.totalHours/8).toFixed(1)+" nights","*Equivalent watch time, not actual sleep data"]];
+ const mx=[58,334,610,886];
+ metrics.forEach((m,i)=>{rect(mx[i],882,256,164,"url(#panel)");txt(mx[i]+20,922,m[0],12,"#9d92b8",800,"start",1);txt(mx[i]+20,982,m[1],32,"#f3efff",800);txt(mx[i]+20,1020,m[2],12,"#b3a7c9");});
+ // Genres
+ rect(58,1076,1084,380,"url(#panel)");txt(88,1126,"YOUR TOP GENRES",14,"#9d92b8",800,"start",2);txt(88,1166,"Where your hours go",26,"#f3efff",800);
+ if(data.topGenres.length){data.topGenres.slice(0,6).forEach(([genre,value],i)=>{const y=1220+i*42,pct=data.totalHours?Math.max(2,Math.min(100,value/data.totalHours*100)):2;txt(88,y,genre,16,"#e8e0f7",700);rect(390,y-18,570,12,"#29213e","#29213e",6);rect(390,y-18,570*pct/100,12,"#9b75d1","#9b75d1",6);txt(1100,y,value.toFixed(1)+"h",16,"#c9b9e6",700,"end");});}
+ else txt(88,1226,"Your genre profile will appear as you track watched episodes and completed films.",16,"#b3a7c9");
+ txt(88,1426,"Each title’s watch time is shared across its listed genres to avoid double-counting.",13,"#8f84a5");
+ // Quote and footer
+ rect(58,1486,1084,142,"#171329","#514477",18);txt(92,1548,"“Sleep is optional. Anime is eternal.”",28,"#e9d9ff",700);txt(92,1590,"— Otavelle",17,"#b89ce4",700);txt(1100,1566,"✦",42,"#c9a7ff",700,"end");
+ txt(58,1676,"YOUR JOURNEY. YOUR WORLDS. YOUR STORY.",13,"#817995",800,"start",2);txt(1142,1676,"ESTIMATES BASED ON YOUR SAVED PROGRESS",11,"#817995",800,"end",1);
+ parts.push("</svg>");
+ return parts.join("");
+}
+async function downloadWatchStatsPng(data){
+ const svgBlob=new Blob([watchStatsSvgMarkup(data)],{type:"image/svg+xml;charset=utf-8"});
+ const svgUrl=URL.createObjectURL(svgBlob),image=new Image();
+ try{
+  await new Promise((resolve,reject)=>{
+   const timeout=setTimeout(()=>reject(new Error("Stats image render timed out")),10000);
+   image.onload=()=>{clearTimeout(timeout);resolve();};
+   image.onerror=()=>{clearTimeout(timeout);reject(new Error("Stats SVG could not be rendered"));};
+   image.src=svgUrl;
+  });
+  const canvas=document.createElement("canvas");canvas.width=1200;canvas.height=1760;
+  const context=canvas.getContext("2d");if(!context)throw new Error("Canvas is unavailable");
+  context.fillStyle="#0b0a18";context.fillRect(0,0,canvas.width,canvas.height);
+  context.drawImage(image,0,0,canvas.width,canvas.height);
+  const pngBlob=await new Promise((resolve,reject)=>canvas.toBlob(blob=>blob?resolve(blob):reject(new Error("PNG encoding failed")),"image/png"));
+  const pngUrl=URL.createObjectURL(pngBlob),link=document.createElement("a");
+  const safeName=watchStatsProfileName().toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")||"guest";
+  link.href=pngUrl;link.download="otavelle-watch-stats-"+safeName+".png";link.style.display="none";
+  document.body.appendChild(link);link.click();link.remove();
+  setTimeout(()=>URL.revokeObjectURL(pngUrl),30000);
+ }finally{URL.revokeObjectURL(svgUrl);}
+}
 document.getElementById("watch-stats-download")?.addEventListener("click",async event=>{
-  const button=event.currentTarget,card=document.getElementById("watch-stats-card");
-  if(!card)return;
-  if(typeof window.html2canvas!=="function"){showToast("Stats image export is unavailable. Please refresh and try again.");return;}
-  button.disabled=true;button.textContent="Preparing image…";
-  try{
-   // Lower render scale on narrow screens to reduce the work and memory needed on phones.
-   const scale=card.clientWidth<=700?1.25:1.5;
-   // Let the disabled/loading button paint before the canvas render begins.
-   await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
-   const canvas=await window.html2canvas(card,{
-    backgroundColor:"#0b0a18",scale,useCORS:true,logging:false,
-    imageTimeout:5000,removeContainer:true
-   });
-   const blob=await new Promise((resolve,reject)=>canvas.toBlob(result=>result?resolve(result):reject(new Error("PNG encoding failed")),"image/png"));
-   const objectUrl=URL.createObjectURL(blob);
-   const link=document.createElement("a");
-   const safeName=watchStatsProfileName().toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")||"guest";
-   link.download="otavelle-watch-stats-"+safeName+".png";
-   link.href=objectUrl;
-   link.click();
-   setTimeout(()=>URL.revokeObjectURL(objectUrl),1000);
-   showToast("Your Otavelle stats image is ready!");
-  }catch(error){console.error("Otavelle stats export error:",error);showToast("Could not create the stats image. Please try again.");}
-  finally{button.disabled=false;button.innerHTML='<span aria-hidden="true">↓</span> Download Stats PNG';}
+ const button=event.currentTarget;
+ if(!document.getElementById("watch-stats-card"))return;
+ button.disabled=true;button.textContent="Preparing image…";
+ try{
+  await new Promise(resolve=>requestAnimationFrame(resolve));
+  await downloadWatchStatsPng(watchStatsData());
+  showToast("Your Otavelle stats image is ready!");
+ }catch(error){console.error("Otavelle stats export error:",error);showToast("Could not create the stats image. Please try again.");}
+ finally{button.disabled=false;button.innerHTML='<span aria-hidden="true">↓</span> Download Stats PNG';}
  });
  document.getElementById("account-edit-profile")?.addEventListener("click",()=>{const editor=document.getElementById("account-profile-editor");if(!editor)return;editor.hidden=false;document.getElementById("account-edit-profile").hidden=true;editor.scrollIntoView({behavior:"smooth",block:"start"});editor.querySelector('[name="displayName"]')?.focus({preventScroll:true});});
 document.getElementById("account-cancel-profile")?.addEventListener("click",()=>{const editor=document.getElementById("account-profile-editor");if(!editor)return;renderAccountProfile();editor.hidden=true;document.getElementById("account-edit-profile").hidden=false;});
