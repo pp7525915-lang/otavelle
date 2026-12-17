@@ -235,7 +235,7 @@ function watchStatsData(){
   episodes+=count;
   const hours=count*watchStatsEpisodeRuntime(item)/60;
   animeHours+=hours;
-  if(/\\b(?:ona|short|web short)\\b/i.test(String(item.format||item.meta||""))){shortEpisodes+=count;shortHours+=hours;}else{tvEpisodes+=count;tvHours+=hours;}
+  if(/\b(?:ona|short|web short)\b/i.test(String(item.format||item.meta||""))){shortEpisodes+=count;shortHours+=hours;}else{tvEpisodes+=count;tvHours+=hours;}
   addGenres(item,hours);
  });
  let watchedMovies=0;
@@ -272,7 +272,6 @@ function renderWatchStats(){
   return '<div class="watch-genre-row"><span>'+escapeHtml(genre)+'</span><div class="watch-genre-track"><i style="width:'+Math.max(2,percent)+'%"></i></div><strong>'+value.toFixed(1)+'h</strong></div>';
  }).join(""):'<p class="watch-stats-empty">Your genre profile will appear as you track watched episodes and completed films.</p>';
  const xpRemaining=500-data.xpProgress;
- const titleLabel=data.totalHours>=100?"Hardcore Degenerate":data.totalHours>=25?"Committed Anime Fan":"Curious Explorer";
  const card=document.createElement("article");
  card.id="watch-stats-card";
  card.className="watch-stats-card";
