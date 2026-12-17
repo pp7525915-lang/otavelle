@@ -429,3 +429,80 @@
 
 
 .journey-status-groups{display:grid;gap:20px}.journey-status-group{padding:17px;border:1px solid var(--line);border-radius:15px;background:#11111f}.journey-status-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:13px}.journey-status-heading h4{margin:0;font:700 16px Manrope;color:#e8e0f7}.journey-status-group .title-grid{margin-top:0}
+
+/* Progressive Watch Stats */
+.watch-stats-page-heading{display:flex;align-items:center;justify-content:space-between;gap:18px;margin:4px 0 22px;padding:25px 27px;border:1px solid #55447788;border-radius:18px;background:linear-gradient(115deg,#1b1731,#151323)}
+.watch-stats-page-heading h2{margin:7px 0 5px;font:800 25px Manrope}
+.watch-stats-page-heading p{margin:0;color:#aaa2bf;font-size:12px;line-height:1.6}
+.watch-stats-download{flex:0 0 auto;margin:0}
+.watch-stats-download:disabled{opacity:.65;cursor:wait}
+.watch-stats-card{position:relative;overflow:hidden;max-width:1120px;margin:0 auto;padding:clamp(18px,3vw,32px);border:1px solid #5c4b83;border-radius:22px;background:radial-gradient(circle at 12% 4%,#25305b88,transparent 27%),radial-gradient(circle at 90% 18%,#562b6a55,transparent 30%),linear-gradient(145deg,#090b19,#111022 56%,#0b0b19);color:#f3efff;box-shadow:0 22px 70px #0005}
+.watch-stats-card:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#d8c7ff55 .7px,transparent .7px);background-size:34px 34px;opacity:.18;pointer-events:none}
+.watch-stats-card>*{position:relative}
+.watch-stats-card-header,.watch-stats-card-footer{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.watch-stats-card-header>div{display:grid;grid-template-columns:auto auto;align-items:center;column-gap:8px}
+.watch-stats-brand-mark{grid-row:span 2;color:#c9a7ff;font-size:28px}
+.watch-stats-brand{font:800 19px Manrope;letter-spacing:.08em}
+.watch-stats-card-header small{grid-column:2;color:#9d92b8;font-size:8px;letter-spacing:.2em}
+.watch-stats-season-tag{padding:8px 11px;border:1px solid #8067b8;border-radius:30px;color:#d3baff;font-size:8px;font-weight:800;letter-spacing:.1em}
+.watch-stats-card-title{display:flex;align-items:center;justify-content:space-between;margin:22px 0 16px;padding-bottom:15px;border-bottom:1px solid #47375e}
+.watch-stats-card-title h2{margin:5px 0 0;font:800 clamp(20px,3vw,29px) Manrope;letter-spacing:.02em}
+.watch-stats-spark{color:#d2aaff;font-size:30px}
+.watch-stats-main-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:13px}
+.watch-stats-profile-panel,.watch-stats-runtime-panel,.watch-stats-xp-panel,.watch-stats-metrics,.watch-stats-genres{min-width:0;border:1px solid #514477;border-radius:15px;background:linear-gradient(145deg,#111629eF,#11101feF)}
+.watch-stats-profile-panel{display:grid;grid-template-columns:68px minmax(0,1fr);gap:12px;padding:18px}
+.watch-stats-avatar{display:grid;place-items:center;width:64px;height:64px;border:1px solid #a486e8;border-radius:50%;background:radial-gradient(circle,#59417d,#1c1a36 72%);color:#f0dfff;font-size:32px;box-shadow:0 0 25px #8d6be755}
+.watch-stats-profile-copy{min-width:0}
+.watch-stats-kicker,.watch-metric span{display:block;color:#9d92b8;font-size:8px;font-weight:800;letter-spacing:.14em}
+.watch-stats-profile-copy h3{margin:5px 0;font:800 18px Manrope;overflow-wrap:anywhere}
+.watch-stats-rank{display:inline-block;padding:5px 8px;border:1px solid #865ec1;border-radius:7px;color:#d6b2ff;font-size:9px;font-weight:800}
+.watch-stats-diagnosis{margin:9px 0 0;color:#7ce9ff;font-size:12px;line-height:1.5;font-weight:700}
+.watch-stats-hours{grid-column:1/-1;margin-top:4px;padding:14px 16px;border:1px solid #1caccd;border-radius:12px;background:linear-gradient(110deg,#0a2335,#10162b);box-shadow:inset 0 0 25px #1cbce322}
+.watch-stats-hours>span{display:block;color:#8fcde4;font-size:8px;font-weight:800;letter-spacing:.13em}
+.watch-stats-hours>strong{display:block;margin:4px 0;color:#29d8f7;font:800 clamp(32px,5vw,48px)/1 Manrope}
+.watch-stats-hours>strong small{font-size:12px}
+.watch-stats-hours p{margin:7px 0 0;color:#c4c0d8;font-size:10px}
+.watch-stats-hours em{display:block;margin-top:10px;color:#e7d8ff;font-size:10px;font-style:normal}
+.watch-stats-runtime-panel{padding:17px}
+.watch-stats-panel-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.watch-stats-panel-heading h3{margin:4px 0 0;font:700 15px Manrope}
+.watch-stats-equation,.watch-genre-star{color:#7bd9f3;font-size:9px;font-weight:800}
+.watch-runtime-row{display:grid;grid-template-columns:24px minmax(0,1fr) auto auto;align-items:center;gap:8px;padding:11px 0;border-bottom:1px solid #332d49}
+.watch-runtime-icon{color:#bda1ff;font-size:17px}
+.watch-runtime-row>div{min-width:0}
+.watch-runtime-row>div strong,.watch-runtime-row>div small{display:block}
+.watch-runtime-row>div strong{font-size:10px}
+.watch-runtime-row>div small{margin-top:3px;color:#8e87a6;font-size:8px}
+.watch-runtime-row>b{color:#b9b1ce;font-size:9px;white-space:nowrap}
+.watch-runtime-row>strong{color:#d4baff;font-size:10px;white-space:nowrap}
+.watch-runtime-total{display:flex;justify-content:space-between;gap:10px;padding:13px 0 5px;color:#b9b1ce;font-size:9px;font-weight:800}
+.watch-runtime-total strong{color:#3bd7f2;font-size:17px}
+.watch-stats-footnote{margin:9px 0 0;color:#817b98;font-size:8px;line-height:1.5}
+.watch-stats-xp-panel{margin-top:13px;padding:16px 18px;border:1px solid #514477;border-radius:14px;background:linear-gradient(100deg,#17152c,#101424)}
+.watch-stats-xp-panel>div:first-child{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.watch-stats-xp-panel h3{margin:4px 0;font:800 18px Manrope}
+.watch-stats-xp-panel p{margin:0;color:#55d9ef;font-size:10px;font-weight:700}
+.watch-xp-bar{height:12px;overflow:hidden;margin:10px 0 7px;border:1px solid #246b8c;border-radius:20px;background:#161b32}
+.watch-xp-bar i{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,#1da9e5,#48e2ef);box-shadow:0 0 15px #38d6f2aa}
+.watch-stats-xp-panel>small{color:#8e87a6;font-size:8px}
+.watch-stats-lower-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:13px}
+.watch-stats-metrics{display:grid;grid-template-columns:1fr 1fr;gap:0;padding:5px}
+.watch-metric{min-width:0;padding:14px;border-bottom:1px solid #342e4b}
+.watch-metric:nth-child(odd){border-right:1px solid #342e4b}
+.watch-metric:nth-last-child(-n+2){border-bottom:0}
+.watch-metric strong{display:block;margin:7px 0 3px;color:#42d5f0;font:800 clamp(20px,3vw,27px) Manrope;overflow-wrap:anywhere}
+.watch-metric small{color:#8e87a6;font-size:8px;line-height:1.45}
+.watch-stats-genres{padding:16px}
+.watch-genre-row{display:grid;grid-template-columns:minmax(75px,.8fr) minmax(45px,1fr) auto;align-items:center;gap:8px;padding:8px 0}
+.watch-genre-row>span{color:#d5cfe6;font-size:9px;overflow-wrap:anywhere}
+.watch-genre-track{height:7px;overflow:hidden;border-radius:12px;background:#27223b}
+.watch-genre-track i{display:block;height:100%;border-radius:12px;background:linear-gradient(90deg,#8158d5,#c77be7)}
+.watch-genre-row>strong{color:#d4baff;font-size:9px;white-space:nowrap}
+.watch-stats-empty{color:#958da9;font-size:10px;line-height:1.6}
+.watch-stats-quote{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:13px;padding:15px 18px;border:1px solid #62477e;border-radius:13px;background:linear-gradient(100deg,#1b1832,#20152e);color:#e8d5ff}
+.watch-stats-quote>span:first-child{font:700 13px Manrope}
+.watch-stats-quote strong{color:#ad9cc8;font-size:9px;white-space:nowrap}
+.watch-stats-quote-mark{color:#d3a6ff;font-size:23px}
+.watch-stats-card-footer{margin-top:14px;padding-top:11px;border-top:1px solid #342d4b;color:#817995;font-size:7px;font-weight:800;letter-spacing:.12em}
+@media(max-width:850px){.watch-stats-main-grid,.watch-stats-lower-grid{grid-template-columns:1fr}}
+@media(max-width:700px){.watch-stats-page-heading{align-items:stretch;flex-direction:column;padding:20px}.watch-stats-page-heading h2{font-size:22px}.watch-stats-download{width:100%}.watch-stats-card{padding:15px;border-radius:16px}.watch-stats-card-header{align-items:flex-start}.watch-stats-season-tag{max-width:125px;text-align:center;line-height:1.5}.watch-stats-card-title{margin-top:17px}.watch-stats-profile-panel{padding:13px;grid-template-columns:52px minmax(0,1fr)}.watch-stats-avatar{width:50px;height:50px;font-size:24px}.watch-stats-profile-copy h3{font-size:15px}.watch-stats-runtime-panel{padding:13px}.watch-runtime-row{grid-template-columns:20px minmax(0,1fr) auto;gap:6px}.watch-runtime-row>strong{grid-column:3;grid-row:1}.watch-runtime-row>b{grid-column:2;grid-row:2}.watch-runtime-row>div small{font-size:7px}.watch-stats-xp-panel>div:first-child{align-items:flex-start;flex-direction:column;gap:3px}.watch-metric{padding:11px}.watch-stats-quote{align-items:flex-start;flex-wrap:wrap}.watch-stats-card-footer{align-items:flex-start;flex-direction:column;gap:5px}}
