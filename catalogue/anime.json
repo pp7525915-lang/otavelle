@@ -14128,13 +14128,6 @@
         },
         {
           "type": "reference",
-          "url": "https://www.tvmaze.com/shows/8244/monster",
-          "fields": [
-            "episode_list"
-          ]
-        },
-        {
-          "type": "reference",
           "url": "https://www.filmaffinity.com/es/movieimage.php?imageId=498618219",
           "fields": [
             "poster"
