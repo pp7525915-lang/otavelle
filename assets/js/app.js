@@ -168,6 +168,132 @@ function renderJourney(){
  renderJourneyStatusGroups("journey-anime-status-groups",animeLibrary,"anime");
  renderJourneyStatusGroups("journey-movie-status-groups",movieLibrary,"movie");
 }
+
+function watchStatsEpisodeCount(item){
+ const record=appState.progress[item.id]||{};
+ const ranges=mainSeasonEpisodeRanges(item);
+ if(record.status==="Completed"){
+  if(ranges.length)return ranges.reduce((sum,range)=>sum+range.count,0);
+  const guides=animeEpisodeGuides(item);
+  if(guides.length)return guides.reduce((max,guide)=>Math.max(max,Number(guide.episodeRange?.[1])||0),0);
+  return Number(item.episodes)>0?Number(item.episodes):new Set(record.watchedEpisodes||[]).size;
+ }
+ if(ranges.length){
+  let count=0;
+  const covered=new Set();
+  ranges.forEach(range=>{
+   const valid=[...new Set(seasonProgress(item.id,range.id).map(Number).filter(n=>Number.isInteger(n)&&n>=range.start&&n<=range.end))];
+   count+=valid.length;
+   valid.forEach(n=>covered.add(n));
+  });
+  const legacy=(record.watchedEpisodes||[]).map(Number).filter(n=>Number.isInteger(n)&&n>0&&!ranges.some(range=>n>=range.start&&n<=range.end));
+  return count+new Set(legacy).size;
+ }
+ return new Set((record.watchedEpisodes||[]).map(Number).filter(n=>Number.isInteger(n)&&n>0)).size;
+}
+function watchStatsEpisodeTotal(item){
+ const ranges=mainSeasonEpisodeRanges(item);
+ if(ranges.length)return ranges.reduce((sum,range)=>sum+range.count,0);
+ const guides=animeEpisodeGuides(item);
+ if(guides.length)return guides.reduce((max,guide)=>Math.max(max,Number(guide.episodeRange?.[1])||0),0);
+ return Number(item.episodes)>0?Number(item.episodes):0;
+}
+function watchStatsEpisodeRuntime(item){
+ const actual=Number(item.episodeRuntimeMinutes||item.runtimePerEpisodeMinutes||item.episodeDurationMinutes);
+ if(Number.isFinite(actual)&&actual>0)return actual;
+ const format=String(item.format||item.meta||"").toLowerCase();
+ return /\b(?:ona|short|web short)\b/.test(format)?12:24;
+}
+function watchStatsMovieRuntime(item){
+ const actual=Number(item.runtimeMinutes||item.durationMinutes||item.runtime);
+ if(Number.isFinite(actual)&&actual>0)return actual;
+ const duration=String(item.duration||"").match(/(?:(\d+)\s*h)?\s*(?:(\d+)\s*m)?/i);
+ if(duration&&(duration[1]||duration[2]))return Number(duration[1]||0)*60+Number(duration[2]||0);
+ return 110;
+}
+function watchStatsProfileName(){
+ const profile=readProfile();
+ const authName=window.OtavelleAuth?.getUsername?.();
+ return profile.displayName&&profile.displayName!=="Guest profile"?profile.displayName:(authName?"@"+authName:"Guest Explorer");
+}
+function watchStatsData(){
+ const anime=appState.catalogue.filter(item=>item.kind==="anime"&&!isGroupedAnime(item));
+ const movies=appState.catalogue.filter(item=>item.kind==="movie");
+ let episodes=0,animeHours=0,movieHours=0,tracked=0,completed=0,trackedEpisodeTotal=0;
+ const genreHours=new Map();
+ const addGenres=(item,hours)=>{
+  const genres=Array.isArray(item.genres)?[...new Set(item.genres.filter(Boolean))]:[];
+  if(!genres.length)return;
+  const share=hours/genres.length;
+  genres.forEach(genre=>genreHours.set(genre,(genreHours.get(genre)||0)+share));
+ };
+ anime.forEach(item=>{
+  const status=statusOf(item.id);
+  if(status!=="Plan to Watch"){tracked++;if(status==="Completed")completed++;trackedEpisodeTotal+=watchStatsEpisodeTotal(item);}
+  const count=watchStatsEpisodeCount(item);
+  if(!count)return;
+  episodes+=count;
+  const hours=count*watchStatsEpisodeRuntime(item)/60;
+  animeHours+=hours;
+  addGenres(item,hours);
+ });
+ let watchedMovies=0;
+ movies.forEach(item=>{
+  const status=statusOf(item.id);
+  if(status!=="Plan to Watch"){tracked++;if(status==="Completed")completed++;}
+  if(status!=="Completed")return;
+  watchedMovies++;
+  const hours=watchStatsMovieRuntime(item)/60;
+  movieHours+=hours;
+  addGenres(item,hours);
+ });
+ const totalHours=animeHours+movieHours;
+ const xp=episodes*20+watchedMovies*50;
+ const level=Math.floor(xp/500)+1;
+ const xpProgress=xp%500;
+ const completionRate=tracked?completed/tracked*100:0;
+ const topGenres=[...genreHours.entries()].sort((a,b)=>b[1]-a[1]).slice(0,5);
+ let title="Freshly Summoned",diagnosis="Your anime adventure is just getting started.";
+ if(totalHours>=500){title="Anime Overlord";diagnosis="Touched grass recently? The records are inconclusive.";}
+ else if(totalHours>=250){title="Sleep Negotiator";diagnosis="You and your sleep schedule are no longer on speaking terms.";}
+ else if(totalHours>=100){title="Dedicated Binger";diagnosis="The phrase “one more episode” has become a lifestyle.";}
+ else if(totalHours>=25){title="Weekend Warrior";diagnosis="Your watchlist is beginning to look like a second job.";}
+ else if(totalHours>=5){title="Opening Enjoyer";diagnosis="You came for one episode. The algorithm knows what happened next.";}
+ return {anime,movies,episodes,watchedMovies,animeHours,movieHours,totalHours,days:totalHours/24,xp,level,xpProgress,xpPercent:xpProgress/500*100,completionRate,tracked,completed,trackedEpisodeTotal,topGenres,title,diagnosis,name:watchStatsProfileName()};
+}
+function renderWatchStats(){
+ const root=document.getElementById("watch-stats-content");
+ if(!root)return;
+ const data=watchStatsData();
+ const hours=data.totalHours.toFixed(1);
+ const genreMarkup=data.topGenres.length?data.topGenres.map(([genre,value])=>{
+  const percent=data.totalHours?value/data.totalHours*100:0;
+  return '<div class="watch-genre-row"><span>'+escapeHtml(genre)+'</span><div class="watch-genre-track"><i style="width:'+Math.max(2,percent)+'%"></i></div><strong>'+value.toFixed(1)+'h</strong></div>';
+ }).join(""):'<p class="watch-stats-empty">Your genre profile will appear as you track watched episodes and completed films.</p>';
+ const xpRemaining=500-data.xpProgress;
+ const titleLabel=data.totalHours>=100?"Hardcore Degenerate":data.totalHours>=25?"Committed Anime Fan":"Curious Explorer";
+ const card=document.createElement("article");
+ card.id="watch-stats-card";
+ card.className="watch-stats-card";
+ card.innerHTML=
+  '<div class="watch-stats-card-header"><div><span class="watch-stats-brand-mark">✦</span><span class="watch-stats-brand">OTAVELLE</span><small>YOUR WATCH STATS</small></div><span class="watch-stats-season-tag">PROGRESSIVE STATUS · LV.'+data.level+'</span></div>'+
+  '<div class="watch-stats-card-title"><div><span class="eyebrow">THE “NO LIFE” PROGRESSION</span><h2>YOUR ANIME JOURNEY</h2></div><span class="watch-stats-spark">✧</span></div>'+
+  '<div class="watch-stats-main-grid">'+
+   '<section class="watch-stats-profile-panel"><div class="watch-stats-avatar" aria-hidden="true">✦</div><div class="watch-stats-profile-copy"><span class="watch-stats-kicker">PLAYER PROFILE</span><h3>'+escapeHtml(data.name)+'</h3><span class="watch-stats-rank">'+escapeHtml(data.title)+'</span><p class="watch-stats-diagnosis">“'+escapeHtml(data.diagnosis)+'”</p></div><div class="watch-stats-hours"><span>ESTIMATED TIME WATCHED</span><strong>'+hours+'<small> HOURS</small></strong><p>'+data.days.toFixed(1)+' days in anime worlds · '+data.episodes.toLocaleString()+' episodes</p><em>Could have learned a new language. Chose anime instead. 😌</em></div></section>'+
+   '<section class="watch-stats-runtime-panel"><div class="watch-stats-panel-heading"><div><span class="eyebrow">EPISODE LENGTH MATH</span><h3>The cold hard facts</h3></div><span class="watch-stats-equation">TIME × STORIES</span></div>'+
+    '<div class="watch-runtime-row"><span class="watch-runtime-icon">▣</span><div><strong>TV anime</strong><small>24 min estimate / episode</small></div><b>'+data.episodes.toLocaleString()+' eps</b><strong>'+(data.animeHours).toFixed(1)+'h</strong></div>'+
+    '<div class="watch-runtime-row"><span class="watch-runtime-icon">🎬</span><div><strong>Anime movies</strong><small>110 min estimate / film</small></div><b>'+data.watchedMovies+' films</b><strong>'+data.movieHours.toFixed(1)+'h</strong></div>'+
+    '<div class="watch-runtime-total"><span>TOTAL WATCH TIME</span><strong>'+hours+' hours</strong></div>'+
+    '<p class="watch-stats-footnote">Runtime estimates use catalogue values when available; otherwise TV episodes default to 24 minutes and films to 110 minutes. Shorts/ONA default to 12 minutes.</p></section>'+
+  '</div>'+
+  '<section class="watch-stats-xp-panel"><div><span class="eyebrow">XP PROGRESS</span><h3>Level '+data.level+'</h3><p>'+Math.round(data.xpPercent)+'% to Level '+(data.level+1)+' · '+xpRemaining+' XP to go</p></div><div class="watch-xp-bar"><i style="width:'+data.xpPercent+'%"></i></div><small>'+data.xp.toLocaleString()+' XP · 20 XP per episode · 50 XP per completed movie</small></section>'+
+  '<div class="watch-stats-lower-grid"><section class="watch-stats-metrics"><div class="watch-metric"><span>EPISODES WATCHED</span><strong>'+data.episodes.toLocaleString()+'</strong><small>Stories, one episode at a time</small></div><div class="watch-metric"><span>MOVIES WATCHED</span><strong>'+data.watchedMovies+'</strong><small>Feature-length adventures</small></div><div class="watch-metric"><span>TITLE COMPLETION</span><strong>'+data.completionRate.toFixed(1)+'%</strong><small>'+data.completed+' completed of '+data.tracked+' tracked titles</small></div><div class="watch-metric"><span>SLEEP SACRIFICED*</span><strong>'+(data.totalHours/8).toFixed(1)+' nights</strong><small>*Equivalent watch time, not actual sleep data</small></div></section>'+
+   '<section class="watch-stats-genres"><div class="watch-stats-panel-heading"><div><span class="eyebrow">YOUR TOP GENRES</span><h3>Where your hours go</h3></div><span class="watch-genre-star">✧</span></div>'+genreMarkup+'<p class="watch-stats-footnote">Each title’s watch time is shared across its listed genres to avoid double-counting.</p></section></div>'+
+  '<div class="watch-stats-quote"><span>“Sleep is optional. Anime is eternal.”</span><strong>— Otavelle</strong><span class="watch-stats-quote-mark">✦</span></div>'+
+  '<div class="watch-stats-card-footer"><span>YOUR JOURNEY. YOUR WORLDS. YOUR STORY.</span><span>ESTIMATES BASED ON YOUR SAVED PROGRESS</span></div>';
+ root.replaceChildren(card);
+}
+
 function renderEquippedTitles(earnedEntries){const root=document.getElementById("account-equipped-titles");if(!root)return;const earned=new Map(earnedEntries.map(entry=>[entry.item.id,entry.title]));const ids=equippedTitleIds().filter(id=>earned.has(id));root.innerHTML=ids.length?ids.map(id=>`<span class="equipped-title-badge">👑 ${escapeHtml(earned.get(id))}</span>`).join(""):`<span class="equipped-title-empty">No titles equipped yet</span>`;}
 function renderAccount(){
  const root=document.getElementById("account-stats");
@@ -187,7 +313,7 @@ function renderAccount(){
  renderUltimateAnimeTitles();
 }
 function renderHome(){const picks=appState.catalogue.filter(x=>x.kind==="anime"&&!isGroupedAnime(x)).slice(0,4);renderGrid("featured-grid",picks,"Your catalogue is getting ready.");updateStats();}
-function switchView(view,options={}){appState.view=view;document.querySelectorAll(".view").forEach(el=>el.classList.toggle("active",el.id===view+"-view"));document.querySelectorAll(".nav-link").forEach(el=>el.classList.toggle("active",el.dataset.view===view));const titles={home:"Welcome to Otavelle",anime:"Explore Anime",movies:"Explore Anime Movies",genres:"Explore Genres",journey:"My Journey",account:"Your Account",detail:"Title Details"};document.getElementById("page-title").textContent=titles[view]||"Otavelle";if(view==="home")renderHome();if(view==="anime")renderAnime();if(view==="movies")renderMovies();if(view==="genres")renderGenres();if(view==="journey")renderJourney();if(view==="account")renderAccount();if(options.scroll!==false)window.scrollTo({top:0,behavior:"smooth"});}
+function switchView(view,options={}){appState.view=view;document.querySelectorAll(".view").forEach(el=>el.classList.toggle("active",el.id===view+"-view"));document.querySelectorAll(".nav-link").forEach(el=>el.classList.toggle("active",el.dataset.view===view));const titles={home:"Welcome to Otavelle",anime:"Explore Anime",movies:"Explore Anime Movies",genres:"Explore Genres",journey:"My Journey",stats:"Watch Stats",account:"Your Account",detail:"Title Details"};document.getElementById("page-title").textContent=titles[view]||"Otavelle";if(view==="home")renderHome();if(view==="anime")renderAnime();if(view==="movies")renderMovies();if(view==="genres")renderGenres();if(view==="journey")renderJourney();if(view==="stats")renderWatchStats();if(view==="account")renderAccount();if(options.scroll!==false)window.scrollTo({top:0,behavior:"smooth"});}
 function navigationState(){return {otavelle:true,view:appState.view,selectedId:appState.selectedId,previousView:appState.previousView,scrollY:window.scrollY};}
 function navigateView(view,selectedId=null){if(appState.view===view&&(view!=="detail"||appState.selectedId===selectedId))return;history.replaceState(navigationState(),"",location.href);const previousView=appState.view==="detail"?appState.previousView:appState.view;const next={otavelle:true,view,selectedId:view==="detail"?selectedId:null,previousView,scrollY:0};history.pushState(next,"",location.href);appState.previousView=previousView;if(view==="detail"){appState.selectedId=selectedId;renderDetail();}else appState.selectedId=null;switchView(view);}
 function initializeNavigation(){if("scrollRestoration" in history)history.scrollRestoration="manual";history.replaceState({otavelle:true,view:"home",selectedId:null,previousView:"anime",scrollY:0},"",location.href);switchView("home",{scroll:false});}
@@ -211,7 +337,23 @@ async function loadCatalogue(){const [animeResponse,movieResponse,sagaResponse,s
 document.addEventListener("click",event=>{const equipTitle=event.target.closest("[data-equip-title]");if(equipTitle){const id=equipTitle.dataset.equipTitle,earned=[...document.querySelectorAll("#account-ultimate-titles .anime-title-card.earned [data-equip-title]")].map(button=>button.dataset.equipTitle);if(!earned.includes(id))return;let ids=equippedTitleIds();if(ids.includes(id)){ids=ids.filter(value=>value!==id);}else{if(ids.length>=3){showToast("You can equip up to 3 titles");return;}ids.push(id);}saveEquippedTitleIds(ids);renderAccount();showToast(ids.includes(id)?"Title equipped":"Title removed");}const accountTab=event.target.closest("[data-account-tab]");if(accountTab){const selected=accountTab.dataset.accountTab;document.querySelectorAll("[data-account-tab]").forEach(button=>{const active=button===accountTab;button.classList.toggle("active",active);button.setAttribute("aria-selected",String(active));});document.querySelectorAll("[data-account-panel]").forEach(panel=>{panel.hidden=panel.dataset.accountPanel!==selected;});}const nav=event.target.closest("[data-view]"),go=event.target.closest("[data-go]"),open=event.target.closest("[data-open-title]"),detailTab=event.target.closest("[data-detail-tab]"),genreOpen=event.target.closest("[data-genre]"),genreKind=event.target.closest("[data-genre-kind]"),genreBack=event.target.closest("[data-genre-back]"),remove=event.target.closest("[data-remove-episode]"),toggle=event.target.closest("[data-toggle-episode]");if(nav)navigateView(nav.dataset.view);if(go)navigateView(go.dataset.go);if(genreKind){appState.genreKind=genreKind.dataset.genreKind;appState.activeGenre=null;renderGenres();}if(genreOpen){appState.activeGenre=genreOpen.dataset.genre;renderGenres();}if(genreBack){appState.activeGenre=null;renderGenres();}if(open){event.preventDefault();openDetail(open.dataset.openTitle);}if(detailTab){const selected=detailTab.dataset.detailTab;document.querySelectorAll("[data-detail-tab]").forEach(button=>{const active=button===detailTab;button.classList.toggle("active",active);button.setAttribute("aria-selected",String(active));});document.querySelectorAll("[data-detail-panel]").forEach(panel=>{panel.hidden=panel.dataset.detailPanel!==selected;});}if(remove){const record=progressFor(appState.selectedId),item=appState.catalogue.find(entry=>entry.id===appState.selectedId);record.watchedEpisodes=record.watchedEpisodes.filter(n=>n!==Number(remove.dataset.removeEpisode));syncAnimeWatchStatus(item,record,false);saveProgress();renderDetail();showToast("Episode removed");}if(toggle){const n=Number(toggle.dataset.toggleEpisode),sid=toggle.dataset.seasonId,sagaPanel=toggle.closest("[data-saga-panel]"),sagaId=sagaPanel?.dataset.sagaPanel,list=sid?seasonProgress(appState.selectedId,sid):progressFor(appState.selectedId).watchedEpisodes;updateEpisode(appState.selectedId,sid,n,!list.includes(n));if(sid){const panel=[...document.querySelectorAll("[data-season-panel]")].find(el=>el.dataset.seasonPanel===sid);if(panel)panel.open=true;}if(sagaId){const panel=[...document.querySelectorAll("[data-saga-panel]")].find(el=>el.dataset.sagaPanel===sagaId);if(panel)panel.open=true;}showToast("Episode updated");}});
 document.addEventListener("change",event=>{const select=event.target.closest("[data-progress-id]");if(select){progressFor(select.dataset.progressId).status=select.value;saveProgress();renderJourney();showToast("Journey updated");}if(event.target.id==="detail-status"){progressFor(appState.selectedId).status=event.target.value;saveProgress();renderJourney();showToast("Journey updated");}if(event.target.matches("[data-episode-range]")){const input=event.target,range=Math.max(Number(input.min)||1,Math.min(Number(input.max)||2000,Number(input.value)||12)),sid=input.dataset.seasonId,start=Number(input.dataset.rangeStart)||1,end=input.dataset.rangeAbsolute==="true"?range:start+range-1;input.value=range;const picker=input.closest(".episode-picker"),list=sid?seasonProgress(appState.selectedId,sid):progressFor(appState.selectedId).watchedEpisodes;picker.querySelector(".episode-grid").innerHTML=Array.from({length:Math.max(0,end-start+1)},(_,i)=>{const n=start+i,yes=list.includes(n);return `<button type="button" class="episode-number ${yes?"is-watched":""}" data-toggle-episode="${n}" ${sid?`data-season-id="${escapeHtml(sid)}"`:""} aria-pressed="${yes}">${n}</button>`;}).join("");}});
 document.addEventListener("submit",event=>{const profileForm=event.target.closest("#account-profile-form");if(profileForm){event.preventDefault();const profile=readProfile();profile.displayName=(profileForm.elements.displayName.value||"").trim().slice(0,24)||"Guest profile";profile.bio=(profileForm.elements.bio.value||"").trim().slice(0,100);profile.avatar=profileForm.elements.avatar.value||"default";if(profile.avatar==="founder"&&window.OtavelleAuth?.getUser?.()!=="4da29d6d-1263-4a89-8a7f-b4b6887607d3"){profile.avatar="default";showToast("Founder avatar is reserved");}profile.favoriteAnimeId=profileForm.elements.favoriteAnimeId.value||"";saveProfile(profile);renderAccountProfile();document.getElementById("account-profile-editor").hidden=true;document.getElementById("account-edit-profile").hidden=false;showToast("Profile saved");return;}const markUpForm=event.target.closest("[data-mark-up-to-form]");if(markUpForm){event.preventDefault();const item=appState.catalogue.find(entry=>entry.id===appState.selectedId),input=markUpForm.querySelector('input[name="through"]'),through=Number(input.value),max=animeEpisodeMaximum(item||{});if(!item||!Number.isInteger(through)||through<1||through>max){showToast(`Enter an episode from 1 to ${max}`);return;}markAnimeWatchedUpTo(item,through);syncAnimeWatchStatus(item,progressFor(item.id),true);saveProgress();renderDetail();showToast(`Episodes 1–${through} marked watched`);return;}const form=event.target.closest("[data-range-form]");if(!form)return;event.preventDefault();const input=form.querySelector('input[name="through"]'),n=Number(input.value),sid=form.dataset.seasonId,start=Number(form.dataset.rangeStart)||Number(form.dataset.sagaStart)||1,end=Number(form.dataset.rangeEnd)||Number(form.dataset.sagaEnd)||2000;if(!Number.isInteger(n)||n<start||n>end){showToast(`Enter an episode from ${start} to ${end}`);return;}const record=progressFor(appState.selectedId),list=sid?seasonProgress(appState.selectedId,sid):record.watchedEpisodes;for(let i=start;i<=n;i++)if(!list.includes(i))list.push(i);list.sort((a,b)=>a-b);syncAnimeWatchStatus(appState.catalogue.find(item=>item.id===appState.selectedId),record,true);saveProgress();renderDetail();if(sid){const panel=[...document.querySelectorAll("[data-season-panel]")].find(el=>el.dataset.seasonPanel===sid);if(panel)panel.open=true;}else if(form.dataset.sagaStart){const panel=[...document.querySelectorAll("[data-saga-panel]")].find(el=>{const guides=appState.storyGuides[appState.selectedId]||appState.onePieceSagas;const range=guides.find(s=>s.id===el.dataset.sagaPanel)?.episodeRange;return range&&n>=range[0]&&n<=range[1];});if(panel)panel.open=true;}showToast(`Episodes ${start}–${n} saved`);});
-document.getElementById("account-edit-profile")?.addEventListener("click",()=>{const editor=document.getElementById("account-profile-editor");if(!editor)return;editor.hidden=false;document.getElementById("account-edit-profile").hidden=true;editor.scrollIntoView({behavior:"smooth",block:"start"});editor.querySelector('[name="displayName"]')?.focus({preventScroll:true});});
+document.getElementById("watch-stats-download")?.addEventListener("click",async event=>{
+  const button=event.currentTarget,card=document.getElementById("watch-stats-card");
+  if(!card)return;
+  if(typeof window.html2canvas!=="function"){showToast("Stats image export is unavailable. Please refresh and try again.");return;}
+  button.disabled=true;button.textContent="Preparing image…";
+  try{
+   const canvas=await window.html2canvas(card,{backgroundColor:"#0b0a18",scale:2,useCORS:true,logging:false});
+   const link=document.createElement("a");
+   const safeName=watchStatsProfileName().toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")||"guest";
+   link.download="otavelle-watch-stats-"+safeName+".png";
+   link.href=canvas.toDataURL("image/png");
+   link.click();
+   showToast("Your Otavelle stats image is ready!");
+  }catch(error){console.error("Otavelle stats export error:",error);showToast("Could not create the stats image. Please try again.");}
+  finally{button.disabled=false;button.innerHTML='<span aria-hidden="true">↓</span> Download Stats PNG';}
+ });
+ document.getElementById("account-edit-profile")?.addEventListener("click",()=>{const editor=document.getElementById("account-profile-editor");if(!editor)return;editor.hidden=false;document.getElementById("account-edit-profile").hidden=true;editor.scrollIntoView({behavior:"smooth",block:"start"});editor.querySelector('[name="displayName"]')?.focus({preventScroll:true});});
 document.getElementById("account-cancel-profile")?.addEventListener("click",()=>{const editor=document.getElementById("account-profile-editor");if(!editor)return;renderAccountProfile();editor.hidden=true;document.getElementById("account-edit-profile").hidden=false;});
 document.getElementById("favourite-anime-search")?.addEventListener("input",populateFavouriteAnimeOptions);
 document.getElementById("detail-back").addEventListener("click",()=>{if(history.state?.otavelle)history.back();else navigateView(appState.previousView);});
