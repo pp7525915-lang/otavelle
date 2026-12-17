@@ -66,14 +66,10 @@ function renderGenres(){const root=document.getElementById("genres-content");if(
 function journeyEpisodeTotals(anime){
  let watched=0,total=0;
  anime.forEach(item=>{
-  const record=appState.progress[item.id]||{},seasonEntries=Object.entries(record.watchedBySeason||{}).filter(([,list])=>Array.isArray(list));
-  const ranges=(item.seasons||[]).map((season,index)=>({id:String(season.id||"season-"+(index+1)),start:Number(season.episodeStart??season.startEpisode)||1,count:Number(season.episodeCount??season.episodes)||0}));
-  const episodeKeys=new Set();
-  seasonEntries.forEach(([seasonId,list])=>list.forEach(number=>{const n=Number(number);if(Number.isInteger(n)&&n>0)episodeKeys.add(seasonId+":"+n);}));
-  (record.watchedEpisodes||[]).forEach(number=>{const n=Number(number);if(!Number.isInteger(n)||n<1)return;const covered=ranges.some(range=>range.count>0&&n>=range.start&&n<range.start+range.count);if(!covered)episodeKeys.add("series:"+n);});
-  watched+=episodeKeys.size;
-  const known=Number(item.episodes)>0?Number(item.episodes):ranges.reduce((sum,range)=>sum+range.count,0);
-  total+=known;
+  // Keep My Journey aligned with Watch Stats: count explicitly watched main-series
+  // episodes only, excluding separately tracked OVAs and specials.
+  watched+=watchStatsEpisodeCount(item);
+  total+=watchStatsEpisodeTotal(item);
  });
  return {watched,total};
 }
