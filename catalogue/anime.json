@@ -14092,7 +14092,7 @@
         "status": "third_party_catalogue_image",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://www.filmaffinity.com/es/movieimage.php?imageId=498618219",
+        "sourceUrl": "https://anica.jp/anime/2126/odd-taxi",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -14102,12 +14102,12 @@
           "title": "Season 1",
           "episodeCount": 13,
           "episodeStart": 1,
-          "posterUrl": "https://pics.filmaffinity.com/Odd_Taxi_Serie_de_TV-498618219-large.jpg",
+          "posterUrl": "https://anica.jp/media/anime/2126/cover/conversions/2126-full.avif?v=1790392618",
           "artwork": {
             "status": "third_party_catalogue_image",
             "creator": null,
             "license": null,
-            "sourceUrl": "https://www.filmaffinity.com/es/movieimage.php?imageId=498618219",
+            "sourceUrl": "https://anica.jp/anime/2126/odd-taxi",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -14126,7 +14126,7 @@
         },
         {
           "type": "reference",
-          "url": "https://www.filmaffinity.com/es/movieimage.php?imageId=498618219",
+          "url": "https://anica.jp/anime/2126/odd-taxi",
           "fields": [
             "poster"
           ]
@@ -14138,7 +14138,7 @@
         "Mystery",
         "Suspense"
       ],
-      "posterUrl": "https://pics.filmaffinity.com/Odd_Taxi_Serie_de_TV-498618219-large.jpg",
+      "posterUrl": "https://anica.jp/media/anime/2126/cover/conversions/2126-full.avif?v=1790392618",
       "releaseStatus": "completed"
     },
     {
