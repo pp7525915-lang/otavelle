@@ -1,4 +1,4 @@
-const CACHE_NAME="otavelle-shell-v13";
+const CACHE_NAME="otavelle-shell-v14";
 const CORE_FILES=[
   "./",
   "./index.html",
