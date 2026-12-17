@@ -13734,7 +13734,7 @@
         "status": "third_party_catalogue_image",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://moonreviews.medium.com/anime-series-review-monster-2004-e2ef38ba6549",
+        "sourceUrl": "https://anica.jp/anime/3958/monster",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -13744,12 +13744,12 @@
           "title": "Season 1",
           "episodeCount": 74,
           "episodeStart": 1,
-          "posterUrl": "https://miro.medium.com/v2/resize%3Afit%3A1000/1%2AVICCNP413RjGiCsHo0_2QQ.jpeg",
+          "posterUrl": "https://anica.jp/media/anime/3958/cover/conversions/3958-full.avif?v=1790393630",
           "artwork": {
             "status": "third_party_catalogue_image",
             "creator": null,
             "license": null,
-            "sourceUrl": "https://moonreviews.medium.com/anime-series-review-monster-2004-e2ef38ba6549",
+            "sourceUrl": "https://anica.jp/anime/3958/monster",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -13761,22 +13761,16 @@
           "url": "https://anica.jp/anime/3958/monster",
           "fields": [
             "episode_count",
+            "episode_list",
             "description",
             "genres",
-            "studio"
+            "studio",
+            "poster"
           ]
         },
         {
           "type": "reference",
-          "url": "https://www.tvmaze.com/shows/8244/monster",
-          "fields": [
-            "episode_count",
-            "episode_list"
-          ]
-        },
-        {
-          "type": "reference",
-          "url": "https://moonreviews.medium.com/anime-series-review-monster-2004-e2ef38ba6549",
+          "url": "https://anica.jp/anime/3958/monster",
           "fields": [
             "poster"
           ]
@@ -13789,7 +13783,7 @@
         "Psychological Thriller",
         "Suspense"
       ],
-      "posterUrl": "https://miro.medium.com/v2/resize%3Afit%3A1000/1%2AVICCNP413RjGiCsHo0_2QQ.jpeg",
+      "posterUrl": "https://anica.jp/media/anime/3958/cover/conversions/3958-full.avif?v=1790393630",
       "releaseStatus": "completed"
     },
     {
@@ -13940,7 +13934,7 @@
         "status": "third_party_catalogue_image",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://thetvdb.com/series/hellsing-ultimate",
+        "sourceUrl": "https://anica.jp/anime/7316/hellsing-ultimate",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -13950,12 +13944,12 @@
           "title": "Season 1",
           "episodeCount": 10,
           "episodeStart": 1,
-          "posterUrl": "https://artworks.thetvdb.com/banners/posters/263688-5.jpg",
+          "posterUrl": "https://anica.jp/media/anime/7316/cover/conversions/7316-full.avif?v=1790393599",
           "artwork": {
             "status": "third_party_catalogue_image",
             "creator": null,
             "license": null,
-            "sourceUrl": "https://thetvdb.com/series/hellsing-ultimate",
+            "sourceUrl": "https://anica.jp/anime/7316/hellsing-ultimate",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -13967,9 +13961,11 @@
           "url": "https://anica.jp/anime/7316/hellsing-ultimate",
           "fields": [
             "episode_count",
+            "episode_list",
             "description",
             "genres",
-            "studio"
+            "studio",
+            "poster"
           ]
         },
         {
@@ -13982,7 +13978,7 @@
         },
         {
           "type": "reference",
-          "url": "https://thetvdb.com/series/hellsing-ultimate",
+          "url": "https://anica.jp/anime/7316/hellsing-ultimate",
           "fields": [
             "poster"
           ]
@@ -13994,7 +13990,7 @@
         "Horror",
         "Supernatural"
       ],
-      "posterUrl": "https://artworks.thetvdb.com/banners/posters/263688-5.jpg",
+      "posterUrl": "https://anica.jp/media/anime/7316/cover/conversions/7316-full.avif?v=1790393599",
       "releaseStatus": "completed"
     },
     {
@@ -14017,7 +14013,7 @@
         "status": "third_party_catalogue_image",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://www.imdb.com/title/tt1847445/mediaviewer/rm837065474/",
+        "sourceUrl": "https://anica.jp/anime/305/yojouhan-shinwa-taikei",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -14027,12 +14023,12 @@
           "title": "Season 1",
           "episodeCount": 11,
           "episodeStart": 1,
-          "posterUrl": "https://m.media-amazon.com/images/M/MV5BOTVjZjJmY2QtOWM3YS00MjAyLWFjZDgtNDU3YmMwNGI0ODZjXkEyXkFqcGc%40._V1_.jpg",
+          "posterUrl": "https://anica.jp/media/anime/305/cover/conversions/305-full.avif?v=1790392019",
           "artwork": {
             "status": "third_party_catalogue_image",
             "creator": null,
             "license": null,
-            "sourceUrl": "https://www.imdb.com/title/tt1847445/mediaviewer/rm837065474/",
+            "sourceUrl": "https://anica.jp/anime/305/yojouhan-shinwa-taikei",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -14044,9 +14040,11 @@
           "url": "https://anica.jp/anime/305/yojouhan-shinwa-taikei",
           "fields": [
             "episode_count",
+            "episode_list",
             "description",
             "genres",
-            "studio"
+            "studio",
+            "poster"
           ]
         },
         {
@@ -14058,7 +14056,7 @@
         },
         {
           "type": "reference",
-          "url": "https://www.imdb.com/title/tt1847445/mediaviewer/rm837065474/",
+          "url": "https://anica.jp/anime/305/yojouhan-shinwa-taikei",
           "fields": [
             "poster"
           ]
@@ -14071,7 +14069,7 @@
         "Psychological",
         "Romance"
       ],
-      "posterUrl": "https://m.media-amazon.com/images/M/MV5BOTVjZjJmY2QtOWM3YS00MjAyLWFjZDgtNDU3YmMwNGI0ODZjXkEyXkFqcGc%40._V1_.jpg",
+      "posterUrl": "https://anica.jp/media/anime/305/cover/conversions/305-full.avif?v=1790392019",
       "releaseStatus": "completed"
     },
     {
