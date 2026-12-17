@@ -172,22 +172,21 @@ function renderJourney(){
 function watchStatsEpisodeCount(item){
  const record=appState.progress[item.id]||{};
  const ranges=mainSeasonEpisodeRanges(item);
- if(record.status==="Completed"){
-  if(ranges.length)return ranges.reduce((sum,range)=>sum+range.count,0);
-  const guides=animeEpisodeGuides(item);
-  if(guides.length)return guides.reduce((max,guide)=>Math.max(max,Number(guide.episodeRange?.[1])||0),0);
-  return Number(item.episodes)>0?Number(item.episodes):new Set(record.watchedEpisodes||[]).size;
- }
+ // Count only episodes explicitly present in saved progress. A manually selected
+ // "Completed" status must never imply that every episode was watched.
  if(ranges.length){
-  let count=0;
-  const covered=new Set();
+  const counted=new Set();
   ranges.forEach(range=>{
-   const valid=[...new Set(seasonProgress(item.id,range.id).map(Number).filter(n=>Number.isInteger(n)&&n>=range.start&&n<=range.end))];
-   count+=valid.length;
-   valid.forEach(n=>covered.add(n));
+   const seasonList=record.watchedBySeason?.[range.id];
+   const saved=Array.isArray(seasonList)?seasonList:[];
+   saved.concat(record.watchedEpisodes||[])
+    .map(Number)
+    .filter(n=>Number.isInteger(n)&&n>=range.start&&n<=range.end)
+    .forEach(n=>counted.add(n));
   });
-  const legacy=(record.watchedEpisodes||[]).map(Number).filter(n=>Number.isInteger(n)&&n>0&&!ranges.some(range=>n>=range.start&&n<=range.end));
-  return count+new Set(legacy).size;
+  const legacy=(record.watchedEpisodes||[]).map(Number)
+   .filter(n=>Number.isInteger(n)&&n>0&&!ranges.some(range=>n>=range.start&&n<=range.end));
+  return counted.size+new Set(legacy).size;
  }
  return new Set((record.watchedEpisodes||[]).map(Number).filter(n=>Number.isInteger(n)&&n>0)).size;
 }
