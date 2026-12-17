@@ -13940,7 +13940,7 @@
         "status": "third_party_catalogue_image",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://www.themoviedb.org/tv/61752-hellsing-ultimate/images/posters",
+        "sourceUrl": "https://thetvdb.com/series/hellsing-ultimate",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -13950,12 +13950,12 @@
           "title": "Season 1",
           "episodeCount": 10,
           "episodeStart": 1,
-          "posterUrl": "https://image.tmdb.org/t/p/original/xZzZuWPYHKX2GDjSiWpHhkHAxQN.jpg",
+          "posterUrl": "https://artworks.thetvdb.com/banners/posters/263688-5.jpg",
           "artwork": {
             "status": "third_party_catalogue_image",
             "creator": null,
             "license": null,
-            "sourceUrl": "https://www.themoviedb.org/tv/61752-hellsing-ultimate/images/posters",
+            "sourceUrl": "https://thetvdb.com/series/hellsing-ultimate",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -13982,7 +13982,7 @@
         },
         {
           "type": "reference",
-          "url": "https://www.themoviedb.org/tv/61752-hellsing-ultimate/images/posters",
+          "url": "https://thetvdb.com/series/hellsing-ultimate",
           "fields": [
             "poster"
           ]
@@ -13994,7 +13994,7 @@
         "Horror",
         "Supernatural"
       ],
-      "posterUrl": "https://image.tmdb.org/t/p/original/xZzZuWPYHKX2GDjSiWpHhkHAxQN.jpg",
+      "posterUrl": "https://artworks.thetvdb.com/banners/posters/263688-5.jpg",
       "releaseStatus": "completed"
     },
     {
@@ -14163,7 +14163,7 @@
         "status": "third_party_catalogue_image",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://www.imdb.com/title/tt4279012/mediaviewer/rm3480960768/",
+        "sourceUrl": "https://thetvdb.com/series/death-parade",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -14173,12 +14173,12 @@
           "title": "Season 1",
           "episodeCount": 12,
           "episodeStart": 1,
-          "posterUrl": "https://m.media-amazon.com/images/M/MV5BOWExOTEzZWYtYWJhMS00OTM5LWI1M2EtODZiYzE4ZDQ4ZGJkL2ltYWdlXkEyXkFqcGdeQXVyNTAyODkwOQ%40%40._V1_.jpg",
+          "posterUrl": "https://artworks.thetvdb.com/banners/v4/series/289177/posters/6308d8ace2aed.jpg",
           "artwork": {
             "status": "third_party_catalogue_image",
             "creator": null,
             "license": null,
-            "sourceUrl": "https://www.imdb.com/title/tt4279012/mediaviewer/rm3480960768/",
+            "sourceUrl": "https://thetvdb.com/series/death-parade",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -14205,7 +14205,7 @@
         },
         {
           "type": "reference",
-          "url": "https://www.imdb.com/title/tt4279012/mediaviewer/rm3480960768/",
+          "url": "https://thetvdb.com/series/death-parade",
           "fields": [
             "poster"
           ]
@@ -14219,7 +14219,7 @@
         "Psychological",
         "Supernatural"
       ],
-      "posterUrl": "https://m.media-amazon.com/images/M/MV5BOWExOTEzZWYtYWJhMS00OTM5LWI1M2EtODZiYzE4ZDQ4ZGJkL2ltYWdlXkEyXkFqcGdeQXVyNTAyODkwOQ%40%40._V1_.jpg",
+      "posterUrl": "https://artworks.thetvdb.com/banners/v4/series/289177/posters/6308d8ace2aed.jpg",
       "releaseStatus": "completed"
     }
   ]
