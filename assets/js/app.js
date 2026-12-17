@@ -343,12 +343,22 @@ document.getElementById("watch-stats-download")?.addEventListener("click",async 
   if(typeof window.html2canvas!=="function"){showToast("Stats image export is unavailable. Please refresh and try again.");return;}
   button.disabled=true;button.textContent="Preparing image…";
   try{
-   const canvas=await window.html2canvas(card,{backgroundColor:"#0b0a18",scale:2,useCORS:true,logging:false});
+   // Lower render scale on narrow screens to reduce the work and memory needed on phones.
+   const scale=card.clientWidth<=700?1.25:1.5;
+   // Let the disabled/loading button paint before the canvas render begins.
+   await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+   const canvas=await window.html2canvas(card,{
+    backgroundColor:"#0b0a18",scale,useCORS:true,logging:false,
+    imageTimeout:5000,removeContainer:true
+   });
+   const blob=await new Promise((resolve,reject)=>canvas.toBlob(result=>result?resolve(result):reject(new Error("PNG encoding failed")),"image/png"));
+   const objectUrl=URL.createObjectURL(blob);
    const link=document.createElement("a");
    const safeName=watchStatsProfileName().toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")||"guest";
    link.download="otavelle-watch-stats-"+safeName+".png";
-   link.href=canvas.toDataURL("image/png");
+   link.href=objectUrl;
    link.click();
+   setTimeout(()=>URL.revokeObjectURL(objectUrl),1000);
    showToast("Your Otavelle stats image is ready!");
   }catch(error){console.error("Otavelle stats export error:",error);showToast("Could not create the stats image. Please try again.");}
   finally{button.disabled=false;button.innerHTML='<span aria-hidden="true">↓</span> Download Stats PNG';}
