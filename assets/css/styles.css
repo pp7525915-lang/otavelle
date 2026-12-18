@@ -506,3 +506,18 @@
 .watch-stats-card-footer{margin-top:14px;padding-top:11px;border-top:1px solid #342d4b;color:#817995;font-size:7px;font-weight:800;letter-spacing:.12em}
 @media(max-width:850px){.watch-stats-main-grid,.watch-stats-lower-grid{grid-template-columns:1fr}}
 @media(max-width:700px){.watch-stats-page-heading{align-items:stretch;flex-direction:column;padding:20px}.watch-stats-page-heading h2{font-size:22px}.watch-stats-download{width:100%}.watch-stats-card{padding:15px;border-radius:16px}.watch-stats-card-header{align-items:flex-start}.watch-stats-season-tag{max-width:125px;text-align:center;line-height:1.5}.watch-stats-card-title{margin-top:17px}.watch-stats-profile-panel{padding:13px;grid-template-columns:52px minmax(0,1fr)}.watch-stats-avatar{width:50px;height:50px;font-size:24px}.watch-stats-profile-copy h3{font-size:15px}.watch-stats-runtime-panel{padding:13px}.watch-runtime-row{grid-template-columns:20px minmax(0,1fr) auto;gap:6px}.watch-runtime-row>strong{grid-column:3;grid-row:1}.watch-runtime-row>b{grid-column:2;grid-row:2}.watch-runtime-row>div small{font-size:7px}.watch-stats-xp-panel>div:first-child{align-items:flex-start;flex-direction:column;gap:3px}.watch-metric{padding:11px}.watch-stats-quote{align-items:flex-start;flex-wrap:wrap}.watch-stats-card-footer{align-items:flex-start;flex-direction:column;gap:5px}}
+
+/* Watch Stats genre affinity radar */
+.watch-stats-genres{padding:16px}
+.watch-genre-insight{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(130px,.85fr);align-items:center;gap:8px;min-height:220px}
+.watch-genre-chart{min-width:0}
+.watch-genre-radar{display:block;width:100%;max-width:340px;margin:0 auto;overflow:visible}
+.watch-genre-radar .radar-grid polygon{fill:none;stroke:#403653;stroke-width:1.2}
+.watch-genre-radar .radar-axes line{stroke:#514477;stroke-width:1}
+.watch-genre-radar .radar-axes text{fill:#c9bfdc;font:10px 'DM Sans',sans-serif}
+.watch-genre-radar .radar-area{fill:#9b75d1;fill-opacity:.28;stroke:#c49af4;stroke-width:2.5}
+.watch-genre-radar .radar-centre{fill:#e8d5ff}
+.watch-genre-persona{padding:15px;border:1px solid #493b68;border-radius:12px;background:linear-gradient(145deg,#1b1730,#121321)}
+.watch-genre-persona strong{display:block;margin-top:8px;color:#d6b2ff;font:800 15px Manrope}
+.watch-genre-persona p{margin:8px 0 0;color:#b6aecb;font-size:10px;line-height:1.6}
+@media(max-width:700px){.watch-genre-insight{grid-template-columns:1fr}.watch-genre-chart{width:100%}.watch-genre-persona{padding:12px}.watch-genre-radar{max-width:310px}}
