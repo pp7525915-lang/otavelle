@@ -10418,7 +10418,7 @@
         "status": "third_party_poster_reference",
         "creator": null,
         "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://www.filmaffinity.com/us/movieimage.php?imageId=382169562",
+        "sourceUrl": "https://www.themoviedb.org/movie/15137/images/posters",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -10435,7 +10435,7 @@
         },
         {
           "type": "third_party",
-          "url": "https://www.filmaffinity.com/us/movieimage.php?imageId=382169562",
+          "url": "https://www.themoviedb.org/movie/15137/images/posters",
           "fields": [
             "poster"
           ]
@@ -10448,7 +10448,7 @@
         "Science Fiction"
       ],
       "year": 2007,
-      "posterUrl": "https://pics.filmaffinity.com/Evangelion_1_0_You_Are_Not_Alone-206012874-large.jpg"
+      "posterUrl": "https://image.tmdb.org/t/p/original/xzbGWKOGwgitPF4kxMhJ6NBsqdl.jpg"
     },
     {
       "id": "evangelion-rebuild-2",
