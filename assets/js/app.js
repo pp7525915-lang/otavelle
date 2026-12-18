@@ -214,7 +214,7 @@ function watchStatsProfileName(){
 function watchStatsData(){
  const anime=appState.catalogue.filter(item=>item.kind==="anime"&&!isGroupedAnime(item));
  const movies=appState.catalogue.filter(item=>item.kind==="movie");
- let episodes=0,animeHours=0,movieHours=0,shortEpisodes=0,shortHours=0,tvEpisodes=0,tvHours=0,tracked=0,completed=0,trackedEpisodeTotal=0;
+ let episodes=0,animeHours=0,movieHours=0,shortEpisodes=0,shortHours=0,tvEpisodes=0,tvHours=0,tracked=0,completed=0,trackedEpisodeTotal=0,animeCompleted=0,animeInProgress=0;
  const genreHours=new Map();
  const addGenres=(item,hours)=>{
   const genres=Array.isArray(item.genres)?[...new Set(item.genres.filter(Boolean))]:[];
@@ -225,6 +225,8 @@ function watchStatsData(){
  anime.forEach(item=>{
   const status=statusOf(item.id);
   if(status!=="Plan to Watch"){tracked++;if(status==="Completed")completed++;trackedEpisodeTotal+=watchStatsEpisodeTotal(item);}
+  if(status==="Completed")animeCompleted++;
+  if(status==="Watching")animeInProgress++;
   const count=watchStatsEpisodeCount(item);
   if(!count)return;
   episodes+=count;
@@ -255,18 +257,39 @@ function watchStatsData(){
  else if(totalHours>=100){title="Dedicated Binger";diagnosis="The phrase “one more episode” has become a lifestyle.";}
  else if(totalHours>=25){title="Weekend Warrior";diagnosis="Your watchlist is beginning to look like a second job.";}
  else if(totalHours>=5){title="Opening Enjoyer";diagnosis="You came for one episode. The algorithm knows what happened next.";}
- return {anime,movies,episodes,watchedMovies,animeHours,movieHours,shortEpisodes,shortHours,tvEpisodes,tvHours,totalHours,days:totalHours/24,xp,level,xpProgress,xpPercent:xpProgress/500*100,completionRate,tracked,completed,trackedEpisodeTotal,topGenres,title,diagnosis,name:watchStatsProfileName()};
+ return {anime,movies,episodes,watchedMovies,animeCompleted,animeInProgress,animeHours,movieHours,shortEpisodes,shortHours,tvEpisodes,tvHours,totalHours,days:totalHours/24,xp,level,xpProgress,xpPercent:xpProgress/500*100,completionRate,tracked,completed,trackedEpisodeTotal,topGenres,genrePersona:watchStatsGenrePersona(topGenres),title,diagnosis,name:watchStatsProfileName()};
 }
+
+function watchStatsGenrePersona(topGenres){
+ const lead=String(topGenres?.[0]?.[0]||"").toLowerCase();
+ const personas={action:["The Adrenaline Seeker","Big battles, bold choices and stories that never sit still."],adventure:["The World Explorer","You love discovering new worlds and following a story wherever it leads."],comedy:["The Mood Lifter","Quick laughs and light-hearted stories are a big part of your watchlist."],drama:["The Story Devotee","You gravitate towards emotional journeys and characters that stay with you."],fantasy:["The Realm Wanderer","Magic, impossible worlds and imaginative adventures are your comfort zone."],romance:["The Heart Collector","Relationships, heartfelt moments and slow-burn stories stand out in your taste."],mystery:["The Clue Hunter","You enjoy connecting clues and staying one step ahead of a story."],thriller:["The Suspense Seeker","Tension, twists and unpredictable stories keep you hooked."],horror:["The Fearless Viewer","You are drawn to darker stories and the thrill of the unknown."],"sci-fi":["The Future Thinker","You enjoy bold ideas, strange worlds and stories that ask what comes next."],"science fiction":["The Future Thinker","You enjoy bold ideas, strange worlds and stories that ask what comes next."],"slice of life":["The Everyday Observer","You find meaning in character moments and the little details of everyday life."],sports:["The Competition Spirit","Training arcs, teamwork and hard-earned victories are your kind of story."],supernatural:["The Beyond-Seeker","You enjoy stories where the ordinary meets the mysterious."]};
+ if(!lead)return {name:"The Genre Explorer",description:"Watch more stories and your personal genre profile will take shape."};
+ const match=Object.entries(personas).find(([key])=>lead.includes(key));
+ return {name:match?match[1][0]:"The Genre Explorer",description:match?match[1][1]:"Your watch history has its own mix of genres. Keep exploring to reveal your signature taste."};
+}
+function watchStatsRadarEntries(topGenres){
+ const entries=(topGenres||[]).slice(0,6).map(([genre,hours])=>({genre:String(genre),hours:Number(hours)||0}));
+ if(entries.length&&entries.length<3){const placeholders=["More genres","Discover"];while(entries.length<3)entries.push({genre:placeholders.shift(),hours:0});}
+ return entries;
+}
+function watchStatsRadarMarkup(topGenres){
+ const entries=watchStatsRadarEntries(topGenres);
+ if(!entries.length)return '<p class="watch-stats-empty">Your genre radar will appear after you record watched episodes or completed movies with genre information.</p>';
+ const cx=160,cy=126,r=82,max=Math.max(...entries.map(entry=>entry.hours),0.001),point=(index,scale)=>{const angle=-Math.PI/2+Math.PI*2*index/entries.length;return {x:cx+Math.cos(angle)*r*scale,y:cy+Math.sin(angle)*r*scale,angle};};
+ const grid=[.25,.5,.75,1].map(scale=>'<polygon points="'+entries.map((_,i)=>{const p=point(i,scale);return p.x.toFixed(1)+','+p.y.toFixed(1);}).join(' ')+'" />').join('');
+ const axes=entries.map((entry,i)=>{const p=point(i,1),label=point(i,1.28),anchor=Math.cos(p.angle)>.25?'start':Math.cos(p.angle)<-.25?'end':'middle';return '<line x1="'+cx+'" y1="'+cy+'" x2="'+p.x.toFixed(1)+'" y2="'+p.y.toFixed(1)+'" /><text x="'+label.x.toFixed(1)+'" y="'+(label.y+4).toFixed(1)+'" text-anchor="'+anchor+'">'+escapeHtml(entry.genre)+'</text>';}).join('');
+ const values=entries.map((entry,i)=>{const p=point(i,entry.hours/max);return p.x.toFixed(1)+','+p.y.toFixed(1);}).join(' ');
+ return '<svg class="watch-genre-radar" viewBox="0 0 320 260" role="img" aria-label="Genre affinity radar chart. The strongest genre is '+escapeHtml(entries[0].genre)+'." ><g class="radar-grid">'+grid+'</g><g class="radar-axes">'+axes+'</g><polygon class="radar-area" points="'+values+'" /><circle class="radar-centre" cx="'+cx+'" cy="'+cy+'" r="3" /></svg>';
+}
+
 function renderWatchStats(){
  const root=document.getElementById("watch-stats-content");
  if(!root)return;
  const data=watchStatsData();
  const hours=data.totalHours.toFixed(1);
- const genreMarkup=data.topGenres.length?data.topGenres.map(([genre,value])=>{
-  const percent=data.totalHours?value/data.totalHours*100:0;
-  return '<div class="watch-genre-row"><span>'+escapeHtml(genre)+'</span><div class="watch-genre-track"><i style="width:'+Math.max(2,percent)+'%"></i></div><strong>'+value.toFixed(1)+'h</strong></div>';
- }).join(""):'<p class="watch-stats-empty">Your genre profile will appear as you track watched episodes and completed films.</p>';
- const xpRemaining=500-data.xpProgress;
+ const genreMarkup=watchStatsRadarMarkup(data.topGenres);
+  const genrePersona=data.genrePersona;
+  const xpRemaining=500-data.xpProgress;
  const card=document.createElement("article");
  card.id="watch-stats-card";
  card.className="watch-stats-card";
@@ -283,9 +306,9 @@ function renderWatchStats(){
     '<p class="watch-stats-footnote">Runtime estimates use catalogue values when available; otherwise TV episodes default to 24 minutes and films to 110 minutes. Shorts/ONA default to 12 minutes.</p></section>'+
   '</div>'+
   '<section class="watch-stats-xp-panel"><div><span class="eyebrow">XP PROGRESS</span><h3>Level '+data.level+'</h3><p>'+Math.round(data.xpPercent)+'% to Level '+(data.level+1)+' · '+xpRemaining+' XP to go</p></div><div class="watch-xp-bar"><i style="width:'+data.xpPercent+'%"></i></div><small>'+data.xp.toLocaleString()+' XP · 20 XP per episode · 50 XP per completed movie</small></section>'+
-  '<div class="watch-stats-lower-grid"><section class="watch-stats-metrics"><div class="watch-metric"><span>EPISODES WATCHED</span><strong>'+data.episodes.toLocaleString()+'</strong><small>Stories, one episode at a time</small></div><div class="watch-metric"><span>MOVIES WATCHED</span><strong>'+data.watchedMovies+'</strong><small>Feature-length adventures</small></div><div class="watch-metric"><span>TITLE COMPLETION</span><strong>'+data.completionRate.toFixed(1)+'%</strong><small>'+data.completed+' completed of '+data.tracked+' tracked titles</small></div><div class="watch-metric"><span>SLEEP SACRIFICED*</span><strong>'+(data.totalHours/8).toFixed(1)+' nights</strong><small>*Equivalent watch time, not actual sleep data</small></div></section>'+
-   '<section class="watch-stats-genres"><div class="watch-stats-panel-heading"><div><span class="eyebrow">YOUR TOP GENRES</span><h3>Where your hours go</h3></div><span class="watch-genre-star">✧</span></div>'+genreMarkup+'<p class="watch-stats-footnote">Each title’s watch time is shared across its listed genres to avoid double-counting.</p></section></div>'+
-  '<div class="watch-stats-quote"><span>“Sleep is optional. Anime is eternal.”</span><strong>— Otavelle</strong><span class="watch-stats-quote-mark">✦</span></div>'+
+  '<div class="watch-stats-lower-grid"><section class="watch-stats-metrics"><div class="watch-metric"><span>EPISODES WATCHED</span><strong>'+data.episodes.toLocaleString()+'</strong><small>Explicitly saved episode progress</small></div><div class="watch-metric"><span>ANIME COMPLETED</span><strong>'+data.animeCompleted+'</strong><small>Series marked completed</small></div><div class="watch-metric"><span>ANIME IN PROGRESS</span><strong>'+data.animeInProgress+'</strong><small>Series currently being watched</small></div><div class="watch-metric"><span>MOVIES WATCHED</span><strong>'+data.watchedMovies+'</strong><small>Films marked completed</small></div></section>'+
+    '<section class="watch-stats-genres"><div class="watch-stats-panel-heading"><div><span class="eyebrow">GENRE AFFINITY RADAR</span><h3>Your taste, visualised</h3></div><span class="watch-genre-star">✧</span></div><div class="watch-genre-insight"><div class="watch-genre-chart">'+genreMarkup+'</div><div class="watch-genre-persona"><span class="watch-stats-kicker">YOUR ANIME PERSONA</span><strong>'+escapeHtml(genrePersona.name)+'</strong><p>'+escapeHtml(genrePersona.description)+'</p></div></div><p class="watch-stats-footnote">Genre affinity is estimated from watch time. Each title’s time is shared across its listed genres.</p></section></div>'+
+    '<div class="watch-stats-quote"><span>“Sleep is optional. Anime is eternal.”</span><strong>— Otavelle</strong><span class="watch-stats-quote-mark">✦</span></div>'+
   '<div class="watch-stats-card-footer"><span>YOUR JOURNEY. YOUR WORLDS. YOUR STORY.</span><span>ESTIMATES BASED ON YOUR SAVED PROGRESS</span></div>';
  root.replaceChildren(card);
 }
@@ -363,14 +386,20 @@ function watchStatsSvgMarkup(data){
  rect(58,700,1084,154,"url(#panel)");txt(88,744,"XP PROGRESS",14,"#9d92b8",800,"start",2);txt(88,788,"Level "+data.level,27,"#f3efff",800);txt(88,822,Math.round(data.xpPercent)+"% to Level "+(data.level+1)+" · "+(500-data.xpProgress)+" XP to go",16,"#c8b9e7");
  rect(600,754,500,22,"#29213e","#514477",11);rect(600,754,Math.max(4,500*Math.max(0,Math.min(100,data.xpPercent))/100),22,"#a879e8","#a879e8",11);txt(600,814,fmt(data.xp)+" XP · 20 XP per episode · 50 XP per completed movie",14,"#9d92b8");
  // Metrics grid
- const metrics=[["EPISODES WATCHED",fmt(data.episodes),"Stories, one episode at a time"],["MOVIES WATCHED",fmt(data.watchedMovies),"Feature-length adventures"],["TITLE COMPLETION",data.completionRate.toFixed(1)+"%",data.completed+" completed of "+data.tracked+" tracked titles"],["SLEEP SACRIFICED*",(data.totalHours/8).toFixed(1)+" nights","*Equivalent watch time, not actual sleep data"]];
+ const metrics=[["EPISODES WATCHED",fmt(data.episodes),"Saved episode progress"],["ANIME COMPLETED",fmt(data.animeCompleted),"Series marked completed"],["ANIME IN PROGRESS",fmt(data.animeInProgress),"Currently being watched"],["MOVIES WATCHED",fmt(data.watchedMovies),"Films marked completed"]];
  const mx=[58,334,610,886];
  metrics.forEach((m,i)=>{rect(mx[i],882,256,164,"url(#panel)");txt(mx[i]+20,922,m[0],12,"#9d92b8",800,"start",1);txt(mx[i]+20,982,m[1],32,"#f3efff",800);txt(mx[i]+20,1020,m[2],12,"#b3a7c9");});
- // Genres
- rect(58,1076,1084,380,"url(#panel)");txt(88,1126,"YOUR TOP GENRES",14,"#9d92b8",800,"start",2);txt(88,1166,"Where your hours go",26,"#f3efff",800);
- if(data.topGenres.length){data.topGenres.slice(0,6).forEach(([genre,value],i)=>{const y=1220+i*42,pct=data.totalHours?Math.max(2,Math.min(100,value/data.totalHours*100)):2;txt(88,y,genre,16,"#e8e0f7",700);rect(390,y-18,570,12,"#29213e","#29213e",6);rect(390,y-18,570*pct/100,12,"#9b75d1","#9b75d1",6);txt(1100,y,value.toFixed(1)+"h",16,"#c9b9e6",700,"end");});}
- else txt(88,1226,"Your genre profile will appear as you track watched episodes and completed films.",16,"#b3a7c9");
- txt(88,1426,"Each title’s watch time is shared across its listed genres to avoid double-counting.",13,"#8f84a5");
+ // Genre affinity radar and persona
+ rect(58,1076,1084,380,"url(#panel)");txt(88,1126,"GENRE AFFINITY RADAR",14,"#9d92b8",800,"start",2);txt(88,1166,"Your taste, visualised",26,"#f3efff",800);
+ if(data.topGenres.length){
+  const entries=watchStatsRadarEntries(data.topGenres),cx=330,cy=1300,r=112,max=Math.max(...entries.map(entry=>entry.hours),0.001);
+  [.25,.5,.75,1].forEach(scale=>{const pts=entries.map((entry,i)=>{const a=-Math.PI/2+Math.PI*2*i/entries.length;return (cx+Math.cos(a)*r*scale).toFixed(1)+","+(cy+Math.sin(a)*r*scale).toFixed(1);}).join(" ");parts.push('<polygon points="'+pts+'" fill="none" stroke="#514477" stroke-width="2"/>');});
+  entries.forEach((entry,i)=>{const a=-Math.PI/2+Math.PI*2*i/entries.length,x=cx+Math.cos(a)*r,y=cy+Math.sin(a)*r,lx=cx+Math.cos(a)*(r+28),ly=cy+Math.sin(a)*(r+28);parts.push('<line x1="'+cx+'" y1="'+cy+'" x2="'+x.toFixed(1)+'" y2="'+y.toFixed(1)+'" stroke="#514477" stroke-width="2"/>');txt(lx,ly+5,entry.genre,13,"#d5cfe6",700,Math.cos(a)>.25?"start":Math.cos(a)<-.25?"end":"middle");});
+  const values=entries.map((entry,i)=>{const a=-Math.PI/2+Math.PI*2*i/entries.length,scale=entry.hours/max;return (cx+Math.cos(a)*r*scale).toFixed(1)+","+(cy+Math.sin(a)*r*scale).toFixed(1);}).join(" ");
+  parts.push('<polygon points="'+values+'" fill="#8e68d5" fill-opacity=".28" stroke="#b18be9" stroke-width="4"/>');
+  const persona=data.genrePersona;txt(650,1240,"YOUR ANIME PERSONA",14,"#9d92b8",800,"start",2);txt(650,1292,persona.name,25,"#d6b2ff",800);txt(650,1332,persona.description.slice(0,54),15,"#c4bfd8");txt(650,1358,persona.description.slice(54,108),15,"#c4bfd8");
+ }else txt(88,1240,"Your genre profile will appear after you record watched episodes or completed movies.",16,"#b3a7c9");
+ txt(88,1426,"Genre affinity is estimated from watch time shared across each title’s listed genres.",13,"#8f84a5");
  // Quote and footer
  rect(58,1486,1084,142,"#171329","#514477",18);txt(92,1548,"“Sleep is optional. Anime is eternal.”",28,"#e9d9ff",700);txt(92,1590,"— Otavelle",17,"#b89ce4",700);txt(1100,1566,"✦",42,"#c9a7ff",700,"end");
  txt(58,1676,"YOUR JOURNEY. YOUR WORLDS. YOUR STORY.",13,"#817995",800,"start",2);txt(1142,1676,"ESTIMATES BASED ON YOUR SAVED PROGRESS",11,"#817995",800,"end",1);
