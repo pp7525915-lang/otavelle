@@ -327,7 +327,7 @@
         "One Piece"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 1180,
       "emoji": "✦",
       "tone": "blue",
       "essential": true,
@@ -348,6 +348,13 @@
             "description",
             "genres",
             "poster"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://one-piece.com/anime/",
+          "fields": [
+            "released_episode_total"
           ]
         }
       ],
@@ -2103,7 +2110,7 @@
         "Dragon Ball"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 153,
       "emoji": "✦",
       "tone": "",
       "essential": true,
@@ -2145,7 +2152,7 @@
         "Dragon Ball Z"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 291,
       "emoji": "✦",
       "tone": "blue",
       "essential": true,
@@ -2187,7 +2194,7 @@
         "Dragon Ball Super"
       ],
       "meta": "Anime Series",
-      "episodes": null,
+      "episodes": 131,
       "emoji": "✦",
       "tone": "pink",
       "essential": true,
@@ -5591,7 +5598,7 @@
         "The Apothecary Diaries"
       ],
       "meta": "Anime Series",
-      "episodes": 72,
+      "episodes": 60,
       "emoji": "✦",
       "tone": "gold",
       "essential": true,
@@ -5637,7 +5644,7 @@
         {
           "id": "apothecary-diaries-season-3",
           "title": "Season 3",
-          "episodeCount": 24,
+          "episodeCount": 12,
           "episodeStart": 49,
           "posterUrl": "https://pbs.twimg.com/media/G32s703XUAA2oJC.jpg",
           "artwork": {
@@ -5673,6 +5680,13 @@
           "url": "https://www.crunchyroll.com/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll",
           "fields": [
             "season_3_release_status"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.radiotimes.com/tv/fantasy/anime/the-apothecary-diaries-season-3-release-schedule/",
+          "fields": [
+            "season_3_released_episode_count_as_of_2026-12-19"
           ]
         }
       ],
@@ -5778,7 +5792,7 @@
         "Tokyo Revengers"
       ],
       "meta": "Anime Series",
-      "episodes": 63,
+      "episodes": 62,
       "emoji": "✦",
       "tone": "red",
       "essential": true,
@@ -5839,7 +5853,7 @@
         {
           "id": "local-anime-tokyorevengers-season-4",
           "title": "Season 4 — War of the Three Titans Arc",
-          "episodeCount": 13,
+          "episodeCount": 12,
           "episodeStart": 51,
           "posterUrl": "https://times-abema.ismcdn.jp/mwimgs/1/4/1200w/img_1475fe800453b23fc55b67480cc8d0c3230409.jpg",
           "artwork": {
@@ -5872,6 +5886,13 @@
           "url": "https://www.youtube.com/watch?v=6hygX2eMHyQ",
           "fields": [
             "season_4_broadcast"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://otakuapex.com/status/tokyo-revengers-season-4/",
+          "fields": [
+            "season_4_released_episode_count_as_of_2026-12-19"
           ]
         }
       ],
@@ -10729,7 +10750,7 @@
         "Ao no Hako"
       ],
       "meta": "Anime Series",
-      "episodes": 37,
+      "episodes": 35,
       "emoji": "✦",
       "tone": "blue",
       "essential": true,
@@ -10760,7 +10781,7 @@
         {
           "id": "blue-box-season-2",
           "title": "Season 2",
-          "episodeCount": 12,
+          "episodeCount": 10,
           "episodeStart": 26,
           "posterUrl": "https://static.animecorner.me/2024/07/1720294861-d12e2efd2682c76d8eb008b62d4fe992.jpg",
           "artwork": {
@@ -10794,6 +10815,13 @@
           "url": "https://animecorner.me/db/anime/blue-box-season-2",
           "fields": [
             "season_2_episode_count"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.radiotimes.com/tv/fantasy/anime/blue-box-season-2-release-schedule/",
+          "fields": [
+            "season_2_released_episode_count_as_of_2026-12-19"
           ]
         }
       ],
