@@ -10750,7 +10750,7 @@
         "Ao no Hako"
       ],
       "meta": "Anime Series",
-      "episodes": 36,
+      "episodes": 35,
       "emoji": "✦",
       "tone": "blue",
       "essential": true,
@@ -10781,7 +10781,7 @@
         {
           "id": "blue-box-season-2",
           "title": "Season 2",
-          "episodeCount": 11,
+          "episodeCount": 10,
           "episodeStart": 26,
           "posterUrl": "https://static.animecorner.me/2024/07/1720294861-d12e2efd2682c76d8eb008b62d4fe992.jpg",
           "artwork": {
