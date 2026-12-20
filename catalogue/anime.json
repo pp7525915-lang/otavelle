@@ -14670,6 +14670,75 @@
       ],
       "releaseStatus": "completed",
       "posterUrl": "https://www.aniplex.co.jp/SYS/CONTENTS/keyvisual_gurren/w700"
+    },
+    {
+      "id": "serial-experiments-lain",
+      "title": "Serial Experiments Lain",
+      "kind": "anime",
+      "searchTerms": [
+        "Serial Experiments Lain",
+        "serial experiments lain",
+        "SEL"
+      ],
+      "meta": "Anime Series",
+      "year": 1998,
+      "studio": "Triangle Staff",
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.themoviedb.org/tv/1087-serial-experiments-lain/images/posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "serial-experiments-lain-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/2eAPjPjkkiF10vOiHjECRIDXqtd.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.themoviedb.org/tv/1087-serial-experiments-lain/images/posters",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.serial-experiments-lain.com/",
+          "fields": [
+            "series_identity",
+            "description",
+            "episode_count",
+            "release_period"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.themoviedb.org/tv/1087-serial-experiments-lain/images/posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "After receiving an email from a deceased classmate, quiet student Lain Iwakura becomes drawn into the Wired, where the boundary between reality and the digital world begins to dissolve.",
+      "genres": [
+        "Science Fiction",
+        "Psychological Thriller",
+        "Mystery"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/2eAPjPjkkiF10vOiHjECRIDXqtd.jpg"
     }
   ]
 }
