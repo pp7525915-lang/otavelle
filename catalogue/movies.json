@@ -12937,6 +12937,60 @@
       ],
       "posterUrl": "https://image.tmdb.org/t/p/original/8aP916aOB8gvRPrL8aY9enflu3e.jpg",
       "releaseStatus": "completed"
+    },
+    {
+      "id": "grave-of-the-fireflies",
+      "title": "Grave of the Fireflies",
+      "kind": "movie",
+      "searchTerms": [
+        "Grave of the Fireflies",
+        "Hotaru no Haka",
+        "火垂るの墓"
+      ],
+      "year": 1988,
+      "meta": "Anime Film · 1988",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.ghibli.jp/works/hotarunohaka/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.ghibli.jp/works/hotarunohaka/",
+          "fields": [
+            "title",
+            "release_year",
+            "director",
+            "runtime",
+            "poster"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://gkids.com/films/grave-of-the-fireflies/",
+          "fields": [
+            "description",
+            "film_details"
+          ]
+        }
+      ],
+      "description": "After an air raid destroys their home and takes their mother, young Seita and his little sister Setsuko struggle to survive in wartime Japan.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "War",
+        "Historical"
+      ],
+      "posterUrl": "https://www.ghibli.jp/images/hotarunohaka.jpg"
     }
   ]
 }
