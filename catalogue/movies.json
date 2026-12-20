@@ -13049,6 +13049,62 @@
         "Science Fiction"
       ],
       "posterUrl": "https://image.tmdb.org/t/p/original/6KzSSHBSX2KLIEbFMLR7GdMN6eg.jpg"
+    },
+    {
+      "id": "cowboy-bebop-knockin-on-heavens-door",
+      "title": "Cowboy Bebop: Knockin' on Heaven's Door",
+      "kind": "movie",
+      "searchTerms": [
+        "Cowboy Bebop: Knockin' on Heaven's Door",
+        "Cowboy Bebop: The Movie",
+        "Cowboy Bebop: Tengoku no Tobira",
+        "Kaubōi Bibappu: Tengoku no Tobira",
+        "Cowboy Bebop: Heaven's Door"
+      ],
+      "year": 2001,
+      "meta": "Anime Film · 2001",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://img.sunrise-inc.co.jp/images/datacard/42_main.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=42",
+          "fields": [
+            "title",
+            "release_year",
+            "director",
+            "poster"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://silver.afi.com/movies/detail/0100003614/",
+          "fields": [
+            "description",
+            "genres",
+            "runtime"
+          ]
+        }
+      ],
+      "description": "The Bebop crew takes on a massive bounty after a mysterious attack threatens the people of Mars, drawing them into a case involving a dangerous fugitive and a hidden military secret.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/42_main.jpg"
     }
   ]
 }
