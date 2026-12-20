@@ -13168,6 +13168,74 @@
         "Drama"
       ],
       "posterUrl": "https://jfdb.jp/data/photo/movie/df/5e/51/b3/51b6b106b685b3bb53e57ad2a1eb95b4_640.jpg"
+    },
+    {
+      "id": "fruits-basket-prelude",
+      "title": "Fruits Basket -prelude-",
+      "kind": "movie",
+      "searchTerms": [
+        "Fruits Basket -prelude-",
+        "Fruits Basket: Prelude",
+        "Fruits Basket Prelude",
+        "Furūtsu Basuketto -prelude-",
+        "フルーツバスケット－prelude－",
+        "Kyoko to Katsuya no Monogatari"
+      ],
+      "year": 2022,
+      "meta": "Anime Film · 2022",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "pink",
+      "essential": true,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://m.imageimg.net/upload/artist_img/FRUBA-MOVI-0001/5cecea3d61a88c87f03d5ecbdc3f4894709023a3_61b87618a1a78.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://fruba-movie.jp/",
+          "fields": [
+            "title",
+            "release_year",
+            "synopsis",
+            "director",
+            "studio",
+            "poster"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://fruba-movie.jp/news/detail/?id=1096487",
+          "fields": [
+            "poster",
+            "key_visual",
+            "story"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.bbfc.co.uk/release/fruits-basket-prelude-q29sbgvjdglvbjpwwc0xmda1ndy4",
+          "fields": [
+            "runtime",
+            "genre",
+            "director",
+            "production_year"
+          ]
+        }
+      ],
+      "description": "A look into the past of Tohru Honda's parents, Kyoko and Katsuya, tracing how they met and built a family. The film also includes a recap of the television series and a new story featuring Tohru and Kyo.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Romance"
+      ],
+      "posterUrl": "https://m.imageimg.net/upload/artist_img/FRUBA-MOVI-0001/5cecea3d61a88c87f03d5ecbdc3f4894709023a3_61b87618a1a78.jpg"
     }
   ]
 }
