@@ -14739,6 +14739,86 @@
       ],
       "releaseStatus": "completed",
       "posterUrl": "https://image.tmdb.org/t/p/w500/2eAPjPjkkiF10vOiHjECRIDXqtd.jpg"
+    },
+    {
+      "id": "pokemon-origins",
+      "title": "Pokémon Origins",
+      "kind": "anime",
+      "searchTerms": [
+        "Pokémon Origins",
+        "Pokemon Origins",
+        "Pocket Monsters: The Origin",
+        "Pokémon: The Origin",
+        "Pokémon Red and Blue anime special",
+        "ポケットモンスター THE ORIGIN"
+      ],
+      "meta": "Anime Special",
+      "year": 2013,
+      "studio": "OLM, Production I.G, Xebec",
+      "episodes": 4,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Official Pokémon artwork; hosted by WikiDex. Reuse rights not verified.",
+        "sourceUrl": "https://www.wikidex.net/wiki/Archivo:P%C3%B3ster_Pok%C3%A9mon_los_or%C3%ADgenes.png",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "pokemon-origins-season-1",
+          "title": "Season 1",
+          "episodeCount": 4,
+          "episodeStart": 1,
+          "posterUrl": "https://images.wikidexcdn.net/mwuploads/wikidex/b/b9/latest/20210908184618/P%C3%B3ster_Pok%C3%A9mon_los_or%C3%ADgenes.png",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Official Pokémon artwork; hosted by WikiDex. Reuse rights not verified.",
+            "sourceUrl": "https://www.wikidex.net/wiki/Archivo:P%C3%B3ster_Pok%C3%A9mon_los_or%C3%ADgenes.png",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.youtube.com/watch?v=cgc81i06qwY",
+          "fields": [
+            "series_identity",
+            "description",
+            "four_part_format"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Origins",
+          "fields": [
+            "episode_count",
+            "episode_titles",
+            "release_status"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.wikidex.net/wiki/Archivo:P%C3%B3ster_Pok%C3%A9mon_los_or%C3%ADgenes.png",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A four-part retelling of the original Pokémon Red and Blue games, following Red as he explores Kanto, challenges Team Rocket, and works toward becoming a Pokémon Champion.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://images.wikidexcdn.net/mwuploads/wikidex/b/b9/latest/20210908184618/P%C3%B3ster_Pok%C3%A9mon_los_or%C3%ADgenes.png"
     }
   ]
 }
