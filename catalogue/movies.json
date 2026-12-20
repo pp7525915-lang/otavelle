@@ -12991,6 +12991,64 @@
         "Historical"
       ],
       "posterUrl": "https://www.ghibli.jp/images/hotarunohaka.jpg"
+    },
+    {
+      "id": "fullmetal-alchemist-sacred-star-of-milos",
+      "title": "Fullmetal Alchemist: The Sacred Star of Milos",
+      "kind": "movie",
+      "searchTerms": [
+        "Fullmetal Alchemist: The Sacred Star of Milos",
+        "The Sacred Star of Milos",
+        "Hagane no Renkinjutsushi: Mirosu no Sei-naru Hoshi",
+        "Milos no Sei-naru Hoshi"
+      ],
+      "year": 2011,
+      "meta": "Anime Film · 2011",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "gold",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.themoviedb.org/movie/80518/images/posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.youtube.com/watch?v=37Iofk7wNjE",
+          "fields": [
+            "title",
+            "description",
+            "release_year",
+            "distributor_trailer"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.themoviedb.org/movie/80518",
+          "fields": [
+            "release_year",
+            "runtime",
+            "director",
+            "genres",
+            "poster"
+          ]
+        }
+      ],
+      "description": "The Elric brothers become caught in a rebellion in the slums of Milos Valley, where a young alchemist seeks to restore her people’s homeland and uncover the power of the Philosopher’s Stone.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/6KzSSHBSX2KLIEbFMLR7GdMN6eg.jpg"
     }
   ]
 }
