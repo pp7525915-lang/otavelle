@@ -13105,6 +13105,69 @@
         "Thriller"
       ],
       "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/42_main.jpg"
+    },
+    {
+      "id": "no-game-no-life-zero",
+      "title": "No Game, No Life: Zero",
+      "kind": "movie",
+      "searchTerms": [
+        "No Game, No Life: Zero",
+        "No Game No Life Zero",
+        "No Game, No Life the Movie: Zero",
+        "No Game No Life: Zero",
+        "Nōgēmu Nōraifu Zero",
+        "ノーゲーム・ノーライフ ゼロ"
+      ],
+      "year": 2017,
+      "meta": "Anime Film · 2017",
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "purple",
+      "essential": true,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://jfdb.jp/data/photo/movie/df/5e/51/b3/51b6b106b685b3bb53e57ad2a1eb95b4_640.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.kadokawa.co.jp/product/video2510/",
+          "fields": [
+            "title",
+            "release_year",
+            "synopsis",
+            "director",
+            "studio",
+            "distributor"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://jfdb.jp/en/title/7844",
+          "fields": [
+            "release_date",
+            "runtime",
+            "poster",
+            "director",
+            "genre",
+            "synopsis"
+          ]
+        }
+      ],
+      "description": "Six thousand years before the world of Disboard was shaped by games, a devastating war threatens humanity. Riku, a young human leader, meets Shuvi, an exiled Ex-Machina girl who asks him to teach her what it means to have a human heart.",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Science Fiction",
+        "Action",
+        "Drama"
+      ],
+      "posterUrl": "https://jfdb.jp/data/photo/movie/df/5e/51/b3/51b6b106b685b3bb53e57ad2a1eb95b4_640.jpg"
     }
   ]
 }
