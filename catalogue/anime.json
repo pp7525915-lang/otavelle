@@ -2672,11 +2672,11 @@
         {
           "id": "pokemon-season-29",
           "title": "Season 29: Pokémon Horizons: Wonders Ahead",
-          "episodeCount": 25,
+          "episodeCount": 26,
           "episodeStart": 1,
           "status": "airing",
-          "lastVerifiedEpisode": 25,
-          "episodeSourceBasis": "Japanese broadcast episode count through HZ161, aired 11 December 2026. English Netflix release begins 27 February 2027.",
+          "lastVerifiedEpisode": 26,
+          "episodeSourceBasis": "Japanese broadcast episode count through HZ162, aired 18 December 2026.",
           "posterUrl": "https://www.tv-tokyo.co.jp/anime/pocketmonster2023/images/top/kv8.jpg",
           "artwork": {
             "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster2023/images/top/kv8.jpg",
@@ -2695,6 +2695,14 @@
             "description",
             "genres",
             "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://bulbapedia.bulbagarden.net/wiki/HZ162",
+          "fields": [
+            "latest_japanese_episode_number",
+            "japanese_broadcast_date"
           ]
         }
       ],
@@ -3138,9 +3146,24 @@
         },
         {
           "id": "jojo-season-6",
-          "title": "Season 6 — Steel Ball Run",
+          "title": "Season 6 — Steel Ball Run 1st–3rd STAGE",
           "episodeCount": 12,
           "episodeStart": 191,
+          "releaseStatus": "completed",
+          "posterUrl": "https://jojo-portal.com/wp-content/themes/jojo-portal/sbr/assets/images/pc/index/img_hero-visual_red-3.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://jojo-portal.com/en/anime/sbr/",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "jojo-season-7",
+          "title": "Season 7 — Steel Ball Run 4th–6th STAGE (Upcoming)",
+          "episodeCount": null,
+          "episodeStart": 203,
           "releaseStatus": "upcoming",
           "posterUrl": "https://jojo-portal.com/wp-content/themes/jojo-portal/sbr/assets/images/pc/index/img_hero-visual_red-3.png",
           "artwork": {
@@ -3176,6 +3199,15 @@
           "url": "https://jojo-portal.com/en/anime/sbr/story/",
           "fields": [
             "steel_ball_run_episode_listing"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://jojo-portal.com/en/anime/sbr/streaming/",
+          "fields": [
+            "released_1st_to_3rd_stage_12_episodes",
+            "upcoming_4th_to_6th_stage_12_episodes",
+            "june_2027_release_date"
           ]
         }
       ],
@@ -4472,9 +4504,24 @@
         },
         {
           "id": "opm-season-3",
-          "title": "Season 3",
+          "title": "Season 3 — Part 1",
           "episodeCount": 12,
           "episodeStart": 25,
+          "posterUrl": "https://onepunchman-anime.net/news/wp-content/uploads/2026/10/10f7f073197f6d26ac88d6b3ae17f992-566x800.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://onepunchman-anime.net/news/archives/7808",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "opm-season-3-part-2",
+          "title": "Season 3 — Part 2 (Upcoming)",
+          "episodeCount": null,
+          "episodeStart": 37,
           "posterUrl": "https://onepunchman-anime.net/news/wp-content/uploads/2026/10/10f7f073197f6d26ac88d6b3ae17f992-566x800.png",
           "artwork": {
             "status": "official_site_image_link",
@@ -4508,6 +4555,14 @@
           "url": "https://www.viz.com/one-punch-man",
           "fields": [
             "season_3_part_2_release_window"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://onepunchman-anime.net/news/page/2",
+          "fields": [
+            "season_3_part_2_announcement",
+            "january_2027_release_date"
           ]
         }
       ],
