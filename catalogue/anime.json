@@ -14613,7 +14613,7 @@
         "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://www.gurren-lagann.net/bluraybox/",
+        "sourceUrl": "https://www.aniplex.co.jp/lineup/gurren/",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -14623,12 +14623,12 @@
           "title": "Season 1",
           "episodeCount": 27,
           "episodeStart": 1,
-          "posterUrl": "https://www.gurren-lagann.net/bluraybox/assets/img/title_tv.png",
+          "posterUrl": "https://www.aniplex.co.jp/SYS/CONTENTS/keyvisual_gurren/w700",
           "artwork": {
             "status": "official_site_image_link",
             "creator": null,
             "license": null,
-            "sourceUrl": "https://www.gurren-lagann.net/bluraybox/",
+            "sourceUrl": "https://www.aniplex.co.jp/lineup/gurren/",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -14651,6 +14651,14 @@
             "tv_episode_count",
             "series_information"
           ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.aniplex.co.jp/lineup/gurren/",
+          "fields": [
+            "official_key_visual",
+            "series_identity"
+          ]
         }
       ],
       "description": "A science-fiction mecha adventure following Simon and Kamina as they break out from their underground village and reach for the surface and beyond. The main TV series contains 27 episodes; bonus material and the unaired broadcast version of episode 6 are not counted as extra TV episodes.",
@@ -14661,7 +14669,7 @@
         "Science Fiction"
       ],
       "releaseStatus": "completed",
-      "posterUrl": "https://www.gurren-lagann.net/bluraybox/assets/img/title_tv.png"
+      "posterUrl": "https://www.aniplex.co.jp/SYS/CONTENTS/keyvisual_gurren/w700"
     }
   ]
 }
