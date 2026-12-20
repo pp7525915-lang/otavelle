@@ -14247,6 +14247,249 @@
       ],
       "posterUrl": "https://artworks.thetvdb.com/banners/v4/series/289177/posters/6308d8ace2aed.jpg",
       "releaseStatus": "completed"
+    },
+    {
+      "id": "local-anime-dragonballgt",
+      "title": "Dragon Ball GT",
+      "kind": "anime",
+      "searchTerms": [
+        "Dragon Ball GT",
+        "DBGT"
+      ],
+      "meta": "Anime Series",
+      "episodes": 64,
+      "emoji": "✦",
+      "tone": "orange",
+      "essential": true,
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "dragon-ball-gt-season-1",
+          "title": "Season 1",
+          "episodeCount": 64,
+          "episodeStart": 1,
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://lineup.toei-anim.co.jp/en/tv/dragonGT/",
+          "fields": [
+            "episode_count",
+            "series_information"
+          ]
+        }
+      ],
+      "description": "After Goku is transformed into a child, he travels across the universe with his companions to recover the Black Star Dragon Balls and protect Earth.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "local-anime-dragonballzkai",
+      "title": "Dragon Ball Z Kai",
+      "kind": "anime",
+      "searchTerms": [
+        "Dragon Ball Z Kai",
+        "Dragon Ball Kai"
+      ],
+      "meta": "Anime Series",
+      "episodes": 167,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "dragon-ball-z-kai-season-1",
+          "title": "Dragon Ball Z Kai",
+          "episodeCount": 98,
+          "episodeStart": 1,
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "dragon-ball-z-kai-final-chapters",
+          "title": "The Final Chapters",
+          "episodeCount": 69,
+          "episodeStart": 99,
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.toei-animation-usa.com/dragon-ball.html",
+          "fields": [
+            "episode_count",
+            "season_episode_ranges"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.toei-animation.com/catalog/dragon-ball-z-kai/",
+          "fields": [
+            "international_episode_total"
+          ]
+        }
+      ],
+      "description": "A remastered retelling of Dragon Ball Z that follows Goku and his allies as they defend Earth and the universe, with much of the original anime-only material removed.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts"
+      ],
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "local-anime-dragonballdaima",
+      "title": "Dragon Ball DAIMA",
+      "kind": "anime",
+      "searchTerms": [
+        "Dragon Ball DAIMA",
+        "DAIMA"
+      ],
+      "meta": "Anime Series",
+      "episodes": 20,
+      "emoji": "✦",
+      "tone": "purple",
+      "essential": true,
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "dragon-ball-daima-season-1",
+          "title": "Season 1",
+          "episodeCount": 20,
+          "episodeStart": 1,
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://dragonballdaima.com/en/",
+          "fields": [
+            "episode_count",
+            "series_information"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.toei-animation-usa.com/dragon-ball.html",
+          "fields": [
+            "episode_count"
+          ]
+        }
+      ],
+      "description": "A mysterious conspiracy transforms Goku and his friends into smaller forms, drawing them into the Demon Realm and a new adventure.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "local-anime-honorstudentmagichighschool",
+      "title": "The Honor Student at Magic High School",
+      "kind": "anime",
+      "searchTerms": [
+        "The Honor Student at Magic High School",
+        "The Honor at Magic High School",
+        "Mahouka Koukou no Yuutousei"
+      ],
+      "meta": "Anime Series",
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": true,
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "honor-student-magic-high-school-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.crunchyroll.com/series/GZJH3DXJG/the-honor-at-magic-high-school",
+          "fields": [
+            "episode_count",
+            "series_information"
+          ]
+        }
+      ],
+      "description": "Miyuki Shiba begins her studies at First High, navigating school life, competitions and the expectations placed on an exceptional magic student.",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Science Fiction"
+      ],
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "local-anime-myheroacademiavigilantes",
+      "title": "My Hero Academia: Vigilantes",
+      "kind": "anime",
+      "searchTerms": [
+        "My Hero Academia: Vigilantes",
+        "Vigilantes",
+        "Boku no Hero Academia Illegals"
+      ],
+      "meta": "Anime Series",
+      "episodes": 26,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": true,
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "my-hero-academia-vigilantes-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "my-hero-academia-vigilantes-season-2",
+          "title": "Season 2",
+          "episodeCount": 13,
+          "episodeStart": 14,
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://vigilante-anime.com/episodes/",
+          "fields": [
+            "episode_count",
+            "season_episode_ranges"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://vigilante-anime.com/news/20251207_01.html",
+          "fields": [
+            "season_2_release_information"
+          ]
+        }
+      ],
+      "description": "Set before the main My Hero Academia story, an aspiring hero without a licence joins two unconventional allies to protect people as an underground vigilante.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Superhero"
+      ],
+      "releaseStatus": "completed"
     }
   ]
 }
