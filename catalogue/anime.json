@@ -14287,7 +14287,15 @@
         "Adventure",
         "Fantasy"
       ],
-      "releaseStatus": "completed"
+      "releaseStatus": "completed",
+      "posterUrl": "https://www.toei-animation.com/wp-content/uploads/2019/02/dragon_ball_gt_product.jpg",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.toei-animation.com/catalog/dragon-ball-gt/",
+        "permissionEvidence": null
+      }
     },
     {
       "id": "local-anime-dragonballzkai",
@@ -14343,7 +14351,15 @@
         "Fantasy",
         "Martial Arts"
       ],
-      "releaseStatus": "completed"
+      "releaseStatus": "completed",
+      "posterUrl": "https://www.toei-animation.com/wp-content/uploads/2019/02/dragon_ball_z_kai_product.jpg",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.toei-animation.com/catalog/dragon-ball-z-kai/",
+        "permissionEvidence": null
+      }
     },
     {
       "id": "local-anime-dragonballdaima",
@@ -14391,7 +14407,15 @@
         "Adventure",
         "Fantasy"
       ],
-      "releaseStatus": "completed"
+      "releaseStatus": "completed",
+      "posterUrl": "https://www.toei-animation.com/wp-content/uploads/2024/07/%E2%98%85DAIMA_KV-EN-scaled.jpg",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.toei-animation.com/dragon-ball-daima-unveiling-new-characters-visual-trailer/",
+        "permissionEvidence": null
+      }
     },
     {
       "id": "local-anime-honorstudentmagichighschool",
@@ -14433,7 +14457,15 @@
         "Fantasy",
         "Science Fiction"
       ],
-      "releaseStatus": "completed"
+      "releaseStatus": "completed",
+      "posterUrl": "https://mahouka-yuutousei.jp/news/SYS/CONTENTS/2021061720113235706798/w500",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://mahouka-yuutousei.jp/news/?id=57718",
+        "permissionEvidence": null
+      }
     },
     {
       "id": "local-anime-myheroacademiavigilantes",
@@ -14489,7 +14521,15 @@
         "Adventure",
         "Superhero"
       ],
-      "releaseStatus": "completed"
+      "releaseStatus": "completed",
+      "posterUrl": "https://vigilante-anime.com/news/img/20250310_02_01.jpg",
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://vigilante-anime.com/news/20250310_02.html",
+        "permissionEvidence": null
+      }
     }
   ]
 }
