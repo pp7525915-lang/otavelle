@@ -14530,6 +14530,138 @@
         "sourceUrl": "https://vigilante-anime.com/news/20250310_02.html",
         "permissionEvidence": null
       }
+    },
+    {
+      "id": "berserk-1997",
+      "title": "Berserk (1997)",
+      "kind": "anime",
+      "searchTerms": [
+        "Berserk (1997)",
+        "Kenpuu Denki Berserk",
+        "剣風伝奇ベルセルク"
+      ],
+      "meta": "Anime Series",
+      "year": 1997,
+      "studio": "OLM",
+      "episodes": 25,
+      "emoji": "✦",
+      "tone": "red",
+      "essential": true,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.vap.co.jp/berserk/tv.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "berserk-1997-season-1",
+          "title": "Season 1",
+          "episodeCount": 25,
+          "episodeStart": 1,
+          "posterUrl": "https://www.vap.co.jp/berserk/commons/img/tv/bd.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.vap.co.jp/berserk/tv.html",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.vap.co.jp/berserk/tv.html",
+          "fields": [
+            "series_identity",
+            "episode_count",
+            "release_period",
+            "official_key_art"
+          ]
+        }
+      ],
+      "description": "The 1997 television adaptation following Guts and the Band of the Hawk. Kept separate from later Berserk adaptations.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Dark Fantasy"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://www.vap.co.jp/berserk/commons/img/tv/bd.jpg"
+    },
+    {
+      "id": "gurren-lagann",
+      "title": "Gurren Lagann",
+      "kind": "anime",
+      "searchTerms": [
+        "Gurren Lagann",
+        "Tengen Toppa Gurren Lagann",
+        "天元突破グレンラガン"
+      ],
+      "meta": "Anime Series",
+      "year": 2007,
+      "studio": "GAINAX",
+      "episodes": 27,
+      "emoji": "✦",
+      "tone": "orange",
+      "essential": true,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.gurren-lagann.net/bluraybox/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "gurren-lagann-season-1",
+          "title": "Season 1",
+          "episodeCount": 27,
+          "episodeStart": 1,
+          "posterUrl": "https://www.gurren-lagann.net/bluraybox/assets/img/title_tv.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.gurren-lagann.net/bluraybox/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.gurren-lagann.net/bluraybox/",
+          "fields": [
+            "series_identity",
+            "tv_episode_count",
+            "release_information"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://aniplexusa.com/gurrenlaganndvd/",
+          "fields": [
+            "tv_episode_count",
+            "series_information"
+          ]
+        }
+      ],
+      "description": "A science-fiction mecha adventure following Simon and Kamina as they break out from their underground village and reach for the surface and beyond. The main TV series contains 27 episodes; bonus material and the unaired broadcast version of episode 6 are not counted as extra TV episodes.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Mecha",
+        "Science Fiction"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://www.gurren-lagann.net/bluraybox/assets/img/title_tv.png"
     }
   ]
 }
