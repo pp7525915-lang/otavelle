@@ -14323,7 +14323,15 @@
           "title": "Season 1",
           "episodeCount": 64,
           "episodeStart": 1,
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "posterUrl": "https://www.toei-animation.com/wp-content/uploads/2019/02/dragon_ball_gt_product.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.toei-animation.com/catalog/dragon-ball-gt/",
+            "permissionEvidence": null
+          }
         }
       ],
       "sources": [
@@ -14372,14 +14380,30 @@
           "title": "Dragon Ball Z Kai",
           "episodeCount": 98,
           "episodeStart": 1,
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "posterUrl": "https://www.toei-animation.com/wp-content/uploads/2019/02/dragon_ball_z_kai_product.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.toei-animation.com/catalog/dragon-ball-z-kai/",
+            "permissionEvidence": null
+          }
         },
         {
           "id": "dragon-ball-z-kai-final-chapters",
           "title": "The Final Chapters",
           "episodeCount": 69,
           "episodeStart": 99,
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "posterUrl": "https://www.toei-animation.com/wp-content/uploads/2019/02/dragon_ball_z_kai_product.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.toei-animation.com/catalog/dragon-ball-z-kai/",
+            "permissionEvidence": null
+          }
         }
       ],
       "sources": [
@@ -14436,7 +14460,15 @@
           "title": "Season 1",
           "episodeCount": 20,
           "episodeStart": 1,
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "posterUrl": "https://www.toei-animation.com/wp-content/uploads/2024/07/%E2%98%85DAIMA_KV-EN-scaled.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://en.dragon-ball-official.com/news/01_2187.html",
+            "permissionEvidence": null
+          }
         }
       ],
       "sources": [
@@ -14493,7 +14525,15 @@
           "title": "Season 1",
           "episodeCount": 13,
           "episodeStart": 1,
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "posterUrl": "https://mahouka-yuutousei.jp/assets/img/top/img_main.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://mahouka-yuutousei.jp/",
+            "permissionEvidence": null
+          }
         }
       ],
       "sources": [
@@ -14543,14 +14583,30 @@
           "title": "Season 1",
           "episodeCount": 13,
           "episodeStart": 1,
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "posterUrl": "https://vigilante-anime.com/news/img/20250310_02_01.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://vigilante-anime.com/",
+            "permissionEvidence": null
+          }
         },
         {
           "id": "my-hero-academia-vigilantes-season-2",
           "title": "Season 2",
           "episodeCount": 13,
           "episodeStart": 14,
-          "releaseStatus": "completed"
+          "releaseStatus": "completed",
+          "posterUrl": "https://vigilante-anime.com/assets/img/top/fv/visual5.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://vigilante-anime.com/",
+            "permissionEvidence": null
+          }
         }
       ],
       "sources": [
