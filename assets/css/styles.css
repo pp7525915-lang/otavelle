@@ -521,3 +521,12 @@
 .watch-genre-persona strong{display:block;margin-top:8px;color:#d6b2ff;font:800 15px Manrope}
 .watch-genre-persona p{margin:8px 0 0;color:#b6aecb;font-size:10px;line-height:1.6}
 @media(max-width:700px){.watch-genre-insight{grid-template-columns:1fr}.watch-genre-chart{width:100%}.watch-genre-persona{padding:12px}.watch-genre-radar{max-width:310px}}
+
+
+/* Keep poster frames intentional when a remote artwork URL fails. */
+.poster,.detail-poster{position:relative;overflow:hidden;background:radial-gradient(circle at 50% 30%,#33264f,#171426 68%,#10101d)}
+.poster-fallback{position:absolute;inset:0;z-index:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:12px;text-align:center;background:radial-gradient(circle at 50% 28%,#3a2b59,#19172a 65%,#11101d);color:#d9c8ff}
+.poster-fallback-mark{font-size:clamp(22px,4vw,38px);line-height:1;color:#c7a5ff}
+.poster-fallback-title{display:-webkit-box;max-width:100%;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:3;font:700 10px/1.4 Manrope,sans-serif;overflow-wrap:anywhere}
+.poster-fallback-note{color:#a69abf;font-size:8px;letter-spacing:.04em}
+.poster-failed img,.detail-poster.poster-failed img{display:none}
