@@ -16831,6 +16831,245 @@
       ],
       "releaseStatus": "completed",
       "posterUrl": "https://mizuzokusei-anime.com/assets/images/kv-img-2.jpg"
+    },
+    {
+      "id": "takopis-original-sin",
+      "title": "Takopi's Original Sin",
+      "kind": "anime",
+      "searchTerms": [
+        "Takopi's Original Sin",
+        "Takopii no Genzai",
+        "タコピーの原罪"
+      ],
+      "meta": "Anime Series",
+      "year": 2025,
+      "studio": "ENISHIYA",
+      "episodes": 6,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": false,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tbs.co.jp/anime/takopi_project/series/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "takopis-original-sin-season-1",
+          "title": "Season 1",
+          "episodeCount": 6,
+          "episodeStart": 1,
+          "posterUrl": "https://www.tbs.co.jp/anime/takopi_project/series/news/img/news_20250520_01.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.tbs.co.jp/anime/takopi_project/series/news/news_20250520_03.html",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tbs.co.jp/anime/takopi_project/series/",
+          "fields": [
+            "series_identity",
+            "description",
+            "studio"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tbs.co.jp/anime/takopi_project/series/news/news_20250520_03.html",
+          "fields": [
+            "main_key_visual"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/series/GKEH2G0X4/takopis-original-sin",
+          "fields": [
+            "episode_count",
+            "episode_list",
+            "genres"
+          ]
+        }
+      ],
+      "description": "An alien named Takopi arrives on Earth determined to spread happiness, but his attempts to help a troubled girl lead him into painful truths and unexpected consequences.",
+      "genres": [
+        "Drama",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://www.tbs.co.jp/anime/takopi_project/series/news/img/news_20250520_01.png"
+    },
+    {
+      "id": "shiunji-family-children",
+      "title": "The Shiunji Family Children",
+      "kind": "anime",
+      "searchTerms": [
+        "The Shiunji Family Children",
+        "Shiunji-ke no Kodomo-tachi",
+        "紫雲寺家の子供たち"
+      ],
+      "meta": "Anime Series",
+      "year": 2025,
+      "studio": "Doga Kobo",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": false,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://shiunjifamily.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "shiunji-family-children-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://kadokawa-anime.com/media/012/202604/SF_KV_B2_CMYK_small.jpg?v=20260416170726",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://kadokawa-anime.com/titles/entry-213.html",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://shiunjifamily.com/",
+          "fields": [
+            "series_identity",
+            "description",
+            "studio"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://kadokawa-anime.com/titles/entry-213.html",
+          "fields": [
+            "episode_count",
+            "official_key_visual",
+            "studio",
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/series/G9VHN9Q84/the-shiunji-family-children",
+          "fields": [
+            "episode_list",
+            "genres"
+          ]
+        }
+      ],
+      "description": "The seven Shiunji siblings live together in a wealthy Tokyo household until their father reveals a secret that changes how they understand their family and relationships.",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://kadokawa-anime.com/media/012/202604/SF_KV_B2_CMYK_small.jpg?v=20260416170726"
+    },
+    {
+      "id": "banished-court-magician",
+      "title": "The Banished Court Magician Aims to Become the Strongest",
+      "kind": "anime",
+      "searchTerms": [
+        "The Banished Court Magician Aims to Become the Strongest",
+        "Mikata ga Yowasugite Hojo Mahou ni Tesshiteita Kyuutei Mahoushi",
+        "追放されて最強を目指す"
+      ],
+      "meta": "Anime Series",
+      "year": 2025,
+      "studio": "GEKKOU",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://hojomaho.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "banished-court-magician-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://hojomaho.com/websys/wp-content/uploads/2025/08/KV1_LOGOCATCHCOPYRIGHT-1-730x1024.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://hojomaho.com/n-info/post-548/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://hojomaho.com/",
+          "fields": [
+            "series_identity",
+            "description",
+            "studio"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://hojomaho.com/n-info/post-548/",
+          "fields": [
+            "main_key_visual",
+            "broadcast_information"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://hojomaho.com/n-product/bluraybox/",
+          "fields": [
+            "total_episode_count"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/series/GT00364918/the-banished-court-magician-aims-to-become-the-strongest",
+          "fields": [
+            "episode_list",
+            "genres"
+          ]
+        }
+      ],
+      "description": "After being exiled from the royal court for specializing in support magic, Alec reunites with former companions and returns to dungeon exploration with a legendary party.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://hojomaho.com/websys/wp-content/uploads/2025/08/KV1_LOGOCATCHCOPYRIGHT-1-730x1024.jpg"
     }
   ]
 }
