@@ -17109,6 +17109,21 @@
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
+        },
+        {
+          "id": "akane-banashi-season-2",
+          "title": "Season 2 — Upcoming",
+          "episodeCount": null,
+          "episodeStart": 13,
+          "posterUrl": "https://a.storyblok.com/f/178900/3762x3335/ce0f7e73cc/akane-banashi-season-2-commemorative-illustration.jpg/m/filters%3Aquality%2895%29format%28webp%29",
+          "artwork": {
+            "status": "third_party_press_image_reference",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.crunchyroll.com/news/latest/2026/12/20/akane-banashi-season-2-anime-main-trailer-natsuki-hanae-cast-opening-ending-theme-songs",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
         }
       ],
       "sources": [
@@ -17129,13 +17144,23 @@
             "studio",
             "release_status"
           ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.youtube.com/watch?v=ReQ3j3cldMc",
+          "fields": [
+            "season_2_premiere",
+            "studio",
+            "season_2_visual",
+            "staff"
+          ]
         }
       ],
       "description": "Akane Ousaki sets her sights on becoming a shin’uchi, the highest rank in rakugo, after a devastating incident derails her father's career. She enters the demanding world of traditional Japanese storytelling to prove her talent.",
       "genres": [
         "Drama"
       ],
-      "releaseStatus": "completed",
+      "releaseStatus": "upcoming",
       "posterUrl": "https://akane-banashi.com/assets/img/top/visual/visual.webp"
     },
     {
@@ -17233,7 +17258,7 @@
       "tone": "gold",
       "essential": false,
       "artwork": {
-        "status": "official_press_image_link",
+        "status": "third_party_press_image_reference",
         "creator": null,
         "license": null,
         "sourceUrl": "https://www.animetrending.com/news/2026/08/25/magic-repo-man-reveals-key-visual-october-4-start",
@@ -17248,13 +17273,13 @@
           "episodeStart": 1,
           "posterUrl": "https://i0.wp.com/anitrendz.net/news/wp-content/uploads/2026/08/Magic-Repo-Man-key-visual-2.jpg?resize=696%2C984&ssl=1",
           "artwork": {
-            "status": "official_press_image_link",
+            "status": "third_party_press_image_reference",
             "creator": null,
             "license": null,
             "sourceUrl": "https://www.animetrending.com/news/2026/08/25/magic-repo-man-reveals-key-visual-october-4-start",
             "permissionEvidence": null
           },
-          "releaseStatus": "airing"
+          "releaseStatus": "completed"
         }
       ],
       "sources": [
@@ -17291,7 +17316,7 @@
         "Action",
         "Fantasy"
       ],
-      "releaseStatus": "airing",
+      "releaseStatus": "completed",
       "posterUrl": "https://i0.wp.com/anitrendz.net/news/wp-content/uploads/2026/08/Magic-Repo-Man-key-visual-2.jpg?resize=696%2C984&ssl=1"
     },
     {
@@ -17333,6 +17358,21 @@
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
+        },
+        {
+          "id": "sentenced-to-be-a-hero-season-2",
+          "title": "Season 2 — Upcoming",
+          "episodeCount": null,
+          "episodeStart": 13,
+          "posterUrl": "https://yushakei-pj.com/assets/img/top/kv09.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://yushakei-pj.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
         }
       ],
       "sources": [
@@ -17353,6 +17393,14 @@
             "key_visuals",
             "official_art"
           ]
+        },
+        {
+          "type": "official",
+          "url": "https://yushakei-pj.com/",
+          "fields": [
+            "season_2_confirmation",
+            "season_2_teaser_visual"
+          ]
         }
       ],
       "description": "Condemned criminals are forced into endless military service as heroes in a war against the Demon Blight. Former Holy Knight commander Xylo Forbartz leads a penal unit and forms an uneasy pact with the powerful goddess Teoritta.",
@@ -17361,7 +17409,7 @@
         "Dark Fantasy",
         "Fantasy"
       ],
-      "releaseStatus": "completed",
+      "releaseStatus": "upcoming",
       "posterUrl": "https://yushakei-pj.com/assets/img/top/kv04.jpg"
     },
     {
