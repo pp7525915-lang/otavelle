@@ -15671,6 +15671,185 @@
       ],
       "releaseStatus": "completed",
       "posterUrl": "https://data.onnada.com/anime/202503/2036613928_acfef3d9_AAncEM.jpg"
+    },
+    {
+      "id": "hell-mode-hardcore-gamer",
+      "title": "The Summoner Who Conquered Hell Mode",
+      "kind": "anime",
+      "searchTerms": [
+        "Hell Mode",
+        "HELL MODE: The Hardcore Gamer Dominates in Another World with Garbage Balancing",
+        "Yarikomizuki no Gamer wa Hai Settei no Isekai de Musou Suru",
+        "Heru Modo"
+      ],
+      "meta": "Anime Series",
+      "year": 2026,
+      "studio": "Yokohama Animation Lab",
+      "episodes": 25,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.youtube.com/watch?v=vL0Ub-vdEeQ",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "hell-mode-hardcore-gamer-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": null,
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.youtube.com/watch?v=vL0Ub-vdEeQ",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "hell-mode-hardcore-gamer-season-2",
+          "title": "Season 2",
+          "episodeCount": 13,
+          "episodeStart": 13,
+          "posterUrl": null,
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.youtube.com/watch?v=vL0Ub-vdEeQ",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.youtube.com/watch?v=vL0Ub-vdEeQ",
+          "fields": [
+            "season_2_episode_count",
+            "final_episode",
+            "studio",
+            "series_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.primevideo.com/detail/0L3DYXLPFNUDAGXNPYBAA7V8D4",
+          "fields": [
+            "season_1_episode_count"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://animecorner.me/db/anime/hell-mode-the-hardcore-gamer-dominates-in-another-world-with-garbage-balancing-season-ii",
+          "fields": [
+            "season_2_episode_count",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "A hardcore gamer is reborn as Allen in a fantasy world after choosing the punishing Hell Mode difficulty, and must master his Summoner abilities to survive.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": null,
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "trapped-in-a-dating-sim",
+      "title": "The Mob Who Rewrote the Otome Game",
+      "kind": "anime",
+      "searchTerms": [
+        "Trapped in a Dating Sim",
+        "Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs",
+        "The World of Otome Games Is Tough for Mobs",
+        "Otomege Sekai wa Mob ni Kibishii Sekai desu"
+      ],
+      "meta": "Anime Series",
+      "year": 2022,
+      "studio": "ENGI",
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.crunchyroll.com/series/G0XHWM0D3/trapped-in-a-dating-sim-the-world-of-otome-games-is-tough-for-mobs",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "trapped-in-a-dating-sim-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": null,
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.crunchyroll.com/series/G0XHWM0D3/trapped-in-a-dating-sim-the-world-of-otome-games-is-tough-for-mobs",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "trapped-in-a-dating-sim-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 13,
+          "posterUrl": null,
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.crunchyroll.com/series/G0XHWM0D3/trapped-in-a-dating-sim-the-world-of-otome-games-is-tough-for-mobs",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/series/G0XHWM0D3/trapped-in-a-dating-sim-the-world-of-otome-games-is-tough-for-mobs",
+          "fields": [
+            "series_identity",
+            "season_1_episode_count",
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.thetvdb.com/series/trapped-in-a-dating-sim-the-world-of-otome-games-is-tough-for-mobs",
+          "fields": [
+            "season_episode_counts",
+            "release_status",
+            "studio"
+          ]
+        }
+      ],
+      "description": "Office worker Leon is reincarnated into an otome game world where women hold power, and uses his knowledge of the game to challenge its unfair social order.",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "posterUrl": null,
+      "releaseStatus": "completed"
     }
   ]
 }
