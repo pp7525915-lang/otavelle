@@ -15671,6 +15671,137 @@
       ],
       "releaseStatus": "completed",
       "posterUrl": "https://data.onnada.com/anime/202503/2036613928_acfef3d9_AAncEM.jpg"
+    },
+    {
+      "id": "welcome-to-demon-school-iruma-kun",
+      "title": "Welcome to Demon School! Iruma-kun",
+      "kind": "anime",
+      "searchTerms": [
+        "Welcome to Demon School! Iruma-kun",
+        "Mairimashita! Iruma-kun",
+        "Iruma-kun",
+        "魔入りました！入間くん"
+      ],
+      "meta": "Anime Series",
+      "year": 2019,
+      "studio": "Bandai Namco Pictures",
+      "episodes": 89,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.nhk-character.com/chara/iruma/en",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "welcome-to-demon-school-iruma-kun-season-1",
+          "title": "Season 1",
+          "episodeCount": 23,
+          "episodeStart": 1,
+          "posterUrl": null,
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.sunrise-world.net/titles/titles.php?id=414",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "welcome-to-demon-school-iruma-kun-season-2",
+          "title": "Season 2",
+          "episodeCount": 21,
+          "episodeStart": 24,
+          "posterUrl": null,
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.sunrise-world.net/titles/titles.php?id=414",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "welcome-to-demon-school-iruma-kun-season-3",
+          "title": "Season 3",
+          "episodeCount": 21,
+          "episodeStart": 45,
+          "posterUrl": null,
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.sunrise-world.net/titles/titles.php?id=414",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "welcome-to-demon-school-iruma-kun-season-4",
+          "title": "Season 4",
+          "episodeCount": 24,
+          "episodeStart": 66,
+          "posterUrl": "https://www.nhk-character.com/chara/iruma/wp/wp-content/themes/iruma2026/assets/img/top/fv/kv01-medium.webp?1.0.1=",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.nhk-character.com/chara/iruma/en",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.nhk-character.com/chara/iruma/en",
+          "fields": [
+            "official_season_4_key_visual",
+            "series_identity"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.nhk-character.com/chara/iruma",
+          "fields": [
+            "series_identity",
+            "description",
+            "studio",
+            "season_4_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.thetvdb.com/series/welcome-to-demon-school-iruma-kun",
+          "fields": [
+            "season_episode_counts"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/news/latest/2026/3/3/welcome-to-demon-school-iruma-kun-season-4-anime-april-4-release-date-two-cour-broadcast-opening-theme-song",
+          "fields": [
+            "season_4_episode_count",
+            "studio"
+          ]
+        }
+      ],
+      "description": "Kindhearted human boy Iruma Suzuki is sold to a demon, adopted as his grandson, and enrolled at Babyls Demon School, where he must keep his human identity secret.",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Supernatural"
+      ],
+      "posterUrl": "https://www.nhk-character.com/chara/iruma/wp/wp-content/themes/iruma2026/assets/img/top/fv/kv01-medium.webp?1.0.1=",
+      "releaseStatus": "completed"
     }
   ]
 }
