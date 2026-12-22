@@ -15981,6 +15981,310 @@
       ],
       "posterUrl": "https://image.tmdb.org/t/p/original/k4K1joexJlP7vSWaEPxBnk76QhY.jpg",
       "releaseStatus": "completed"
+    },
+    {
+      "id": "heavenly-delusion",
+      "title": "Heavenly Delusion",
+      "kind": "anime",
+      "searchTerms": [
+        "Heavenly Delusion",
+        "Tengoku Daimakyo",
+        "天国大魔境"
+      ],
+      "meta": "Anime Series",
+      "year": 2023,
+      "studio": "Production I.G",
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://kg-portal.ru/anime/tengokudaimaky/posters/1/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "heavenly-delusion-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://media.kg-portal.ru/anime/t/tengokudaimaky/posters/tengokudaimaky_1.jpg",
+          "releaseStatus": "completed",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://kg-portal.ru/anime/tengokudaimaky/posters/1/",
+            "permissionEvidence": null
+          }
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://tdm-anime.com/story/",
+          "fields": [
+            "series_identity",
+            "official_information",
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://kg-portal.ru/anime/tengokudaimaky/posters/1/",
+          "fields": [
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://animenewswire.com/anime-series/heavenly-delusion/",
+          "fields": [
+            "episode_count",
+            "studio"
+          ]
+        }
+      ],
+      "description": "In a world devastated by catastrophe, Maru and Kiruko travel through dangerous ruins in search of a place called Heaven, while children inside a sheltered facility begin questioning the world beyond its walls.",
+      "genres": [
+        "Adventure",
+        "Mystery",
+        "Science Fiction"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://media.kg-portal.ru/anime/t/tengokudaimaky/posters/tengokudaimaky_1.jpg"
+    },
+    {
+      "id": "makeine-too-many-losing-heroines",
+      "title": "Makeine: Too Many Losing Heroines!",
+      "kind": "anime",
+      "searchTerms": [
+        "Makeine: Too Many Losing Heroines!",
+        "Make Heroine ga Oosugiru!",
+        "負けヒロインが多すぎる！"
+      ],
+      "meta": "Anime Series",
+      "year": 2024,
+      "studio": "A-1 Pictures",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.allocine.fr/series/ficheserie_gen_cserie=36828.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "makeine-too-many-losing-heroines-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://fr.web.img5.acsta.net/img/4e/df/4edf0959f378c8fcdc9947ead9d73fa1.jpg",
+          "releaseStatus": "completed",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.allocine.fr/series/ficheserie_gen_cserie=36828.html",
+            "permissionEvidence": null
+          }
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://makeine-anime.com/",
+          "fields": [
+            "series_identity",
+            "official_information",
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.allocine.fr/series/ficheserie_gen_cserie=36828.html",
+          "fields": [
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.aniplus-asia.com/show/makeine-too-many-losing-heroines/",
+          "fields": [
+            "episode_count",
+            "studio"
+          ]
+        }
+      ],
+      "description": "Kazuhiko Nukumizu, a self-described background character, finds himself drawn into the lives of several girls whose romantic confessions ended in rejection.",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://fr.web.img5.acsta.net/img/4e/df/4edf0959f378c8fcdc9947ead9d73fa1.jpg"
+    },
+    {
+      "id": "jellyfish-cant-swim-in-the-night",
+      "title": "Jellyfish Can't Swim in the Night",
+      "kind": "anime",
+      "searchTerms": [
+        "Jellyfish Can't Swim in the Night",
+        "Yoru no Kurage wa Oyogenai",
+        "夜のクラゲは泳げない"
+      ],
+      "meta": "Anime Series",
+      "year": 2024,
+      "studio": "Doga Kobo",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.anime.com/shows/jellyfish-cant-swim-in-the-night",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "jellyfish-cant-swim-in-the-night-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/fHd9iKdP0uYcbtwe2KlwSe5L06t.jpg",
+          "releaseStatus": "completed",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.anime.com/shows/jellyfish-cant-swim-in-the-night",
+            "permissionEvidence": null
+          }
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://yorukura-anime.com/",
+          "fields": [
+            "series_identity",
+            "official_information",
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.anime.com/shows/jellyfish-cant-swim-in-the-night",
+          "fields": [
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://animenewswire.com/anime-series/jellyfish-cant-swim-in-the-night/",
+          "fields": [
+            "episode_count",
+            "studio"
+          ]
+        }
+      ],
+      "description": "Four young women in Shibuya form the anonymous artist group JELEE, finding creative purpose and connection as they pursue their dreams through music and art.",
+      "genres": [
+        "Drama",
+        "Music",
+        "Slice of Life"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://image.tmdb.org/t/p/original/fHd9iKdP0uYcbtwe2KlwSe5L06t.jpg"
+    },
+    {
+      "id": "yatagarasu-raven-does-not-choose-its-master",
+      "title": "YATAGARASU: The Raven Does Not Choose Its Master",
+      "kind": "anime",
+      "searchTerms": [
+        "YATAGARASU: The Raven Does Not Choose Its Master",
+        "Karasu wa Aruji o Erabanai",
+        "烏は主を選ばない"
+      ],
+      "meta": "Anime Series",
+      "year": 2024,
+      "studio": "Studio Pierrot",
+      "episodes": 20,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.manga-news.com/index.php/visuels/dvd/Karasu-wa-Aruji-wo-Erabanai/Karasu-wa-Aruji-wo-Erabanai-anime-visual-2",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "yatagarasu-raven-does-not-choose-its-master-season-1",
+          "title": "Season 1",
+          "episodeCount": 20,
+          "episodeStart": 1,
+          "posterUrl": "https://www.manga-news.com/public/images/pix/dvd/5609/Karasu-wa-Aruji-wo-Erabanai-anime-visual-2.jpg",
+          "releaseStatus": "completed",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.manga-news.com/index.php/visuels/dvd/Karasu-wa-Aruji-wo-Erabanai/Karasu-wa-Aruji-wo-Erabanai-anime-visual-2",
+            "permissionEvidence": null
+          }
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.nhk-character.com/karasu/",
+          "fields": [
+            "series_identity",
+            "official_information",
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.manga-news.com/index.php/visuels/dvd/Karasu-wa-Aruji-wo-Erabanai/Karasu-wa-Aruji-wo-Erabanai-anime-visual-2",
+          "fields": [
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://animenewswire.com/anime-series/yatagarasu-the-raven-does-not-choose-its-master/",
+          "fields": [
+            "episode_count",
+            "studio"
+          ]
+        }
+      ],
+      "description": "In the realm of Yamauchi, a young prince and the people around him become entangled in court intrigue, shifting loyalties and the mysteries surrounding the Yatagarasu clan.",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Historical"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://www.manga-news.com/public/images/pix/dvd/5609/Karasu-wa-Aruji-wo-Erabanai-anime-visual-2.jpg"
     }
   ]
 }
