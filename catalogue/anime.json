@@ -14930,6 +14930,337 @@
       ],
       "releaseStatus": "completed",
       "posterUrl": "https://images.wikidexcdn.net/mwuploads/wikidex/b/b9/latest/20210908184618/P%C3%B3ster_Pok%C3%A9mon_los_or%C3%ADgenes.png"
+    },
+    {
+      "id": "orb-on-the-movements-of-the-earth",
+      "title": "Orb: On the Movements of the Earth",
+      "kind": "anime",
+      "searchTerms": [
+        "Orb: On the Movements of the Earth"
+      ],
+      "meta": "Anime Series",
+      "year": 2024,
+      "studio": "Madhouse",
+      "episodes": 25,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://animenewswire.com/anime-series/orb-on-the-movements-of-the-earth/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "orb-on-the-movements-of-the-earth-season-1",
+          "title": "Season 1",
+          "episodeCount": 25,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/x0TZP1UOKYDYKCa4d4qXLOBQrlc.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://animenewswire.com/anime-series/orb-on-the-movements-of-the-earth/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://anime-chi.jp/",
+          "fields": [
+            "series_identity",
+            "official_information",
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://animenewswire.com/anime-series/orb-on-the-movements-of-the-earth/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "In fifteenth-century Europe, a gifted young scholar risks everything to investigate the forbidden idea that the Earth moves around the Sun.",
+      "genres": [
+        "Drama",
+        "Historical",
+        "Mystery",
+        "Psychological"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://image.tmdb.org/t/p/original/x0TZP1UOKYDYKCa4d4qXLOBQrlc.jpg"
+    },
+    {
+      "id": "lazarus",
+      "title": "Lazarus",
+      "kind": "anime",
+      "searchTerms": [
+        "Lazarus"
+      ],
+      "meta": "Anime Series",
+      "year": 2025,
+      "studio": "MAPPA",
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "orange",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://natalie.mu/comic/news/626014",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "lazarus-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://ogre.natalie.mu/media/news/comic/2025/0530/LZR_0530.jpg?imdensity=1&impolicy=m&imwidth=750",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://natalie.mu/comic/news/626014",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://lazarus.aniplex.co.jp/",
+          "fields": [
+            "series_identity",
+            "official_information",
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://natalie.mu/comic/news/626014",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "In 2052, a team of five agents races to find a vanished neuroscientist after a widely used miracle drug is revealed to carry a deadly consequence.",
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://ogre.natalie.mu/media/news/comic/2025/0530/LZR_0530.jpg?imdensity=1&impolicy=m&imwidth=750"
+    },
+    {
+      "id": "the-summer-hikaru-died",
+      "title": "The Summer Hikaru Died",
+      "kind": "anime",
+      "searchTerms": [
+        "The Summer Hikaru Died"
+      ],
+      "meta": "Anime Series",
+      "year": 2025,
+      "studio": "CygamesPictures",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "purple",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.anime-atelier.com/the-summer-hikaru-died-anime-kv/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "the-summer-hikaru-died-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://www.anime-atelier.com/content/images/2025/03/1000015322.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.anime-atelier.com/the-summer-hikaru-died-anime-kv/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://hikanatsu-anime.com/",
+          "fields": [
+            "series_identity",
+            "official_information",
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.anime-atelier.com/the-summer-hikaru-died-anime-kv/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "When Hikaru returns from the mountains changed into something unfamiliar, his best friend Yoshiki struggles to face the unsettling truth while strange events spread through their village.",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Supernatural"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://www.anime-atelier.com/content/images/2025/03/1000015322.jpg"
+    },
+    {
+      "id": "girls-band-cry",
+      "title": "Girls Band Cry",
+      "kind": "anime",
+      "searchTerms": [
+        "Girls Band Cry"
+      ],
+      "meta": "Anime Series",
+      "year": 2024,
+      "studio": "Toei Animation",
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.yurianimenews.com/yurianime/spring-2024-tv-anime-watchlist",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "girls-band-cry-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://images.squarespace-cdn.com/content/v1/60167355d5e6a55235d6abe6/5663adce-d874-473f-b9e6-f748edbcfe75/GK5ou-DbMAQcPtA.jpeg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.yurianimenews.com/yurianime/spring-2024-tv-anime-watchlist",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://girls-band-cry.com/",
+          "fields": [
+            "series_identity",
+            "official_information",
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.yurianimenews.com/yurianime/spring-2024-tv-anime-watchlist",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "After leaving her hometown for Tokyo, Nina meets guitarist Momoka and joins a band whose members channel their frustrations, hopes, and convictions into music.",
+      "genres": [
+        "Drama",
+        "Music"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://images.squarespace-cdn.com/content/v1/60167355d5e6a55235d6abe6/5663adce-d874-473f-b9e6-f748edbcfe75/GK5ou-DbMAQcPtA.jpeg"
+    },
+    {
+      "id": "apocalypse-hotel",
+      "title": "Apocalypse Hotel",
+      "kind": "anime",
+      "searchTerms": [
+        "Apocalypse Hotel"
+      ],
+      "meta": "Anime Series",
+      "year": 2025,
+      "studio": "CygamesPictures",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "teal",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.imdb.com/title/tt35636155/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "apocalypse-hotel-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://m.media-amazon.com/images/M/MV5BMzA4MDNlOWItZjBkZi00NWVkLWFmMGUtODUxYmU4YWEyZDgyXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.imdb.com/title/tt35636155/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://apocalypse-hotel.jp/",
+          "fields": [
+            "series_identity",
+            "official_information",
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.imdb.com/title/tt35636155/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Long after humanity disappears, a hotel in Ginza continues operating under the care of its devoted robot staff, waiting for guests to return to Earth.",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Science Fiction"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BMzA4MDNlOWItZjBkZi00NWVkLWFmMGUtODUxYmU4YWEyZDgyXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg"
     }
   ]
 }
