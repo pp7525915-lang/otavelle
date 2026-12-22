@@ -15703,12 +15703,12 @@
           "title": "Season 1",
           "episodeCount": 23,
           "episodeStart": 1,
-          "posterUrl": null,
+          "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/414_main.jpg",
           "artwork": {
-            "status": "third_party_poster_reference",
+            "status": "official_site_image_link",
             "creator": null,
-            "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://www.sunrise-world.net/titles/titles.php?id=414",
+            "license": null,
+            "sourceUrl": "https://sunrise-world.net/titles/titles.php?id=414",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -15718,12 +15718,12 @@
           "title": "Season 2",
           "episodeCount": 21,
           "episodeStart": 24,
-          "posterUrl": null,
+          "posterUrl": "https://sibly.fr/animes-images/41402-mairimashita-iruma-kun-2nd-season/large-1080.webp",
           "artwork": {
             "status": "third_party_poster_reference",
             "creator": null,
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://www.sunrise-world.net/titles/titles.php?id=414",
+            "sourceUrl": "https://sibly.fr/catalogue/mairimashita-iruma-kun-2nd-season?lang=en",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -15733,12 +15733,12 @@
           "title": "Season 3",
           "episodeCount": 21,
           "episodeStart": 45,
-          "posterUrl": null,
+          "posterUrl": "https://spice.eplus.jp/images/PBgKhOPaMqP6rKVa7YWRKYEj6xJE6nidBndTn9cB61PeCEeVUifpK0cueDTWbNJK",
           "artwork": {
             "status": "third_party_poster_reference",
             "creator": null,
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://www.sunrise-world.net/titles/titles.php?id=414",
+            "sourceUrl": "https://spice.eplus.jp/articles/307063",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
