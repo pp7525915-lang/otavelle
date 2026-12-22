@@ -15690,10 +15690,10 @@
       "tone": "blue",
       "essential": false,
       "artwork": {
-        "status": "third_party_poster_reference",
+        "status": "official_site_image_link",
         "creator": null,
-        "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://www.sunrise-world.net/titles/titles.php?id=414",
+        "license": null,
+        "sourceUrl": "https://www.nhk-character.com/chara/iruma/en",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -15748,18 +15748,26 @@
           "title": "Season 4",
           "episodeCount": 24,
           "episodeStart": 66,
-          "posterUrl": null,
+          "posterUrl": "https://www.nhk-character.com/chara/iruma/wp/wp-content/themes/iruma2026/assets/img/top/fv/kv01-medium.webp?1.0.1=",
           "artwork": {
-            "status": "third_party_poster_reference",
+            "status": "official_site_image_link",
             "creator": null,
-            "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://www.sunrise-world.net/titles/titles.php?id=414",
+            "license": null,
+            "sourceUrl": "https://www.nhk-character.com/chara/iruma/en",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
         }
       ],
       "sources": [
+        {
+          "type": "official",
+          "url": "https://www.nhk-character.com/chara/iruma/en",
+          "fields": [
+            "official_season_4_key_visual",
+            "series_identity"
+          ]
+        },
         {
           "type": "official",
           "url": "https://www.nhk-character.com/chara/iruma",
@@ -15792,7 +15800,7 @@
         "Fantasy",
         "Supernatural"
       ],
-      "posterUrl": null,
+      "posterUrl": "https://www.nhk-character.com/chara/iruma/wp/wp-content/themes/iruma2026/assets/img/top/fv/kv01-medium.webp?1.0.1=",
       "releaseStatus": "completed"
     }
   ]
