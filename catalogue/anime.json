@@ -16285,6 +16285,335 @@
       ],
       "releaseStatus": "completed",
       "posterUrl": "https://www.manga-news.com/public/images/pix/dvd/5609/Karasu-wa-Aruji-wo-Erabanai-anime-visual-2.jpg"
+    },
+    {
+      "id": "clevatess",
+      "title": "Clevatess",
+      "kind": "anime",
+      "searchTerms": [
+        "Clevatess",
+        "Clevatess: The King of Dark Beasts, the Baby, and the Brave of the Dead",
+        "Kurebatesu",
+        "クレバテス"
+      ],
+      "meta": "Anime Series",
+      "year": 2025,
+      "studio": "Lay-duce",
+      "episodes": 25,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.clevatess.com/1st/special/visual.php",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "clevatess-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://www.clevatess.com/1st/special/_image/kv02.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.clevatess.com/1st/special/visual.php",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "clevatess-season-2",
+          "title": "Season 2",
+          "episodeCount": 13,
+          "episodeStart": 13,
+          "posterUrl": "https://www.clevatess.com/1st/special/_image/kv02.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.clevatess.com/1st/special/visual.php",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.clevatess.com/1st/",
+          "fields": [
+            "series_identity",
+            "description",
+            "studio",
+            "season_1_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.justwatch.com/in/tv-show/clevatess",
+          "fields": [
+            "season_episode_counts",
+            "total_episode_count",
+            "release_status"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://clevatess.com/",
+          "fields": [
+            "season_2_information",
+            "season_2_poster"
+          ]
+        }
+      ],
+      "description": "A group of thirteen heroes sets out to defeat the fearsome Clevatess, but their reckless attack unleashes a catastrophe. The fate of the world is left in the hands of the Dark Beast Lord and a mysterious infant.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://www.clevatess.com/1st/special/_image/kv02.webp"
+    },
+    {
+      "id": "city-the-animation",
+      "title": "CITY THE ANIMATION",
+      "kind": "anime",
+      "searchTerms": [
+        "CITY THE ANIMATION",
+        "City the Animation",
+        "CITY",
+        "CITY The Animation"
+      ],
+      "meta": "Anime Series",
+      "year": 2025,
+      "studio": "Kyoto Animation",
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://city-the-animation.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "city-the-animation-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://city-the-animation.com/_assets_kv2/images/kv2-sp.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://city-the-animation.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://city-the-animation.com/",
+          "fields": [
+            "series_identity",
+            "official_key_visual"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.primevideo.com/detail/0S1DSDV3YPNM8W8GZQK8FJTZ9H",
+          "fields": [
+            "episode_count",
+            "episode_list"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://animenewswire.com/anime-series/city-the-animation/",
+          "fields": [
+            "studio",
+            "episode_count",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "In the lively town of CITY, university students Nagumo, Niikura and Wako—and a colorful cast of neighbors—turn ordinary days into unpredictable comedy and heartfelt moments.",
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://city-the-animation.com/_assets_kv2/images/kv2-sp.webp"
+    },
+    {
+      "id": "ruri-rocks",
+      "title": "Ruri Rocks",
+      "kind": "anime",
+      "searchTerms": [
+        "Ruri Rocks",
+        "Ruri no Houseki",
+        "Introduction to Mineralogy",
+        "瑠璃の宝石"
+      ],
+      "meta": "Anime Series",
+      "year": 2025,
+      "studio": "Studio Bind",
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://rurinohouseki.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "ruri-rocks-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://rurinohouseki.com/assets/img/main/kv2_main_01.png",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://rurinohouseki.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://rurinohouseki.com/",
+          "fields": [
+            "series_identity",
+            "official_key_visual",
+            "description",
+            "studio"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.primevideo.com/detail/0T0PAY0B2QLPUDR33DU1FRC1ZQ",
+          "fields": [
+            "episode_count",
+            "episode_list"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/series/G4PH0WJ2V",
+          "fields": [
+            "episode_count",
+            "episode_list"
+          ]
+        }
+      ],
+      "description": "Ruri Tanigawa loves shiny things and heads into the mountains to find crystals. After meeting mineralogy graduate student Nagi Arato, she discovers the fascinating science of minerals and begins collecting them.",
+      "genres": [
+        "Adventure",
+        "Slice of Life"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://rurinohouseki.com/assets/img/main/kv2_main_01.png"
+    },
+    {
+      "id": "ameku-md-doctor-detective",
+      "title": "Ameku M.D.: Doctor Detective",
+      "kind": "anime",
+      "searchTerms": [
+        "Ameku M.D.: Doctor Detective",
+        "Ameku Takao no Suiri Karte",
+        "Ameku Takao's Detective Karte",
+        "天久鷹央の推理カルテ"
+      ],
+      "meta": "Anime Series",
+      "year": 2025,
+      "studio": "Project No.9",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://atdk-a.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "ameku-md-doctor-detective-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://atdk-a.com/news/SYS/CONTENTS/416efb9a-f258-4816-b235-81d2f85bfd2f/w700",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://atdk-a.com/news/?article_id=66185",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://atdk-a.com/",
+          "fields": [
+            "series_identity",
+            "description",
+            "studio"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://atdk-a.com/story/",
+          "fields": [
+            "episode_count",
+            "episode_list"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/176642/Ameku-Takao-no-Suiri-Karte",
+          "fields": [
+            "episode_count",
+            "studio",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "At Ten’ikai General Hospital, brilliant doctor Takao Ameku investigates baffling medical cases—and even mysterious deaths—that other physicians and the police cannot solve.",
+      "genres": [
+        "Mystery",
+        "Drama",
+        "Slice of Life"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://atdk-a.com/news/SYS/CONTENTS/416efb9a-f258-4816-b235-81d2f85bfd2f/w700"
     }
   ]
 }
