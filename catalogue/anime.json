@@ -17070,6 +17070,472 @@
       ],
       "releaseStatus": "completed",
       "posterUrl": "https://hojomaho.com/websys/wp-content/uploads/2025/08/KV1_LOGOCATCHCOPYRIGHT-1-730x1024.jpg"
+    },
+    {
+      "id": "akane-banashi",
+      "title": "Akane-banashi",
+      "kind": "anime",
+      "searchTerms": [
+        "Akane-banashi",
+        "あかね噺"
+      ],
+      "meta": "Anime Series",
+      "year": 2026,
+      "studio": "ZEXCS",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "red",
+      "essential": false,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://akane-banashi.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "akane-banashi-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://akane-banashi.com/assets/img/top/visual/visual.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://akane-banashi.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://akane-banashi.com/",
+          "fields": [
+            "series_identity",
+            "description",
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/tv/17091-akane-banashi",
+          "fields": [
+            "episode_count",
+            "studio",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "Akane Ousaki sets her sights on becoming a shin’uchi, the highest rank in rakugo, after a devastating incident derails her father's career. She enters the demanding world of traditional Japanese storytelling to prove her talent.",
+      "genres": [
+        "Drama"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://akane-banashi.com/assets/img/top/visual/visual.webp"
+    },
+    {
+      "id": "black-torch",
+      "title": "BLACK TORCH",
+      "kind": "anime",
+      "searchTerms": [
+        "BLACK TORCH",
+        "Black Torch anime",
+        "ブラックトーチ"
+      ],
+      "meta": "Anime Series",
+      "year": 2026,
+      "studio": "100studio",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://100studio.jp/news/1066/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "black-torch-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://100studio.jp/wp-content/uploads/2025/03/250219_BT_%E3%83%86%E3%82%A3%E3%82%B6%E3%83%BC%E3%83%93%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AB_%E5%87%A6%E7%90%86%E6%B8%88R14_%E3%83%AD%E3%82%B4%E3%83%BB%E3%83%9E%E3%83%AB%E3%82%B7%E3%83%BC%E5%85%A5%E3%82%8A-724x1024.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://100studio.jp/news/1066/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://100studio.jp/news/1066/",
+          "fields": [
+            "series_identity",
+            "description",
+            "studio",
+            "teaser_visual"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://blacktorch-anime.com/en/",
+          "fields": [
+            "series_identity",
+            "characters",
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://animenewswire.com/anime-series/black-torch/",
+          "fields": [
+            "episode_count",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "A high-schooler descended from a ninja clan can communicate with animals. After meeting an injured black cat named Rago, he discovers the cat is a legendary mononoke and becomes entangled in a secret war over its power.",
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Supernatural"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://100studio.jp/wp-content/uploads/2025/03/250219_BT_%E3%83%86%E3%82%A3%E3%82%B6%E3%83%BC%E3%83%93%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AB_%E5%87%A6%E7%90%86%E6%B8%88R14_%E3%83%AD%E3%82%B4%E3%83%BB%E3%83%9E%E3%83%AB%E3%82%B7%E3%83%BC%E5%85%A5%E3%82%8A-724x1024.jpg"
+    },
+    {
+      "id": "magic-repo-man",
+      "title": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
+      "kind": "anime",
+      "searchTerms": [
+        "Magic Repo Man",
+        "Kashita Maryoku wa Revobarai de Kyosei Choshu"
+      ],
+      "meta": "Anime Series",
+      "year": 2026,
+      "studio": "SynergySP",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": false,
+      "artwork": {
+        "status": "official_press_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.animetrending.com/news/2026/08/25/magic-repo-man-reveals-key-visual-october-4-start",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "magic-repo-man-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://i0.wp.com/anitrendz.net/news/wp-content/uploads/2026/08/Magic-Repo-Man-key-visual-2.jpg?resize=696%2C984&ssl=1",
+          "artwork": {
+            "status": "official_press_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.animetrending.com/news/2026/08/25/magic-repo-man-reveals-key-visual-october-4-start",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "airing"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://revo-anime.com/",
+          "fields": [
+            "series_identity",
+            "description",
+            "official_site"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.primevideo.com/detail/0MQ95XFW907KH95CB4YD07992B",
+          "fields": [
+            "episode_count",
+            "episode_list",
+            "description"
+          ]
+        },
+        {
+          "type": "press",
+          "url": "https://www.animetrending.com/news/2026/08/25/magic-repo-man-reveals-key-visual-october-4-start",
+          "fields": [
+            "key_visual",
+            "studio",
+            "release_date"
+          ]
+        }
+      ],
+      "description": "After his party casts him aside, Lent discovers that his rare Gift can forcibly reclaim the magic he once lent to others. With a mischievous support fairy at his side, he sets out to turn that power into strength.",
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "releaseStatus": "airing",
+      "posterUrl": "https://i0.wp.com/anitrendz.net/news/wp-content/uploads/2026/08/Magic-Repo-Man-key-visual-2.jpg?resize=696%2C984&ssl=1"
+    },
+    {
+      "id": "sentenced-to-be-a-hero",
+      "title": "Sentenced to Be a Hero",
+      "kind": "anime",
+      "searchTerms": [
+        "Sentenced to Be a Hero",
+        "Yusha-kei ni Shosu",
+        "勇者刑に処す"
+      ],
+      "meta": "Anime Series",
+      "year": 2026,
+      "studio": "Studio KAI",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "red",
+      "essential": false,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://yushakei-pj.com/special/gallery/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "sentenced-to-be-a-hero-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://yushakei-pj.com/assets/img/top/kv04.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://yushakei-pj.com/special/gallery/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://kadokawa-anime.com/titles/entry-191.html",
+          "fields": [
+            "series_identity",
+            "studio",
+            "episode_count",
+            "description"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://yushakei-pj.com/special/gallery/",
+          "fields": [
+            "key_visuals",
+            "official_art"
+          ]
+        }
+      ],
+      "description": "Condemned criminals are forced into endless military service as heroes in a war against the Demon Blight. Former Holy Knight commander Xylo Forbartz leads a penal unit and forms an uneasy pact with the powerful goddess Teoritta.",
+      "genres": [
+        "Action",
+        "Dark Fantasy",
+        "Fantasy"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://yushakei-pj.com/assets/img/top/kv04.jpg"
+    },
+    {
+      "id": "hana-kimi",
+      "title": "Hana-Kimi",
+      "kind": "anime",
+      "searchTerms": [
+        "Hana-Kimi",
+        "Hanazakari no Kimitachi e",
+        "花ざかりの君たちへ"
+      ],
+      "meta": "Anime Series",
+      "year": 2026,
+      "studio": "Signal.MD",
+      "episodes": 25,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": false,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://hanakimi-anime.com/special/gallery/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "hana-kimi-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://hanakimi-anime.com/assets_teaser/img/kv/kv_1.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://hanakimi-anime.com/special/gallery/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "hana-kimi-season-2",
+          "title": "Season 2",
+          "episodeCount": 13,
+          "episodeStart": 13,
+          "posterUrl": "https://hanakimi-anime.com/assets_teaser/img/kv/kv_2ndseason_pc.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://hanakimi-anime.com/special/gallery/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://hanakimi-anime.com/",
+          "fields": [
+            "series_identity",
+            "description",
+            "studio",
+            "season_information"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.aniplex.co.jp/lineup/hanakimi/",
+          "fields": [
+            "season_1_episode_count",
+            "season_2_information",
+            "studio"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.primevideo.com/detail/0IK0F6DJ738U8I862YC9L0ACV0",
+          "fields": [
+            "season_2_episode_count",
+            "season_list"
+          ]
+        }
+      ],
+      "description": "Mizuki Ashiya transfers from the United States to an all-boys school in Japan, disguising herself as a boy to get closer to her high-jump idol, Izumi Sano. Her secret becomes harder to keep as she navigates friendships, rivalries and school life.",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "School",
+        "Sports"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://hanakimi-anime.com/assets_teaser/img/kv/kv_1.jpg"
+    },
+    {
+      "id": "journal-with-witch",
+      "title": "Journal with Witch",
+      "kind": "anime",
+      "searchTerms": [
+        "Journal with Witch",
+        "Ikoku Nikki",
+        "違国日記"
+      ],
+      "meta": "Anime Series",
+      "year": 2026,
+      "studio": "Shuka",
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "lavender",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://anilist.org/anime/tv/15989-ikoku-nikki",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "journal-with-witch-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx177385-TBpvkGdF28R7.png",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://anilist.org/anime/tv/15989-ikoku-nikki",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://ikoku-anime.com/",
+          "fields": [
+            "series_identity",
+            "description",
+            "official_visuals"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/tv/15989-ikoku-nikki",
+          "fields": [
+            "episode_count",
+            "studio",
+            "release_dates"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.primevideo.com/detail/0NLX2OAA7WQPRZX3MQQTB267RY",
+          "fields": [
+            "episode_count",
+            "episode_list"
+          ]
+        }
+      ],
+      "description": "Reclusive novelist Makio Koudai unexpectedly becomes the guardian of her fifteen-year-old niece Asa after a family tragedy. As the two begin living together, they navigate grief, loneliness and the difficult process of learning to understand one another.",
+      "genres": [
+        "Drama",
+        "Slice of Life"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx177385-TBpvkGdF28R7.png"
     }
   ]
 }
