@@ -15261,6 +15261,416 @@
       ],
       "releaseStatus": "completed",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BMzA4MDNlOWItZjBkZi00NWVkLWFmMGUtODUxYmU4YWEyZDgyXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "id": "medalist",
+      "title": "Medalist",
+      "kind": "anime",
+      "searchTerms": [
+        "Medalist"
+      ],
+      "meta": "Anime Series",
+      "year": 2025,
+      "studio": "ENGI",
+      "episodes": 22,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://natalie.mu/comic/gallery/news/627583/2614522",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "medalist-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://ogre.natalie.mu/media/news/comic/2025/0611/medalist_kV.jpg?imdensity=1&impolicy=hq&imwidth=1460",
+          "releaseStatus": "completed",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://natalie.mu/comic/gallery/news/627583/2614522",
+            "permissionEvidence": null
+          }
+        },
+        {
+          "id": "medalist-season-2",
+          "title": "Season 2",
+          "episodeCount": 9,
+          "episodeStart": 14,
+          "posterUrl": "https://ogre.natalie.mu/media/news/comic/2025/0611/medalist_kV.jpg?imdensity=1&impolicy=hq&imwidth=1460",
+          "releaseStatus": "completed",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://natalie.mu/comic/gallery/news/627583/2614522",
+            "permissionEvidence": null
+          }
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://medalist-pr.com/",
+          "fields": [
+            "series_identity",
+            "official_information",
+            "description"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://kadokawa-anime.com/titles/entry-221.html",
+          "fields": [
+            "season_1_episode_count",
+            "studio",
+            "series_identity"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://kadokawa-anime.com/titles/entry-185.html",
+          "fields": [
+            "season_2_episode_count",
+            "studio"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://natalie.mu/comic/gallery/news/627583/2614522",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A former figure skater becomes the coach of a determined young girl who dreams of reaching the top of the figure-skating world. Together, they pursue the dream of becoming a medalist.",
+      "genres": [
+        "Drama",
+        "Sports",
+        "Psychological"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://ogre.natalie.mu/media/news/comic/2025/0611/medalist_kV.jpg?imdensity=1&impolicy=hq&imwidth=1460"
+    },
+    {
+      "id": "zenshu",
+      "title": "ZENSHU",
+      "kind": "anime",
+      "searchTerms": [
+        "ZENSHU"
+      ],
+      "meta": "Anime Series",
+      "year": 2025,
+      "studio": "MAPPA",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.crank-in.net/column/179042/1",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "zenshu-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://www.crank-in.net/img/db/241129062159505_1200.jpg",
+          "releaseStatus": "completed",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.crank-in.net/column/179042/1",
+            "permissionEvidence": null
+          }
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://zenshu-anime.com/",
+          "fields": [
+            "series_identity",
+            "official_information",
+            "description"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://content-central.rakuten.net/en/works_en/animation/zenshu/",
+          "fields": [
+            "series_identity",
+            "description",
+            "production"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/176273/Zenshuu",
+          "fields": [
+            "episode_count",
+            "release_status",
+            "genres"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.crank-in.net/column/179042/1",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "After her directorial debut becomes a phenomenon, animator Natsuko Hirose struggles with her next romantic-comedy film. When she loses consciousness, she awakens inside the world of an anime she loved as a child.",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Romance",
+        "Comedy"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://www.crank-in.net/img/db/241129062159505_1200.jpg"
+    },
+    {
+      "id": "witch-watch",
+      "title": "WITCH WATCH",
+      "kind": "anime",
+      "searchTerms": [
+        "WITCH WATCH"
+      ],
+      "meta": "Anime Series",
+      "year": 2025,
+      "studio": "Bibury Animation Studios",
+      "episodes": 25,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.crank-in.net/animation/spring2025",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "witch-watch-season-1",
+          "title": "Season 1",
+          "episodeCount": 25,
+          "episodeStart": 1,
+          "posterUrl": "https://www.crank-in.net/img/db/251029171135140_1200.jpg",
+          "releaseStatus": "completed",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.crank-in.net/animation/spring2025",
+            "permissionEvidence": null
+          }
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://witchwatch-anime.com/",
+          "fields": [
+            "series_identity",
+            "official_information",
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.primevideo.com/detail/0M8VGRCAFGSK9CH23SDSKCTCL1",
+          "fields": [
+            "episode_count",
+            "episode_list"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.crank-in.net/animation/spring2025",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "High-schooler Morihito Otogi, who has ogre strength, becomes the familiar and protector of his childhood friend Nico Wakatsuki, a witch-in-training whose prophecy warns of an approaching calamity.",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance",
+        "Supernatural"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://www.crank-in.net/img/db/251029171135140_1200.jpg"
+    },
+    {
+      "id": "to-be-hero-x",
+      "title": "TO BE HERO X",
+      "kind": "anime",
+      "searchTerms": [
+        "TO BE HERO X"
+      ],
+      "meta": "Anime Series",
+      "year": 2025,
+      "studio": "BeDream",
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://news.aniplex.co.jp/detail.html?id=66873",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "to-be-hero-x-season-1",
+          "title": "Season 1",
+          "episodeCount": 24,
+          "episodeStart": 1,
+          "posterUrl": "https://news.aniplex.co.jp/SYS/CONTENTS/keyvisual_tbhx",
+          "releaseStatus": "completed",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://news.aniplex.co.jp/detail.html?id=66873",
+            "permissionEvidence": null
+          }
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://tbhx.net/en/",
+          "fields": [
+            "series_identity",
+            "official_information",
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/156092/To-Be-Hero-X/",
+          "fields": [
+            "episode_count",
+            "release_status",
+            "format"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://news.aniplex.co.jp/detail.html?id=66873",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "In a world where public trust creates superpowers, heroes are ranked by the faith people place in them. The top-ranked hero is known as X, and a new tournament will reshape the rankings.",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mystery",
+        "Supernatural"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://news.aniplex.co.jp/SYS/CONTENTS/keyvisual_tbhx"
+    },
+    {
+      "id": "kowloon-generic-romance",
+      "title": "Kowloon Generic Romance",
+      "kind": "anime",
+      "searchTerms": [
+        "Kowloon Generic Romance"
+      ],
+      "meta": "Anime Series",
+      "year": 2025,
+      "studio": "Arvo Animation",
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anime.onnada.com/5858",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "kowloon-generic-romance-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://data.onnada.com/anime/202503/2036613928_acfef3d9_AAncEM.jpg",
+          "releaseStatus": "completed",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anime.onnada.com/5858",
+            "permissionEvidence": null
+          }
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://kowloongr.jp/anime/",
+          "fields": [
+            "series_identity",
+            "official_information",
+            "description"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.bandainamco.co.jp/files/pr20250919_kowloongr_g.pdf",
+          "fields": [
+            "episode_count",
+            "anime_format"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anime.onnada.com/5858",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "In the nostalgic streets of Kowloon Walled City, real-estate agent Reiko Kujirai grows closer to her colleague Hajime Kudo. A photograph reveals a startling connection to a woman from his past, drawing Reiko into a mystery about identity and memory.",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Romance",
+        "Science Fiction",
+        "Slice of Life"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://data.onnada.com/anime/202503/2036613928_acfef3d9_AAncEM.jpg"
     }
   ]
 }
