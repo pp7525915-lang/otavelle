@@ -16332,12 +16332,12 @@
           "title": "Season 2",
           "episodeCount": 13,
           "episodeStart": 13,
-          "posterUrl": "https://www.clevatess.com/special/_image/kv02.webp",
+          "posterUrl": "https://www.clevatess.com/1st/special/_image/kv02.webp",
           "artwork": {
             "status": "official_site_image_link",
             "creator": null,
             "license": null,
-            "sourceUrl": "https://clevatess.com/special/visual.php",
+            "sourceUrl": "https://www.clevatess.com/1st/special/visual.php",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
