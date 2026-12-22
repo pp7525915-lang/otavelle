@@ -16614,6 +16614,223 @@
       ],
       "releaseStatus": "completed",
       "posterUrl": "https://atdk-a.com/news/SYS/CONTENTS/416efb9a-f258-4816-b235-81d2f85bfd2f/w700"
+    },
+    {
+      "id": "brilliant-healer-new-life-in-shadows",
+      "title": "The Brilliant Healer's New Life in the Shadows",
+      "kind": "anime",
+      "searchTerms": [
+        "The Brilliant Healer's New Life in the Shadows",
+        "Yami Healer",
+        "Isshun de Chiryou shiteita no ni Yakudatazu to Tsuihousareta Tensai Chiyushi",
+        "闇ヒーラー"
+      ],
+      "meta": "Anime Series",
+      "year": 2025,
+      "studio": "Makaria",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://sh-anime.shochiku.co.jp/yamihealer/en/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "brilliant-healer-new-life-in-shadows-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://sh-anime.shochiku.co.jp/yamihealer/assets/img/top/kv_pc.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://sh-anime.shochiku.co.jp/yamihealer/en/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://sh-anime.shochiku.co.jp/yamihealer/en/",
+          "fields": [
+            "series_identity",
+            "official_key_visual",
+            "description",
+            "studio"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.primevideo.com/detail/0MKZI6XJMYVGMJWQWYD7IJ578Y?tr=in",
+          "fields": [
+            "episode_count",
+            "episode_list"
+          ]
+        }
+      ],
+      "description": "After being cast out by his adventuring party, self-taught healer Zenos opens a hidden clinic in the slums and quietly changes the lives of those who come to him.",
+      "genres": [
+        "Fantasy",
+        "Adventure"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://sh-anime.shochiku.co.jp/yamihealer/assets/img/top/kv_pc.jpg"
+    },
+    {
+      "id": "too-perfect-saint",
+      "title": "The Too-Perfect Saint: Tossed Aside by My Fiancé and Sold to Another Kingdom",
+      "kind": "anime",
+      "searchTerms": [
+        "The Too-Perfect Saint",
+        "Kanpeki Sugite Kawaige ga Nai to Konyaku Haki Sareta Seijo wa Ringoku ni Urareru",
+        "完璧聖女"
+      ],
+      "meta": "Anime Series",
+      "year": 2025,
+      "studio": "TROYCA",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://kanpekiseijo-anime.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "too-perfect-saint-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://kanpekiseijo-anime.com/wp-content/themes/kanpeki/dist/img/top/kv1.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://kanpekiseijo-anime.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://kanpekiseijo-anime.com/",
+          "fields": [
+            "series_identity",
+            "official_key_visual",
+            "description",
+            "episode_list"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/news/latest/2025/1/17/the-too-perfect-saint-tossed-aside-by-my-fiance-and-sold-to-another-kingdom-anime-key-visual",
+          "fields": [
+            "studio",
+            "series_identity"
+          ]
+        }
+      ],
+      "description": "After her engagement is broken because she is considered too perfect, saint Philia is sent to a neighboring kingdom, where her extraordinary abilities begin to change her new home.",
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://kanpekiseijo-anime.com/wp-content/themes/kanpeki/dist/img/top/kv1.jpg"
+    },
+    {
+      "id": "water-magician",
+      "title": "The Water Magician",
+      "kind": "anime",
+      "searchTerms": [
+        "The Water Magician",
+        "Mizu Zokusei no Mahoutsukai",
+        "水属性の魔法使い"
+      ],
+      "meta": "Anime Series",
+      "year": 2025,
+      "studio": "Typhoon Graphics, Wonderland",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://mizuzokusei-anime.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "water-magician-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://mizuzokusei-anime.com/assets/images/kv-img-2.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://mizuzokusei-anime.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://mizuzokusei-anime.com/",
+          "fields": [
+            "series_identity",
+            "official_key_visual",
+            "description",
+            "studio"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/series/GG5H5XQG5/the-water-magician",
+          "fields": [
+            "episode_count",
+            "episode_list"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.primevideo.com/detail/0FLTMUB2BP382BSRJ6INPFSTAD?tr=in",
+          "fields": [
+            "episode_count",
+            "studio"
+          ]
+        }
+      ],
+      "description": "Reborn in a fantasy world, Ryo hopes for a quiet life mastering water magic, but a monster-filled wilderness and a fateful meeting draw him into a much larger adventure.",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Isekai"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://mizuzokusei-anime.com/assets/images/kv-img-2.jpg"
     }
   ]
 }
