@@ -15802,6 +15802,185 @@
       ],
       "posterUrl": "https://www.nhk-character.com/chara/iruma/wp/wp-content/themes/iruma2026/assets/img/top/fv/kv01-medium.webp?1.0.1=",
       "releaseStatus": "completed"
+    },
+    {
+      "id": "hell-mode-hardcore-gamer",
+      "title": "HELL MODE: The Hardcore Gamer Dominates in Another World with Garbage Balancing",
+      "kind": "anime",
+      "searchTerms": [
+        "Hell Mode",
+        "HELL MODE: The Hardcore Gamer Dominates in Another World with Garbage Balancing",
+        "Yarikomizuki no Gamer wa Hai Settei no Isekai de Musou Suru",
+        "Heru Modo"
+      ],
+      "meta": "Anime Series",
+      "year": 2026,
+      "studio": "Yokohama Animation Lab",
+      "episodes": 25,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party hosted promotional artwork; usage rights not verified",
+        "sourceUrl": "https://www.primevideo.com/detail/0L3DYXLPFNUDAGXNPYBAA7V8D4",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "hell-mode-hardcore-gamer-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/341750960/s718/season-1.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party hosted promotional artwork; usage rights not verified",
+            "sourceUrl": "https://www.primevideo.com/detail/0L3DYXLPFNUDAGXNPYBAA7V8D4",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "hell-mode-hardcore-gamer-season-2",
+          "title": "Season 2",
+          "episodeCount": 13,
+          "episodeStart": 13,
+          "posterUrl": "https://a.storyblok.com/f/178900/1428x2000/5cf00bddf0/hell-mode-season-2-rosenheim-arc-visual.jpg/m/filters%3Aquality%2895%29format%28webp%29",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party hosted promotional artwork; usage rights not verified",
+            "sourceUrl": "https://www.crunchyroll.com/es-es/news/latest/2026/8/12/hell-mode-2-anime-rosenheim-seiyuus",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.youtube.com/watch?v=vL0Ub-vdEeQ",
+          "fields": [
+            "season_2_episode_count",
+            "final_episode",
+            "studio",
+            "series_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.primevideo.com/detail/0L3DYXLPFNUDAGXNPYBAA7V8D4",
+          "fields": [
+            "season_1_episode_count"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://animecorner.me/db/anime/hell-mode-the-hardcore-gamer-dominates-in-another-world-with-garbage-balancing-season-ii",
+          "fields": [
+            "season_2_episode_count",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "A hardcore gamer is reborn as Allen in a fantasy world after choosing the punishing Hell Mode difficulty, and must master his Summoner abilities to survive.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://media.animationdigitalnetwork.com/images/show/d9b868d1-212c-4fdb-8171-49e3aa0c9924/portrait-with-logo",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "trapped-in-a-dating-sim",
+      "title": "Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs",
+      "kind": "anime",
+      "searchTerms": [
+        "Trapped in a Dating Sim",
+        "Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs",
+        "The World of Otome Games Is Tough for Mobs",
+        "Otomege Sekai wa Mob ni Kibishii Sekai desu"
+      ],
+      "meta": "Anime Series",
+      "year": 2022,
+      "studio": "ENGI",
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party hosted promotional artwork; usage rights not verified",
+        "sourceUrl": "https://www.crunchyroll.com/news/latest/2022/1/26/leons-on-the-attack-in-new-trapped-in-a-dating-sim-tv-anime-key-visual",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "trapped-in-a-dating-sim-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/k4K1joexJlP7vSWaEPxBnk76QhY.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party hosted promotional artwork; usage rights not verified",
+            "sourceUrl": "https://www.crunchyroll.com/news/latest/2022/1/26/leons-on-the-attack-in-new-trapped-in-a-dating-sim-tv-anime-key-visual",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "trapped-in-a-dating-sim-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 13,
+          "posterUrl": "https://a.storyblok.com/f/178900/1200x1697/383b642e65/trapped-in-a-dating-sim-the-world-of-otome-games-is-tough-for-mobs-season-2-key-visual.jpg/m/filters%3Aquality%2895%29format%28webp%29",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party hosted promotional artwork; usage rights not verified",
+            "sourceUrl": "https://www.crunchyroll.com/news/latest/2026/4/22/trapped-in-a-dating-sim-the-world-of-otome-games-is-tough-for-mobs-season-2-anime-july-2026-release-date-trailer-key-visual",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/series/G0XHWM0D3/trapped-in-a-dating-sim-the-world-of-otome-games-is-tough-for-mobs",
+          "fields": [
+            "series_identity",
+            "season_1_episode_count",
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.thetvdb.com/series/trapped-in-a-dating-sim-the-world-of-otome-games-is-tough-for-mobs",
+          "fields": [
+            "season_episode_counts",
+            "release_status",
+            "studio"
+          ]
+        }
+      ],
+      "description": "Office worker Leon is reincarnated into an otome game world where women hold power, and uses his knowledge of the game to challenge its unfair social order.",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/k4K1joexJlP7vSWaEPxBnk76QhY.jpg",
+      "releaseStatus": "completed"
     }
   ]
 }
