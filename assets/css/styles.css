@@ -530,3 +530,28 @@
 .poster-fallback-title{display:-webkit-box;max-width:100%;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:3;font:700 10px/1.4 Manrope,sans-serif;overflow-wrap:anywhere}
 .poster-fallback-note{color:#a69abf;font-size:8px;letter-spacing:.04em}
 .poster-failed img,.detail-poster.poster-failed img{display:none}
+
+
+/* Attack on Titan detail-page pilot: scoped so the rest of the catalogue is unchanged. */
+#detail-content.aot-pilot { --aot-panel: rgba(18, 22, 39, .92); }
+#detail-content.aot-pilot .detail-hero { align-items: stretch; gap: 2rem; padding: clamp(1rem, 2.5vw, 2rem); border: 1px solid rgba(157, 112, 255, .22); border-radius: 24px; background: radial-gradient(circle at 80% 0%, rgba(115, 65, 190, .2), transparent 38%), linear-gradient(135deg, rgba(20, 25, 44, .98), rgba(11, 14, 27, .98)); }
+#detail-content.aot-pilot .detail-poster { width: min(31%, 285px); min-width: 190px; border-radius: 16px; overflow: hidden; box-shadow: 0 18px 55px rgba(0,0,0,.35); }
+#detail-content.aot-pilot .detail-copy { justify-content: center; }
+#detail-content.aot-pilot .detail-copy h2 { font-size: clamp(2rem, 4vw, 3.35rem); letter-spacing: -.04em; }
+#detail-content.aot-pilot .detail-copy > p { max-width: 68ch; line-height: 1.75; }
+#detail-content.aot-pilot .detail-section, #detail-content.aot-pilot .detail-tabs { border-radius: 18px; }
+#detail-content.aot-pilot .season-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+#detail-content.aot-pilot .season-card { padding: 1rem; border: 1px solid rgba(145, 155, 190, .16); border-radius: 16px; background: var(--aot-panel); }
+#detail-content.aot-pilot .season-card-copy { min-width: 0; }
+#detail-content.aot-pilot .pilot-season-rating, #detail-content.aot-pilot .aot-rating-panel label { display: flex; align-items: center; justify-content: space-between; gap: .75rem; margin: .75rem 0; color: var(--muted, #aeb5ca); font-size: .82rem; }
+#detail-content.aot-pilot .pilot-season-rating select, #detail-content.aot-pilot .aot-rating-panel select { min-width: 112px; padding: .55rem .7rem; border: 1px solid rgba(166, 125, 255, .35); border-radius: 10px; color: inherit; background: #11172a; }
+#detail-content.aot-pilot .aot-rating-panel { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin: 1rem 0; padding: 1.25rem 1.5rem; border: 1px solid rgba(166, 125, 255, .28); border-radius: 18px; background: linear-gradient(110deg, rgba(88, 49, 150, .2), rgba(19, 25, 44, .95)); }
+#detail-content.aot-pilot .aot-rating-panel h3 { margin: .35rem 0; }
+#detail-content.aot-pilot .aot-rating-panel p { margin: 0; color: var(--muted, #aeb5ca); font-size: .88rem; }
+@media (max-width: 720px) {
+  #detail-content.aot-pilot .detail-hero { flex-direction: column; gap: 1.25rem; }
+  #detail-content.aot-pilot .detail-poster { width: 100%; max-width: 260px; min-width: 0; }
+  #detail-content.aot-pilot .season-cards { grid-template-columns: 1fr; }
+  #detail-content.aot-pilot .aot-rating-panel { align-items: stretch; flex-direction: column; }
+  #detail-content.aot-pilot .aot-rating-panel label { justify-content: flex-start; }
+}
