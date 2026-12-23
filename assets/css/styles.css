@@ -766,3 +766,40 @@ button, input, select, textarea { max-width: 100%; }
   .nav-link, .episode-number, .secondary-button, .primary-button { -webkit-tap-highlight-color: transparent; }
   .nav-link, .episode-number, .secondary-button { touch-action: manipulation; }
 }
+
+
+/* AOT tablet pilot refinement: restore a balanced two-column overview and season grid. */
+@media (min-width: 721px) and (max-width: 1000px) {
+  #detail-content.aot-pilot .detail-hero {
+    display: grid;
+    grid-template-columns: minmax(190px, 30%) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(1.25rem, 3vw, 2rem);
+    padding: clamp(1rem, 2.5vw, 1.75rem);
+  }
+  #detail-content.aot-pilot .detail-poster {
+    width: 100%;
+    max-width: 260px;
+    min-width: 0;
+    aspect-ratio: 2 / 3;
+    justify-self: center;
+  }
+  #detail-content.aot-pilot .detail-poster img { width: 100%; height: 100%; object-fit: cover; }
+  #detail-content.aot-pilot .detail-copy { min-width: 0; width: 100%; }
+  #detail-content.aot-pilot .detail-copy h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); }
+  #detail-content.aot-pilot .season-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #detail-content.aot-pilot .season-card {
+    display: grid;
+    grid-template-columns: minmax(76px, 34%) minmax(0, 1fr);
+    align-items: start;
+    gap: .8rem;
+    padding: .85rem;
+  }
+  #detail-content.aot-pilot .season-poster { width: 100%; min-width: 0; height: 138px; }
+  #detail-content.aot-pilot .season-card-copy { min-width: 0; }
+  #detail-content.aot-pilot .pilot-season-rating { align-items: stretch; flex-direction: column; gap: .4rem; }
+  #detail-content.aot-pilot .pilot-season-rating select { width: 100%; min-width: 0; min-height: 42px; }
+}
+@media (min-width: 1001px) {
+  #detail-content.aot-pilot .detail-hero { display: grid; grid-template-columns: minmax(210px, 285px) minmax(0, 1fr); }
+}
