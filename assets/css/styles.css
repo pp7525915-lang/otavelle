@@ -707,3 +707,62 @@ button, input, select, textarea { max-width: 100%; }
   .main-content { max-width: 1600px; }
   .title-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
+
+
+/* Responsive refinements v2 — tighten navigation and layout across device classes. */
+
+/* Tablet navigation must remain usable when the brand and seven destinations compete for width. */
+@media (min-width: 721px) and (max-width: 1100px) {
+  .sidebar { gap: clamp(8px, 1.5vw, 16px); }
+  .brand { gap: 7px; }
+  .brand-copy strong { font-size: clamp(12px, 1.35vw, 15px); }
+  .main-nav { scrollbar-width: none; overscroll-behavior-x: contain; }
+  .main-nav::-webkit-scrollbar { display: none; }
+  .nav-link { padding-inline: clamp(7px, 1vw, 10px); }
+  .main-content { min-width: 0; }
+  .topbar { min-width: 0; }
+  .topbar h1 { min-width: 0; overflow-wrap: anywhere; }
+}
+
+/* Compact phones: preserve all seven destinations without tiny, clipped labels. */
+@media (max-width: 420px) {
+  .main-nav { grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 1px; }
+  .nav-link {
+    min-height: 50px;
+    padding: 5px 1px;
+    font-size: clamp(7px, 2.05vw, 8.5px);
+    letter-spacing: -.02em;
+    overflow-wrap: anywhere;
+  }
+  .nav-link span { font-size: 15px; }
+  .main-content { padding-left: 10px; padding-right: 10px; }
+  .topbar { align-items: flex-start; }
+  .topbar-actions { flex-shrink: 0; }
+  .profile-chip { padding: 7px 9px; }
+}
+
+/* Landscape phones have more horizontal room but little vertical room. */
+@media (max-width: 900px) and (orientation: landscape) {
+  .main-content { padding-top: 14px; }
+  .topbar { margin-bottom: 14px; }
+  .hero { min-height: 220px; }
+  .sidebar { -webkit-backdrop-filter: blur(18px); }
+}
+
+/* Desktop: keep the sidebar stable and avoid stretched content on ultrawide displays. */
+@media (min-width: 1101px) {
+  .app-shell { grid-template-columns: clamp(220px, 17vw, 260px) minmax(0, 1fr); }
+  .sidebar { height: 100dvh; overflow-y: auto; }
+  .main-content { min-width: 0; }
+}
+@media (min-width: 1800px) {
+  .main-content { max-width: 1680px; }
+  .title-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+
+/* Touch devices should not rely on hover to reveal essential affordances. */
+@media (hover: none) and (pointer: coarse) {
+  .title-card:hover, .genre-card:hover { transform: none; }
+  .nav-link, .episode-number, .secondary-button, .primary-button { -webkit-tap-highlight-color: transparent; }
+  .nav-link, .episode-number, .secondary-button { touch-action: manipulation; }
+}
