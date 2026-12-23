@@ -532,32 +532,32 @@
 .poster-failed img,.detail-poster.poster-failed img{display:none}
 
 
-/* Attack on Titan detail-page pilot: scoped so the rest of the catalogue is unchanged. */
-#detail-content.aot-pilot { --aot-panel: rgba(18, 22, 39, .92); }
-#detail-content.aot-pilot .detail-hero { align-items: stretch; gap: 2rem; padding: clamp(1rem, 2.5vw, 2rem); border: 1px solid rgba(157, 112, 255, .22); border-radius: 24px; background: radial-gradient(circle at 80% 0%, rgba(115, 65, 190, .2), transparent 38%), linear-gradient(135deg, rgba(20, 25, 44, .98), rgba(11, 14, 27, .98)); }
-#detail-content.aot-pilot .detail-poster { width: min(31%, 285px); min-width: 190px; border-radius: 16px; overflow: hidden; box-shadow: 0 18px 55px rgba(0,0,0,.35); }
-#detail-content.aot-pilot .detail-copy { justify-content: center; }
-#detail-content.aot-pilot .detail-copy h2 { font-size: clamp(2rem, 4vw, 3.35rem); letter-spacing: -.04em; }
-#detail-content.aot-pilot .detail-copy > p { max-width: 68ch; line-height: 1.75; }
-#detail-content.aot-pilot .detail-section, #detail-content.aot-pilot .detail-tabs { border-radius: 18px; }
-#detail-content.aot-pilot .season-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
-#detail-content.aot-pilot .season-card { padding: 1rem; border: 1px solid rgba(145, 155, 190, .16); border-radius: 16px; background: var(--aot-panel); }
-#detail-content.aot-pilot .season-card-copy { min-width: 0; }
-#detail-content.aot-pilot .pilot-season-rating, #detail-content.aot-pilot .aot-rating-panel label { display: flex; align-items: center; justify-content: space-between; gap: .75rem; margin: .75rem 0; color: var(--muted, #aeb5ca); font-size: .82rem; }
-#detail-content.aot-pilot .pilot-season-rating select, #detail-content.aot-pilot .aot-rating-panel select { min-width: 112px; padding: .55rem .7rem; border: 1px solid rgba(166, 125, 255, .35); border-radius: 10px; color: inherit; background: #11172a; }
-#detail-content.aot-pilot .aot-rating-panel { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin: 1rem 0; padding: 1.25rem 1.5rem; border: 1px solid rgba(166, 125, 255, .28); border-radius: 18px; background: linear-gradient(110deg, rgba(88, 49, 150, .2), rgba(19, 25, 44, .95)); }
-#detail-content.aot-pilot .aot-rating-panel h3 { margin: .35rem 0; }
-#detail-content.aot-pilot .aot-rating-panel p { margin: 0; color: var(--muted, #aeb5ca); font-size: .88rem; }
+/* Shared anime detail-page design: consistent across every anime. */
+#detail-content.anime-detail-standard { --aot-panel: rgba(18, 22, 39, .92); }
+#detail-content.anime-detail-standard .detail-hero { align-items: stretch; gap: 2rem; padding: clamp(1rem, 2.5vw, 2rem); border: 1px solid rgba(157, 112, 255, .22); border-radius: 24px; background: radial-gradient(circle at 80% 0%, rgba(115, 65, 190, .2), transparent 38%), linear-gradient(135deg, rgba(20, 25, 44, .98), rgba(11, 14, 27, .98)); }
+#detail-content.anime-detail-standard .detail-poster { width: min(31%, 285px); min-width: 190px; border-radius: 16px; overflow: hidden; box-shadow: 0 18px 55px rgba(0,0,0,.35); }
+#detail-content.anime-detail-standard .detail-copy { justify-content: center; }
+#detail-content.anime-detail-standard .detail-copy h2 { font-size: clamp(2rem, 4vw, 3.35rem); letter-spacing: -.04em; }
+#detail-content.anime-detail-standard .detail-copy > p { max-width: 68ch; line-height: 1.75; }
+#detail-content.anime-detail-standard .detail-section, #detail-content.anime-detail-standard .detail-tabs { border-radius: 18px; }
+#detail-content.anime-detail-standard .season-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+#detail-content.anime-detail-standard .season-card { padding: 1rem; border: 1px solid rgba(145, 155, 190, .16); border-radius: 16px; background: var(--aot-panel); }
+#detail-content.anime-detail-standard .season-card-copy { min-width: 0; }
+#detail-content.anime-detail-standard .season-rating-control, #detail-content.anime-detail-standard .anime-rating-panel label { display: flex; align-items: center; justify-content: space-between; gap: .75rem; margin: .75rem 0; color: var(--muted, #aeb5ca); font-size: .82rem; }
+#detail-content.anime-detail-standard .season-rating-control select, #detail-content.anime-detail-standard .anime-rating-panel select { min-width: 112px; padding: .55rem .7rem; border: 1px solid rgba(166, 125, 255, .35); border-radius: 10px; color: inherit; background: #11172a; }
+#detail-content.anime-detail-standard .anime-rating-panel { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin: 1rem 0; padding: 1.25rem 1.5rem; border: 1px solid rgba(166, 125, 255, .28); border-radius: 18px; background: linear-gradient(110deg, rgba(88, 49, 150, .2), rgba(19, 25, 44, .95)); }
+#detail-content.anime-detail-standard .anime-rating-panel h3 { margin: .35rem 0; }
+#detail-content.anime-detail-standard .anime-rating-panel p { margin: 0; color: var(--muted, #aeb5ca); font-size: .88rem; }
 @media (max-width: 720px) {
-  #detail-content.aot-pilot .detail-hero { flex-direction: column; gap: 1.25rem; }
-  #detail-content.aot-pilot .detail-poster { width: 100%; max-width: 260px; min-width: 0; }
-  #detail-content.aot-pilot .season-cards { grid-template-columns: 1fr; }
-  #detail-content.aot-pilot .aot-rating-panel { align-items: stretch; flex-direction: column; }
-  #detail-content.aot-pilot .aot-rating-panel label { justify-content: flex-start; }
+  #detail-content.anime-detail-standard .detail-hero { flex-direction: column; gap: 1.25rem; }
+  #detail-content.anime-detail-standard .detail-poster { width: 100%; max-width: 260px; min-width: 0; }
+  #detail-content.anime-detail-standard .season-cards { grid-template-columns: 1fr; }
+  #detail-content.anime-detail-standard .anime-rating-panel { align-items: stretch; flex-direction: column; }
+  #detail-content.anime-detail-standard .anime-rating-panel label { justify-content: flex-start; }
 }
 
 
-/* Attack on Titan pilot responsive refinement: avoid the narrow desktop sidebar on tablets/phones. */
+/* Shared anime detail responsive refinement: avoid the narrow desktop sidebar on tablets/phones. */
 @media (max-width: 1000px) {
   .app-shell { display: block; }
   .sidebar { height: auto; position: sticky; z-index: 5; top: 0; padding: 10px 13px 9px; border-right: 0; border-bottom: 1px solid var(--line); backdrop-filter: blur(18px); }
@@ -572,30 +572,30 @@
   .main-content { padding: 19px 14px 20px; }
 }
 @media (max-width: 1000px) {
-  #detail-content.aot-pilot .detail-hero { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.1rem; padding: 1rem; }
-  #detail-content.aot-pilot .detail-poster { width: min(100%, 220px); min-width: 0; min-height: 0; aspect-ratio: 2 / 3; justify-self: center; }
-  #detail-content.aot-pilot .detail-poster img { width: 100%; height: 100%; object-fit: cover; }
-  #detail-content.aot-pilot .detail-copy { min-width: 0; width: 100%; }
-  #detail-content.aot-pilot .detail-copy h2 { font-size: clamp(1.8rem, 7vw, 2.6rem); overflow-wrap: anywhere; }
-  #detail-content.aot-pilot .season-cards { grid-template-columns: minmax(0, 1fr); }
-  #detail-content.aot-pilot .season-card { display: grid; grid-template-columns: 100px minmax(0, 1fr); gap: .9rem; align-items: start; }
-  #detail-content.aot-pilot .season-poster { width: 100%; min-width: 0; height: 145px; min-height: 0; }
-  #detail-content.aot-pilot .season-card-copy { min-width: 0; }
-  #detail-content.aot-pilot .pilot-season-rating { align-items: flex-start; flex-direction: column; gap: .4rem; }
-  #detail-content.aot-pilot .pilot-season-rating select { width: 100%; min-width: 0; min-height: 44px; }
-  #detail-content.aot-pilot .mark-up-to-form { grid-template-columns: minmax(0, 1fr); }
-  #detail-content.aot-pilot .mark-up-to-form > div { grid-column: auto; }
-  #detail-content.aot-pilot .mark-up-to-form label, #detail-content.aot-pilot .mark-up-to-form input, #detail-content.aot-pilot .mark-up-to-form select { width: 100%; min-width: 0; }
-  #detail-content.aot-pilot .mark-up-to-form input, #detail-content.aot-pilot .mark-up-to-form select { min-height: 44px; font-size: 16px; }
-  #detail-content.aot-pilot .mark-up-to-form .primary-button { grid-column: auto; width: 100%; white-space: normal; }
-  #detail-content.aot-pilot .aot-rating-panel { align-items: stretch; flex-direction: column; padding: 1rem; }
-  #detail-content.aot-pilot .aot-rating-panel label { align-items: flex-start; flex-direction: column; }
-  #detail-content.aot-pilot .aot-rating-panel select { width: 100%; min-height: 44px; }
+  #detail-content.anime-detail-standard .detail-hero { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.1rem; padding: 1rem; }
+  #detail-content.anime-detail-standard .detail-poster { width: min(100%, 220px); min-width: 0; min-height: 0; aspect-ratio: 2 / 3; justify-self: center; }
+  #detail-content.anime-detail-standard .detail-poster img { width: 100%; height: 100%; object-fit: cover; }
+  #detail-content.anime-detail-standard .detail-copy { min-width: 0; width: 100%; }
+  #detail-content.anime-detail-standard .detail-copy h2 { font-size: clamp(1.8rem, 7vw, 2.6rem); overflow-wrap: anywhere; }
+  #detail-content.anime-detail-standard .season-cards { grid-template-columns: minmax(0, 1fr); }
+  #detail-content.anime-detail-standard .season-card { display: grid; grid-template-columns: 100px minmax(0, 1fr); gap: .9rem; align-items: start; }
+  #detail-content.anime-detail-standard .season-poster { width: 100%; min-width: 0; height: 145px; min-height: 0; }
+  #detail-content.anime-detail-standard .season-card-copy { min-width: 0; }
+  #detail-content.anime-detail-standard .season-rating-control { align-items: flex-start; flex-direction: column; gap: .4rem; }
+  #detail-content.anime-detail-standard .season-rating-control select { width: 100%; min-width: 0; min-height: 44px; }
+  #detail-content.anime-detail-standard .mark-up-to-form { grid-template-columns: minmax(0, 1fr); }
+  #detail-content.anime-detail-standard .mark-up-to-form > div { grid-column: auto; }
+  #detail-content.anime-detail-standard .mark-up-to-form label, #detail-content.anime-detail-standard .mark-up-to-form input, #detail-content.anime-detail-standard .mark-up-to-form select { width: 100%; min-width: 0; }
+  #detail-content.anime-detail-standard .mark-up-to-form input, #detail-content.anime-detail-standard .mark-up-to-form select { min-height: 44px; font-size: 16px; }
+  #detail-content.anime-detail-standard .mark-up-to-form .primary-button { grid-column: auto; width: 100%; white-space: normal; }
+  #detail-content.anime-detail-standard .anime-rating-panel { align-items: stretch; flex-direction: column; padding: 1rem; }
+  #detail-content.anime-detail-standard .anime-rating-panel label { align-items: flex-start; flex-direction: column; }
+  #detail-content.anime-detail-standard .anime-rating-panel select { width: 100%; min-height: 44px; }
 }
 @media (max-width: 420px) {
-  #detail-content.aot-pilot .season-card { grid-template-columns: 82px minmax(0, 1fr); gap: .65rem; padding: .75rem; }
-  #detail-content.aot-pilot .season-poster { height: 124px; }
-  #detail-content.aot-pilot .season-card-copy h4 { font-size: .95rem; }
+  #detail-content.anime-detail-standard .season-card { grid-template-columns: 82px minmax(0, 1fr); gap: .65rem; padding: .75rem; }
+  #detail-content.anime-detail-standard .season-poster { height: 124px; }
+  #detail-content.anime-detail-standard .season-card-copy h4 { font-size: .95rem; }
 }
 
 
@@ -768,38 +768,38 @@ button, input, select, textarea { max-width: 100%; }
 }
 
 
-/* AOT tablet pilot refinement: restore a balanced two-column overview and season grid. */
+/* Shared anime tablet refinement: balanced two-column overview and season grid. */
 @media (min-width: 721px) and (max-width: 1000px) {
-  #detail-content.aot-pilot .detail-hero {
+  #detail-content.anime-detail-standard .detail-hero {
     display: grid;
     grid-template-columns: minmax(190px, 30%) minmax(0, 1fr);
     align-items: center;
     gap: clamp(1.25rem, 3vw, 2rem);
     padding: clamp(1rem, 2.5vw, 1.75rem);
   }
-  #detail-content.aot-pilot .detail-poster {
+  #detail-content.anime-detail-standard .detail-poster {
     width: 100%;
     max-width: 260px;
     min-width: 0;
     aspect-ratio: 2 / 3;
     justify-self: center;
   }
-  #detail-content.aot-pilot .detail-poster img { width: 100%; height: 100%; object-fit: cover; }
-  #detail-content.aot-pilot .detail-copy { min-width: 0; width: 100%; }
-  #detail-content.aot-pilot .detail-copy h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); }
-  #detail-content.aot-pilot .season-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  #detail-content.aot-pilot .season-card {
+  #detail-content.anime-detail-standard .detail-poster img { width: 100%; height: 100%; object-fit: cover; }
+  #detail-content.anime-detail-standard .detail-copy { min-width: 0; width: 100%; }
+  #detail-content.anime-detail-standard .detail-copy h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); }
+  #detail-content.anime-detail-standard .season-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #detail-content.anime-detail-standard .season-card {
     display: grid;
     grid-template-columns: minmax(76px, 34%) minmax(0, 1fr);
     align-items: start;
     gap: .8rem;
     padding: .85rem;
   }
-  #detail-content.aot-pilot .season-poster { width: 100%; min-width: 0; height: 138px; }
-  #detail-content.aot-pilot .season-card-copy { min-width: 0; }
-  #detail-content.aot-pilot .pilot-season-rating { align-items: stretch; flex-direction: column; gap: .4rem; }
-  #detail-content.aot-pilot .pilot-season-rating select { width: 100%; min-width: 0; min-height: 42px; }
+  #detail-content.anime-detail-standard .season-poster { width: 100%; min-width: 0; height: 138px; }
+  #detail-content.anime-detail-standard .season-card-copy { min-width: 0; }
+  #detail-content.anime-detail-standard .season-rating-control { align-items: stretch; flex-direction: column; gap: .4rem; }
+  #detail-content.anime-detail-standard .season-rating-control select { width: 100%; min-width: 0; min-height: 42px; }
 }
 @media (min-width: 1001px) {
-  #detail-content.aot-pilot .detail-hero { display: grid; grid-template-columns: minmax(210px, 285px) minmax(0, 1fr); }
+  #detail-content.anime-detail-standard .detail-hero { display: grid; grid-template-columns: minmax(210px, 285px) minmax(0, 1fr); }
 }
