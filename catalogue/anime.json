@@ -17584,6 +17584,555 @@
       ],
       "releaseStatus": "completed",
       "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx177385-TBpvkGdF28R7.png"
+    },
+    {
+      "id": "pluto",
+      "title": "PLUTO",
+      "kind": "anime",
+      "searchTerms": [
+        "PLUTO",
+        "Pluto",
+        "プルートゥ"
+      ],
+      "meta": "Anime Series",
+      "year": 2023,
+      "studio": "Studio M2",
+      "episodes": 8,
+      "emoji": "✦",
+      "tone": "red",
+      "essential": false,
+      "artwork": {
+        "url": "https://pluto-anime.com/assets/images/top/mv02_tablet.webp",
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://pluto-anime.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "pluto-season-1",
+          "title": "Season 1",
+          "episodeCount": 8,
+          "episodeStart": 1,
+          "posterUrl": "https://pluto-anime.com/assets/images/top/mv02_tablet.webp",
+          "artwork": {
+            "url": "https://pluto-anime.com/assets/images/top/mv02_tablet.webp",
+            "status": "official_site_image_link",
+            "sourceUrl": "https://pluto-anime.com/"
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://pluto-anime.com/",
+          "fields": [
+            "series_identity",
+            "official_visual"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/99088/",
+          "fields": [
+            "episode_count",
+            "studio",
+            "format",
+            "description"
+          ]
+        }
+      ],
+      "description": "In a world where humans and advanced robots coexist, Europol detective Gesicht investigates a series of murders targeting the world's most powerful robots.",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://pluto-anime.com/assets/images/top/mv02_tablet.webp"
+    },
+    {
+      "id": "ranking-of-kings",
+      "title": "Ranking of Kings",
+      "kind": "anime",
+      "searchTerms": [
+        "Ranking of Kings",
+        "Ousama Ranking",
+        "王様ランキング"
+      ],
+      "meta": "Anime Series",
+      "year": 2021,
+      "studio": "WIT STUDIO",
+      "episodes": 33,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": false,
+      "artwork": {
+        "url": "https://images.animageplus.jp/articles/43000/43092/wysiwyg/8c658975d7e33275a1a8fc81893595ad.jpg",
+        "status": "third_party_press_image_reference",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://animageplus.jp/articles/detail/43092/2/1/1",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "ranking-of-kings-season-1",
+          "title": "Season 1",
+          "episodeCount": 23,
+          "episodeStart": 1,
+          "posterUrl": "https://images.animageplus.jp/articles/43000/43092/wysiwyg/8c658975d7e33275a1a8fc81893595ad.jpg",
+          "artwork": {
+            "url": "https://images.animageplus.jp/articles/43000/43092/wysiwyg/8c658975d7e33275a1a8fc81893595ad.jpg",
+            "status": "third_party_press_image_reference",
+            "sourceUrl": "https://animageplus.jp/articles/detail/43092/2/1/1"
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "ranking-of-kings-treasure-chest",
+          "title": "Season 2 — The Treasure Chest of Courage",
+          "episodeCount": 10,
+          "episodeStart": 24,
+          "posterUrl": "https://images.animageplus.jp/articles/43000/43092/wysiwyg/8c658975d7e33275a1a8fc81893595ad.jpg",
+          "artwork": {
+            "url": "https://images.animageplus.jp/articles/43000/43092/wysiwyg/8c658975d7e33275a1a8fc81893595ad.jpg",
+            "status": "third_party_press_image_reference",
+            "sourceUrl": "https://animageplus.jp/articles/detail/43092/2/1/1"
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://osama-ranking-treasurechest.com/",
+          "fields": [
+            "companion_series_identity"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://en.wikipedia.org/wiki/Ranking_of_Kings",
+          "fields": [
+            "main_series_episode_count",
+            "companion_series_episode_count"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.primevideo.com/detail/0FIMBJ8E9X5XHCEWVQNXIOQGGL",
+          "fields": [
+            "companion_series_episode_count"
+          ]
+        },
+        {
+          "type": "press",
+          "url": "https://animageplus.jp/articles/detail/43092/2/1/1",
+          "fields": [
+            "promotional_visual"
+          ]
+        }
+      ],
+      "description": "Bojji, a young prince underestimated because he cannot hear or speak, sets out to prove that courage and kindness can be stronger than brute force. The companion series The Treasure Chest of Courage is grouped here as a second tracked part.",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Drama"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://images.animageplus.jp/articles/43000/43092/wysiwyg/8c658975d7e33275a1a8fc81893595ad.jpg"
+    },
+    {
+      "id": "moriarty-the-patriot",
+      "title": "Moriarty the Patriot",
+      "kind": "anime",
+      "searchTerms": [
+        "Moriarty the Patriot",
+        "Yuukoku no Moriarty",
+        "憂国のモリアーティ"
+      ],
+      "meta": "Anime Series",
+      "year": 2020,
+      "studio": "Production I.G",
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "red",
+      "essential": false,
+      "artwork": {
+        "url": "https://media.kg-portal.ru/anime/y/yuukokunomoriarty/posters/yuukokunomoriarty_1.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://kg-portal.ru/anime/yuukokunomoriarty/posters/1/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "moriarty-season-1-part-1",
+          "title": "Season 1 — Part 1",
+          "episodeCount": 11,
+          "episodeStart": 1,
+          "posterUrl": "https://media.kg-portal.ru/anime/y/yuukokunomoriarty/posters/yuukokunomoriarty_1.jpg",
+          "artwork": {
+            "url": "https://media.kg-portal.ru/anime/y/yuukokunomoriarty/posters/yuukokunomoriarty_1.jpg",
+            "status": "third_party_catalogue_image",
+            "sourceUrl": "https://kg-portal.ru/anime/yuukokunomoriarty/posters/1/"
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "moriarty-season-1-part-2",
+          "title": "Season 1 — Part 2",
+          "episodeCount": 13,
+          "episodeStart": 12,
+          "posterUrl": "https://media.kg-portal.ru/anime/y/yuukokunomoriarty/posters/yuukokunomoriarty_1.jpg",
+          "artwork": {
+            "url": "https://media.kg-portal.ru/anime/y/yuukokunomoriarty/posters/yuukokunomoriarty_1.jpg",
+            "status": "third_party_catalogue_image",
+            "sourceUrl": "https://kg-portal.ru/anime/yuukokunomoriarty/posters/1/"
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "moriarty-the-patriot-ovas",
+          "title": "OVA Specials",
+          "episodeCount": 2,
+          "episodeStart": 25,
+          "posterUrl": "https://media.kg-portal.ru/anime/y/yuukokunomoriarty/posters/yuukokunomoriarty_1.jpg",
+          "artwork": {
+            "url": "https://media.kg-portal.ru/anime/y/yuukokunomoriarty/posters/yuukokunomoriarty_1.jpg",
+            "status": "third_party_catalogue_image",
+            "sourceUrl": "https://kg-portal.ru/anime/yuukokunomoriarty/posters/1/"
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.moriarty-anime.com/",
+          "fields": [
+            "series_identity",
+            "studio",
+            "official_site"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.moriarty-anime.com/special/visual-archive",
+          "fields": [
+            "official_visual_archive"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://en.wikipedia.org/wiki/Moriarty_the_Patriot",
+          "fields": [
+            "episode_count",
+            "ova_count"
+          ]
+        },
+        {
+          "type": "press",
+          "url": "https://www.crunchyroll.com/news/latest/2020/10/9/moriarty-the-patriot-tv-anime-to-return-for-its-2nd-cour-in-april-2021",
+          "fields": [
+            "24_episode_broadcast"
+          ]
+        }
+      ],
+      "description": "In Victorian England, the brilliant William James Moriarty uses his intellect to challenge a corrupt class system, drawing the attention of Sherlock Holmes.",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Thriller"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://media.kg-portal.ru/anime/y/yuukokunomoriarty/posters/yuukokunomoriarty_1.jpg"
+    },
+    {
+      "id": "baccano",
+      "title": "Baccano!",
+      "kind": "anime",
+      "searchTerms": [
+        "Baccano!",
+        "バッカーノ！"
+      ],
+      "meta": "Anime Series",
+      "year": 2007,
+      "studio": "Brain's Base",
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": false,
+      "artwork": {
+        "url": "https://www.aniplex.co.jp/SYS/CONTENTS/keyvisual_baccano/w700",
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.aniplex.co.jp/lineup/baccano/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "baccano-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://www.aniplex.co.jp/SYS/CONTENTS/keyvisual_baccano/w700",
+          "artwork": {
+            "url": "https://www.aniplex.co.jp/SYS/CONTENTS/keyvisual_baccano/w700",
+            "status": "official_site_image_link",
+            "sourceUrl": "https://www.aniplex.co.jp/lineup/baccano/"
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "baccano-ova-episodes",
+          "title": "OVA Episodes 14–16",
+          "episodeCount": 3,
+          "episodeStart": 14,
+          "posterUrl": "https://www.aniplex.co.jp/SYS/CONTENTS/keyvisual_baccano/w700",
+          "artwork": {
+            "url": "https://www.aniplex.co.jp/SYS/CONTENTS/keyvisual_baccano/w700",
+            "status": "official_site_image_link",
+            "sourceUrl": "https://www.aniplex.co.jp/lineup/baccano/"
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.aniplex.co.jp/lineup/baccano/",
+          "fields": [
+            "series_identity",
+            "official_visual"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://en.wikipedia.org/wiki/Baccano%21",
+          "fields": [
+            "13_broadcast_episodes",
+            "three_direct_to_dvd_episodes"
+          ]
+        }
+      ],
+      "description": "A chaotic, non-linear crime story follows gangsters, thieves and immortals whose lives collide aboard the transcontinental train Flying Pussyfoot during Prohibition-era America.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Mystery",
+        "Supernatural"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://www.aniplex.co.jp/SYS/CONTENTS/keyvisual_baccano/w700"
+    },
+    {
+      "id": "wrong-way-healing-magic",
+      "title": "The Wrong Way to Use Healing Magic",
+      "kind": "anime",
+      "searchTerms": [
+        "The Wrong Way to Use Healing Magic",
+        "Chiyu Mahou no Machigatta Tsukaikata",
+        "治癒魔法の間違った使い方"
+      ],
+      "meta": "Anime Series",
+      "year": 2024,
+      "studio": "Studio Add × Shin-Ei Animation",
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "green",
+      "essential": false,
+      "artwork": {
+        "url": "https://m.media-amazon.com/images/M/MV5BYTMxNDZkYjgtYjI0Ny00NTI4LWFiMDgtYmQyZDdiMzU0NTQzXkEyXkFqcGc%40._V1_.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.imdb.com/title/tt15237152/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "wrong-way-healing-magic-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://m.media-amazon.com/images/M/MV5BYTMxNDZkYjgtYjI0Ny00NTI4LWFiMDgtYmQyZDdiMzU0NTQzXkEyXkFqcGc%40._V1_.jpg",
+          "artwork": {
+            "url": "https://m.media-amazon.com/images/M/MV5BYTMxNDZkYjgtYjI0Ny00NTI4LWFiMDgtYmQyZDdiMzU0NTQzXkEyXkFqcGc%40._V1_.jpg",
+            "status": "third_party_catalogue_image",
+            "sourceUrl": "https://www.imdb.com/title/tt15237152/"
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "wrong-way-healing-magic-season-2",
+          "title": "Season 2 — Upcoming",
+          "episodeCount": null,
+          "episodeStart": 14,
+          "posterUrl": "https://m.media-amazon.com/images/M/MV5BYTMxNDZkYjgtYjI0Ny00NTI4LWFiMDgtYmQyZDdiMzU0NTQzXkEyXkFqcGc%40._V1_.jpg",
+          "artwork": {
+            "url": "https://m.media-amazon.com/images/M/MV5BYTMxNDZkYjgtYjI0Ny00NTI4LWFiMDgtYmQyZDdiMzU0NTQzXkEyXkFqcGc%40._V1_.jpg",
+            "status": "third_party_catalogue_image",
+            "sourceUrl": "https://www.imdb.com/title/tt15237152/"
+          },
+          "releaseStatus": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://chiyumahou-anime.com/",
+          "fields": [
+            "season_2_confirmation",
+            "official_site"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://season1.chiyumahou-anime.com/",
+          "fields": [
+            "season_1_story",
+            "studio"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.imdb.com/title/tt15237152/",
+          "fields": [
+            "season_1_episode_count",
+            "poster"
+          ]
+        },
+        {
+          "type": "press",
+          "url": "https://www.crunchyroll.com/news/latest/2026/12/17/the-wrong-way-to-use-healing-magic-season-2-anime-july-2027-release-date-teaser-trailer-visual",
+          "fields": [
+            "season_2_release_window"
+          ]
+        }
+      ],
+      "description": "Ordinary student Usato is accidentally summoned to another world and discovers an aptitude for healing magic, only to be pushed into brutal training by the rescue-team captain Rose.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Comedy"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BYTMxNDZkYjgtYjI0Ny00NTI4LWFiMDgtYmQyZDdiMzU0NTQzXkEyXkFqcGc%40._V1_.jpg"
+    },
+    {
+      "id": "case-study-of-vanitas",
+      "title": "The Case Study of Vanitas",
+      "kind": "anime",
+      "searchTerms": [
+        "The Case Study of Vanitas",
+        "Vanitas no Carte",
+        "Vanitas no Karute",
+        "ヴァニタスの手記"
+      ],
+      "meta": "Anime Series",
+      "year": 2021,
+      "studio": "BONES",
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "url": "https://image.tmdb.org/t/p/original/86pp6xqblnZoJ9UG3RbtSGFJkCF.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.themoviedb.org/tv/125910-vanitas-no-carte/images/posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "case-study-of-vanitas-part-1",
+          "title": "Season 1 — Part 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/86pp6xqblnZoJ9UG3RbtSGFJkCF.jpg",
+          "artwork": {
+            "url": "https://image.tmdb.org/t/p/original/86pp6xqblnZoJ9UG3RbtSGFJkCF.jpg",
+            "status": "third_party_catalogue_image",
+            "sourceUrl": "https://www.themoviedb.org/tv/125910-vanitas-no-carte/images/posters"
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "case-study-of-vanitas-part-2",
+          "title": "Season 1 — Part 2",
+          "episodeCount": 12,
+          "episodeStart": 13,
+          "posterUrl": "https://image.tmdb.org/t/p/original/86pp6xqblnZoJ9UG3RbtSGFJkCF.jpg",
+          "artwork": {
+            "url": "https://image.tmdb.org/t/p/original/86pp6xqblnZoJ9UG3RbtSGFJkCF.jpg",
+            "status": "third_party_catalogue_image",
+            "sourceUrl": "https://www.themoviedb.org/tv/125910-vanitas-no-carte/images/posters"
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://vanitas-anime.com/",
+          "fields": [
+            "series_identity",
+            "official_site"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/131646/",
+          "fields": [
+            "part_1_episode_count",
+            "studio",
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/135136/",
+          "fields": [
+            "part_2_episode_count"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.themoviedb.org/tv/125910-vanitas-no-carte/images/posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "In 19th-century Paris, vampire Noé meets Vanitas, a human doctor wielding a mysterious grimoire who is determined to cure vampires of a supernatural curse.",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Supernatural"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://image.tmdb.org/t/p/original/86pp6xqblnZoJ9UG3RbtSGFJkCF.jpg"
     }
   ]
 }
