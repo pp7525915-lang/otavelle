@@ -803,3 +803,36 @@ button, input, select, textarea { max-width: 100%; }
 @media (min-width: 1001px) {
   #detail-content.anime-detail-standard .detail-hero { display: grid; grid-template-columns: minmax(210px, 285px) minmax(0, 1fr); }
 }
+
+/* Horizontal-overflow guard for the shared anime detail layout. */
+#detail-content.anime-detail-standard {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+#detail-content.anime-detail-standard .detail-hero,
+#detail-content.anime-detail-standard .detail-section,
+#detail-content.anime-detail-standard .detail-tabs,
+#detail-content.anime-detail-standard .season-cards,
+#detail-content.anime-detail-standard .season-card,
+#detail-content.anime-detail-standard .season-card-copy,
+#detail-content.anime-detail-standard .anime-rating-panel {
+  min-width: 0;
+  max-width: 100%;
+}
+#detail-content.anime-detail-standard .detail-tabs {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+#detail-content.anime-detail-standard .detail-tab-button {
+  min-width: 0;
+  max-width: 100%;
+  padding-inline: clamp(4px, 1vw, 18px);
+  overflow-wrap: anywhere;
+}
+#detail-content.anime-detail-standard .season-card > *,
+#detail-content.anime-detail-standard .season-rating-control,
+#detail-content.anime-detail-standard .season-rating-control select,
+#detail-content.anime-detail-standard .anime-rating-panel > * {
+  min-width: 0;
+  max-width: 100%;
+}
