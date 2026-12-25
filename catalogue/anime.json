@@ -18133,6 +18133,546 @@
       ],
       "releaseStatus": "completed",
       "posterUrl": "https://image.tmdb.org/t/p/original/86pp6xqblnZoJ9UG3RbtSGFJkCF.jpg"
+    },
+    {
+      "id": "summer-time-rendering",
+      "title": "Summer Time Rendering",
+      "kind": "anime",
+      "searchTerms": [
+        "Summer Time Rendering",
+        "Summer Time Render",
+        "Summertime Rendering",
+        "Summertime Render",
+        "サマータイムレンダ"
+      ],
+      "meta": "Anime Series",
+      "year": 2022,
+      "studio": "OLM",
+      "episodes": 25,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx129201-HJBauga2be8I.png",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.org/anime/tv/12562-summer-time-render",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "summer-time-rendering-season-1",
+          "title": "Season 1",
+          "episodeCount": 25,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx129201-HJBauga2be8I.png",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx129201-HJBauga2be8I.png",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/tv/12562-summer-time-render",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/tv/12562-summer-time-render",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "genres",
+            "poster"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://summertime-anime.com/",
+          "fields": [
+            "series_identity",
+            "official_visual"
+          ]
+        }
+      ],
+      "description": "After returning to his island hometown for a childhood friend's funeral, Shinpei becomes caught in a terrifying mystery involving doppelgängers, repeated deaths and a time-looping threat.",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mystery",
+        "Supernatural",
+        "Thriller"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx129201-HJBauga2be8I.png"
+    },
+    {
+      "id": "cyberpunk-edgerunners",
+      "title": "Cyberpunk: Edgerunners",
+      "kind": "anime",
+      "searchTerms": [
+        "Cyberpunk: Edgerunners",
+        "Cyberpunk Edgerunners",
+        "Cyberpunk: Edgerunners 2",
+        "Edgerunners 2",
+        "サイバーパンク エッジランナーズ"
+      ],
+      "meta": "Anime Series",
+      "year": 2022,
+      "studio": "TRIGGER",
+      "episodes": 20,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": false,
+      "artwork": {
+        "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx120377-ayZPoxiWt4Li.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.org/anime/ona/11816-cyberpunk-edgerunners",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "cyberpunk-edgerunners-original",
+          "title": "Edgerunners",
+          "episodeCount": 10,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx120377-ayZPoxiWt4Li.jpg",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx120377-ayZPoxiWt4Li.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/ona/11816-cyberpunk-edgerunners",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "cyberpunk-edgerunners-2",
+          "title": "Edgerunners 2",
+          "episodeCount": 10,
+          "episodeStart": 11,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195539-4LdfmKIHzuxr.png",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195539-4LdfmKIHzuxr.png",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/ona/17031-cyberpunk-edgerunners-2",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.cyberpunk.net/en/edgerunners",
+          "fields": [
+            "original_series_identity",
+            "official_visual",
+            "original_episode_count"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://press.cdprojektred.com/en/news/1876/edgerunners-2-update-announced-for-cyberpunk-2077?pubDate=20261020",
+          "fields": [
+            "sequel_release",
+            "sequel_episode_count"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/ona/11816-cyberpunk-edgerunners",
+          "fields": [
+            "original_episode_count",
+            "studio",
+            "description",
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/ona/17031-cyberpunk-edgerunners-2",
+          "fields": [
+            "sequel_episode_count",
+            "release_date",
+            "description",
+            "poster"
+          ]
+        }
+      ],
+      "description": "In Night City, a desperate street kid becomes an edgerunner, while a later standalone story follows a new cast navigating the city's brutal legacy. Both installments are grouped here for unified tracking.",
+      "genres": [
+        "Action",
+        "Drama",
+        "Psychological",
+        "Sci-Fi"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx120377-ayZPoxiWt4Li.jpg"
+    },
+    {
+      "id": "blue-period",
+      "title": "Blue Period",
+      "kind": "anime",
+      "searchTerms": [
+        "Blue Period",
+        "ブルーピリオド"
+      ],
+      "meta": "Anime Series",
+      "year": 2021,
+      "studio": "Seven Arcs",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx128705-LqIWVpiwDlDc.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.org/anime/ona/12522-blue-period",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "blue-period-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx128705-LqIWVpiwDlDc.jpg",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx128705-LqIWVpiwDlDc.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/ona/12522-blue-period",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://blue-period.jp/",
+          "fields": [
+            "series_identity",
+            "official_site"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/ona/12522-blue-period",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "genres",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Yatora Yaguchi, a talented but unfulfilled student, discovers a passion for painting and commits himself to the demanding path of entering an art university.",
+      "genres": [
+        "Drama",
+        "Slice of Life"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx128705-LqIWVpiwDlDc.jpg"
+    },
+    {
+      "id": "barakamon",
+      "title": "Barakamon",
+      "kind": "anime",
+      "searchTerms": [
+        "Barakamon",
+        "ばらかもん",
+        "Mijikamon",
+        "Barakamon Specials"
+      ],
+      "meta": "Anime Series",
+      "year": 2014,
+      "studio": "Kinema Citrus",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "green",
+      "essential": false,
+      "artwork": {
+        "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20722-2KAeq72E95dr.png",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.org/anime/tv/7288-barakamon",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "barakamon-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20722-2KAeq72E95dr.png",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20722-2KAeq72E95dr.png",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/tv/7288-barakamon",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "barakamon-mijikamon-specials",
+          "title": "Mijikamon Specials",
+          "episodeCount": 13,
+          "episodeStart": 13,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20722-2KAeq72E95dr.png",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20722-2KAeq72E95dr.png",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/ona/7348-barakamon-mijikamon",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.ntv.co.jp/english/pc/2014/05/barakamon.html",
+          "fields": [
+            "series_identity",
+            "episode_count",
+            "studio",
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/tv/7288-barakamon",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "genres",
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/ona/7348-barakamon-mijikamon",
+          "fields": [
+            "special_episode_count",
+            "extra_episode_separation"
+          ]
+        }
+      ],
+      "description": "After punching a prominent calligraphy critic, young calligrapher Seishu Handa is sent to a remote island, where its lively residents help him rediscover his art and himself.",
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20722-2KAeq72E95dr.png"
+    },
+    {
+      "id": "skip-and-loafer",
+      "title": "Skip and Loafer",
+      "kind": "anime",
+      "searchTerms": [
+        "Skip and Loafer",
+        "Skip to Loafer",
+        "スキップとローファー"
+      ],
+      "meta": "Anime Series",
+      "year": 2023,
+      "studio": "P.A.WORKS",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": false,
+      "artwork": {
+        "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx141911-o6Jwav7hRPPM.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.org/anime/tv/13827-skip-to-loafer",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "skip-and-loafer-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx141911-o6Jwav7hRPPM.jpg",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx141911-o6Jwav7hRPPM.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/tv/13827-skip-to-loafer",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "skip-and-loafer-season-2",
+          "title": "Season 2 — Upcoming",
+          "episodeCount": null,
+          "episodeStart": 13,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx141911-o6Jwav7hRPPM.jpg",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx141911-o6Jwav7hRPPM.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/tv/185657-skip-to-loafer-2nd-season",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://skip-and-loafer.com/",
+          "fields": [
+            "series_identity",
+            "season_2_announcement",
+            "official_visual"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/tv/13827-skip-to-loafer",
+          "fields": [
+            "season_1_episode_count",
+            "studio",
+            "description",
+            "genres",
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/185657/",
+          "fields": [
+            "season_2_identity",
+            "upcoming_status"
+          ]
+        }
+      ],
+      "description": "Country girl Mitsumi moves to Tokyo for high school with big dreams, then discovers that friendships, new classmates and everyday surprises can reshape her plans.",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Slice of Life"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx141911-o6Jwav7hRPPM.jpg"
+    },
+    {
+      "id": "terror-in-resonance",
+      "title": "Terror in Resonance",
+      "kind": "anime",
+      "searchTerms": [
+        "Terror in Resonance",
+        "Zankyou no Terror",
+        "Terror in Tokyo",
+        "残響のテロル"
+      ],
+      "meta": "Anime Series",
+      "year": 2014,
+      "studio": "MAPPA",
+      "episodes": 11,
+      "emoji": "✦",
+      "tone": "red",
+      "essential": false,
+      "artwork": {
+        "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20661-aCR7QgzDfOSI.png",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.org/anime/tv/7229-zankyou-no-terror",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "terror-in-resonance-season-1",
+          "title": "Season 1",
+          "episodeCount": 11,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20661-aCR7QgzDfOSI.png",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20661-aCR7QgzDfOSI.png",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/tv/7229-zankyou-no-terror",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://terror-in-tokyo.com/",
+          "fields": [
+            "series_identity",
+            "official_site"
+          ]
+        },
+        {
+          "type": "press",
+          "url": "https://www.crunchyroll.com/news/latest/2024/6/8/terror-in-resonance-anniversary-project",
+          "fields": [
+            "episode_count",
+            "series_description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/tv/7229-zankyou-no-terror",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "genres",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Two enigmatic teenagers calling themselves Sphinx challenge the police with cryptic clues, drawing detective Kenjirou Shibazaki into a mystery built on secrets and hidden truths.",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Thriller"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20661-aCR7QgzDfOSI.png"
     }
   ]
 }
