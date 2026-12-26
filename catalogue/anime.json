@@ -20786,6 +20786,417 @@
       ],
       "releaseStatus": "completed",
       "posterUrl": "https://img.betaseries.com/Ly60KOGPkzs0JLZZpVr10qse5Rk%3D/600x900/smart/https%3A%2F%2Fpictures.betaseries.com%2Ffonds%2Fposter%2Fce045e31a23fc68e62bb6bdce8f82ba8.jpg"
+    },
+    {
+      "id": "wotakoi-love-is-hard-for-otaku",
+      "title": "Wotakoi: Love Is Hard for Otaku",
+      "kind": "anime",
+      "searchTerms": [
+        "Wotakoi: Love Is Hard for Otaku"
+      ],
+      "meta": "Anime Series",
+      "year": 2018,
+      "studio": "A-1 Pictures",
+      "episodes": 11,
+      "emoji": "✦",
+      "tone": "rose",
+      "essential": false,
+      "artwork": {
+        "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx99578-oO5KChtfhzln.png",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.org/anime/tv/8748-wotaku-ni-koi-wa-muzukashii",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "wotakoi-love-is-hard-for-otaku-season-1",
+          "title": "Season 1",
+          "episodeCount": 11,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx99578-oO5KChtfhzln.png",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx99578-oO5KChtfhzln.png",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/tv/8748-wotaku-ni-koi-wa-muzukashii",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "wotakoi-love-is-hard-for-otaku-three-ova",
+          "title": "Wotakoi OVAs",
+          "episodeCount": 3,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx99578-oO5KChtfhzln.png",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx99578-oO5KChtfhzln.png",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/tv/8748-wotaku-ni-koi-wa-muzukashii",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/tv/8748-wotaku-ni-koi-wa-muzukashii",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "release_status",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Office workers Narumi and Hirotaka, both devoted otaku, begin dating and discover that balancing work, friendship and romance is not as easy as it looks.",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx99578-oO5KChtfhzln.png"
+    },
+    {
+      "id": "monthly-girls-nozaki-kun",
+      "title": "Monthly Girls' Nozaki-kun",
+      "kind": "anime",
+      "searchTerms": [
+        "Monthly Girls' Nozaki-kun"
+      ],
+      "meta": "Anime Series",
+      "year": 2014,
+      "studio": "Doga Kobo",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "rose",
+      "essential": false,
+      "artwork": {
+        "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20668-6UslJY5NDYNh.png",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.org/anime/tv/7235-gekkan-shoujo-nozaki-kun",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "monthly-girls-nozaki-kun-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20668-6UslJY5NDYNh.png",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20668-6UslJY5NDYNh.png",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/tv/7235-gekkan-shoujo-nozaki-kun",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "monthly-girls-nozaki-kun-mini-ova-specials",
+          "title": "Mini OVA Specials",
+          "episodeCount": 6,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20668-6UslJY5NDYNh.png",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20668-6UslJY5NDYNh.png",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/tv/7235-gekkan-shoujo-nozaki-kun",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/tv/7235-gekkan-shoujo-nozaki-kun",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "release_status",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Chiyo's confession to her crush Nozaki turns into an unexpected job as his manga assistant, leading to a comedy of misunderstandings and creative inspiration.",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20668-6UslJY5NDYNh.png"
+    },
+    {
+      "id": "lovely-complex",
+      "title": "Lovely Complex",
+      "kind": "anime",
+      "searchTerms": [
+        "Lovely Complex"
+      ],
+      "meta": "Anime Series",
+      "year": 2007,
+      "studio": "Toei Animation",
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "rose",
+      "essential": false,
+      "artwork": {
+        "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx2034-erjg6gzDetAp.png",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.org/anime/tv/1746-lovelycomplex",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "lovely-complex-season-1",
+          "title": "Season 1",
+          "episodeCount": 24,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx2034-erjg6gzDetAp.png",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx2034-erjg6gzDetAp.png",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/tv/1746-lovelycomplex",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/tv/1746-lovelycomplex",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "release_status",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Risa and Otani are known as a comedic duo because of their unusual height difference, but their constant bickering gradually gives way to a deeper connection.",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx2034-erjg6gzDetAp.png"
+    },
+    {
+      "id": "my-love-story-ore-monogatari",
+      "title": "My Love Story!!",
+      "kind": "anime",
+      "searchTerms": [
+        "My Love Story!!"
+      ],
+      "meta": "Anime Series",
+      "year": 2015,
+      "studio": "Madhouse",
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "rose",
+      "essential": false,
+      "artwork": {
+        "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20946-ejH7JhG6z25y.png",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.org/anime/tv/7501-ore-monogatari",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "my-love-story-ore-monogatari-season-1",
+          "title": "Season 1",
+          "episodeCount": 24,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20946-ejH7JhG6z25y.png",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20946-ejH7JhG6z25y.png",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/tv/7501-ore-monogatari",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/tv/7501-ore-monogatari",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "release_status",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Big-hearted Takeo is used to seeing his crushes fall for his best friend, until a chance rescue introduces him to Rinko and changes his view of love.",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20946-ejH7JhG6z25y.png"
+    },
+    {
+      "id": "the-yuzuki-familys-four-sons",
+      "title": "The Yuzuki Family's Four Sons",
+      "kind": "anime",
+      "searchTerms": [
+        "The Yuzuki Family's Four Sons"
+      ],
+      "meta": "Anime Series",
+      "year": 2023,
+      "studio": "Shuka",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "rose",
+      "essential": false,
+      "artwork": {
+        "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx164312-3eLpxsRk5COE.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.org/anime/tv/15173-yuzuki-san-chi-no-yon-kyoudai",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "the-yuzuki-familys-four-sons-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx164312-3eLpxsRk5COE.jpg",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx164312-3eLpxsRk5COE.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/tv/15173-yuzuki-san-chi-no-yon-kyoudai",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/tv/15173-yuzuki-san-chi-no-yon-kyoudai",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "release_status",
+            "poster"
+          ]
+        }
+      ],
+      "description": "After losing their parents, four brothers with very different personalities learn to support one another while navigating everyday family life.",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Slice of Life"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx164312-3eLpxsRk5COE.jpg"
+    },
+    {
+      "id": "the-masterful-cat-is-depressed-again-today",
+      "title": "The Masterful Cat Is Depressed Again Today",
+      "kind": "anime",
+      "searchTerms": [
+        "The Masterful Cat Is Depressed Again Today"
+      ],
+      "meta": "Anime Series",
+      "year": 2023,
+      "studio": "GoHands",
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "rose",
+      "essential": false,
+      "artwork": {
+        "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx149883-D2LSB7hm5bhv.png",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.org/anime/tv/14376-dekiru-neko-wa-kyou-mo-yuuutsu",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "the-masterful-cat-is-depressed-again-today-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx149883-D2LSB7hm5bhv.png",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx149883-D2LSB7hm5bhv.png",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/tv/14376-dekiru-neko-wa-kyou-mo-yuuutsu",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/tv/14376-dekiru-neko-wa-kyou-mo-yuuutsu",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "release_status",
+            "poster"
+          ]
+        }
+      ],
+      "description": "When Saku takes in a stray kitten, she never expects him to grow into a giant, exceptionally capable cat who cooks, cleans and keeps her life in order.",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx149883-D2LSB7hm5bhv.png"
     }
   ]
 }
