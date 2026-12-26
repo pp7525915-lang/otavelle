@@ -21197,6 +21197,631 @@
       ],
       "releaseStatus": "completed",
       "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx149883-D2LSB7hm5bhv.png"
+    },
+    {
+      "id": "ouran-high-school-host-club",
+      "title": "Ouran High School Host Club",
+      "kind": "anime",
+      "searchTerms": [
+        "Ouran High School Host Club"
+      ],
+      "meta": "Anime Series",
+      "year": 2006,
+      "studio": "Bones",
+      "episodes": 26,
+      "emoji": "✦",
+      "tone": "rose",
+      "essential": false,
+      "artwork": {
+        "url": "https://image.tmdb.org/t/p/original/5B8DAu0cfmzwZNny2B6NYNkDrTS.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.co/anime/853",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "ouran-high-school-host-club-season-1",
+          "title": "Season 1",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/5B8DAu0cfmzwZNny2B6NYNkDrTS.jpg",
+          "artwork": {
+            "url": "https://image.tmdb.org/t/p/original/5B8DAu0cfmzwZNny2B6NYNkDrTS.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/853",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/853",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "release_status",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Scholarship student Haruhi Fujioka accidentally breaks an expensive vase belonging to Ouran Academy's Host Club and must work alongside its charming members to repay the debt.",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Slice of Life"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://image.tmdb.org/t/p/original/5B8DAu0cfmzwZNny2B6NYNkDrTS.jpg"
+    },
+    {
+      "id": "chihayafuru",
+      "title": "Chihayafuru",
+      "kind": "anime",
+      "searchTerms": [
+        "Chihayafuru"
+      ],
+      "meta": "Anime Series",
+      "year": 2011,
+      "studio": "Madhouse",
+      "episodes": 74,
+      "emoji": "✦",
+      "tone": "rose",
+      "essential": false,
+      "artwork": {
+        "url": "https://www.entoin.com/posterimages/chihayafuru_10800.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.co/anime/10800",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "chihayafuru-season-1",
+          "title": "Season 1",
+          "episodeCount": 25,
+          "episodeStart": 1,
+          "posterUrl": "https://www.entoin.com/posterimages/chihayafuru_10800.jpg",
+          "artwork": {
+            "url": "https://www.entoin.com/posterimages/chihayafuru_10800.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/10800",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "chihayafuru-season-2",
+          "title": "Season 2",
+          "episodeCount": 25,
+          "episodeStart": 26,
+          "posterUrl": "https://www.entoin.com/posterimages/chihayafuru_10800.jpg",
+          "artwork": {
+            "url": "https://www.entoin.com/posterimages/chihayafuru_10800.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/14397",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "chihayafuru-season-3",
+          "title": "Season 3",
+          "episodeCount": 24,
+          "episodeStart": 51,
+          "posterUrl": "https://www.entoin.com/posterimages/chihayafuru_10800.jpg",
+          "artwork": {
+            "url": "https://www.entoin.com/posterimages/chihayafuru_10800.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/101215",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "chihayafuru-season-2-ova",
+          "title": "Chihayafuru 2: Waga Mi Yo ni Furu Nagame Seshi Ma ni (OVA)",
+          "episodeCount": 1,
+          "episodeStart": 1,
+          "posterUrl": "https://www.entoin.com/posterimages/chihayafuru_10800.jpg",
+          "artwork": {
+            "url": "https://www.entoin.com/posterimages/chihayafuru_10800.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/14397",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/10800",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "release_status",
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/14397",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "release_status"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/101215",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "release_status"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/14397",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "Inspired by her friend Arata, Chihaya Ayase pursues her dream of becoming Japan's top karuta player, building friendships and facing fierce rivals along the way.",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Slice of Life",
+        "Sports"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://www.entoin.com/posterimages/chihayafuru_10800.jpg"
+    },
+    {
+      "id": "march-comes-in-like-a-lion",
+      "title": "March Comes in Like a Lion",
+      "kind": "anime",
+      "searchTerms": [
+        "March Comes in Like a Lion"
+      ],
+      "meta": "Anime Series",
+      "year": 2016,
+      "studio": "Shaft",
+      "episodes": 44,
+      "emoji": "✦",
+      "tone": "rose",
+      "essential": false,
+      "artwork": {
+        "url": "https://image.tmdb.org/t/p/w780/4LTg5dLXnHwbNcFyOTnXvMpSs4q.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.co/anime/21366",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "march-comes-in-like-a-lion-season-1",
+          "title": "Season 1",
+          "episodeCount": 22,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/w780/4LTg5dLXnHwbNcFyOTnXvMpSs4q.jpg",
+          "artwork": {
+            "url": "https://image.tmdb.org/t/p/w780/4LTg5dLXnHwbNcFyOTnXvMpSs4q.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/21366",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "march-comes-in-like-a-lion-season-2",
+          "title": "Season 2",
+          "episodeCount": 22,
+          "episodeStart": 23,
+          "posterUrl": "https://image.tmdb.org/t/p/w780/4LTg5dLXnHwbNcFyOTnXvMpSs4q.jpg",
+          "artwork": {
+            "url": "https://image.tmdb.org/t/p/w780/4LTg5dLXnHwbNcFyOTnXvMpSs4q.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/98478",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/21366",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "release_status",
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/98478",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "Rei Kiriyama, a young professional shogi player, gradually finds connection and warmth through the people around him as he navigates loneliness, family and competition.",
+      "genres": [
+        "Drama",
+        "Slice of Life"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://image.tmdb.org/t/p/w780/4LTg5dLXnHwbNcFyOTnXvMpSs4q.jpg"
+    },
+    {
+      "id": "silver-spoon",
+      "title": "Silver Spoon",
+      "kind": "anime",
+      "searchTerms": [
+        "Silver Spoon"
+      ],
+      "meta": "Anime Series",
+      "year": 2013,
+      "studio": "A-1 Pictures",
+      "episodes": 22,
+      "emoji": "✦",
+      "tone": "rose",
+      "essential": false,
+      "artwork": {
+        "url": "https://m.media-amazon.com/images/M/MV5BMzUzMWJiMWQtZTI0Yy00ZmRmLThmOWEtNGVjYTVkMjAzMjJlXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.co/anime/16918",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "silver-spoon-season-1",
+          "title": "Season 1",
+          "episodeCount": 11,
+          "episodeStart": 1,
+          "posterUrl": "https://m.media-amazon.com/images/M/MV5BMzUzMWJiMWQtZTI0Yy00ZmRmLThmOWEtNGVjYTVkMjAzMjJlXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+          "artwork": {
+            "url": "https://m.media-amazon.com/images/M/MV5BMzUzMWJiMWQtZTI0Yy00ZmRmLThmOWEtNGVjYTVkMjAzMjJlXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/16918",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "silver-spoon-season-2",
+          "title": "Season 2",
+          "episodeCount": 11,
+          "episodeStart": 12,
+          "posterUrl": "https://m.media-amazon.com/images/M/MV5BMzUzMWJiMWQtZTI0Yy00ZmRmLThmOWEtNGVjYTVkMjAzMjJlXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+          "artwork": {
+            "url": "https://m.media-amazon.com/images/M/MV5BMzUzMWJiMWQtZTI0Yy00ZmRmLThmOWEtNGVjYTVkMjAzMjJlXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/19363",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/16918",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "release_status",
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/19363",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "City-raised Yuugo Hachiken enrolls in an agricultural high school to escape pressure at home, only to discover the demanding, rewarding realities of rural life.",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Slice of Life"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BMzUzMWJiMWQtZTI0Yy00ZmRmLThmOWEtNGVjYTVkMjAzMjJlXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "id": "kokoro-connect",
+      "title": "Kokoro Connect",
+      "kind": "anime",
+      "searchTerms": [
+        "Kokoro Connect"
+      ],
+      "meta": "Anime Series",
+      "year": 2012,
+      "studio": "SILVER LINK.",
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "rose",
+      "essential": false,
+      "artwork": {
+        "url": "https://artworks.thetvdb.com/banners/v4/series/259647/posters/646050f02073c.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.co/anime/11887",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "kokoro-connect-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://artworks.thetvdb.com/banners/v4/series/259647/posters/646050f02073c.jpg",
+          "artwork": {
+            "url": "https://artworks.thetvdb.com/banners/v4/series/259647/posters/646050f02073c.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/11887",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "kokoro-connect-michi-random-ova",
+          "title": "Michi Random (OVA)",
+          "episodeCount": 4,
+          "episodeStart": 1,
+          "posterUrl": "https://artworks.thetvdb.com/banners/v4/series/259647/posters/646050f02073c.jpg",
+          "artwork": {
+            "url": "https://artworks.thetvdb.com/banners/v4/series/259647/posters/646050f02073c.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/16001",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/11887",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "release_status",
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/16001",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "Five members of a high-school cultural research club are caught in strange supernatural phenomena that force them to confront hidden feelings and strengthen their bonds.",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://artworks.thetvdb.com/banners/v4/series/259647/posters/646050f02073c.jpg"
+    },
+    {
+      "id": "tonikawa-over-the-moon-for-you",
+      "title": "TONIKAWA: Over the Moon for You",
+      "kind": "anime",
+      "searchTerms": [
+        "TONIKAWA: Over the Moon for You"
+      ],
+      "meta": "Anime Series",
+      "year": 2020,
+      "studio": "Seven Arcs",
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "rose",
+      "essential": false,
+      "artwork": {
+        "url": "https://image.tmdb.org/t/p/original/oe7wPCiTvkMRG6CEkiFM9t3KUig.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.co/anime/116267",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "tonikawa-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/oe7wPCiTvkMRG6CEkiFM9t3KUig.jpg",
+          "artwork": {
+            "url": "https://image.tmdb.org/t/p/original/oe7wPCiTvkMRG6CEkiFM9t3KUig.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/116267",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "tonikawa-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 13,
+          "posterUrl": "https://image.tmdb.org/t/p/original/oe7wPCiTvkMRG6CEkiFM9t3KUig.jpg",
+          "artwork": {
+            "url": "https://image.tmdb.org/t/p/original/oe7wPCiTvkMRG6CEkiFM9t3KUig.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/141208",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "tonikawa-sns-ova",
+          "title": "SNS (OVA)",
+          "episodeCount": 1,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/oe7wPCiTvkMRG6CEkiFM9t3KUig.jpg",
+          "artwork": {
+            "url": "https://image.tmdb.org/t/p/original/oe7wPCiTvkMRG6CEkiFM9t3KUig.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/116267",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        },
+        {
+          "id": "tonikawa-uniform-special",
+          "title": "Uniform (Special)",
+          "episodeCount": 1,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/oe7wPCiTvkMRG6CEkiFM9t3KUig.jpg",
+          "artwork": {
+            "url": "https://image.tmdb.org/t/p/original/oe7wPCiTvkMRG6CEkiFM9t3KUig.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/141208",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        },
+        {
+          "id": "tonikawa-high-school-days-ona",
+          "title": "High School Days (ONA)",
+          "episodeCount": 4,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/oe7wPCiTvkMRG6CEkiFM9t3KUig.jpg",
+          "artwork": {
+            "url": "https://image.tmdb.org/t/p/original/oe7wPCiTvkMRG6CEkiFM9t3KUig.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/141208",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/116267",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "release_status",
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/141208",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "release_status"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.org/franchises/116267-tonikaku-kawaii",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "After a fateful encounter, Nasa and Tsukasa begin married life together, finding affection, adventure and unexpected mysteries in their everyday moments.",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://image.tmdb.org/t/p/original/oe7wPCiTvkMRG6CEkiFM9t3KUig.jpg"
     }
   ]
 }
