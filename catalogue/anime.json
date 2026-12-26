@@ -18673,6 +18673,894 @@
       ],
       "releaseStatus": "completed",
       "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20661-aCR7QgzDfOSI.png"
+    },
+    {
+      "id": "golden-kamuy",
+      "title": "Golden Kamuy",
+      "kind": "anime",
+      "searchTerms": [
+        "Golden Kamuy",
+        "Golden Kamui",
+        "ゴールデンカムイ"
+      ],
+      "meta": "Anime Series",
+      "year": 2018,
+      "studio": "Geno Studio / Brain's Base",
+      "episodes": 62,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": false,
+      "artwork": {
+        "url": "https://images.justwatch.com/poster/300920855/s718/season-4.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.org/franchises/99699-golden-kamuy",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "golden-kamuy-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/300920855/s718/season-4.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/300920855/s718/season-4.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/tv/8775-golden-kamuy",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "golden-kamuy-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 13,
+          "posterUrl": "https://images.justwatch.com/poster/300920855/s718/season-4.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/300920855/s718/season-4.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/franchises/99699-golden-kamuy",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "golden-kamuy-season-3",
+          "title": "Season 3",
+          "episodeCount": 12,
+          "episodeStart": 25,
+          "posterUrl": "https://images.justwatch.com/poster/300920855/s718/season-4.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/300920855/s718/season-4.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/franchises/99699-golden-kamuy",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "golden-kamuy-season-4",
+          "title": "Season 4",
+          "episodeCount": 13,
+          "episodeStart": 37,
+          "posterUrl": "https://images.justwatch.com/poster/300920855/s718/season-4.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/300920855/s718/season-4.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/franchises/99699-golden-kamuy",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "golden-kamuy-season-5",
+          "title": "Final Season",
+          "episodeCount": 13,
+          "episodeStart": 50,
+          "posterUrl": "https://images.justwatch.com/poster/300920855/s718/season-4.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/300920855/s718/season-4.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/tv/15307-golden-kamuy-saishuushou",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "golden-kamuy-ovas",
+          "title": "OVAs",
+          "episodeCount": 5,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/300920855/s718/season-4.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/300920855/s718/season-4.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/franchises/99699-golden-kamuy",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        },
+        {
+          "id": "golden-kamuy-golden-douga-gekijou",
+          "title": "Golden Douga Gekijou (ONA shorts)",
+          "episodeCount": 46,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/300920855/s718/season-4.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/300920855/s718/season-4.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/franchises/99699-golden-kamuy",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        },
+        {
+          "id": "golden-kamuy-douga-specials",
+          "title": "Golden Douga Gekijou Specials",
+          "episodeCount": 7,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/300920855/s718/season-4.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/300920855/s718/season-4.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/franchises/99699-golden-kamuy",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.org/franchises/99699-golden-kamuy",
+          "fields": [
+            "season_count",
+            "season_episode_counts",
+            "ova_count",
+            "ona_count",
+            "special_count",
+            "movie_relation"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/tv/8775-golden-kamuy",
+          "fields": [
+            "description",
+            "genres",
+            "studio",
+            "season_1_episode_count"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/tv/15307-golden-kamuy-saishuushou",
+          "fields": [
+            "final_season_episode_count",
+            "studio",
+            "release_status"
+          ]
+        },
+        {
+          "type": "official_news",
+          "url": "https://www.youtube.com/watch?v=PnYpJJEDzO8",
+          "fields": [
+            "upcoming_runaway_train_theatrical_release_announcement"
+          ]
+        }
+      ],
+      "description": "In the early 1900s, Russo-Japanese War veteran Saichi Sugimoto joins forces with Ainu girl Asirpa in a dangerous race to find hidden Ainu gold across Hokkaido.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Historical",
+        "Survival"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://images.justwatch.com/poster/300920855/s718/season-4.jpg"
+    },
+    {
+      "id": "magi",
+      "title": "Magi",
+      "kind": "anime",
+      "searchTerms": [
+        "Magi",
+        "Magi: The Labyrinth of Magic",
+        "Magi: The Kingdom of Magic",
+        "Magi: Adventure of Sinbad",
+        "マギ"
+      ],
+      "meta": "Anime Series",
+      "year": 2012,
+      "studio": "A-1 Pictures / Lay-duce",
+      "episodes": 63,
+      "emoji": "✦",
+      "tone": "purple",
+      "essential": false,
+      "artwork": {
+        "url": "https://images.justwatch.com/poster/196650332/s718/season-1.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.org/franchises/14513-magi-the-labyrinth-of-magic",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "magi-season-1",
+          "title": "The Labyrinth of Magic",
+          "episodeCount": 25,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/196650332/s718/season-1.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/196650332/s718/season-1.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/tv/6032-magi-the-labyrinth-of-magic",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "magi-season-2",
+          "title": "The Kingdom of Magic",
+          "episodeCount": 25,
+          "episodeStart": 26,
+          "posterUrl": "https://images.justwatch.com/poster/196650332/s718/season-1.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/196650332/s718/season-1.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/tv/6619-magi-the-kingdom-of-magic",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "magi-adventure-of-sinbad-tv",
+          "title": "Adventure of Sinbad (TV Prequel)",
+          "episodeCount": 13,
+          "episodeStart": 51,
+          "posterUrl": "https://images.justwatch.com/poster/196650332/s718/season-1.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/196650332/s718/season-1.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/21394/Magi-Sinbad-no-Bouken",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "magi-sinbad-ova",
+          "title": "Adventure of Sinbad OVAs",
+          "episodeCount": 5,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/196650332/s718/season-1.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/196650332/s718/season-1.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/20609/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.org/franchises/14513-magi-the-labyrinth-of-magic",
+          "fields": [
+            "franchise_watch_order",
+            "tv_episode_counts",
+            "ova_episode_count"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/tv/6032-magi-the-labyrinth-of-magic",
+          "fields": [
+            "description",
+            "genres",
+            "studio",
+            "season_1_episode_count"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/tv/6619-magi-the-kingdom-of-magic",
+          "fields": [
+            "season_2_episode_count"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/21394/Magi-Sinbad-no-Bouken",
+          "fields": [
+            "prequel_episode_count",
+            "studio"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/20609/",
+          "fields": [
+            "ova_episode_count",
+            "duplicate_story_note"
+          ]
+        }
+      ],
+      "description": "Aladdin, Alibaba and Morgiana explore mysterious dungeons, confront powerful forces and become entangled in the fate of kingdoms. The entry groups the main story with Sinbad's prequel journey.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Magic"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://images.justwatch.com/poster/196650332/s718/season-1.jpg"
+    },
+    {
+      "id": "d-gray-man",
+      "title": "D.Gray-man",
+      "kind": "anime",
+      "searchTerms": [
+        "D.Gray-man",
+        "D Gray-man",
+        "D. Gray-man",
+        "D. Grey-man",
+        "ディー・グレイマン",
+        "D.Gray-man HALLOW"
+      ],
+      "meta": "Anime Series",
+      "year": 2006,
+      "studio": "TMS Entertainment",
+      "episodes": 116,
+      "emoji": "✦",
+      "tone": "slate",
+      "essential": false,
+      "artwork": {
+        "url": "https://images.justwatch.com/poster/256745138/s718/deigureiman.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.org/franchises/1482-d-gray-man",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "d-gray-man-season-1",
+          "title": "Season 1",
+          "episodeCount": 51,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/256745138/s718/deigureiman.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/256745138/s718/deigureiman.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://en.wikipedia.org/wiki/D.Gray-man_(TV_series)",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "d-gray-man-season-2",
+          "title": "Season 2",
+          "episodeCount": 52,
+          "episodeStart": 52,
+          "posterUrl": "https://images.justwatch.com/poster/256745138/s718/deigureiman.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/256745138/s718/deigureiman.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://en.wikipedia.org/wiki/D.Gray-man_(TV_series)",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "d-gray-man-hallow",
+          "title": "D.Gray-man HALLOW",
+          "episodeCount": 13,
+          "episodeStart": 104,
+          "posterUrl": "https://images.justwatch.com/poster/256745138/s718/deigureiman.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/256745138/s718/deigureiman.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/tv/7968-d-gray-man-hallow",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.org/franchises/1482-d-gray-man",
+          "fields": [
+            "franchise_episode_count",
+            "series_watch_order"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/1482",
+          "fields": [
+            "original_series_episode_count",
+            "description",
+            "genres",
+            "studio"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/tv/7968-d-gray-man-hallow",
+          "fields": [
+            "sequel_episode_count",
+            "studio",
+            "release_status"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/archives/pdf/release/2015/20151221dgrayman.pdf",
+          "fields": [
+            "official_sequel_announcement",
+            "original_series_103_episode_confirmation"
+          ]
+        }
+      ],
+      "description": "Allen Walker joins the Black Order, an organization of Exorcists fighting Akuma created by the Millennium Earl, and discovers the dangerous power within his cursed eye and Innocence weapon.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Supernatural"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://images.justwatch.com/poster/256745138/s718/deigureiman.jpg"
+    },
+    {
+      "id": "blood-blockade-battlefront",
+      "title": "Blood Blockade Battlefront",
+      "kind": "anime",
+      "searchTerms": [
+        "Blood Blockade Battlefront",
+        "Kekkai Sensen",
+        "Kekkai Sensen & Beyond",
+        "Bloodline Battlefront",
+        "血界戦線"
+      ],
+      "meta": "Anime Series",
+      "year": 2015,
+      "studio": "Bones",
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "red",
+      "essential": false,
+      "artwork": {
+        "url": "https://images.justwatch.com/poster/22413500/s718/kekkai-sensen.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.co/anime/20727/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "blood-blockade-battlefront-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/22413500/s718/kekkai-sensen.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/22413500/s718/kekkai-sensen.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/20727/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "blood-blockade-battlefront-season-2",
+          "title": "Blood Blockade Battlefront & Beyond",
+          "episodeCount": 12,
+          "episodeStart": 13,
+          "posterUrl": "https://images.justwatch.com/poster/22413500/s718/kekkai-sensen.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/22413500/s718/kekkai-sensen.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/97886/kekkai-sensen--beyond",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "blood-blockade-battlefront-ova",
+          "title": "King of the Restaurant of Kings (OVA)",
+          "episodeCount": 1,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/22413500/s718/kekkai-sensen.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/22413500/s718/kekkai-sensen.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Blood_Blockade_Battlefront_episodes",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/20727/",
+          "fields": [
+            "season_1_episode_count",
+            "description",
+            "genres",
+            "studio"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/97886/kekkai-sensen--beyond",
+          "fields": [
+            "season_2_episode_count",
+            "studio"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://en.wikipedia.org/wiki/List_of_Blood_Blockade_Battlefront_episodes",
+          "fields": [
+            "ova_episode_count",
+            "ova_title",
+            "season_episode_counts"
+          ]
+        }
+      ],
+      "description": "A dimensional breach traps humans and creatures from other worlds inside Hellsalem's Lot. Leonardo Watch joins Libra, a secret group working to keep the chaotic city from collapsing.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Supernatural"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://images.justwatch.com/poster/22413500/s718/kekkai-sensen.jpg"
+    },
+    {
+      "id": "hinamatsuri",
+      "title": "Hinamatsuri",
+      "kind": "anime",
+      "searchTerms": [
+        "Hinamatsuri",
+        "Hina Matsuri",
+        "ヒナまつり"
+      ],
+      "meta": "Anime Series",
+      "year": 2018,
+      "studio": "feel.",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "orange",
+      "essential": false,
+      "artwork": {
+        "url": "https://m.media-amazon.com/images/M/MV5BNjQxZjdjM2UtOTRkOS00Y2NlLTg5ZjktOTNmZDI4NjRiNjdhXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.co/anime/100077/Hinamatsuri",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "hinamatsuri-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://m.media-amazon.com/images/M/MV5BNjQxZjdjM2UtOTRkOS00Y2NlLTg5ZjktOTNmZDI4NjRiNjdhXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+          "artwork": {
+            "url": "https://m.media-amazon.com/images/M/MV5BNjQxZjdjM2UtOTRkOS00Y2NlLTg5ZjktOTNmZDI4NjRiNjdhXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/100077/Hinamatsuri",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/100077/Hinamatsuri",
+          "fields": [
+            "episode_count",
+            "description",
+            "genres",
+            "studio"
+          ]
+        }
+      ],
+      "description": "A powerful girl named Hina suddenly appears in the home of young yakuza member Nitta. Their unlikely household grows into a warm, chaotic comedy involving psychic powers and an expanding circle of characters.",
+      "genres": [
+        "Comedy",
+        "Sci-Fi",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BNjQxZjdjM2UtOTRkOS00Y2NlLTg5ZjktOTNmZDI4NjRiNjdhXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "id": "the-world-god-only-knows",
+      "title": "The World God Only Knows",
+      "kind": "anime",
+      "searchTerms": [
+        "The World God Only Knows",
+        "Kami nomi zo Shiru Sekai",
+        "Kaminomi",
+        "神のみぞ知るセカイ"
+      ],
+      "meta": "Anime Series",
+      "year": 2010,
+      "studio": "Manglobe",
+      "episodes": 36,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": false,
+      "artwork": {
+        "url": "https://image.tmdb.org/t/p/original/uBuzGT1GiIjzNekq89MZ4cmGpfX.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.themoviedb.org/tv/56351-the-world-god-only-knows/season/1/images/posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "the-world-god-only-knows-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/uBuzGT1GiIjzNekq89MZ4cmGpfX.jpg",
+          "artwork": {
+            "url": "https://image.tmdb.org/t/p/original/uBuzGT1GiIjzNekq89MZ4cmGpfX.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/8525/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "the-world-god-only-knows-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 13,
+          "posterUrl": "https://image.tmdb.org/t/p/original/uBuzGT1GiIjzNekq89MZ4cmGpfX.jpg",
+          "artwork": {
+            "url": "https://image.tmdb.org/t/p/original/uBuzGT1GiIjzNekq89MZ4cmGpfX.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/franchises/8525-kami-nomi-zo-shiru-sekai",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "the-world-god-only-knows-goddesses",
+          "title": "Goddesses",
+          "episodeCount": 12,
+          "episodeStart": 25,
+          "posterUrl": "https://image.tmdb.org/t/p/original/uBuzGT1GiIjzNekq89MZ4cmGpfX.jpg",
+          "artwork": {
+            "url": "https://image.tmdb.org/t/p/original/uBuzGT1GiIjzNekq89MZ4cmGpfX.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/franchises/8525-kami-nomi-zo-shiru-sekai",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "the-world-god-only-knows-ovas",
+          "title": "OVAs & Specials",
+          "episodeCount": 5,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/uBuzGT1GiIjzNekq89MZ4cmGpfX.jpg",
+          "artwork": {
+            "url": "https://image.tmdb.org/t/p/original/uBuzGT1GiIjzNekq89MZ4cmGpfX.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/franchises/8525-kami-nomi-zo-shiru-sekai",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.org/franchises/8525-kami-nomi-zo-shiru-sekai",
+          "fields": [
+            "three_tv_seasons",
+            "36_main_tv_episodes",
+            "four_ovas_five_extra_episodes"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/8525/",
+          "fields": [
+            "season_1_episode_count",
+            "description",
+            "genres",
+            "studio"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.themoviedb.org/tv/56351-the-world-god-only-knows/season/1/images/posters",
+          "fields": [
+            "season_poster"
+          ]
+        }
+      ],
+      "description": "Dating-sim champion Keima Katsuragi is forced to use his game-world expertise in real life when demon hunter Elsie recruits him to capture runaway spirits hiding inside girls' hearts.",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Supernatural"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://image.tmdb.org/t/p/original/uBuzGT1GiIjzNekq89MZ4cmGpfX.jpg"
+    },
+    {
+      "id": "golden-kamuy-sapporo-beer-factory-movie",
+      "title": "Golden Kamuy: Sapporo Beer Factory Arc",
+      "kind": "movie",
+      "searchTerms": [
+        "Golden Kamuy: Sapporo Beer Koujou-hen",
+        "Golden Kamuy: Sapporo Beer Factory Arc"
+      ],
+      "meta": "Anime Movie",
+      "year": 2025,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": false,
+      "artwork": {
+        "url": "https://images.justwatch.com/poster/300920855/s718/season-4.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.org/franchises/99699-golden-kamuy",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "posterUrl": "https://images.justwatch.com/poster/300920855/s718/season-4.jpg",
+      "franchiseId": "golden-kamuy",
+      "relationType": "ANIME MOVIE",
+      "releaseStatus": "completed",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Historical"
+      ],
+      "description": "A theatrical movie entry in the Golden Kamuy franchise, adapting the Sapporo Beer Factory arc.",
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.org/franchises/99699-golden-kamuy",
+          "fields": [
+            "movie_relation",
+            "movie_episode_count"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "golden-kamuy-runaway-train-arc-movie",
+      "title": "Golden Kamuy: Final Season – Runaway Train Arc",
+      "kind": "movie",
+      "searchTerms": [
+        "Golden Kamuy Final Season Runaway Train Arc",
+        "Golden Kamuy Saishuushou Bousou Ressha-hen"
+      ],
+      "meta": "Upcoming Anime Movie · 2027",
+      "year": 2027,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": false,
+      "artwork": {
+        "url": "https://images.justwatch.com/poster/300920855/s718/season-4.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.youtube.com/watch?v=PnYpJJEDzO8",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "posterUrl": "https://images.justwatch.com/poster/300920855/s718/season-4.jpg",
+      "franchiseId": "golden-kamuy",
+      "relationType": "ANIME MOVIE",
+      "releaseStatus": "upcoming",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Historical"
+      ],
+      "description": "The theatrical premiere version of the Runaway Train Arc, announced for a nationwide Japanese theatrical release in March 2027.",
+      "sources": [
+        {
+          "type": "official_news",
+          "url": "https://www.youtube.com/watch?v=PnYpJJEDzO8",
+          "fields": [
+            "official_theatrical_release_announcement",
+            "planned_release_year"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/210073",
+          "fields": [
+            "sequel_relation",
+            "planned_release_status"
+          ]
+        }
+      ]
     }
   ]
 }
