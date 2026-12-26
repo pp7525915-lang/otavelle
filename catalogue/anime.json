@@ -22325,7 +22325,7 @@
             "status": "third_party_catalogue_image",
             "creator": null,
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://anilist.org/franchises/16417-tamako-market",
+            "sourceUrl": "https://anilist.org/anime/special/6578-tamako-market-specials",
             "permissionEvidence": null
           },
           "releaseStatus": "completed",
@@ -22342,7 +22342,7 @@
             "status": "third_party_catalogue_image",
             "creator": null,
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://anilist.org/anime/special/???",
+            "sourceUrl": "https://anilist.org/anime/special/7561-minami-no-shima-no-dera-chan",
             "permissionEvidence": null
           },
           "releaseStatus": "completed",
@@ -22367,6 +22367,22 @@
             "special_episode_counts",
             "movie_relation",
             "watch_order"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/special/6578-tamako-market-specials",
+          "fields": [
+            "special_episode_count",
+            "franchise_relation"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/special/7561-minami-no-shima-no-dera-chan",
+          "fields": [
+            "special_episode_count",
+            "franchise_relation"
           ]
         }
       ],
