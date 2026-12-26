@@ -21822,6 +21822,767 @@
       ],
       "releaseStatus": "completed",
       "posterUrl": "https://image.tmdb.org/t/p/original/oe7wPCiTvkMRG6CEkiFM9t3KUig.jpg"
+    },
+    {
+      "id": "yona-of-the-dawn",
+      "title": "Yona of the Dawn",
+      "kind": "anime",
+      "searchTerms": [
+        "Yona of the Dawn",
+        "Akatsuki no Yona",
+        "暁のヨナ"
+      ],
+      "meta": "Anime Series",
+      "year": 2014,
+      "studio": "Studio Pierrot",
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "rose",
+      "essential": false,
+      "artwork": {
+        "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20770-brCDvhTXlums.png",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.org/anime/tv/7336-akatsuki-no-yona",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "yona-of-the-dawn-season-1",
+          "title": "Season 1",
+          "episodeCount": 24,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20770-brCDvhTXlums.png",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20770-brCDvhTXlums.png",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/tv/7336-akatsuki-no-yona",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "yona-of-the-dawn-ova",
+          "title": "Yona of the Dawn OVA",
+          "episodeCount": 3,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20770-brCDvhTXlums.png",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20770-brCDvhTXlums.png",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/21138",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/tv/7336-akatsuki-no-yona",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "release_status",
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/21138",
+          "fields": [
+            "ova_episode_count",
+            "franchise_relation"
+          ]
+        }
+      ],
+      "description": "Princess Yona's sheltered life is shattered by betrayal, forcing her to flee the palace and journey across the kingdom with her loyal protector Hak as she searches for a way to reclaim her future.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20770-brCDvhTXlums.png"
+    },
+    {
+      "id": "nichijou",
+      "title": "Nichijou - My Ordinary Life",
+      "kind": "anime",
+      "searchTerms": [
+        "Nichijou",
+        "Nichijou - My Ordinary Life",
+        "日常"
+      ],
+      "meta": "Anime Series",
+      "year": 2011,
+      "studio": "Kyoto Animation",
+      "episodes": 26,
+      "emoji": "✦",
+      "tone": "rose",
+      "essential": false,
+      "artwork": {
+        "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx10165-tw8Cz7K9tfVJ.png",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.org/anime/tv/5137-nichijou",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "nichijou-season-1",
+          "title": "Season 1",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx10165-tw8Cz7K9tfVJ.png",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx10165-tw8Cz7K9tfVJ.png",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/tv/5137-nichijou",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "nichijou-episode-0-ova",
+          "title": "Episode 0 (OVA)",
+          "episodeCount": 1,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx10165-tw8Cz7K9tfVJ.png",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx10165-tw8Cz7K9tfVJ.png",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/8857",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/tv/5137-nichijou",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "release_status",
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/8857",
+          "fields": [
+            "ova_episode_count",
+            "franchise_relation"
+          ]
+        }
+      ],
+      "description": "The everyday lives of three high-school friends collide with the wonderfully absurd world of a young genius, her robot caretaker and a talking cat.",
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx10165-tw8Cz7K9tfVJ.png"
+    },
+    {
+      "id": "daily-lives-of-high-school-boys",
+      "title": "Daily Lives of High School Boys",
+      "kind": "anime",
+      "searchTerms": [
+        "Daily Lives of High School Boys",
+        "Danshi Koukousei no Nichijou",
+        "男子高校生の日常"
+      ],
+      "meta": "Anime Series",
+      "year": 2012,
+      "studio": "Sunrise",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "rose",
+      "essential": false,
+      "artwork": {
+        "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx11843-ui2jBcuQUqnl.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.org/anime/tv/5602-danshi-koukousei-no-nichijou",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "daily-lives-of-high-school-boys-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx11843-ui2jBcuQUqnl.jpg",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx11843-ui2jBcuQUqnl.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/tv/5602-danshi-koukousei-no-nichijou",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "daily-lives-of-high-school-boys-specials",
+          "title": "DVD/BD Specials",
+          "episodeCount": 6,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx11843-ui2jBcuQUqnl.jpg",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx11843-ui2jBcuQUqnl.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/special/5790-danshi-koukousei-no-nichijou-specials",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/tv/5602-danshi-koukousei-no-nichijou",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "release_status",
+            "poster"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=309",
+          "fields": [
+            "production_year",
+            "official_synopsis",
+            "production_episode_listing"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/special/5790-danshi-koukousei-no-nichijou-specials",
+          "fields": [
+            "special_episode_count",
+            "franchise_relation"
+          ]
+        }
+      ],
+      "description": "Three ordinary high-school boys turn small everyday moments into hilarious adventures, from awkward conversations and wild daydreams to their classmates' strange antics.",
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx11843-ui2jBcuQUqnl.jpg"
+    },
+    {
+      "id": "non-non-biyori",
+      "title": "Non Non Biyori",
+      "kind": "anime",
+      "searchTerms": [
+        "Non Non Biyori",
+        "のんのんびより"
+      ],
+      "meta": "Anime Series",
+      "year": 2013,
+      "studio": "SILVER LINK.",
+      "episodes": 36,
+      "emoji": "✦",
+      "tone": "rose",
+      "essential": false,
+      "artwork": {
+        "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx17549-ROdV36u4nWkU.png",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.org/anime/tv/6510-non-non-biyori",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "non-non-biyori-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx17549-ROdV36u4nWkU.png",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx17549-ROdV36u4nWkU.png",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/tv/6510-non-non-biyori",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "non-non-biyori-repeat",
+          "title": "Season 2: Repeat",
+          "episodeCount": 12,
+          "episodeStart": 13,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx17549-ROdV36u4nWkU.png",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx17549-ROdV36u4nWkU.png",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/20694",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "non-non-biyori-nonstop",
+          "title": "Season 3: Nonstop",
+          "episodeCount": 12,
+          "episodeStart": 25,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx17549-ROdV36u4nWkU.png",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx17549-ROdV36u4nWkU.png",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/109403",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "non-non-biyori-okinawa-ova",
+          "title": "Okinawa e Ikukoto ni Natta (OVA)",
+          "episodeCount": 1,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx17549-ROdV36u4nWkU.png",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx17549-ROdV36u4nWkU.png",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/20497",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        },
+        {
+          "id": "non-non-biyori-repeat-ova",
+          "title": "Repeat: Hotaru ga Tanoshinda (OVA)",
+          "episodeCount": 1,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx17549-ROdV36u4nWkU.png",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx17549-ROdV36u4nWkU.png",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/21585",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        },
+        {
+          "id": "non-non-biyori-nonstop-ova",
+          "title": "Nonstop: Our Club Worked Hard (OVA)",
+          "episodeCount": 1,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx17549-ROdV36u4nWkU.png",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx17549-ROdV36u4nWkU.png",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/21532",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/tv/6510-non-non-biyori",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/20694",
+          "fields": [
+            "season_2_episode_count",
+            "franchise_relation"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/109403",
+          "fields": [
+            "season_3_episode_count",
+            "franchise_relation"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.org/franchises/17549-non-non-biyori",
+          "fields": [
+            "watch_order",
+            "three_tv_seasons",
+            "three_ovas",
+            "movie"
+          ]
+        }
+      ],
+      "description": "Tokyo-raised Hotaru adjusts to life in a quiet countryside village, where a tiny school and her new friends turn ordinary days into gentle, memorable adventures.",
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx17549-ROdV36u4nWkU.png"
+    },
+    {
+      "id": "tamako-market",
+      "title": "Tamako Market",
+      "kind": "anime",
+      "searchTerms": [
+        "Tamako Market",
+        "たまこまーけっと"
+      ],
+      "meta": "Anime Series",
+      "year": 2013,
+      "studio": "Kyoto Animation",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "rose",
+      "essential": false,
+      "artwork": {
+        "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx16417-r8Njy5UnwvDE.png",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.org/anime/tv/6282-tamako-market",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "tamako-market-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx16417-r8Njy5UnwvDE.png",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx16417-r8Njy5UnwvDE.png",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/tv/6282-tamako-market",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "tamako-market-specials",
+          "title": "Tamako Market Specials",
+          "episodeCount": 6,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx16417-r8Njy5UnwvDE.png",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx16417-r8Njy5UnwvDE.png",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/franchises/16417-tamako-market",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        },
+        {
+          "id": "dera-chan-of-the-southern-island",
+          "title": "Dera-chan of the Southern Island (Special)",
+          "episodeCount": 1,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx16417-r8Njy5UnwvDE.png",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx16417-r8Njy5UnwvDE.png",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/special/???",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/tv/6282-tamako-market",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.org/franchises/16417-tamako-market",
+          "fields": [
+            "special_episode_counts",
+            "movie_relation",
+            "watch_order"
+          ]
+        }
+      ],
+      "description": "Tamako spends her days creating new mochi treats at her family's shop while navigating friendship, school life and the changing feelings of the people around her.",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx16417-r8Njy5UnwvDE.png"
+    },
+    {
+      "id": "angel-beats",
+      "title": "Angel Beats!",
+      "kind": "anime",
+      "searchTerms": [
+        "Angel Beats!",
+        "エンジェルビーツ"
+      ],
+      "meta": "Anime Series",
+      "year": 2010,
+      "studio": "P.A.WORKS",
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "rose",
+      "essential": false,
+      "artwork": {
+        "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx6547-SYexAn5aFyss.png",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.org/anime/tv/3901-angel-beats",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "angel-beats-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx6547-SYexAn5aFyss.png",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx6547-SYexAn5aFyss.png",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/tv/3901-angel-beats",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "angel-beats-specials",
+          "title": "Angel Beats! Specials",
+          "episodeCount": 2,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx6547-SYexAn5aFyss.png",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx6547-SYexAn5aFyss.png",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/special/4740-angel-beats-tokubetsu-hen",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        },
+        {
+          "id": "angel-beats-another-epilogue",
+          "title": "Another Epilogue (Special)",
+          "episodeCount": 1,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx6547-SYexAn5aFyss.png",
+          "artwork": {
+            "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx6547-SYexAn5aFyss.png",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/special/5099-angel-beats-another-epilogue",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/tv/3901-angel-beats",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "release_status",
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/special/4740-angel-beats-tokubetsu-hen",
+          "fields": [
+            "special_episode_count",
+            "franchise_relation"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/special/5099-angel-beats-another-epilogue",
+          "fields": [
+            "special_episode_count",
+            "franchise_relation"
+          ]
+        }
+      ],
+      "description": "After waking in a mysterious afterlife with no memories, Otonashi joins a student resistance group fighting against the girl known as Angel while uncovering the truth of their world.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Supernatural"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx6547-SYexAn5aFyss.png"
+    },
+    {
+      "id": "tamako-love-story-movie",
+      "title": "Tamako Love Story",
+      "kind": "movie",
+      "searchTerms": [
+        "Tamako Love Story"
+      ],
+      "meta": "Anime Movie",
+      "year": 2014,
+      "emoji": "✦",
+      "tone": "rose",
+      "essential": false,
+      "artwork": {
+        "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20519-YdNUizVJJIWI.png",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.org/anime/movie/7095-tamako-love-story",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20519-YdNUizVJJIWI.png",
+      "franchiseId": "tamako-market",
+      "relationType": "ANIME MOVIE",
+      "releaseStatus": "completed",
+      "genres": [
+        "Romance",
+        "Slice of Life"
+      ],
+      "description": "As graduation approaches, Tamako and her friends begin thinking about the future, while Mochizou struggles to confess his feelings before leaving for university.",
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/movie/7095-tamako-love-story",
+          "fields": [
+            "movie_format",
+            "release_year",
+            "studio",
+            "description",
+            "poster",
+            "franchise_relation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "non-non-biyori-vacation-movie",
+      "title": "Non Non Biyori Vacation",
+      "kind": "movie",
+      "searchTerms": [
+        "Non Non Biyori Vacation"
+      ],
+      "meta": "Anime Movie",
+      "year": 2018,
+      "emoji": "✦",
+      "tone": "rose",
+      "essential": false,
+      "artwork": {
+        "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx98779-83geTNam3rVE.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.org/anime/movie/8638-non-non-biyori-vacation",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx98779-83geTNam3rVE.jpg",
+      "franchiseId": "non-non-biyori",
+      "relationType": "ANIME MOVIE",
+      "releaseStatus": "completed",
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "description": "The students and their teacher from Asahigaoka win a trip to Okinawa, where their small countryside group enjoys a memorable summer vacation together.",
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/movie/8638-non-non-biyori-vacation",
+          "fields": [
+            "movie_format",
+            "release_year",
+            "studio",
+            "description",
+            "poster",
+            "franchise_relation"
+          ]
+        }
+      ]
     }
   ]
 }
