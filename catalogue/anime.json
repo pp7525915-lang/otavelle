@@ -19561,6 +19561,808 @@
           ]
         }
       ]
+    },
+    {
+      "id": "food-wars",
+      "title": "Food Wars!",
+      "kind": "anime",
+      "searchTerms": [
+        "Food Wars!",
+        "Food Wars! Shokugeki no Soma",
+        "Shokugeki no Soma",
+        "食戟のソーマ"
+      ],
+      "meta": "Anime Series",
+      "year": 2015,
+      "studio": "J.C.STAFF",
+      "episodes": 86,
+      "emoji": "✦",
+      "tone": "orange",
+      "essential": false,
+      "artwork": {
+        "url": "https://images.justwatch.com/poster/130525400/s718/shokugeki-no-souma.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.org/franchises/14498-shokugeki-no-souma",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "food-wars-season-1",
+          "title": "The First Plate",
+          "episodeCount": 24,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/130525400/s718/shokugeki-no-souma.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/130525400/s718/shokugeki-no-souma.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/franchises/14498-shokugeki-no-souma",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "food-wars-season-2",
+          "title": "The Second Plate",
+          "episodeCount": 13,
+          "episodeStart": 25,
+          "posterUrl": "https://images.justwatch.com/poster/130525400/s718/shokugeki-no-souma.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/130525400/s718/shokugeki-no-souma.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/franchises/14498-shokugeki-no-souma",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "food-wars-season-3",
+          "title": "The Third Plate",
+          "episodeCount": 24,
+          "episodeStart": 38,
+          "posterUrl": "https://images.justwatch.com/poster/130525400/s718/shokugeki-no-souma.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/130525400/s718/shokugeki-no-souma.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/franchises/14498-shokugeki-no-souma",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "food-wars-season-4",
+          "title": "The Fourth Plate",
+          "episodeCount": 12,
+          "episodeStart": 62,
+          "posterUrl": "https://images.justwatch.com/poster/130525400/s718/shokugeki-no-souma.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/130525400/s718/shokugeki-no-souma.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/franchises/14498-shokugeki-no-souma",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "food-wars-season-5",
+          "title": "The Fifth Plate",
+          "episodeCount": 13,
+          "episodeStart": 74,
+          "posterUrl": "https://images.justwatch.com/poster/130525400/s718/shokugeki-no-souma.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/130525400/s718/shokugeki-no-souma.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/franchises/14498-shokugeki-no-souma",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "food-wars-ovas-specials",
+          "title": "OVAs & Specials",
+          "episodeCount": 6,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/130525400/s718/shokugeki-no-souma.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/130525400/s718/shokugeki-no-souma.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/franchises/14498-shokugeki-no-souma",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.org/franchises/14498-shokugeki-no-souma",
+          "fields": [
+            "franchise_watch_order",
+            "episode_counts",
+            "studio",
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.justwatch.com/in/tv-show/food-wars-shokugeki-no-soma",
+          "fields": [
+            "five_seasons_episode_counts"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.thetvdb.com/series/food-wars-shokugeki-no-soma",
+          "fields": [
+            "special_episode_count"
+          ]
+        }
+      ],
+      "description": "Soma Yukihira enters the elite Totsuki Culinary Academy, where intense cooking challenges push him to surpass his father and become a top chef.",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://images.justwatch.com/poster/130525400/s718/shokugeki-no-souma.jpg"
+    },
+    {
+      "id": "the-devil-is-a-part-timer",
+      "title": "The Devil Is a Part-Timer!",
+      "kind": "anime",
+      "searchTerms": [
+        "The Devil Is a Part-Timer!",
+        "Hataraku Maou-sama!",
+        "はたらく魔王さま！"
+      ],
+      "meta": "Anime Series",
+      "year": 2013,
+      "studio": "WHITE FOX / Studio 3Hz",
+      "episodes": 37,
+      "emoji": "✦",
+      "tone": "red",
+      "essential": false,
+      "artwork": {
+        "url": "https://fr.web.img2.acsta.net/pictures/21/12/13/11/25/1281333.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.org/franchises/15809-hataraku-maou-sama",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "the-devil-is-a-part-timer-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://fr.web.img2.acsta.net/pictures/21/12/13/11/25/1281333.jpg",
+          "artwork": {
+            "url": "https://fr.web.img2.acsta.net/pictures/21/12/13/11/25/1281333.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/franchises/15809-hataraku-maou-sama",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "the-devil-is-a-part-timer-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 14,
+          "posterUrl": "https://fr.web.img2.acsta.net/pictures/21/12/13/11/25/1281333.jpg",
+          "artwork": {
+            "url": "https://fr.web.img2.acsta.net/pictures/21/12/13/11/25/1281333.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/franchises/15809-hataraku-maou-sama",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "the-devil-is-a-part-timer-season-3",
+          "title": "Season 2 Part 2",
+          "episodeCount": 12,
+          "episodeStart": 26,
+          "posterUrl": "https://fr.web.img2.acsta.net/pictures/21/12/13/11/25/1281333.jpg",
+          "artwork": {
+            "url": "https://fr.web.img2.acsta.net/pictures/21/12/13/11/25/1281333.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/franchises/15809-hataraku-maou-sama",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "the-devil-is-a-part-timer-chiichai-maou-sama-ona-shorts",
+          "title": "Chiichai! Maou-sama!! (ONA shorts)",
+          "episodeCount": 24,
+          "episodeStart": 1,
+          "posterUrl": "https://fr.web.img2.acsta.net/pictures/21/12/13/11/25/1281333.jpg",
+          "artwork": {
+            "url": "https://fr.web.img2.acsta.net/pictures/21/12/13/11/25/1281333.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/franchises/15809-hataraku-maou-sama",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.org/franchises/15809-hataraku-maou-sama",
+          "fields": [
+            "franchise_watch_order",
+            "episode_counts",
+            "studio",
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/tv/6186-hataraku-maou-sama",
+          "fields": [
+            "season_1_episode_count"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/tv/12812-hataraku-maou-sama",
+          "fields": [
+            "season_2_episode_count"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/tv/14707-hataraku-maou-sama-2nd-season",
+          "fields": [
+            "season_2_part_2_episode_count"
+          ]
+        }
+      ],
+      "description": "After a hero stops his conquest of Ente Isla, Demon Lord Sadao is stranded in modern Tokyo and takes a part-time job at a fast-food restaurant.",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://fr.web.img2.acsta.net/pictures/21/12/13/11/25/1281333.jpg"
+    },
+    {
+      "id": "relife",
+      "title": "ReLIFE",
+      "kind": "anime",
+      "searchTerms": [
+        "ReLIFE",
+        "ReLife Final Arc",
+        "リライフ"
+      ],
+      "meta": "Anime Series",
+      "year": 2016,
+      "studio": "TMS Entertainment",
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "url": "https://images.justwatch.com/poster/3261853/s718/season-1.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.org/franchises/21049-relife",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "relife-season-1",
+          "title": "ReLIFE",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/3261853/s718/season-1.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/3261853/s718/season-1.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/franchises/21049-relife",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "relife-relife-final-arc-ova",
+          "title": "ReLIFE: Final Arc (OVA)",
+          "episodeCount": 4,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/3261853/s718/season-1.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/3261853/s718/season-1.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/franchises/21049-relife",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        },
+        {
+          "id": "relife-support-division-ona",
+          "title": "Support Division (ONA)",
+          "episodeCount": 2,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/3261853/s718/season-1.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/3261853/s718/season-1.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/franchises/21049-relife",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.org/franchises/21049-relife",
+          "fields": [
+            "franchise_watch_order",
+            "episode_counts",
+            "studio",
+            "description"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.aniplex.co.jp/lineup/relife/news/detail/?id=43364",
+          "fields": [
+            "13_episode_tv_story",
+            "four_episode_final_arc"
+          ]
+        }
+      ],
+      "description": "A struggling 27-year-old is offered a chance to redo one year of high school through an experiment that makes him look seventeen again.",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Slice of Life"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://images.justwatch.com/poster/3261853/s718/season-1.jpg"
+    },
+    {
+      "id": "kimi-ni-todoke",
+      "title": "Kimi ni Todoke: From Me to You",
+      "kind": "anime",
+      "searchTerms": [
+        "Kimi ni Todoke",
+        "From Me to You",
+        "Reaching You",
+        "君に届け"
+      ],
+      "meta": "Anime Series",
+      "year": 2009,
+      "studio": "Production I.G",
+      "episodes": 43,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": false,
+      "artwork": {
+        "url": "https://image.tmdb.org/t/p/original/vXchC4ikLVEkvCwtZWohtpTosj.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.org/franchises/6045-kimi-ni-todoke",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "kimi-ni-todoke-season-1",
+          "title": "Season 1",
+          "episodeCount": 25,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/vXchC4ikLVEkvCwtZWohtpTosj.jpg",
+          "artwork": {
+            "url": "https://image.tmdb.org/t/p/original/vXchC4ikLVEkvCwtZWohtpTosj.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/franchises/6045-kimi-ni-todoke",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "kimi-ni-todoke-season-2",
+          "title": "Season 2",
+          "episodeCount": 13,
+          "episodeStart": 26,
+          "posterUrl": "https://image.tmdb.org/t/p/original/vXchC4ikLVEkvCwtZWohtpTosj.jpg",
+          "artwork": {
+            "url": "https://image.tmdb.org/t/p/original/vXchC4ikLVEkvCwtZWohtpTosj.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/franchises/6045-kimi-ni-todoke",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "kimi-ni-todoke-season-3",
+          "title": "Season 3",
+          "episodeCount": 5,
+          "episodeStart": 39,
+          "posterUrl": "https://image.tmdb.org/t/p/original/vXchC4ikLVEkvCwtZWohtpTosj.jpg",
+          "artwork": {
+            "url": "https://image.tmdb.org/t/p/original/vXchC4ikLVEkvCwtZWohtpTosj.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/franchises/6045-kimi-ni-todoke",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "kimi-ni-todoke-season-2-specials",
+          "title": "Season 2 Specials",
+          "episodeCount": 3,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/vXchC4ikLVEkvCwtZWohtpTosj.jpg",
+          "artwork": {
+            "url": "https://image.tmdb.org/t/p/original/vXchC4ikLVEkvCwtZWohtpTosj.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/franchises/6045-kimi-ni-todoke",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.org/franchises/6045-kimi-ni-todoke",
+          "fields": [
+            "franchise_watch_order",
+            "episode_counts",
+            "studio",
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/tv/3717-kimi-ni-todoke",
+          "fields": [
+            "season_1_episode_count"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/9656",
+          "fields": [
+            "season_2_episode_count"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/168872",
+          "fields": [
+            "season_3_episode_count"
+          ]
+        }
+      ],
+      "description": "Shy Sawako Kuronuma slowly opens up to friendship and love after popular classmate Shota Kazehaya reaches out to her.",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Slice of Life"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://image.tmdb.org/t/p/original/vXchC4ikLVEkvCwtZWohtpTosj.jpg"
+    },
+    {
+      "id": "the-pet-girl-of-sakurasou",
+      "title": "The Pet Girl of Sakurasou",
+      "kind": "anime",
+      "searchTerms": [
+        "The Pet Girl of Sakurasou",
+        "Sakurasou no Pet na Kanojo",
+        "さくら荘のペットな彼女"
+      ],
+      "meta": "Anime Series",
+      "year": 2012,
+      "studio": "J.C.STAFF",
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "purple",
+      "essential": false,
+      "artwork": {
+        "url": "https://images.justwatch.com/poster/304531853/s718/The-Pet-Girl-of-Sakurasou.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.co/anime/13759",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "the-pet-girl-of-sakurasou-season-1",
+          "title": "Season 1",
+          "episodeCount": 24,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/304531853/s718/The-Pet-Girl-of-Sakurasou.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/304531853/s718/The-Pet-Girl-of-Sakurasou.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/13759",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/13759",
+          "fields": [
+            "franchise_watch_order",
+            "episode_counts",
+            "studio",
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/13759",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description"
+          ]
+        }
+      ],
+      "description": "Sorata Kanda is moved into Sakura Hall, a dorm full of eccentric students, and becomes the caretaker of gifted but helpless artist Mashiro Shiina.",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Slice of Life"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://images.justwatch.com/poster/304531853/s718/The-Pet-Girl-of-Sakurasou.jpg"
+    },
+    {
+      "id": "the-melancholy-of-haruhi-suzumiya",
+      "title": "The Melancholy of Haruhi Suzumiya",
+      "kind": "anime",
+      "searchTerms": [
+        "The Melancholy of Haruhi Suzumiya",
+        "Haruhi Suzumiya",
+        "Suzumiya Haruhi no Yuuutsu",
+        "涼宮ハルヒの憂鬱"
+      ],
+      "meta": "Anime Series",
+      "year": 2006,
+      "studio": "Kyoto Animation",
+      "episodes": 28,
+      "emoji": "✦",
+      "tone": "cyan",
+      "essential": false,
+      "artwork": {
+        "url": "https://images.justwatch.com/poster/330742007/s718/sezon-1.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.co/anime/849",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "the-melancholy-of-haruhi-suzumiya-season-1",
+          "title": "Season 1",
+          "episodeCount": 14,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/330742007/s718/sezon-1.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/330742007/s718/sezon-1.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/849",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "the-melancholy-of-haruhi-suzumiya-season-2",
+          "title": "Season 2 (new episodes)",
+          "episodeCount": 14,
+          "episodeStart": 15,
+          "posterUrl": "https://images.justwatch.com/poster/330742007/s718/sezon-1.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/330742007/s718/sezon-1.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/849",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "the-melancholy-of-haruhi-suzumiya-the-melancholy-of-haruhi-chan-suzumiya-ona",
+          "title": "The Melancholy of Haruhi-chan Suzumiya (ONA)",
+          "episodeCount": 25,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/330742007/s718/sezon-1.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/330742007/s718/sezon-1.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/849",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        },
+        {
+          "id": "the-melancholy-of-haruhi-suzumiya-nyoron-churuya-san-ona",
+          "title": "Nyoron☆Churuya-san (ONA)",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/330742007/s718/sezon-1.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/330742007/s718/sezon-1.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/849",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/849",
+          "fields": [
+            "franchise_watch_order",
+            "episode_counts",
+            "studio",
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/4382",
+          "fields": [
+            "28_episode_2009_rebroadcast_including_14_new_episodes"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/5118",
+          "fields": [
+            "haruhi_chan_ona_episode_count"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/849",
+          "fields": [
+            "original_14_episode_2006_series"
+          ]
+        }
+      ],
+      "description": "Kyon is pulled into the SOS Brigade by the eccentric Haruhi Suzumiya, whose search for aliens, time travelers and espers turns ordinary school life upside down.",
+      "genres": [
+        "Comedy",
+        "Mystery",
+        "Sci-Fi",
+        "Supernatural"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://images.justwatch.com/poster/330742007/s718/sezon-1.jpg"
+    },
+    {
+      "id": "the-disappearance-of-haruhi-suzumiya-movie",
+      "title": "The Disappearance of Haruhi Suzumiya",
+      "kind": "movie",
+      "searchTerms": [
+        "The Disappearance of Haruhi Suzumiya",
+        "Suzumiya Haruhi no Shoushitsu",
+        "涼宮ハルヒの消失"
+      ],
+      "meta": "Anime Movie",
+      "year": 2010,
+      "emoji": "✦",
+      "tone": "cyan",
+      "essential": false,
+      "artwork": {
+        "url": "https://image.tmdb.org/t/p/original/iWu5Gq49UTOltiAhP0oJfPnZQuQ.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.org/anime/movie/4189-suzumiya-haruhi-no-shoushitsu",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "posterUrl": "https://image.tmdb.org/t/p/original/iWu5Gq49UTOltiAhP0oJfPnZQuQ.jpg",
+      "franchiseId": "the-melancholy-of-haruhi-suzumiya",
+      "relationType": "ANIME MOVIE",
+      "releaseStatus": "completed",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi",
+        "Supernatural"
+      ],
+      "description": "Kyon wakes in a world where the SOS Brigade seems never to have existed, and only he remembers Haruhi and their extraordinary club.",
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/movie/4189-suzumiya-haruhi-no-shoushitsu",
+          "fields": [
+            "movie_format",
+            "release_year",
+            "runtime",
+            "franchise_relation"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.kyotoanimation.co.jp/en/works/haruhiDMovie/",
+          "fields": [
+            "official_movie_confirmation"
+          ]
+        }
+      ]
     }
   ]
 }
