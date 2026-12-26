@@ -20363,6 +20363,429 @@
           ]
         }
       ]
+    },
+    {
+      "id": "tomo-chan-is-a-girl",
+      "title": "Tomo-chan Is a Girl!",
+      "kind": "anime",
+      "searchTerms": [
+        "Tomo-chan Is a Girl!"
+      ],
+      "meta": "Anime Series",
+      "year": 2023,
+      "studio": "Lay-duce",
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": false,
+      "artwork": {
+        "url": "https://adala-news.fr/wp-content/uploads/2022/07/Tomo-chan-Is-a-Girl-anime-image.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.co/anime/151806/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "tomo-chan-is-a-girl-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://adala-news.fr/wp-content/uploads/2022/07/Tomo-chan-Is-a-Girl-anime-image.jpg",
+          "artwork": {
+            "url": "https://adala-news.fr/wp-content/uploads/2022/07/Tomo-chan-Is-a-Girl-anime-image.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/151806/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/151806/",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "Tomboyish high-schooler Tomo Aizawa tries to make her childhood friend Junichiro see her as a girl rather than one of the guys.",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://adala-news.fr/wp-content/uploads/2022/07/Tomo-chan-Is-a-Girl-anime-image.jpg"
+    },
+    {
+      "id": "insomniacs-after-school",
+      "title": "Insomniacs After School",
+      "kind": "anime",
+      "searchTerms": [
+        "Insomniacs After School"
+      ],
+      "meta": "Anime Series",
+      "year": 2023,
+      "studio": "LIDENFILMS",
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "indigo",
+      "essential": false,
+      "artwork": {
+        "url": "https://image.tmdb.org/t/p/original/w3x1YTYjaE1NtFkoOJU9YHmuFwg.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.co/anime/143653/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "insomniacs-after-school-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/w3x1YTYjaE1NtFkoOJU9YHmuFwg.jpg",
+          "artwork": {
+            "url": "https://image.tmdb.org/t/p/original/w3x1YTYjaE1NtFkoOJU9YHmuFwg.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/143653/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/143653/",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "Two students who struggle with insomnia find comfort in their school's abandoned astronomy observatory and grow closer through their shared secret.",
+      "genres": [
+        "Romance",
+        "Slice of Life",
+        "Drama"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://image.tmdb.org/t/p/original/w3x1YTYjaE1NtFkoOJU9YHmuFwg.jpg"
+    },
+    {
+      "id": "the-ice-guy-and-his-cool-female-colleague",
+      "title": "The Ice Guy and His Cool Female Colleague",
+      "kind": "anime",
+      "searchTerms": [
+        "The Ice Guy and His Cool Female Colleague"
+      ],
+      "meta": "Anime Series",
+      "year": 2023,
+      "studio": "Zero-G / Liber",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "cyan",
+      "essential": false,
+      "artwork": {
+        "url": "https://images.justwatch.com/poster/302618024/s718/temporada-1.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.co/anime/151252/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "the-ice-guy-and-his-cool-female-colleague-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/302618024/s718/temporada-1.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/302618024/s718/temporada-1.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/151252/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/151252/",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "Himuro, a descendant of a snow spirit, tries to navigate office life and his growing feelings for his calm and kind colleague Fuyutsuki.",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://images.justwatch.com/poster/302618024/s718/temporada-1.jpg"
+    },
+    {
+      "id": "the-great-jahy-will-not-be-defeated",
+      "title": "The Great Jahy Will Not Be Defeated!",
+      "kind": "anime",
+      "searchTerms": [
+        "The Great Jahy Will Not Be Defeated!"
+      ],
+      "meta": "Anime Series",
+      "year": 2021,
+      "studio": "SILVER LINK.",
+      "episodes": 20,
+      "emoji": "✦",
+      "tone": "purple",
+      "essential": false,
+      "artwork": {
+        "url": "https://images.justwatch.com/poster/249108333/s718/the-great-jahy-will-not-be-defeated.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.co/anime/132456/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "the-great-jahy-will-not-be-defeated-season-1",
+          "title": "Season 1",
+          "episodeCount": 20,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/249108333/s718/the-great-jahy-will-not-be-defeated.jpg",
+          "artwork": {
+            "url": "https://images.justwatch.com/poster/249108333/s718/the-great-jahy-will-not-be-defeated.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/132456/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/132456/",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "After her mana crystal is destroyed, the Dark Realm's second-in-command Jahy is stranded in the human world and struggles to restore her former home while working part-time.",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://images.justwatch.com/poster/249108333/s718/the-great-jahy-will-not-be-defeated.jpg"
+    },
+    {
+      "id": "the-duke-of-death-and-his-maid",
+      "title": "The Duke of Death and His Maid",
+      "kind": "anime",
+      "searchTerms": [
+        "The Duke of Death and His Maid"
+      ],
+      "meta": "Anime Series",
+      "year": 2021,
+      "studio": "J.C.STAFF",
+      "episodes": 36,
+      "emoji": "✦",
+      "tone": "rose",
+      "essential": false,
+      "artwork": {
+        "url": "https://image.tmdb.org/t/p/original/5k8BR1MlXSQam5CBB5QggYS0RTG.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.org/franchises/129277-shinigami-bocchan-to-kuro-maid",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "the-duke-of-death-and-his-maid-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/5k8BR1MlXSQam5CBB5QggYS0RTG.jpg",
+          "artwork": {
+            "url": "https://image.tmdb.org/t/p/original/5k8BR1MlXSQam5CBB5QggYS0RTG.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/franchises/129277-shinigami-bocchan-to-kuro-maid",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "the-duke-of-death-and-his-maid-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 13,
+          "posterUrl": "https://image.tmdb.org/t/p/original/5k8BR1MlXSQam5CBB5QggYS0RTG.jpg",
+          "artwork": {
+            "url": "https://image.tmdb.org/t/p/original/5k8BR1MlXSQam5CBB5QggYS0RTG.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/franchises/129277-shinigami-bocchan-to-kuro-maid",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "the-duke-of-death-and-his-maid-season-3",
+          "title": "Season 3",
+          "episodeCount": 12,
+          "episodeStart": 25,
+          "posterUrl": "https://image.tmdb.org/t/p/original/5k8BR1MlXSQam5CBB5QggYS0RTG.jpg",
+          "artwork": {
+            "url": "https://image.tmdb.org/t/p/original/5k8BR1MlXSQam5CBB5QggYS0RTG.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.org/franchises/129277-shinigami-bocchan-to-kuro-maid",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.org/franchises/129277-shinigami-bocchan-to-kuro-maid",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "A young duke cursed to kill anything he touches searches for a way to break the curse, supported by his devoted maid Alice and their friends.",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Supernatural"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://image.tmdb.org/t/p/original/5k8BR1MlXSQam5CBB5QggYS0RTG.jpg"
+    },
+    {
+      "id": "the-saints-magic-power-is-omnipotent",
+      "title": "The Saint's Magic Power is Omnipotent",
+      "kind": "anime",
+      "searchTerms": [
+        "The Saint's Magic Power is Omnipotent"
+      ],
+      "meta": "Anime Series",
+      "year": 2021,
+      "studio": "diomedéa",
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "green",
+      "essential": false,
+      "artwork": {
+        "url": "https://img.betaseries.com/Ly60KOGPkzs0JLZZpVr10qse5Rk%3D/600x900/smart/https%3A%2F%2Fpictures.betaseries.com%2Ffonds%2Fposter%2Fce045e31a23fc68e62bb6bdce8f82ba8.jpg",
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.co/anime/123802/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "the-saints-magic-power-is-omnipotent-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://img.betaseries.com/Ly60KOGPkzs0JLZZpVr10qse5Rk%3D/600x900/smart/https%3A%2F%2Fpictures.betaseries.com%2Ffonds%2Fposter%2Fce045e31a23fc68e62bb6bdce8f82ba8.jpg",
+          "artwork": {
+            "url": "https://img.betaseries.com/Ly60KOGPkzs0JLZZpVr10qse5Rk%3D/600x900/smart/https%3A%2F%2Fpictures.betaseries.com%2Ffonds%2Fposter%2Fce045e31a23fc68e62bb6bdce8f82ba8.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/123802/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "the-saints-magic-power-is-omnipotent-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 13,
+          "posterUrl": "https://img.betaseries.com/Ly60KOGPkzs0JLZZpVr10qse5Rk%3D/600x900/smart/https%3A%2F%2Fpictures.betaseries.com%2Ffonds%2Fposter%2Fce045e31a23fc68e62bb6bdce8f82ba8.jpg",
+          "artwork": {
+            "url": "https://img.betaseries.com/Ly60KOGPkzs0JLZZpVr10qse5Rk%3D/600x900/smart/https%3A%2F%2Fpictures.betaseries.com%2Ffonds%2Fposter%2Fce045e31a23fc68e62bb6bdce8f82ba8.jpg",
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/123802/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/123802/",
+          "fields": [
+            "episode_count",
+            "studio",
+            "description",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "Summoned to another world, Sei Takanashi finds a new life studying medicinal plants and magic while discovering the extraordinary strength of her powers.",
+      "genres": [
+        "Fantasy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "releaseStatus": "completed",
+      "posterUrl": "https://img.betaseries.com/Ly60KOGPkzs0JLZZpVr10qse5Rk%3D/600x900/smart/https%3A%2F%2Fpictures.betaseries.com%2Ffonds%2Fposter%2Fce045e31a23fc68e62bb6bdce8f82ba8.jpg"
     }
   ]
 }
