@@ -836,3 +836,12 @@ button, input, select, textarea { max-width: 100%; }
   min-width: 0;
   max-width: 100%;
 }
+
+
+/* Shared personal rating panel for anime and movie detail pages. */
+#detail-content .detail-rating-panel{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin:1rem 0;padding:1.25rem 1.5rem;border:1px solid rgba(166,125,255,.28);border-radius:18px;background:linear-gradient(110deg,rgba(88,49,150,.2),rgba(19,25,44,.95))}
+#detail-content .detail-rating-panel h3{margin:.35rem 0}
+#detail-content .detail-rating-panel p{margin:0;color:var(--muted,#aeb5ca);font-size:.88rem}
+#detail-content .detail-rating-panel label{display:flex;align-items:center;justify-content:space-between;gap:.75rem;color:var(--muted,#aeb5ca);font-size:.82rem}
+#detail-content .detail-rating-panel select{min-width:112px;padding:.55rem .7rem;border:1px solid rgba(166,125,255,.35);border-radius:10px;color:inherit;background:#11172a}
+@media(max-width:720px){#detail-content .detail-rating-panel{align-items:stretch;flex-direction:column}#detail-content .detail-rating-panel label{justify-content:space-between}}
