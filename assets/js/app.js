@@ -419,14 +419,14 @@ function watchStatsSvgMarkup(data){
  // Genre affinity radar and persona
  rect(58,1076,1084,380,"url(#panel)");txt(88,1126,"GENRE AFFINITY RADAR",14,"#9d92b8",800,"start",2);txt(88,1166,"Your taste, visualised",26,"#f3efff",800);
  if(data.topGenres.length){
-  const entries=watchStatsRadarEntries(data.topGenres),cx=330,cy=1300,r=112,max=Math.max(...entries.map(entry=>entry.hours),0.001);
+  const entries=watchStatsRadarEntries(data.topGenres),cx=330,cy=1270,r=112,max=Math.max(...entries.map(entry=>entry.hours),0.001);
   [.25,.5,.75,1].forEach(scale=>{const pts=entries.map((entry,i)=>{const a=-Math.PI/2+Math.PI*2*i/entries.length;return (cx+Math.cos(a)*r*scale).toFixed(1)+","+(cy+Math.sin(a)*r*scale).toFixed(1);}).join(" ");parts.push('<polygon points="'+pts+'" fill="none" stroke="#514477" stroke-width="2"/>');});
   entries.forEach((entry,i)=>{const a=-Math.PI/2+Math.PI*2*i/entries.length,x=cx+Math.cos(a)*r,y=cy+Math.sin(a)*r,lx=cx+Math.cos(a)*(r+28),ly=cy+Math.sin(a)*(r+28);parts.push('<line x1="'+cx+'" y1="'+cy+'" x2="'+x.toFixed(1)+'" y2="'+y.toFixed(1)+'" stroke="#514477" stroke-width="2"/>');txt(lx,ly+5,entry.genre,13,"#d5cfe6",700,Math.cos(a)>.25?"start":Math.cos(a)<-.25?"end":"middle");});
   const values=entries.map((entry,i)=>{const a=-Math.PI/2+Math.PI*2*i/entries.length,scale=entry.hours/max;return (cx+Math.cos(a)*r*scale).toFixed(1)+","+(cy+Math.sin(a)*r*scale).toFixed(1);}).join(" ");
   parts.push('<polygon points="'+values+'" fill="#8e68d5" fill-opacity=".28" stroke="#b18be9" stroke-width="4"/>');
-  const persona=data.genrePersona;txt(650,1240,"YOUR ANIME PERSONA",14,"#9d92b8",800,"start",2);txt(650,1292,persona.name,25,"#d6b2ff",800);txt(650,1332,persona.description.slice(0,54),15,"#c4bfd8");txt(650,1358,persona.description.slice(54,108),15,"#c4bfd8");
+  const persona=data.genrePersona;txt(650,1240,"YOUR ANIME PERSONA",14,"#9d92b8",800,"start",2);txt(650,1292,persona.name,25,"#d6b2ff",800);const personaLines=[];String(persona.description||"").split(/\s+/).forEach(word=>{const last=personaLines.length-1;if(last<0||(personaLines[last]+" "+word).trim().length>38)personaLines.push(word);else personaLines[last]+=" "+word;});personaLines.slice(0,3).forEach((text,index)=>txt(650,1332+index*26,text,15,"#c4bfd8"));
  }else txt(88,1240,"Your genre profile will appear after you record watched episodes or completed movies.",16,"#b3a7c9");
- txt(88,1426,"Genre affinity is estimated from watch time shared across each title’s listed genres.",13,"#8f84a5");
+ txt(88,1444,"Genre affinity is estimated from watch time shared across each title’s listed genres.",13,"#8f84a5");
  // Watch-time ranks and commentary are included in the downloadable PNG.
  rect(58,1486,1084,250,"#171329","#514477",18);txt(88,1530,"UNLOCKED WATCH-TIME RANKS",15,"#d6b2ff",800,"start",2);txt(1110,1530,"CURRENT: "+data.watchRank.current.title,14,"#f0dfff",800,"end");
  WATCH_TIME_RANKS.forEach((rank,i)=>{const col=i%8,row=Math.floor(i/8),x=92+col*140,y=1575+row*100,active=i<=data.watchRank.index;parts.push('<circle cx="'+x+'" cy="'+y+'" r="23" fill="'+(active?"#39265a":"#19182a")+'" stroke="'+(i===data.watchRank.index?"#c38cff":active?"#8e68d5":"#514477")+'" stroke-width="'+(i===data.watchRank.index?4:2)+'"/>');txt(x,y+7,rank.icon,18,active?"#f3efff":"#827a92",700,"middle");txt(x,y+43,rank.title,10,i===data.watchRank.index?"#d6b2ff":"#c4bfd8",700,"middle");});
