@@ -393,7 +393,7 @@ function watchStatsSvgMarkup(data){
  parts.push('<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'"><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090b19"/><stop offset=".58" stop-color="#151127"/><stop offset="1" stop-color="#0b0b19"/></linearGradient><linearGradient id="panel" x2="1" y2="1"><stop stop-color="#172038"/><stop offset="1" stop-color="#11101f"/></linearGradient><linearGradient id="cyan" x2="1"><stop stop-color="#0b2940"/><stop offset="1" stop-color="#17213a"/></linearGradient></defs>');
  parts.push('<rect width="1200" height="2080" fill="url(#bg)"/>');
  for(let y=28;y<H;y+=42)for(let x=28;x<W;x+=42)parts.push('<circle cx="'+x+'" cy="'+y+'" r="1.4" fill="#d8c7ff" opacity=".17"/>');
- parts.push('<rect x="18" y="18" width="1164" height="1704" rx="28" fill="none" stroke="#5c4b83" stroke-width="2"/>');
+ parts.push('<rect x="18" y="18" width="1164" height="2044" rx="28" fill="none" stroke="#5c4b83" stroke-width="2"/>');
  txt(58,82,"✦",42,"#c9a7ff",700);txt(112,68,"OTAVELLE",28,"#f3efff",800,"start",3);txt(112,94,"YOUR WATCH STATS",13,"#9d92b8",700,"start",3);
  rect(820,42,320,54,"#211b36","#8067b8",26);txt(980,76,"PROGRESSIVE STATUS · LV."+data.level,16,"#d3baff",800,"middle",1);
  txt(58,168,"THE “NO LIFE” PROGRESSION",15,"#a99ac8",800,"start",2);txt(58,218,"YOUR ANIME JOURNEY",42,"#f3efff",800);
