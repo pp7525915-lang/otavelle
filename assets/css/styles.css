@@ -1367,3 +1367,78 @@ button, input, select, textarea { max-width: 100%; }
     min-height: 2.75rem;
   }
 }
+
+/* Tablet and desktop season tracking layouts. Keep phone-specific rules above intact. */
+@media (min-width: 601px) and (max-width: 1024px) {
+  #detail-content.anime-detail-standard .season-cards--seasons {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season {
+    grid-template-columns: 8.5rem minmax(0, 1fr);
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .season-poster {
+    height: 12rem;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .season-card-copy,
+  #detail-content.anime-detail-standard .season-card--season .season-card-heading,
+  #detail-content.anime-detail-standard .season-card--season .season-track,
+  #detail-content.anime-detail-standard .season-card--season .episode-picker {
+    min-width: 0;
+    width: 100%;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .episode-grid {
+    grid-template-columns: repeat(auto-fit, minmax(3.1rem, 1fr));
+    gap: .55rem;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .episode-number {
+    min-height: 2.85rem;
+    font-size: .9rem;
+  }
+
+  #detail-content.anime-detail-standard .season-card--saga {
+    grid-template-columns: 7rem minmax(0, 1fr);
+  }
+}
+
+/* Give wide desktop screens room without letting episode controls become tiny. */
+@media (min-width: 1025px) {
+  #detail-content.anime-detail-standard .season-cards--seasons {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season {
+    grid-template-columns: minmax(7rem, 9rem) minmax(0, 1fr);
+    gap: 1rem;
+    padding: 1.1rem;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .season-poster {
+    height: 13rem;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .season-card-copy,
+  #detail-content.anime-detail-standard .season-card--season .season-card-heading,
+  #detail-content.anime-detail-standard .season-card--season .season-track,
+  #detail-content.anime-detail-standard .season-card--season .episode-picker {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .episode-grid {
+    grid-template-columns: repeat(auto-fit, minmax(2.75rem, 1fr));
+    gap: .5rem;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .episode-number {
+    min-height: 2.75rem;
+  }
+}
