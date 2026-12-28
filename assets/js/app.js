@@ -310,6 +310,7 @@ function renderWatchStats(){
  const genreMarkup=watchStatsRadarMarkup(data.topGenres);
   const genrePersona=data.genrePersona;
   const commentary=watchStatsCommentaryFor(data.totalHours);
+  watchStatsCommentPage=Math.min(watchStatsCommentPage,Math.max(0,Math.ceil(commentary.length/6)-1));
   const xpRemaining=500-data.xpProgress;
  const card=document.createElement("article");
  card.id="watch-stats-card";
@@ -428,7 +429,7 @@ function watchStatsSvgMarkup(data){
  txt(88,1426,"Genre affinity is estimated from watch time shared across each title’s listed genres.",13,"#8f84a5");
  // Watch-time ranks and commentary are included in the downloadable PNG.
  rect(58,1486,1084,250,"#171329","#514477",18);txt(88,1530,"UNLOCKED WATCH-TIME RANKS",15,"#d6b2ff",800,"start",2);txt(1110,1530,"CURRENT: "+data.watchRank.current.title,14,"#f0dfff",800,"end");
- WATCH_TIME_RANKS.forEach((rank,i)=>{const x=92+i*70,active=i<=data.watchRank.index;parts.push('<circle cx="'+x+'" cy="1610" r="25" fill="'+(active?"#39265a":"#19182a")+'" stroke="'+(i===data.watchRank.index?"#c38cff":active?"#8e68d5":"#514477")+'" stroke-width="'+(i===data.watchRank.index?4:2)+'"/>');txt(x,1618,rank.icon,19,active?"#f3efff":"#827a92",700,"middle");txt(x,1660,rank.title,9,i===data.watchRank.index?"#d6b2ff":"#c4bfd8",700,"middle");});
+ WATCH_TIME_RANKS.forEach((rank,i)=>{const col=i%8,row=Math.floor(i/8),x=92+col*140,y=1575+row*100,active=i<=data.watchRank.index;parts.push('<circle cx="'+x+'" cy="'+y+'" r="23" fill="'+(active?"#39265a":"#19182a")+'" stroke="'+(i===data.watchRank.index?"#c38cff":active?"#8e68d5":"#514477")+'" stroke-width="'+(i===data.watchRank.index?4:2)+'"/>');txt(x,y+7,rank.icon,18,active?"#f3efff":"#827a92",700,"middle");txt(x,y+43,rank.title,10,i===data.watchRank.index?"#d6b2ff":"#c4bfd8",700,"middle");});
  rect(58,1754,1084,145,"#171329","#514477",18);txt(88,1794,"WATCH-TIME COMMENTARY",15,"#d6b2ff",800,"start",2);watchStatsCommentaryFor(data.totalHours).slice(0,6).forEach((item,i)=>{const x=88+(i%2)*520,y=1830+Math.floor(i/2)*25;txt(x,y,item[0]+" "+item[1],13,"#e9d9ff",600);});
  rect(58,1918,1084,90,"#171329","#514477",18);txt(92,1974,"“"+data.quote+"”",24,"#e9d9ff",700);txt(1100,1974,"— Otavelle",15,"#b89ce4",700,"end");
  txt(58,2050,"YOUR JOURNEY. YOUR WORLDS. YOUR STORY.",13,"#817995",800,"start",2);txt(1142,2050,"ESTIMATES BASED ON YOUR SAVED PROGRESS",11,"#817995",800,"end",1);
