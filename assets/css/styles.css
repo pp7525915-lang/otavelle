@@ -845,3 +845,99 @@ button, input, select, textarea { max-width: 100%; }
 #detail-content .detail-rating-panel label{display:flex;align-items:center;justify-content:space-between;gap:.75rem;color:var(--muted,#aeb5ca);font-size:.82rem}
 #detail-content .detail-rating-panel select{min-width:112px;padding:.55rem .7rem;border:1px solid rgba(166,125,255,.35);border-radius:10px;color:inherit;background:#11172a}
 @media(max-width:720px){#detail-content .detail-rating-panel{align-items:stretch;flex-direction:column}#detail-content .detail-rating-panel label{justify-content:space-between}}
+
+
+/* Clear separation between anime tracking and ratings */
+#detail-content.anime-detail-standard .detail-rating-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(180px, 240px);
+  align-items: center;
+  gap: 1.25rem 2rem;
+  margin: 1.5rem 0 2rem;
+  padding: clamp(1.1rem, 2.5vw, 1.75rem);
+}
+#detail-content.anime-detail-standard .detail-rating-panel > div,
+#detail-content.anime-detail-standard .detail-rating-panel > label {
+  min-width: 0;
+}
+#detail-content.anime-detail-standard .detail-rating-panel > label {
+  display: grid;
+  gap: .65rem;
+  align-content: center;
+}
+#detail-content.anime-detail-standard .detail-rating-panel select {
+  width: 100%;
+  min-height: 46px;
+}
+#detail-content.anime-detail-standard .detail-tabs {
+  margin-top: 2rem;
+}
+#detail-content.anime-detail-standard .episode-panel {
+  margin-top: 1.5rem;
+  padding: clamp(1rem, 2.5vw, 1.75rem);
+}
+#detail-content.anime-detail-standard .season-cards {
+  gap: 1.25rem;
+}
+#detail-content.anime-detail-standard .season-card {
+  align-items: start;
+  gap: 1rem;
+  padding: 1rem;
+}
+#detail-content.anime-detail-standard .season-card-copy {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: stretch;
+  gap: .75rem;
+}
+#detail-content.anime-detail-standard .season-card-copy > h4,
+#detail-content.anime-detail-standard .season-card-copy > p {
+  margin: 0;
+}
+#detail-content.anime-detail-standard .season-rating-control {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .55rem;
+  width: 100%;
+  margin: .25rem 0;
+  padding: .85rem 0;
+  border-top: 1px solid rgba(145, 155, 190, .16);
+  border-bottom: 1px solid rgba(145, 155, 190, .16);
+}
+#detail-content.anime-detail-standard .season-rating-control select {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+}
+#detail-content.anime-detail-standard .season-episodes {
+  display: block;
+  width: 100%;
+  padding-top: .15rem;
+}
+@media (max-width: 720px) {
+  #detail-content.anime-detail-standard .detail-rating-panel {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+    margin: 1.25rem 0 1.75rem;
+  }
+  #detail-content.anime-detail-standard .detail-rating-panel > label {
+    padding-top: 1rem;
+    border-top: 1px solid rgba(145, 155, 190, .2);
+  }
+  #detail-content.anime-detail-standard .season-cards {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+  #detail-content.anime-detail-standard .season-card {
+    grid-template-columns: 82px minmax(0, 1fr);
+    gap: .85rem;
+    padding: .85rem;
+  }
+  #detail-content.anime-detail-standard .season-rating-control {
+    margin-top: .5rem;
+  }
+  #detail-content.anime-detail-standard .episode-panel {
+    margin-top: 1.25rem;
+  }
+}
