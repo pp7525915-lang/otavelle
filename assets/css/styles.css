@@ -2044,3 +2044,15 @@ button, input, select, textarea { max-width: 100%; }
     width: auto;
   }
 }
+
+
+/* One-tap movie logging, with a clear reversible watched state. */
+#detail-content .movie-progress{display:grid;gap:.75rem;align-items:start;padding:clamp(1rem,2.5vw,1.5rem);border:1px solid rgba(145,155,190,.2);border-radius:1rem;background:linear-gradient(125deg,rgba(24,27,48,.98),rgba(18,17,34,.98))}
+#detail-content .movie-progress h3,#detail-content .movie-progress p{margin:0}
+#detail-content .movie-progress .movie-watch-toggle{display:inline-flex;align-items:center;justify-content:center;gap:1rem;width:fit-content;min-height:48px;margin:.25rem 0 0;padding:.8rem 1.1rem;cursor:pointer}
+#detail-content .movie-progress .movie-watch-toggle span{margin:0}
+#detail-content .movie-progress .movie-watch-toggle.is-completed{border:1px solid #6fc9a477;background:linear-gradient(110deg,#225c4c,#326c62);box-shadow:0 8px 22px #286b5033}
+@media(max-width:600px){#detail-content .movie-progress .movie-watch-toggle{width:100%;min-height:50px}}
+
+/* Comfortable touch targets for one-tap episode logging on phones. */
+@media(max-width:700px){#detail-content .episode-grid{grid-template-columns:repeat(auto-fill,minmax(2.75rem,1fr));gap:.5rem}#detail-content .episode-grid .episode-number{min-height:44px;padding:.35rem;font-size:.82rem}}
