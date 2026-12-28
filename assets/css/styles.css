@@ -1445,7 +1445,7 @@ button, input, select, textarea { max-width: 100%; }
 
 
 /* Tablet + desktop episode picker polish: consistent in portrait and landscape. */
-@media (min-width: 601px) {
+@media (min-width: 601px) and (min-height: 501px) {
   #detail-content.anime-detail-standard .season-cards--seasons {
     grid-template-columns: minmax(0, 1fr);
     gap: 1.15rem;
@@ -1632,7 +1632,7 @@ button, input, select, textarea { max-width: 100%; }
 }
 
 /* Tablet portrait: comfortable single-column cards and broad tap targets. */
-@media (min-width: 601px) and (max-width: 900px) and (orientation: portrait) {
+@media (min-width: 601px) and (min-height: 501px) and (max-width: 900px) and (orientation: portrait) {
   #detail-content.anime-detail-standard .season-card--season {
     grid-template-columns: 8rem minmax(0, 1fr);
     gap: 1rem;
@@ -1656,7 +1656,7 @@ button, input, select, textarea { max-width: 100%; }
 }
 
 /* Tablet landscape: use the extra width, but keep each tracker full-width. */
-@media (min-width: 601px) and (max-width: 1100px) and (orientation: landscape) {
+@media (min-width: 601px) and (min-height: 501px) and (max-width: 1100px) and (orientation: landscape) {
   #detail-content.anime-detail-standard .season-card--season {
     grid-template-columns: 7.5rem minmax(0, 1fr);
     gap: 1.1rem;
