@@ -1442,3 +1442,312 @@ button, input, select, textarea { max-width: 100%; }
     min-height: 2.75rem;
   }
 }
+
+
+/* Tablet + desktop episode picker polish: consistent in portrait and landscape. */
+@media (min-width: 601px) and (min-height: 501px) {
+  #detail-content.anime-detail-standard .season-cards--seasons {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.15rem;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season {
+    grid-template-columns: 8.75rem minmax(0, 1fr);
+    align-items: start;
+    gap: 1.15rem;
+    padding: 1.2rem;
+    border-color: rgba(160, 145, 205, .2);
+    background: linear-gradient(125deg, rgba(24, 27, 48, .98), rgba(15, 19, 35, .98));
+    box-shadow: 0 10px 28px rgba(0, 0, 0, .14);
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .season-poster {
+    height: 12rem;
+    border: 1px solid rgba(185, 165, 235, .18);
+    box-shadow: 0 5px 18px rgba(0, 0, 0, .2);
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .season-card-copy {
+    gap: .9rem;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .season-card-heading {
+    align-items: center;
+    gap: .75rem 1rem;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .season-card-heading-copy h4 {
+    font-size: 1.2rem;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .season-rating-control {
+    width: min(100%, 22rem);
+    padding: .75rem 0;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .season-track,
+  #detail-content.anime-detail-standard .season-card--season .season-track[open] {
+    width: 100%;
+    min-width: 0;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .season-track > summary,
+  #detail-content.anime-detail-standard .season-card--saga .saga-track > summary {
+    min-height: 3rem;
+    justify-content: space-between;
+    padding: .75rem 1rem;
+    border-color: rgba(174, 139, 255, .38);
+    background: linear-gradient(100deg, rgba(105, 76, 160, .22), rgba(53, 43, 83, .3));
+    font-size: .9rem;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .episode-picker,
+  #detail-content.anime-detail-standard .season-card--saga .saga-episode-picker {
+    margin: .8rem 0 0;
+    padding: 1.1rem;
+    border: 1px solid rgba(150, 130, 195, .22);
+    border-radius: 1rem;
+    background: linear-gradient(145deg, rgba(12, 14, 27, .98), rgba(20, 18, 36, .98));
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .025);
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .picker-toolbar {
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .8rem 1.2rem;
+    margin-bottom: 1rem;
+    padding-bottom: .85rem;
+    border-bottom: 1px solid rgba(145, 130, 180, .16);
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .picker-toolbar strong {
+    font-size: .95rem;
+    letter-spacing: -.01em;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .picker-toolbar small {
+    margin-top: .3rem;
+    font-size: .75rem;
+    line-height: 1.45;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .picker-toolbar label {
+    gap: .65rem;
+    font-size: .8rem;
+    font-weight: 650;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .picker-toolbar input {
+    width: 5.25rem;
+    min-height: 2.65rem;
+    padding: .55rem .7rem;
+    border-color: rgba(166, 125, 255, .4);
+    border-radius: .7rem;
+    font-size: .95rem;
+    text-align: center;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .episode-grid,
+  #detail-content.anime-detail-standard .season-card--saga .episode-grid {
+    grid-template-columns: repeat(auto-fit, minmax(3.15rem, 1fr));
+    gap: .6rem;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .episode-number,
+  #detail-content.anime-detail-standard .season-card--saga .episode-number {
+    min-width: 0;
+    min-height: 3rem;
+    padding: .35rem .2rem;
+    border: 1px solid rgba(145, 130, 180, .28);
+    border-radius: .75rem;
+    background: linear-gradient(145deg, #201e34, #19182b);
+    font-size: .9rem;
+    font-weight: 650;
+    transition: border-color .16s ease, background .16s ease, transform .16s ease, box-shadow .16s ease;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .episode-number:hover,
+  #detail-content.anime-detail-standard .season-card--saga .episode-number:hover {
+    transform: translateY(-1px);
+    border-color: #a58aff;
+    box-shadow: 0 5px 14px rgba(120, 88, 190, .18);
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .episode-number:focus-visible,
+  #detail-content.anime-detail-standard .season-card--saga .episode-number:focus-visible {
+    outline: 2px solid #c6aaff;
+    outline-offset: 3px;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .episode-number.is-watched,
+  #detail-content.anime-detail-standard .season-card--saga .episode-number.is-watched {
+    border-color: #a887ed;
+    background: linear-gradient(135deg, #7657bd, #995caa);
+    box-shadow: 0 3px 12px rgba(154, 114, 219, .2);
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .range-form,
+  #detail-content.anime-detail-standard .season-card--saga .range-form {
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .75rem;
+    margin-top: 1rem;
+    padding-top: .9rem;
+    border-color: rgba(145, 130, 180, .16);
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .range-form label,
+  #detail-content.anime-detail-standard .season-card--saga .range-form label {
+    flex: 1 1 14rem;
+    min-width: 0;
+    font-size: .8rem;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .range-form input,
+  #detail-content.anime-detail-standard .season-card--saga .range-form input {
+    min-height: 2.6rem;
+    border-radius: .65rem;
+    font-size: .9rem;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .range-form .secondary-button,
+  #detail-content.anime-detail-standard .season-card--saga .range-form .secondary-button {
+    min-height: 2.6rem;
+    border-radius: .65rem;
+  }
+
+  #detail-content.anime-detail-standard .season-card--saga {
+    align-items: start;
+    padding: 1.15rem;
+    border-color: rgba(160, 145, 205, .2);
+    background: linear-gradient(125deg, rgba(24, 27, 48, .98), rgba(15, 19, 35, .98));
+    box-shadow: 0 10px 28px rgba(0, 0, 0, .14);
+  }
+
+  #detail-content.anime-detail-standard .season-card--saga .season-poster {
+    height: 9rem;
+    border: 1px solid rgba(185, 165, 235, .18);
+    border-radius: .8rem;
+  }
+}
+
+/* Tablet portrait: comfortable single-column cards and broad tap targets. */
+@media (min-width: 601px) and (min-height: 501px) and (max-width: 900px) and (orientation: portrait) {
+  #detail-content.anime-detail-standard .season-card--season {
+    grid-template-columns: 8rem minmax(0, 1fr);
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .season-poster {
+    height: 11rem;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .episode-grid,
+  #detail-content.anime-detail-standard .season-card--saga .episode-grid {
+    grid-template-columns: repeat(auto-fit, minmax(3.25rem, 1fr));
+    gap: .55rem;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .episode-number,
+  #detail-content.anime-detail-standard .season-card--saga .episode-number {
+    min-height: 3.05rem;
+  }
+}
+
+/* Tablet landscape: use the extra width, but keep each tracker full-width. */
+@media (min-width: 601px) and (min-height: 501px) and (max-width: 1100px) and (orientation: landscape) {
+  #detail-content.anime-detail-standard .season-card--season {
+    grid-template-columns: 7.5rem minmax(0, 1fr);
+    gap: 1.1rem;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .season-poster {
+    height: 10.5rem;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .episode-grid,
+  #detail-content.anime-detail-standard .season-card--saga .episode-grid {
+    grid-template-columns: repeat(auto-fit, minmax(3rem, 1fr));
+  }
+}
+
+/* Desktop: add breathing room; use two cards only when each still has room. */
+@media (min-width: 1101px) {
+  #detail-content.anime-detail-standard .season-card--season {
+    grid-template-columns: 9rem minmax(0, 1fr);
+    gap: 1.25rem;
+    padding: 1.35rem;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .season-poster {
+    height: 13rem;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .episode-grid,
+  #detail-content.anime-detail-standard .season-card--saga .episode-grid {
+    grid-template-columns: repeat(auto-fit, minmax(3.1rem, 1fr));
+    gap: .65rem;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .episode-number,
+  #detail-content.anime-detail-standard .season-card--saga .episode-number {
+    min-height: 3.1rem;
+    font-size: .92rem;
+  }
+}
+
+@media (min-width: 1500px) {
+  #detail-content.anime-detail-standard .season-cards--seasons {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season {
+    grid-template-columns: 7.5rem minmax(0, 1fr);
+    padding: 1.1rem;
+  }
+
+  #detail-content.anime-detail-standard .season-card--season .season-poster {
+    height: 11rem;
+  }
+}
+
+@media (min-width: 601px) and (min-height: 501px) {
+  #detail-content.anime-detail-standard .season-card--saga .picker-toolbar {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .8rem 1.2rem;
+    margin-bottom: 1rem;
+    padding-bottom: .85rem;
+    border-bottom: 1px solid rgba(145, 130, 180, .16);
+  }
+
+  #detail-content.anime-detail-standard .season-card--saga .picker-toolbar strong {
+    color: #f1ebff;
+    font: 700 .95rem Manrope, sans-serif;
+  }
+
+  #detail-content.anime-detail-standard .season-card--saga .picker-toolbar small {
+    margin-top: .3rem;
+    font-size: .75rem;
+    line-height: 1.45;
+  }
+
+  #detail-content.anime-detail-standard .season-card--saga .picker-toolbar label {
+    gap: .65rem;
+    font-size: .8rem;
+    font-weight: 650;
+  }
+
+  #detail-content.anime-detail-standard .season-card--saga .picker-toolbar input {
+    width: 5.25rem;
+    min-height: 2.65rem;
+    padding: .55rem .7rem;
+    border-color: rgba(166, 125, 255, .4);
+    border-radius: .7rem;
+    font-size: .95rem;
+    text-align: center;
+  }
+}
