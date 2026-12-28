@@ -1212,3 +1212,23 @@ button, input, select, textarea { max-width: 100%; }
   #detail-content.anime-detail-standard .season-card--saga .range-form label,
   #detail-content.anime-detail-standard .season-card--saga .range-form .secondary-button { width: 100%; }
 }
+
+
+/* Clear pending/rated status for season and saga ratings. */
+#detail-content.anime-detail-standard .rating-status {
+  display: block;
+  flex-basis: 100%;
+  font-size: .75rem;
+  line-height: 1.35;
+}
+#detail-content.anime-detail-standard .rating-status.is-pending { color: #e8bd72; }
+#detail-content.anime-detail-standard .rating-status.is-rated { color: #8fd6b0; }
+#detail-content.anime-detail-standard .season-rating-control,
+#detail-content.anime-detail-standard .saga-rating-control {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+#detail-content.anime-detail-standard .saga-rating-control {
+  grid-column: 1 / -1;
+  margin: .25rem 0 .5rem;
+}
