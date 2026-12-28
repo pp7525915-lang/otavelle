@@ -2053,3 +2053,6 @@ button, input, select, textarea { max-width: 100%; }
 #detail-content .movie-progress .movie-watch-toggle span{margin:0}
 #detail-content .movie-progress .movie-watch-toggle.is-completed{border:1px solid #6fc9a477;background:linear-gradient(110deg,#225c4c,#326c62);box-shadow:0 8px 22px #286b5033}
 @media(max-width:600px){#detail-content .movie-progress .movie-watch-toggle{width:100%;min-height:50px}}
+
+/* Comfortable touch targets for one-tap episode logging on phones. */
+@media(max-width:700px){#detail-content .episode-grid{grid-template-columns:repeat(auto-fill,minmax(2.75rem,1fr));gap:.5rem}#detail-content .episode-grid .episode-number{min-height:44px;padding:.35rem;font-size:.82rem}}
