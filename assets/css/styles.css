@@ -509,7 +509,7 @@
 
 /* Watch Stats genre affinity radar */
 .watch-stats-genres{padding:16px}
-.watch-genre-insight{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(130px,.85fr);align-items:center;gap:8px;min-height:220px}
+.watch-genre-insight{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(130px,.85fr);align-items:center;gap:8px;min-height:220px;padding-bottom:16px}
 .watch-genre-chart{min-width:0}
 .watch-genre-radar{display:block;width:100%;max-width:340px;margin:0 auto;overflow:visible}
 .watch-genre-radar .radar-grid polygon{fill:none;stroke:#403653;stroke-width:1.2}
