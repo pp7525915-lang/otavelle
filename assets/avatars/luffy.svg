@@ -1,38 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Monkey D. Luffy avatar">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#351c2b"/><stop offset=".58" stop-color="#8b3e32"/><stop offset="1" stop-color="#171d2c"/></linearGradient>
-    <linearGradient id="skin" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#ffd8b5"/><stop offset="1" stop-color="#d99578"/></linearGradient>
-    <linearGradient id="straw" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe18a"/><stop offset="1" stop-color="#d99b37"/></linearGradient>
-    <linearGradient id="vest" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e84d42"/><stop offset="1" stop-color="#9d252c"/></linearGradient>
-    <clipPath id="round"><rect width="160" height="160" rx="28"/></clipPath>
-  </defs>
-  <g clip-path="url(#round)">
-    <rect width="160" height="160" fill="url(#bg)"/>
-    <circle cx="80" cy="78" r="67" fill="none" stroke="#f6d58b" stroke-opacity=".38" stroke-width="1.4"/>
-    <path d="M7 166Q13 117 48 111L80 126 112 111Q147 117 153 166Z" fill="#20283a"/>
-    <path d="M38 160Q42 123 55 112L80 135 105 112Q120 124 123 160Z" fill="url(#vest)" stroke="#65252c" stroke-width="2"/>
-    <path d="M67 117L80 137 93 117 99 160H61Z" fill="#f4d6ae"/>
-    <path d="M48 62Q49 39 80 37Q111 39 112 62L108 108Q80 128 52 108Z" fill="url(#skin)" stroke="#633d38" stroke-width="1.4"/>
-    <!-- hair silhouette and unmistakable messy black spikes -->
-    <path d="M42 68Q27 54 35 37L22 29 43 27 39 10 59 25 70 5 82 24 101 9 99 29 123 24 113 43Q126 55 117 72L108 61 99 72 91 57 80 69 68 56 58 73 50 61Z" fill="#171820" stroke="#090d16" stroke-width="2.5" stroke-linejoin="round"/>
-    <path d="M47 52Q80 40 113 52" fill="none" stroke="#30313a" stroke-width="2" opacity=".7"/>
-    <!-- straw hat: broad brim, crown, red band -->
-    <path d="M17 48Q80 28 143 48Q139 58 128 61Q80 48 32 61Q21 58 17 48Z" fill="url(#straw)" stroke="#5b3928" stroke-width="2.6"/>
-    <path d="M49 27Q80 15 111 27L119 49Q80 43 41 49Z" fill="url(#straw)" stroke="#5b3928" stroke-width="2.5"/>
-    <path d="M43 39Q80 31 117 39L119 48Q80 42 41 48Z" fill="#c83d35" stroke="#702b2a" stroke-width="2"/>
-    <path d="M23 50Q80 34 137 50" fill="none" stroke="#fff0b7" stroke-width="2" opacity=".65"/>
-    <!-- face and expression -->
-    <path d="M57 82Q67 76 75 82M86 82Q95 76 104 82" fill="none" stroke="#382b2b" stroke-width="2.8" stroke-linecap="round"/>
-    <ellipse cx="66" cy="88" rx="4.4" ry="5.5" fill="#211e24"/>
-    <ellipse cx="95" cy="88" rx="4.4" ry="5.5" fill="#211e24"/>
-    <circle cx="67.5" cy="86.5" r="1.5" fill="#fff"/>
-    <circle cx="96.5" cy="86.5" r="1.5" fill="#fff"/>
-    <path d="M80 90L77 98 82 99" fill="none" stroke="#a86456" stroke-width="1.8" stroke-linecap="round"/>
-    <path d="M68 106Q80 115 93 106" fill="none" stroke="#7f3437" stroke-width="2.5" stroke-linecap="round"/>
-    <!-- signature scar under left eye -->
-    <path d="M54 96L66 100" stroke="#a53b3a" stroke-width="3.2" stroke-linecap="round"/>
-    <path d="M56 94L65 98" stroke="#f0a18a" stroke-width="1" stroke-linecap="round"/>
-    <path d="M80 125Q80 136 80 143" stroke="#f7d68a" stroke-opacity=".55" stroke-width="1.5"/>
-    <text x="80" y="153" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" font-weight="800" letter-spacing="2" fill="#ffe2a0">LUFFY</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Monkey D. Luffy premium anime portrait">
+<defs>
+ <radialGradient id="bg" cx="48%" cy="35%" r="78%"><stop stop-color="#8d492c"/><stop offset=".48" stop-color="#402538"/><stop offset="1" stop-color="#101726"/></radialGradient>
+ <linearGradient id="skin" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#ffe0bd"/><stop offset=".48" stop-color="#eeb18d"/><stop offset="1" stop-color="#a85d50"/></linearGradient>
+ <linearGradient id="skinLight" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0d9"/><stop offset="1" stop-color="#d98d70"/></linearGradient>
+ <linearGradient id="hat" x1="0" y1="0" x2=".15" y2="1"><stop stop-color="#fff0a8"/><stop offset=".4" stop-color="#e6b85d"/><stop offset="1" stop-color="#9d602f"/></linearGradient>
+ <linearGradient id="hatBrim" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f9d77f"/><stop offset=".55" stop-color="#d79b4d"/><stop offset="1" stop-color="#78462d"/></linearGradient>
+ <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff6550"/><stop offset=".5" stop-color="#c52d32"/><stop offset="1" stop-color="#641e2b"/></linearGradient>
+ <linearGradient id="hair" x1=".1" y1="0" x2=".9" y2="1"><stop stop-color="#333039"/><stop offset=".48" stop-color="#11151d"/><stop offset="1" stop-color="#050a12"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#ffb34d" stop-opacity=".7"/><stop offset="1" stop-color="#ff7a32" stop-opacity="0"/></radialGradient>
+ <clipPath id="clip"><circle cx="128" cy="128" r="124"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+ <rect width="256" height="256" fill="url(#bg)"/>
+ <circle cx="128" cy="108" r="124" fill="url(#glow)" opacity=".75"/>
+ <path d="M5 247Q17 190 57 177L94 165H163L202 178Q241 198 251 256H5Z" fill="#171c29"/>
+ <path d="M49 256Q54 201 88 178L128 209 168 178Q204 200 209 256Z" fill="url(#red)" stroke="#401b27" stroke-width="4"/>
+ <path d="M105 185L128 214 151 185 161 256H95Z" fill="#f0d9bd"/>
+ <path d="M117 183L128 210 139 183" fill="none" stroke="#9b5b50" stroke-width="3"/>
+ <!-- neck and shoulders -->
+ <path d="M101 151L100 190Q128 213 156 190L153 148Z" fill="url(#skin)" stroke="#6e3c39" stroke-width="2"/>
+ <path d="M100 171Q127 190 155 170L153 190Q128 211 101 190Z" fill="#bd7665" opacity=".45"/>
+ <!-- hair silhouette behind face -->
+ <path d="M51 119Q35 95 46 71L25 58 57 54 48 28 79 48 94 17 111 47 139 22 143 51 176 38 163 67Q190 83 177 122L160 111 149 135 133 117 117 139 101 116 83 139 72 114Z" fill="url(#hair)" stroke="#070b12" stroke-width="4" stroke-linejoin="round"/>
+ <path d="M57 86L45 63 72 73M88 70L96 42 108 72M135 72L153 47 150 81M161 89L180 72 166 107" fill="none" stroke="#4a4140" stroke-width="4" stroke-linecap="round" opacity=".65"/>
+ <!-- face -->
+ <path d="M61 86Q67 63 128 62Q188 65 195 88L185 151Q174 184 128 193Q82 184 70 151Z" fill="url(#skin)" stroke="#633d37" stroke-width="2.5"/>
+ <path d="M67 106Q77 83 91 80M189 106Q178 83 164 80" fill="none" stroke="#fff0d7" stroke-width="6" opacity=".24"/>
+ <!-- cheek and jaw shadows -->
+ <path d="M70 136Q77 161 98 174L90 181Q67 164 64 138Z" fill="#a95d54" opacity=".22"/>
+ <path d="M186 134Q180 163 158 176L168 181Q190 162 193 137Z" fill="#7d4241" opacity=".25"/>
+ <!-- straw hat crown and broad brim -->
+ <path d="M47 76Q48 29 79 17Q128 -1 177 18Q207 31 210 77Q128 58 47 76Z" fill="url(#hat)" stroke="#563c2d" stroke-width="4"/>
+ <path d="M33 70Q128 42 223 70Q220 91 198 99Q128 78 58 99Q38 91 33 70Z" fill="url(#hatBrim)" stroke="#563c2d" stroke-width="4"/>
+ <path d="M52 70Q128 51 204 70" fill="none" stroke="#fff1b4" stroke-width="4" opacity=".72"/>
+ <path d="M62 34Q91 14 128 17Q165 17 190 36" fill="none" stroke="#fff1b4" stroke-width="3" opacity=".45"/>
+ <path d="M49 82Q128 64 207 82" fill="none" stroke="#8b542f" stroke-width="3" opacity=".7"/>
+ <path d="M51 89Q128 70 205 89" fill="none" stroke="#f4d17c" stroke-width="2" opacity=".75"/>
+ <!-- iconic red hat band -->
+ <path d="M43 59Q128 39 213 59L216 73Q128 52 40 73Z" fill="#a72e31" stroke="#65232b" stroke-width="2"/>
+ <path d="M51 60Q128 44 205 60" fill="none" stroke="#f16b4e" stroke-width="2" opacity=".75"/>
+ <!-- messy fringe -->
+ <path d="M62 83Q57 66 68 55L83 72 91 51 105 73 119 47 130 73 147 51 153 76 172 61 177 89 161 101 148 90 137 109 122 91 108 111 94 91 78 105Z" fill="url(#hair)" stroke="#090e17" stroke-width="3" stroke-linejoin="round"/>
+ <path d="M80 75L91 59M112 75L121 56M147 75L159 62" stroke="#56505a" stroke-width="2.5" stroke-linecap="round" opacity=".75"/>
+ <!-- eyes, brows and intense cheerful expression -->
+ <path d="M77 112Q92 101 108 111M148 111Q165 100 180 112" fill="none" stroke="#34272a" stroke-width="5" stroke-linecap="round"/>
+ <path d="M80 121Q94 111 109 121Q96 137 82 127Z" fill="#fff8e9" stroke="#533c38" stroke-width="2"/>
+ <path d="M147 121Q163 111 178 121L176 127Q160 137 147 121Z" fill="#fff8e9" stroke="#533c38" stroke-width="2"/>
+ <ellipse cx="96" cy="122" rx="4.6" ry="7" fill="#201c20"/><ellipse cx="162" cy="122" rx="4.6" ry="7" fill="#201c20"/>
+ <circle cx="97.5" cy="119" r="2" fill="#fff"/><circle cx="163.5" cy="119" r="2" fill="#fff"/>
+ <path d="M127 124L122 141 130 143" fill="none" stroke="#a76558" stroke-width="2.5" stroke-linecap="round"/>
+ <path d="M91 153Q128 180 166 151Q158 178 128 180Q101 177 91 153Z" fill="#702b32" stroke="#55232b" stroke-width="2"/>
+ <path d="M98 157Q128 165 159 156L151 166Q128 171 106 166Z" fill="#fff3dd"/>
+ <path d="M106 168Q128 174 150 167" fill="none" stroke="#e7a18a" stroke-width="2"/>
+ <!-- signature scar under left eye -->
+ <path d="M72 136L103 143" stroke="#9b3f3d" stroke-width="5" stroke-linecap="round"/>
+ <path d="M75 133L101 139" stroke="#f5b69a" stroke-width="1.8" stroke-linecap="round" opacity=".8"/>
+ <!-- subtle portrait highlights -->
+ <path d="M74 145Q79 158 91 165M178 144Q172 160 161 166" fill="none" stroke="#ffe0c0" stroke-width="2" opacity=".35"/>
+ <circle cx="128" cy="128" r="123" fill="none" stroke="#e9ad62" stroke-width="5" opacity=".9"/>
+</g>
 </svg>
