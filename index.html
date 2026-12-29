@@ -11,11 +11,11 @@
   <link rel="apple-touch-icon" href="./assets/icons/otavelle-icon.svg">
   <meta name="description" content="Otavelle — Your Journey. Your Worlds. Your Story.">
   <title>Otavelle — Your Journey, Your Worlds, Your Story</title>
-  <link rel="stylesheet" href="./assets/css/styles.css?v=20261224-detail-overflow-fix-v1">
+  <link rel="stylesheet" href="./assets/css/styles.css?v=20261229-homepage-polish-v1">
   <script src="./assets/js/supabase-config.js?v=20261213-accounts" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js" defer></script>
-  <script src="./assets/js/app.js?v=20261229-anime-discovery-v1" defer></script>
+  <script src="./assets/js/app.js?v=20261229-homepage-polish-v1" defer></script>
   <script src="./assets/js/auth.js?v=20261216-cloud-watchlist" defer></script>
 </head>
 <body>
@@ -78,7 +78,15 @@
           </section>
           <div id="surprise-result" class="surprise-result" aria-live="polite"></div>
         </section>
-        <div class="section-heading"><div><span class="eyebrow">PICK UP A NEW STORY</span><h2>Explore the catalogue</h2></div></div>
+        <section id="continue-watching-section" class="home-section" aria-labelledby="continue-watching-title" hidden>
+          <div class="section-heading"><div><span class="eyebrow">PICK UP WHERE YOU LEFT OFF</span><h2 id="continue-watching-title">Continue Watching</h2><p>Your stories in progress, ready when you are.</p></div><button class="text-button" data-go="journey">View journey →</button></div>
+          <div id="continue-watching-grid" class="home-continue-grid"></div>
+        </section>
+        <section class="home-section" aria-labelledby="home-movies-title">
+          <div class="section-heading"><div><span class="eyebrow">FEATURE-LENGTH ADVENTURES</span><h2 id="home-movies-title">Anime Movies</h2><button class="text-button" data-go="movies">Explore all movies →</button></div></div>
+          <div id="home-movies-grid" class="title-grid"></div>
+        </section>
+        <div class="section-heading"><div><span class="eyebrow">PICK UP A NEW STORY</span><h2>Explore the catalogue</h2></div><button class="text-button" data-go="anime">Browse all anime →</button></div>
         <div id="featured-grid" class="title-grid"></div>
       </section>
 
