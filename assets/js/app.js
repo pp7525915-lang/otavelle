@@ -134,7 +134,7 @@ function renderJourneyStatusGroups(target,items,kind){
  }).join("");
 }
 function renderJourney(){
- const tracked=appState.catalogue.filter(item=>!isGroupedAnime(item)&&statusOf(item.id)!=="Plan to Watch");
+ const tracked=appState.catalogue.filter(item=>!isGroupedAnime(item)&&(statusOf(item.id)!=="Plan to Watch"||Boolean(appState.progress[item.id]?.discoveryAdded)));
  const anime=tracked.filter(item=>item.kind==="anime"),movies=tracked.filter(item=>item.kind==="movie");
  const completedAnime=anime.filter(item=>statusOf(item.id)==="Completed").length;
  const completedMovies=movies.filter(item=>statusOf(item.id)==="Completed").length;
