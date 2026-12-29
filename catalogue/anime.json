@@ -3056,7 +3056,7 @@
         "JoJo's Bizarre Adventure"
       ],
       "meta": "Anime Series",
-      "episodes": 202,
+      "episodes": 214,
       "emoji": "✦",
       "tone": "gold",
       "essential": true,
@@ -3162,7 +3162,7 @@
         {
           "id": "jojo-season-7",
           "title": "Season 7 — Steel Ball Run 4th–6th STAGE (Upcoming)",
-          "episodeCount": null,
+          "episodeCount": 12,
           "episodeStart": 203,
           "releaseStatus": "upcoming",
           "posterUrl": "https://jojo-portal.com/wp-content/themes/jojo-portal/sbr/assets/images/pc/index/img_hero-visual_red-3.png",
