@@ -15,7 +15,7 @@
   <script src="./assets/js/supabase-config.js?v=20261213-accounts" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js" defer></script>
-  <script src="./assets/js/app.js?v=20261229-quick-watch-logging-v1" defer></script>
+  <script src="./assets/js/app.js?v=20261229-anime-discovery-v1" defer></script>
   <script src="./assets/js/auth.js?v=20261216-cloud-watchlist" defer></script>
 </head>
 <body>
@@ -60,6 +60,24 @@
           <article class="stat-card"><span>WATCHING</span><strong id="stat-watching">0</strong><small>Stories in progress</small></article>
           <article class="stat-card"><span>COMPLETED</span><strong id="stat-completed">0</strong><small>Worlds you've explored</small></article>
         </div>
+        <section class="discovery-panel" aria-labelledby="discovery-title">
+          <div class="section-heading discovery-heading"><div><span class="eyebrow">A NEW ADVENTURE AWAITS</span><h2 id="discovery-title">Discover your next story</h2><p>Find what's airing, see what's coming, or let Otavelle surprise you.</p></div></div>
+          <div class="discovery-shelves">
+            <section class="discovery-shelf" aria-labelledby="airing-title">
+              <div class="discovery-shelf-heading"><div><span class="eyebrow">ON AIR NOW</span><h3 id="airing-title">Currently Airing</h3></div><span class="discovery-count" id="airing-count"></span></div>
+              <div id="airing-grid" class="discovery-grid"></div>
+            </section>
+            <section class="discovery-shelf" aria-labelledby="upcoming-title">
+              <div class="discovery-shelf-heading"><div><span class="eyebrow">COMING NEXT</span><h3 id="upcoming-title">Coming Soon</h3></div><span class="discovery-count" id="upcoming-count"></span></div>
+              <div id="upcoming-grid" class="discovery-grid"></div>
+            </section>
+          </div>
+          <section class="surprise-shelf" aria-labelledby="surprise-title">
+            <div class="surprise-copy"><span class="eyebrow">CAN'T DECIDE?</span><h3 id="surprise-title">Let fate choose your next anime.</h3><p>Get a random pick from Otavelle's anime catalogue.</p></div>
+            <button class="secondary-button surprise-button" type="button" data-surprise-anime>✦ Surprise Me</button>
+          </section>
+          <div id="surprise-result" class="surprise-result" aria-live="polite"></div>
+        </section>
         <div class="section-heading"><div><span class="eyebrow">PICK UP A NEW STORY</span><h2>Explore the catalogue</h2></div></div>
         <div id="featured-grid" class="title-grid"></div>
       </section>
