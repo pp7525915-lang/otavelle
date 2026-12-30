@@ -25509,6 +25509,785 @@
       "relationType": "Spin-off",
       "posterUrl": "https://www.souleaternot.tv/common/img/ogp-img.jpg",
       "releaseStatus": "completed"
+    },
+    {
+      "id": "urusei-yatsura-1981",
+      "title": "Urusei Yatsura (1981)",
+      "kind": "anime",
+      "searchTerms": [
+        "Urusei Yatsura (1981)"
+      ],
+      "meta": "Anime Series",
+      "year": 1981,
+      "episodes": 194,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.filmaffinity.com/us/movieimage.php?imageId=479326722",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "urusei-yatsura-1981-season-1",
+          "title": "Season 1",
+          "episodeCount": 54,
+          "episodeStart": 1,
+          "posterUrl": "https://pics.filmaffinity.com/Urusei_Yatsura_Lamu_TV_Series-479326722-large.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.filmaffinity.com/us/movieimage.php?imageId=479326722",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "urusei-yatsura-1981-season-2",
+          "title": "Season 2",
+          "episodeCount": 52,
+          "episodeStart": 55,
+          "posterUrl": "https://pics.filmaffinity.com/Urusei_Yatsura_Lamu_TV_Series-479326722-large.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.filmaffinity.com/us/movieimage.php?imageId=479326722",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "urusei-yatsura-1981-season-3",
+          "title": "Season 3",
+          "episodeCount": 43,
+          "episodeStart": 107,
+          "posterUrl": "https://pics.filmaffinity.com/Urusei_Yatsura_Lamu_TV_Series-479326722-large.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.filmaffinity.com/us/movieimage.php?imageId=479326722",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "urusei-yatsura-1981-season-4",
+          "title": "Season 4",
+          "episodeCount": 45,
+          "episodeStart": 150,
+          "posterUrl": "https://pics.filmaffinity.com/Urusei_Yatsura_Lamu_TV_Series-479326722-large.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.filmaffinity.com/us/movieimage.php?imageId=479326722",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://en.wikipedia.org/wiki/Urusei_Yatsura_(1981_TV_series)",
+          "fields": [
+            "episode_count",
+            "season_episode_ranges",
+            "series_information"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.filmaffinity.com/us/movieimage.php?imageId=479326722",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Ataru Moroboshi's chaotic life takes an intergalactic turn when the alien princess Lum arrives and decides he is her fiancé.",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://pics.filmaffinity.com/Urusei_Yatsura_Lamu_TV_Series-479326722-large.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "ranma-1-2-1989",
+      "title": "Ranma ½ (1989)",
+      "kind": "anime",
+      "searchTerms": [
+        "Ranma ½ (1989)"
+      ],
+      "meta": "Anime Series",
+      "year": 1989,
+      "episodes": 161,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.filmaffinity.com/es/filmimages.php?movie_id=939451",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "ranma-1-2-1989-season-1",
+          "title": "Original Series",
+          "episodeCount": 18,
+          "episodeStart": 1,
+          "posterUrl": "https://pics.filmaffinity.com/Ranma_Serie_de_TV-834278055-large.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.filmaffinity.com/es/filmimages.php?movie_id=939451",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "ranma-1-2-1989-season-2",
+          "title": "Nettōhen",
+          "episodeCount": 143,
+          "episodeStart": 19,
+          "posterUrl": "https://pics.filmaffinity.com/Ranma_Serie_de_TV-834278055-large.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.filmaffinity.com/es/filmimages.php?movie_id=939451",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.yi.animearchive.furinkan.com/ranma/anime/about.html",
+          "fields": [
+            "episode_count",
+            "series_structure",
+            "series_information"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.filmaffinity.com/es/filmimages.php?movie_id=939451",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Martial artist Ranma Saotome is cursed to change into a girl when splashed with cold water, turning his arranged engagement into a daily comic battle.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Romance"
+      ],
+      "posterUrl": "https://pics.filmaffinity.com/Ranma_Serie_de_TV-834278055-large.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "maison-ikkoku",
+      "title": "Maison Ikkoku",
+      "kind": "anime",
+      "searchTerms": [
+        "Maison Ikkoku"
+      ],
+      "meta": "Anime Series",
+      "year": 1986,
+      "episodes": 96,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.imdb.com/title/tt0090479/mediaindex/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "maison-ikkoku-season-1",
+          "title": "Season 1",
+          "episodeCount": 96,
+          "episodeStart": 1,
+          "posterUrl": "https://m.media-amazon.com/images/M/MV5BOTE0YTQ2YTAtMzk3My00NDM5LWJjNWQtMzI0ZTQwMTgwNGI4XkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.imdb.com/title/tt0090479/mediaindex/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://tapanime.furinkan.com/maison/misc/faq.html",
+          "fields": [
+            "episode_count",
+            "ova_and_movie_separation",
+            "series_information"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.imdb.com/title/tt0090479/mediaindex/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "At a lively boarding house, struggling student Yusaku Godai slowly falls for the recently widowed manager, Kyoko Otonashi.",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BOTE0YTQ2YTAtMzk3My00NDM5LWJjNWQtMzI0ZTQwMTgwNGI4XkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "city-hunter",
+      "title": "City Hunter",
+      "kind": "anime",
+      "searchTerms": [
+        "City Hunter"
+      ],
+      "meta": "Anime Series",
+      "year": 1987,
+      "episodes": 140,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.sunrise-inc.co.jp/work/detail.php?cid=80",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "city-hunter-season-1",
+          "title": "City Hunter",
+          "episodeCount": 51,
+          "episodeStart": 1,
+          "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/80_main.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.sunrise-inc.co.jp/work/detail.php?cid=80",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "city-hunter-season-2",
+          "title": "City Hunter 2",
+          "episodeCount": 63,
+          "episodeStart": 52,
+          "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/80_main.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.sunrise-inc.co.jp/work/detail.php?cid=80",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "city-hunter-season-3",
+          "title": "City Hunter 3",
+          "episodeCount": 13,
+          "episodeStart": 115,
+          "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/80_main.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.sunrise-inc.co.jp/work/detail.php?cid=80",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "city-hunter-season-4",
+          "title": "City Hunter '91",
+          "episodeCount": 13,
+          "episodeStart": 128,
+          "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/80_main.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.sunrise-inc.co.jp/work/detail.php?cid=80",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.cityhunter-dvd.com/qa.html",
+          "fields": [
+            "total_episode_count",
+            "series_season_episode_ranges"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.sunrise-inc.co.jp/work/detail.php?cid=80",
+          "fields": [
+            "series_information",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Private detective and elite sweeper Ryo Saeba takes on dangerous cases across Tokyo with his partner Kaori Makimura.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime",
+        "Mystery"
+      ],
+      "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/80_main.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "rose-of-versailles",
+      "title": "The Rose of Versailles",
+      "kind": "anime",
+      "searchTerms": [
+        "The Rose of Versailles"
+      ],
+      "meta": "Anime Series",
+      "year": 1979,
+      "episodes": 40,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.tvmaze.com/shows/4470/the-rose-of-versailles",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "rose-of-versailles-season-1",
+          "title": "Season 1",
+          "episodeCount": 40,
+          "episodeStart": 1,
+          "posterUrl": "https://static.tvmaze.com/uploads/images/original_untouched/20/51901.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.tvmaze.com/shows/4470/the-rose-of-versailles",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/screening/pdf/screening_lineup.pdf",
+          "fields": [
+            "episode_count",
+            "series_information"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.tvmaze.com/shows/4470/the-rose-of-versailles",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Raised as a boy to command the royal guard, Oscar François de Jarjayes becomes entangled in the upheavals of pre-revolutionary France.",
+      "genres": [
+        "Drama",
+        "Historical",
+        "Romance"
+      ],
+      "posterUrl": "https://static.tvmaze.com/uploads/images/original_untouched/20/51901.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "space-battleship-yamato",
+      "title": "Space Battleship Yamato",
+      "kind": "anime",
+      "searchTerms": [
+        "Space Battleship Yamato"
+      ],
+      "meta": "Anime Series",
+      "year": 1974,
+      "episodes": 26,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://mediasnobs.com/tv-shows/space-battleship-yamato",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "space-battleship-yamato-season-1",
+          "title": "Season 1",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/3Zzgx624eyFOmZxvmETLGlZTg20.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://mediasnobs.com/tv-shows/space-battleship-yamato",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.ourstarblazers.com/vault/066b/",
+          "fields": [
+            "episode_count",
+            "broadcast_information",
+            "series_information"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://mediasnobs.com/tv-shows/space-battleship-yamato",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "With Earth devastated by radioactive attacks, the crew of the resurrected Yamato journeys across space in search of a device that can save humanity.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/3Zzgx624eyFOmZxvmETLGlZTg20.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "galaxy-express-999",
+      "title": "Galaxy Express 999",
+      "kind": "anime",
+      "searchTerms": [
+        "Galaxy Express 999"
+      ],
+      "meta": "Anime Series",
+      "year": 1978,
+      "episodes": 113,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://lineup.toei-anim.co.jp/en/tv/999/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "galaxy-express-999-season-1",
+          "title": "Season 1",
+          "episodeCount": 113,
+          "episodeStart": 1,
+          "posterUrl": "https://images.1screen.tv/poster/3ffebb74-b0bc-483b-9024-a054d427ab52.jpeg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://lineup.toei-anim.co.jp/en/tv/999/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://lineup.toei-anim.co.jp/en/tv/999/",
+          "fields": [
+            "episode_count",
+            "release_dates",
+            "series_information"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://1screen.ciatr.jp/tv/3242",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Young Tetsuro travels across the galaxy aboard the legendary 999 with the mysterious Maetel, seeking a mechanical body and answers about immortality.",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://images.1screen.tv/poster/3ffebb74-b0bc-483b-9024-a054d427ab52.jpeg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "future-boy-conan",
+      "title": "Future Boy Conan",
+      "kind": "anime",
+      "searchTerms": [
+        "Future Boy Conan"
+      ],
+      "meta": "Anime Series",
+      "year": 1978,
+      "episodes": 26,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.nipponanimation.com/program/1295/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "future-boy-conan-season-1",
+          "title": "Season 1",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "posterUrl": "https://japanposter.co.uk/cdn/shop/files/IMG_4799.jpg?v=1709533070",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.nipponanimation.com/program/1295/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.nipponanimation.com/program/1295/",
+          "fields": [
+            "episode_count",
+            "year",
+            "series_information"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://japanposter.co.uk/collections/hayao-miyazaki/products/future-boy-conan-original-japanese-movie-poster-1978-b2-size-51-x-73cm-b27",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "On a world reshaped by catastrophe, young Conan leaves his remote island to rescue Lana and discovers the courage to build a new future.",
+      "genres": [
+        "Adventure",
+        "Family",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://japanposter.co.uk/cdn/shop/files/IMG_4799.jpg?v=1709533070",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "nadia-secret-of-blue-water",
+      "title": "Nadia: The Secret of Blue Water",
+      "kind": "anime",
+      "searchTerms": [
+        "Nadia: The Secret of Blue Water"
+      ],
+      "meta": "Anime Series",
+      "year": 1990,
+      "episodes": 39,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.co/anime/1251/Fushigi-no-Umi-no-Nadia",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "nadia-secret-of-blue-water-season-1",
+          "title": "Season 1",
+          "episodeCount": 39,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/gGy8YnsdVFontYtnrmQsAbNvzh4.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/1251/Fushigi-no-Umi-no-Nadia",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/1251/Fushigi-no-Umi-no-Nadia",
+          "fields": [
+            "episode_count",
+            "episode_runtime",
+            "synopsis",
+            "genres"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://theposterdb.com/posters/113711",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Nadia and young inventor Jean join Captain Nemo aboard the Nautilus to stop a secretive force seeking to revive the lost Atlantean empire.",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Romance",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/gGy8YnsdVFontYtnrmQsAbNvzh4.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "ashita-no-joe",
+      "title": "Ashita no Joe",
+      "kind": "anime",
+      "searchTerms": [
+        "Ashita no Joe"
+      ],
+      "meta": "Anime Series",
+      "year": 1970,
+      "episodes": 126,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.manga-news.com/index.php/dvd/Ashita-no-Joe",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "ashita-no-joe-season-1",
+          "title": "Ashita no Joe",
+          "episodeCount": 79,
+          "episodeStart": 1,
+          "posterUrl": "https://www.manga-news.com/public/images/dvd/Ashita-no-Joe-anime-visual.webp",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.manga-news.com/index.php/dvd/Ashita-no-Joe",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "ashita-no-joe-season-2",
+          "title": "Ashita no Joe 2",
+          "episodeCount": 47,
+          "episodeStart": 80,
+          "posterUrl": "https://www.manga-news.com/public/images/dvd/Ashita-no-Joe-anime-visual.webp",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.manga-news.com/index.php/dvd/Ashita-no-Joe",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/screening/pdf/screening_lineup.pdf",
+          "fields": [
+            "season_1_episode_count",
+            "series_information"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.youtube.com/watch?v=8eS71qrB9eY",
+          "fields": [
+            "sequel_episode_count",
+            "sequel_information"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.manga-news.com/index.php/dvd/Ashita-no-Joe",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Streetwise drifter Joe Yabuki discovers boxing under the guidance of former coach Danpei Tange and fights his way toward becoming a champion.",
+      "genres": [
+        "Drama",
+        "Sports"
+      ],
+      "posterUrl": "https://www.manga-news.com/public/images/dvd/Ashita-no-Joe-anime-visual.webp",
+      "releaseStatus": "completed"
     }
   ]
 }

@@ -13750,6 +13750,269 @@
       "posterUrl": "https://artworks.thetvdb.com/banners/v4/movie/17390/posters/652b84951a9e3.jpg",
       "runtimeMinutes": 98,
       "franchiseId": "vision-of-escaflowne"
+    },
+    {
+      "id": "ranma-12-big-trouble-nekonron-china",
+      "title": "Ranma ½: Big Trouble in Nekonron, China",
+      "kind": "movie",
+      "searchTerms": [
+        "Ranma ½: Big Trouble in Nekonron, China"
+      ],
+      "meta": "Anime Film",
+      "year": 1991,
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.yi.animearchive.furinkan.com/ranma/anime/movie1.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.yi.animearchive.furinkan.com/ranma/anime/movie1.html",
+          "fields": [
+            "release_date",
+            "film_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.blu-ray.com/movies/Ranma--The-Movie-Big-Trouble-In-Nekonron-China-Blu-ray/183179/",
+          "fields": [
+            "runtime_minutes"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://myhotposters.com/products/ranma-1-2-the-movie-big-trouble-in-nekonron-china-no-1-poster",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Ranma and friends travel to China to rescue Akane after she is mistakenly chosen as the bride of a powerful prince.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "posterUrl": "https://myhotposters.com/cdn/shop/files/Ranma_1_2_the_Movie_Big_Trouble_in_Nekonron_China_682_1024x1024.webp?v=1763768778",
+      "runtimeMinutes": 74,
+      "franchiseId": "ranma-1-2-1989"
+    },
+    {
+      "id": "city-hunter-357-magnum",
+      "title": "City Hunter: .357 Magnum",
+      "kind": "movie",
+      "searchTerms": [
+        "City Hunter: .357 Magnum"
+      ],
+      "meta": "Anime Film",
+      "year": 1989,
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.sunrise-world.net/titles/pickup_232.php",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.sunrise-world.net/titles/pickup_232.php",
+          "fields": [
+            "title",
+            "release_year",
+            "synopsis",
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.imdb.com/title/tt0097067/",
+          "fields": [
+            "runtime_minutes"
+          ]
+        }
+      ],
+      "description": "Ryo and Kaori take on a missing-person case that draws them into a dangerous conspiracy involving a European pianist and her family.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Comedy",
+        "Mystery"
+      ],
+      "posterUrl": "https://sunrise-world.net/img/titles/232/main.jpg",
+      "runtimeMinutes": 87,
+      "franchiseId": "city-hunter"
+    },
+    {
+      "id": "space-battleship-yamato-1977",
+      "title": "Space Battleship Yamato",
+      "kind": "movie",
+      "searchTerms": [
+        "Space Battleship Yamato"
+      ],
+      "meta": "Anime Film",
+      "year": 1977,
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://tv.apple.com/jp/movie/space-battleship-yamato/umc.cmc.33lq4e8bicuhxr6kznpayovt2?l=en",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://tv.apple.com/jp/movie/space-battleship-yamato/umc.cmc.33lq4e8bicuhxr6kznpayovt2?l=en",
+          "fields": [
+            "release_year",
+            "runtime_minutes",
+            "synopsis"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.imdb.com/title/tt0204704/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A feature-length compilation of the original television story, following the Yamato crew's mission to find a way to restore a radiation-ravaged Earth.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BODVlOGIwOTYtYmFiNC00OWQ2LWE5Y2MtOTZlNjczMjI1M2ZkXkEyXkFqcGc%40._V1_.jpg",
+      "runtimeMinutes": 135,
+      "franchiseId": "space-battleship-yamato"
+    },
+    {
+      "id": "galaxy-express-999-1979",
+      "title": "Galaxy Express 999",
+      "kind": "movie",
+      "searchTerms": [
+        "Galaxy Express 999"
+      ],
+      "meta": "Anime Film",
+      "year": 1979,
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.limitedruns.com/original/movie-posters/animation/galaxy-express-999/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.intanibase.com/iad_entries/entry?shortID=47105",
+          "fields": [
+            "release_year",
+            "runtime_minutes",
+            "synopsis"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.limitedruns.com/original/movie-posters/animation/galaxy-express-999/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Tetsuro and Maetel's journey reaches a turning point as they approach the planet where Tetsuro hopes to obtain an immortal mechanical body.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Drama",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://www.limitedruns.com/media/images/productimage-picture-galaxy-express-999-878251.jpg",
+      "runtimeMinutes": 129,
+      "franchiseId": "galaxy-express-999"
+    },
+    {
+      "id": "future-boy-conan-movie-1979",
+      "title": "Future Boy Conan (Movie)",
+      "kind": "movie",
+      "searchTerms": [
+        "Future Boy Conan (Movie)"
+      ],
+      "meta": "Anime Film",
+      "year": 1979,
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.nipponanimation.com/program/1330/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.nipponanimation.com/program/1330/",
+          "fields": [
+            "release_year",
+            "runtime_minutes",
+            "film_format",
+            "synopsis"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://japanposter.co.uk/collections/hayao-miyazaki/products/future-boy-conan-original-japanese-movie-poster-1978-b2-size-51-x-73cm-b27",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A theatrical re-edited version of the Future Boy Conan television story.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Family",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://japanposter.co.uk/cdn/shop/files/IMG_4799.jpg?v=1709533070",
+      "runtimeMinutes": 122,
+      "franchiseId": "future-boy-conan"
     }
   ]
 }
