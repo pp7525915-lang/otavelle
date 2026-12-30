@@ -24319,7 +24319,7 @@
         "status": "third_party_catalogue_image",
         "creator": null,
         "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FjThqAXzp6DRhygk9ZMbtpil02Xf.jpg",
+        "sourceUrl": "https://watch.plex.tv/show/black-lagoon/season/1",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -24334,7 +24334,7 @@
             "status": "third_party_catalogue_image",
             "creator": null,
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FjThqAXzp6DRhygk9ZMbtpil02Xf.jpg",
+            "sourceUrl": "https://watch.plex.tv/show/black-lagoon/season/1",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -24349,7 +24349,7 @@
             "status": "third_party_catalogue_image",
             "creator": null,
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FjThqAXzp6DRhygk9ZMbtpil02Xf.jpg",
+            "sourceUrl": "https://watch.plex.tv/show/black-lagoon/season/1",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -24367,7 +24367,7 @@
         },
         {
           "type": "reference",
-          "url": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FjThqAXzp6DRhygk9ZMbtpil02Xf.jpg",
+          "url": "https://watch.plex.tv/show/black-lagoon/season/1",
           "fields": [
             "poster"
           ]
@@ -24399,7 +24399,7 @@
         "status": "third_party_catalogue_image",
         "creator": null,
         "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://images.justwatch.com/poster/210042613/s718/soul-eater.jpg",
+        "sourceUrl": "https://www.justwatch.com/tr/tv-sovu/soul-eater",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -24414,7 +24414,7 @@
             "status": "third_party_catalogue_image",
             "creator": null,
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://images.justwatch.com/poster/210042613/s718/soul-eater.jpg",
+            "sourceUrl": "https://www.justwatch.com/tr/tv-sovu/soul-eater",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -24430,7 +24430,7 @@
         },
         {
           "type": "reference",
-          "url": "https://images.justwatch.com/poster/210042613/s718/soul-eater.jpg",
+          "url": "https://www.justwatch.com/tr/tv-sovu/soul-eater",
           "fields": [
             "poster"
           ]
@@ -24464,7 +24464,7 @@
         "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://www.aniplex.co.jp/SYS/CONTENTS/keyvisual_kill-la-kill/w700",
+        "sourceUrl": "https://www.aniplex.co.jp/lineup/kill-la-kill/",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -24476,10 +24476,10 @@
           "episodeStart": 1,
           "posterUrl": "https://www.aniplex.co.jp/SYS/CONTENTS/keyvisual_kill-la-kill/w700",
           "artwork": {
-            "status": "third_party_catalogue_image",
+            "status": "official_site_image_link",
             "creator": null,
-            "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://www.aniplex.co.jp/SYS/CONTENTS/keyvisual_kill-la-kill/w700",
+            "license": null,
+            "sourceUrl": "https://www.aniplex.co.jp/lineup/kill-la-kill/",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -24496,7 +24496,7 @@
         },
         {
           "type": "reference",
-          "url": "https://www.aniplex.co.jp/SYS/CONTENTS/keyvisual_kill-la-kill/w700",
+          "url": "https://www.aniplex.co.jp/lineup/kill-la-kill/",
           "fields": [
             "poster"
           ]
@@ -24528,7 +24528,7 @@
         "status": "third_party_catalogue_image",
         "creator": null,
         "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://image.tmdb.org/t/p/w500/grWU6IwaDoVR0UZHR5zPOIxqlkm.jpg",
+        "sourceUrl": "https://www.themoviedb.org/tv/56568-nana/season/1/episode/13?language=ja-JP",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -24543,7 +24543,7 @@
             "status": "third_party_catalogue_image",
             "creator": null,
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://image.tmdb.org/t/p/w500/grWU6IwaDoVR0UZHR5zPOIxqlkm.jpg",
+            "sourceUrl": "https://www.themoviedb.org/tv/56568-nana/season/1/episode/13?language=ja-JP",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -24559,7 +24559,7 @@
         },
         {
           "type": "reference",
-          "url": "https://image.tmdb.org/t/p/w500/grWU6IwaDoVR0UZHR5zPOIxqlkm.jpg",
+          "url": "https://www.themoviedb.org/tv/56568-nana/season/1/episode/13?language=ja-JP",
           "fields": [
             "poster"
           ]
@@ -24592,7 +24592,7 @@
         "status": "third_party_catalogue_image",
         "creator": null,
         "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://image.tmdb.org/t/p/original/szPOu8AjdWZ6h1tNs5pN9k3elgR.jpg",
+        "sourceUrl": "https://www.themoviedb.org/tv/43288-beck-mongolian-chop-squad/images/posters",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -24607,7 +24607,7 @@
             "status": "third_party_catalogue_image",
             "creator": null,
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://image.tmdb.org/t/p/original/szPOu8AjdWZ6h1tNs5pN9k3elgR.jpg",
+            "sourceUrl": "https://www.themoviedb.org/tv/43288-beck-mongolian-chop-squad/images/posters",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -24625,7 +24625,7 @@
         },
         {
           "type": "reference",
-          "url": "https://image.tmdb.org/t/p/original/szPOu8AjdWZ6h1tNs5pN9k3elgR.jpg",
+          "url": "https://www.themoviedb.org/tv/43288-beck-mongolian-chop-squad/images/posters",
           "fields": [
             "poster"
           ]
@@ -24657,7 +24657,7 @@
         "status": "third_party_catalogue_image",
         "creator": null,
         "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://image.tmdb.org/t/p/original/3lTz4MmrPuWZIUbvpWh5Xg3r1C1.jpg",
+        "sourceUrl": "https://www.themoviedb.org/tv/34791-claymore/images/posters",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -24672,7 +24672,7 @@
             "status": "third_party_catalogue_image",
             "creator": null,
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://image.tmdb.org/t/p/original/3lTz4MmrPuWZIUbvpWh5Xg3r1C1.jpg",
+            "sourceUrl": "https://www.themoviedb.org/tv/34791-claymore/images/posters",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -24690,7 +24690,7 @@
         },
         {
           "type": "reference",
-          "url": "https://image.tmdb.org/t/p/original/3lTz4MmrPuWZIUbvpWh5Xg3r1C1.jpg",
+          "url": "https://www.themoviedb.org/tv/34791-claymore/images/posters",
           "fields": [
             "poster"
           ]
@@ -24722,7 +24722,7 @@
         "status": "third_party_catalogue_image",
         "creator": null,
         "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://image.tmdb.org/t/p/original/4q99zmHmEjEH4cZTcvPXnEQydsM.jpg",
+        "sourceUrl": "https://www.anime.com/shows/katanagatari",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -24737,7 +24737,7 @@
             "status": "third_party_catalogue_image",
             "creator": null,
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://image.tmdb.org/t/p/original/4q99zmHmEjEH4cZTcvPXnEQydsM.jpg",
+            "sourceUrl": "https://www.anime.com/shows/katanagatari",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -24755,7 +24755,7 @@
         },
         {
           "type": "reference",
-          "url": "https://image.tmdb.org/t/p/original/4q99zmHmEjEH4cZTcvPXnEQydsM.jpg",
+          "url": "https://www.anime.com/shows/katanagatari",
           "fields": [
             "poster"
           ]
@@ -24789,7 +24789,7 @@
         "status": "third_party_catalogue_image",
         "creator": null,
         "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fmetadata-static.plex.tv%2F9%2Fgracenote%2F9b8abb25cc511bc891575d591e1e8128.jpg",
+        "sourceUrl": "https://watch.plex.tv/show/shiki",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -24804,7 +24804,7 @@
             "status": "third_party_catalogue_image",
             "creator": null,
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fmetadata-static.plex.tv%2F9%2Fgracenote%2F9b8abb25cc511bc891575d591e1e8128.jpg",
+            "sourceUrl": "https://watch.plex.tv/show/shiki",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -24822,7 +24822,7 @@
         },
         {
           "type": "reference",
-          "url": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fmetadata-static.plex.tv%2F9%2Fgracenote%2F9b8abb25cc511bc891575d591e1e8128.jpg",
+          "url": "https://watch.plex.tv/show/shiki",
           "fields": [
             "poster"
           ]
@@ -24855,7 +24855,7 @@
         "status": "third_party_catalogue_image",
         "creator": null,
         "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://media.senscritique.com/media/000006505812/0/another.jpg",
+        "sourceUrl": "https://www.senscritique.com/serie/another/377965",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -24870,7 +24870,7 @@
             "status": "third_party_catalogue_image",
             "creator": null,
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://media.senscritique.com/media/000006505812/0/another.jpg",
+            "sourceUrl": "https://www.senscritique.com/serie/another/377965",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -24888,7 +24888,7 @@
         },
         {
           "type": "reference",
-          "url": "https://media.senscritique.com/media/000006505812/0/another.jpg",
+          "url": "https://www.senscritique.com/serie/another/377965",
           "fields": [
             "poster"
           ]
@@ -24920,7 +24920,7 @@
         "status": "official_site_image_link",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://dorohedoro.net/sp/images/visual/kv2_sp.jpg",
+        "sourceUrl": "https://dorohedoro.net/",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -24932,10 +24932,10 @@
           "episodeStart": 1,
           "posterUrl": "https://dorohedoro.net/sp/images/visual/kv2_sp.jpg",
           "artwork": {
-            "status": "third_party_catalogue_image",
+            "status": "official_site_image_link",
             "creator": null,
-            "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://dorohedoro.net/sp/images/visual/kv2_sp.jpg",
+            "license": null,
+            "sourceUrl": "https://dorohedoro.net/",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -24947,10 +24947,10 @@
           "episodeStart": 13,
           "posterUrl": "https://dorohedoro.net/sp/images/visual/kv2_sp.jpg",
           "artwork": {
-            "status": "third_party_catalogue_image",
+            "status": "official_site_image_link",
             "creator": null,
-            "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://dorohedoro.net/sp/images/visual/kv2_sp.jpg",
+            "license": null,
+            "sourceUrl": "https://dorohedoro.net/",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -24968,7 +24968,7 @@
         },
         {
           "type": "reference",
-          "url": "https://dorohedoro.net/sp/images/visual/kv2_sp.jpg",
+          "url": "https://dorohedoro.net/",
           "fields": [
             "poster"
           ]
@@ -25007,7 +25007,7 @@
         "status": "third_party_catalogue_image",
         "creator": null,
         "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FjThqAXzp6DRhygk9ZMbtpil02Xf.jpg",
+        "sourceUrl": "https://watch.plex.tv/show/black-lagoon/season/1",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -25022,7 +25022,7 @@
             "status": "third_party_catalogue_image",
             "creator": null,
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FjThqAXzp6DRhygk9ZMbtpil02Xf.jpg",
+            "sourceUrl": "https://watch.plex.tv/show/black-lagoon/season/1",
             "permissionEvidence": null
           },
           "releaseStatus": "completed",
@@ -25040,7 +25040,7 @@
         },
         {
           "type": "reference",
-          "url": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FjThqAXzp6DRhygk9ZMbtpil02Xf.jpg",
+          "url": "https://watch.plex.tv/show/black-lagoon/season/1",
           "fields": [
             "poster"
           ]
@@ -25072,7 +25072,7 @@
         "status": "third_party_catalogue_image",
         "creator": null,
         "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FjThqAXzp6DRhygk9ZMbtpil02Xf.jpg",
+        "sourceUrl": "https://watch.plex.tv/show/black-lagoon/season/1",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -25087,7 +25087,7 @@
             "status": "third_party_catalogue_image",
             "creator": null,
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FjThqAXzp6DRhygk9ZMbtpil02Xf.jpg",
+            "sourceUrl": "https://watch.plex.tv/show/black-lagoon/season/1",
             "permissionEvidence": null
           },
           "releaseStatus": "completed",
@@ -25105,7 +25105,7 @@
         },
         {
           "type": "reference",
-          "url": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FjThqAXzp6DRhygk9ZMbtpil02Xf.jpg",
+          "url": "https://watch.plex.tv/show/black-lagoon/season/1",
           "fields": [
             "poster"
           ]
@@ -25137,7 +25137,7 @@
         "status": "third_party_catalogue_image",
         "creator": null,
         "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://www.aniplex.co.jp/SYS/CONTENTS/keyvisual_kill-la-kill/w700",
+        "sourceUrl": "https://www.aniplex.co.jp/lineup/kill-la-kill/",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -25149,10 +25149,10 @@
           "episodeStart": 1,
           "posterUrl": "https://www.aniplex.co.jp/SYS/CONTENTS/keyvisual_kill-la-kill/w700",
           "artwork": {
-            "status": "third_party_catalogue_image",
+            "status": "official_site_image_link",
             "creator": null,
-            "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://www.aniplex.co.jp/SYS/CONTENTS/keyvisual_kill-la-kill/w700",
+            "license": null,
+            "sourceUrl": "https://www.aniplex.co.jp/lineup/kill-la-kill/",
             "permissionEvidence": null
           },
           "releaseStatus": "completed",
@@ -25170,7 +25170,7 @@
         },
         {
           "type": "reference",
-          "url": "https://www.aniplex.co.jp/SYS/CONTENTS/keyvisual_kill-la-kill/w700",
+          "url": "https://www.aniplex.co.jp/lineup/kill-la-kill/",
           "fields": [
             "poster"
           ]
@@ -25202,7 +25202,7 @@
         "status": "third_party_catalogue_image",
         "creator": null,
         "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fmetadata-static.plex.tv%2F9%2Fgracenote%2F9b8abb25cc511bc891575d591e1e8128.jpg",
+        "sourceUrl": "https://watch.plex.tv/show/shiki",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -25217,7 +25217,7 @@
             "status": "third_party_catalogue_image",
             "creator": null,
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fmetadata-static.plex.tv%2F9%2Fgracenote%2F9b8abb25cc511bc891575d591e1e8128.jpg",
+            "sourceUrl": "https://watch.plex.tv/show/shiki",
             "permissionEvidence": null
           },
           "releaseStatus": "completed",
@@ -25235,7 +25235,7 @@
         },
         {
           "type": "reference",
-          "url": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fmetadata-static.plex.tv%2F9%2Fgracenote%2F9b8abb25cc511bc891575d591e1e8128.jpg",
+          "url": "https://watch.plex.tv/show/shiki",
           "fields": [
             "poster"
           ]
@@ -25267,7 +25267,7 @@
         "status": "third_party_catalogue_image",
         "creator": null,
         "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://media.senscritique.com/media/000006505812/0/another.jpg",
+        "sourceUrl": "https://www.senscritique.com/serie/another/377965",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -25282,7 +25282,7 @@
             "status": "third_party_catalogue_image",
             "creator": null,
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://media.senscritique.com/media/000006505812/0/another.jpg",
+            "sourceUrl": "https://www.senscritique.com/serie/another/377965",
             "permissionEvidence": null
           },
           "releaseStatus": "completed",
@@ -25300,7 +25300,7 @@
         },
         {
           "type": "reference",
-          "url": "https://media.senscritique.com/media/000006505812/0/another.jpg",
+          "url": "https://www.senscritique.com/serie/another/377965",
           "fields": [
             "poster"
           ]
@@ -25332,7 +25332,7 @@
         "status": "third_party_catalogue_image",
         "creator": null,
         "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://dorohedoro.net/sp/images/visual/kv2_sp.jpg",
+        "sourceUrl": "https://dorohedoro.net/",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -25344,10 +25344,10 @@
           "episodeStart": 1,
           "posterUrl": "https://dorohedoro.net/sp/images/visual/kv2_sp.jpg",
           "artwork": {
-            "status": "third_party_catalogue_image",
+            "status": "official_site_image_link",
             "creator": null,
-            "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://dorohedoro.net/sp/images/visual/kv2_sp.jpg",
+            "license": null,
+            "sourceUrl": "https://dorohedoro.net/",
             "permissionEvidence": null
           },
           "releaseStatus": "completed",
@@ -25365,7 +25365,7 @@
         },
         {
           "type": "reference",
-          "url": "https://dorohedoro.net/sp/images/visual/kv2_sp.jpg",
+          "url": "https://dorohedoro.net/",
           "fields": [
             "poster"
           ]
@@ -25398,7 +25398,7 @@
         "status": "third_party_catalogue_image",
         "creator": null,
         "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://www.sentaifilmworks.com/products/816726027777-nana-complete-collection-blu-ray",
+        "sourceUrl": "https://www.themoviedb.org/tv/56568-nana/season/1/episode/13?language=ja-JP",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -25413,7 +25413,7 @@
             "status": "third_party_catalogue_image",
             "creator": null,
             "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://www.sentaifilmworks.com/products/816726027777-nana-complete-collection-blu-ray",
+            "sourceUrl": "https://www.themoviedb.org/tv/56568-nana/season/1/episode/13?language=ja-JP",
             "permissionEvidence": null
           },
           "releaseStatus": "completed",
