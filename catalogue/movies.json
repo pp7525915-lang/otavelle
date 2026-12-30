@@ -13316,6 +13316,183 @@
         "Romance"
       ],
       "posterUrl": "https://m.imageimg.net/upload/artist_img/FRUBA-MOVI-0001/5cecea3d61a88c87f03d5ecbdc3f4894709023a3_61b87618a1a78.jpg"
+    },
+    {
+      "id": "natsume-book-of-friends-ephemeral-bond",
+      "title": "Natsume's Book of Friends the Movie: Ephemeral Bond",
+      "kind": "movie",
+      "searchTerms": [
+        "Natsume's Book of Friends the Movie: Ephemeral Bond",
+        "Gekijoban Natsume Yuujincho: Utsusemi ni Musubu"
+      ],
+      "meta": "Anime Film",
+      "year": 2018,
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "green",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://watch.plex.tv/movie/natsumes-book-of-friends-the-movie-ephemeral-bond",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://aniplexusa.com/pdf/PR_0912119_NatsumeMovie.pdf",
+          "fields": [
+            "description",
+            "release_year"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://jfdb.jp/en/title/8314",
+          "fields": [
+            "runtime_minutes",
+            "release_date"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://watch.plex.tv/movie/natsumes-book-of-friends-the-movie-ephemeral-bond",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Natsume reunites with an old classmate and meets a woman connected to his grandmother's past while a mysterious yokai unsettles a quiet town.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Fantasy"
+      ],
+      "posterUrl": "https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FlB6RDJ1bo2YazC5UVXJm5EAufSy.jpg",
+      "runtimeMinutes": 104,
+      "franchiseId": "natsume-book-of-friends"
+    },
+    {
+      "id": "a-certain-magical-index-the-miracle-of-endymion",
+      "title": "A Certain Magical Index THE MOVIE: The Miracle of Endymion",
+      "kind": "movie",
+      "searchTerms": [
+        "A Certain Magical Index: The Miracle of Endymion",
+        "Toaru Majutsu no Index: Endymion no Kiseki"
+      ],
+      "meta": "Anime Film",
+      "year": 2013,
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://theposterdb.com/posters/9652",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://jfdb.jp/en/title/3600",
+          "fields": [
+            "release_date",
+            "runtime_minutes",
+            "genre"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/series/GMTE00002693/a-certain-magical-index--the-movie--the-miracle-of-endymion",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://theposterdb.com/posters/9652",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Touma, Index and their allies protect a talented singer whose connection to Academy City's space elevator conceals a dangerous plot.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/vYfuVYLjVCgf09QdJIognRmGH6Z.jpg",
+      "runtimeMinutes": 90,
+      "franchiseId": "a-certain-magical-index"
+    },
+    {
+      "id": "mushishi-bell-droplets",
+      "title": "MUSHI-SHI Special: Bell Droplets",
+      "kind": "movie",
+      "searchTerms": [
+        "MUSHI-SHI Special: Bell Droplets",
+        "Mushishi Zoku Shou: Suzu no Shizuku"
+      ],
+      "meta": "Anime Film",
+      "year": 2015,
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "green",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://natalie.mu/eiga/gallery/news/147485/353602",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.mushishi-anime.com/movie/",
+          "fields": [
+            "film_announcement"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/21008/Mushishi-Tokubetsu-hen-Suzu-no-Shizuku",
+          "fields": [
+            "description",
+            "runtime_minutes",
+            "release_date"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://natalie.mu/eiga/gallery/news/147485/353602",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Ginko encounters Kaya, a young woman bound to a mountain as its mysterious guardian, and uncovers the story behind her disappearance.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy",
+        "Mystery",
+        "Supernatural"
+      ],
+      "posterUrl": "https://ogre.natalie.mu/media/news/comic/2015/0429/mushishi_ginko.jpg?imdensity=1&imwidth=750",
+      "runtimeMinutes": 47,
+      "franchiseId": "mushishi"
     }
   ]
 }
