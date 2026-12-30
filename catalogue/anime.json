@@ -27101,7 +27101,7 @@
         "Marronnier Oukoku no Shichinin no Kishi"
       ],
       "meta": "Anime Series",
-      "episodes": 12,
+      "episodes": 20,
       "emoji": "✦",
       "tone": "gold",
       "essential": false,
@@ -27117,7 +27117,7 @@
         {
           "id": "seven-knights-marronnier-season-1",
           "title": "Season 1",
-          "episodeCount": 12,
+          "episodeCount": 20,
           "episodeStart": 1,
           "posterUrl": "https://berita.jepang.org/s/common/uploaded_files/1780304382-feabd35a4df860f5ca66a36024e8bcc4.jpeg",
           "artwork": {
@@ -27127,7 +27127,7 @@
             "sourceUrl": "https://www.primevideo.com/detail/0MWCE6QKWI8NTMW0R53A91T2HY",
             "permissionEvidence": null
           },
-          "releaseStatus": "completed"
+          "releaseStatus": "airing"
         }
       ],
       "sources": [
@@ -27154,7 +27154,7 @@
         "Romance"
       ],
       "posterUrl": "https://berita.jepang.org/s/common/uploaded_files/1780304382-feabd35a4df860f5ca66a36024e8bcc4.jpeg",
-      "releaseStatus": "completed"
+      "releaseStatus": "airing"
     },
     {
       "id": "chiikawa",
