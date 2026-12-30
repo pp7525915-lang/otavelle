@@ -23505,6 +23505,802 @@
       ],
       "posterUrl": "https://m.media-amazon.com/images/S/pv-target-images/31698022616b10c64ec2997017e34536656a0937c42a62830d022b004a5aabb4.jpg",
       "releaseStatus": "completed"
+    },
+    {
+      "id": "yu-yu-hakusho",
+      "title": "Yu Yu Hakusho",
+      "kind": "anime",
+      "searchTerms": [
+        "Yu Yu Hakusho",
+        "YuYu Hakusho",
+        "Ghost Files"
+      ],
+      "meta": "Anime Series",
+      "year": 1992,
+      "episodes": 112,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://image.tmdb.org/t/p/original/ieym7JcJCDJte6XRJFoqDRo2NWp.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "yu-yu-hakusho-season-1",
+          "title": "Season 1",
+          "episodeCount": 112,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/ieym7JcJCDJte6XRJFoqDRo2NWp.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://image.tmdb.org/t/p/original/ieym7JcJCDJte6XRJFoqDRo2NWp.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/news/latest/2022/6/3/yu-yu-hakusho-anime-posts-special-logo-for-its-30th-anniversary-project",
+          "fields": [
+            "episode_count",
+            "films",
+            "franchise_information"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.themoviedb.org/tv/30669-yu-yu-hakusho/images/posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "After dying while saving a child, delinquent Yusuke Urameshi is revived and appointed Spirit Detective, investigating supernatural threats alongside his unlikely allies.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Supernatural"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/ieym7JcJCDJte6XRJFoqDRo2NWp.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "rurouni-kenshin-1996",
+      "title": "Rurouni Kenshin (1996)",
+      "kind": "anime",
+      "searchTerms": [
+        "Rurouni Kenshin (1996)",
+        "Samurai X",
+        "Rurouni Kenshin: Meiji Kenkaku Romantan"
+      ],
+      "meta": "Anime Series",
+      "year": 1996,
+      "episodes": 94,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://pics.filmaffinity.com/Rurouni_Kenshin_Wandering_Samurai_TV_Series-989417219-large.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "rurouni-kenshin-1996-season-1",
+          "title": "TV Series",
+          "episodeCount": 94,
+          "episodeStart": 1,
+          "posterUrl": "https://pics.filmaffinity.com/Rurouni_Kenshin_Wandering_Samurai_TV_Series-989417219-large.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://pics.filmaffinity.com/Rurouni_Kenshin_Wandering_Samurai_TV_Series-989417219-large.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.anica.jp/anime/4384/rurouni-kenshin-meiji-kenkaku-romantan",
+          "fields": [
+            "episode_count",
+            "description",
+            "genres"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.filmaffinity.com/us/movieimage.php?imageId=989417219",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "In the Meiji era, wandering swordsman Kenshin Himura vows never to kill again and uses his reverse-blade sword to protect those in need while confronting the ghosts of his past.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "posterUrl": "https://pics.filmaffinity.com/Rurouni_Kenshin_Wandering_Samurai_TV_Series-989417219-large.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "trigun-1998",
+      "title": "Trigun (1998)",
+      "kind": "anime",
+      "searchTerms": [
+        "Trigun",
+        "Trigun (1998)"
+      ],
+      "meta": "Anime Series",
+      "year": 1998,
+      "episodes": 26,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://m.media-amazon.com/images/M/MV5BNjVjZDE0MzEtN2Q1Mi00YjgyLWE0NTMtMWJiNDA5MGRmMmM2XkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "trigun-1998-season-1",
+          "title": "Season 1",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "posterUrl": "https://m.media-amazon.com/images/M/MV5BNjVjZDE0MzEtN2Q1Mi00YjgyLWE0NTMtMWJiNDA5MGRmMmM2XkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://m.media-amazon.com/images/M/MV5BNjVjZDE0MzEtN2Q1Mi00YjgyLWE0NTMtMWJiNDA5MGRmMmM2XkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.justwatch.com/in/tv-show/trigun/season-1",
+          "fields": [
+            "episode_count",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.imdb.com/title/tt0251439/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "On a desert planet, the infamous gunman Vash the Stampede travels from town to town, pursued by bounty hunters while trying to uphold his belief in love and peace.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BNjVjZDE0MzEtN2Q1Mi00YjgyLWE0NTMtMWJiNDA5MGRmMmM2XkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "initial-d",
+      "title": "Initial D",
+      "kind": "anime",
+      "searchTerms": [
+        "Initial D",
+        "Initial D First Stage",
+        "Initial D (1998)"
+      ],
+      "meta": "Anime Series",
+      "year": 1998,
+      "episodes": 81,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://m.media-amazon.com/images/M/MV5BZjE5ODQxNGMtNTAwOC00Zjg2LTkwZDYtYzE1NGM2MDMxODI0XkEyXkFqcGc%40._V1_.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "initial-d-first-stage",
+          "title": "First Stage",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "posterUrl": "https://m.media-amazon.com/images/M/MV5BZjE5ODQxNGMtNTAwOC00Zjg2LTkwZDYtYzE1NGM2MDMxODI0XkEyXkFqcGc%40._V1_.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://m.media-amazon.com/images/M/MV5BZjE5ODQxNGMtNTAwOC00Zjg2LTkwZDYtYzE1NGM2MDMxODI0XkEyXkFqcGc%40._V1_.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "initial-d-second-stage",
+          "title": "Second Stage",
+          "episodeCount": 13,
+          "episodeStart": 27,
+          "posterUrl": "https://m.media-amazon.com/images/M/MV5BZjE5ODQxNGMtNTAwOC00Zjg2LTkwZDYtYzE1NGM2MDMxODI0XkEyXkFqcGc%40._V1_.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://m.media-amazon.com/images/M/MV5BZjE5ODQxNGMtNTAwOC00Zjg2LTkwZDYtYzE1NGM2MDMxODI0XkEyXkFqcGc%40._V1_.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "initial-d-fourth-stage",
+          "title": "Fourth Stage",
+          "episodeCount": 24,
+          "episodeStart": 40,
+          "posterUrl": "https://m.media-amazon.com/images/M/MV5BZjE5ODQxNGMtNTAwOC00Zjg2LTkwZDYtYzE1NGM2MDMxODI0XkEyXkFqcGc%40._V1_.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://m.media-amazon.com/images/M/MV5BZjE5ODQxNGMtNTAwOC00Zjg2LTkwZDYtYzE1NGM2MDMxODI0XkEyXkFqcGc%40._V1_.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "initial-d-fifth-stage",
+          "title": "Fifth Stage",
+          "episodeCount": 14,
+          "episodeStart": 64,
+          "posterUrl": "https://m.media-amazon.com/images/M/MV5BZjE5ODQxNGMtNTAwOC00Zjg2LTkwZDYtYzE1NGM2MDMxODI0XkEyXkFqcGc%40._V1_.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://m.media-amazon.com/images/M/MV5BZjE5ODQxNGMtNTAwOC00Zjg2LTkwZDYtYzE1NGM2MDMxODI0XkEyXkFqcGc%40._V1_.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "initial-d-final-stage",
+          "title": "Final Stage",
+          "episodeCount": 4,
+          "episodeStart": 78,
+          "posterUrl": "https://m.media-amazon.com/images/M/MV5BZjE5ODQxNGMtNTAwOC00Zjg2LTkwZDYtYzE1NGM2MDMxODI0XkEyXkFqcGc%40._V1_.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://m.media-amazon.com/images/M/MV5BZjE5ODQxNGMtNTAwOC00Zjg2LTkwZDYtYzE1NGM2MDMxODI0XkEyXkFqcGc%40._V1_.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://en.wikipedia.org/wiki/Initial_D",
+          "fields": [
+            "season_episode_ranges",
+            "film_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.thetvdb.com/series/initial-d",
+          "fields": [
+            "season_episode_ranges"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.imdb.com/title/tt0385426/mediaviewer/rm4253599232/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Takumi Fujiwara's routine tofu deliveries turn into an unexpected racing education as his natural driving instincts draw him into the underground world of mountain-pass street racing.",
+      "genres": [
+        "Action",
+        "Drama",
+        "Sports"
+      ],
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BZjE5ODQxNGMtNTAwOC00Zjg2LTkwZDYtYzE1NGM2MDMxODI0XkEyXkFqcGc%40._V1_.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "hajime-no-ippo",
+      "title": "Hajime no Ippo",
+      "kind": "anime",
+      "searchTerms": [
+        "Hajime no Ippo",
+        "Fighting Spirit",
+        "Hajime no Ippo: The Fighting!"
+      ],
+      "meta": "Anime Series",
+      "year": 2000,
+      "episodes": 126,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://anica.jp/media/anime/3186/cover/conversions/3186-full.avif?v=1790392937",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "hajime-no-ippo-season-1",
+          "title": "The Fighting!",
+          "episodeCount": 75,
+          "episodeStart": 1,
+          "posterUrl": "https://anica.jp/media/anime/3186/cover/conversions/3186-full.avif?v=1790392937",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://anica.jp/media/anime/3186/cover/conversions/3186-full.avif?v=1790392937",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "hajime-no-ippo-new-challenger",
+          "title": "New Challenger",
+          "episodeCount": 26,
+          "episodeStart": 76,
+          "posterUrl": "https://anica.jp/media/anime/3186/cover/conversions/3186-full.avif?v=1790392937",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://anica.jp/media/anime/3186/cover/conversions/3186-full.avif?v=1790392937",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "hajime-no-ippo-rising",
+          "title": "Rising",
+          "episodeCount": 25,
+          "episodeStart": 102,
+          "posterUrl": "https://anica.jp/media/anime/3186/cover/conversions/3186-full.avif?v=1790392937",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://anica.jp/media/anime/3186/cover/conversions/3186-full.avif?v=1790392937",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.ntv.co.jp/english/pc/2011/03/hajime-no-ippo-the-fighting.html",
+          "fields": [
+            "description",
+            "episode_count",
+            "special_and_ova_separation"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.anica.jp/anime/3186/hajime-no-ippo",
+          "fields": [
+            "episode_count",
+            "poster"
+          ]
+        }
+      ],
+      "description": "After being rescued from bullies by boxer Mamoru Takamura, shy high-school student Ippo Makunouchi enters the world of professional boxing and works toward discovering what it means to be strong.",
+      "genres": [
+        "Action",
+        "Drama",
+        "Sports"
+      ],
+      "posterUrl": "https://anica.jp/media/anime/3186/cover/conversions/3186-full.avif?v=1790392937",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "vision-of-escaflowne",
+      "title": "The Vision of Escaflowne",
+      "kind": "anime",
+      "searchTerms": [
+        "The Vision of Escaflowne",
+        "Escaflowne"
+      ],
+      "meta": "Anime Series",
+      "year": 1996,
+      "episodes": 26,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://it.chosun.com/news/photo/202012/2020122600401_1.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "vision-of-escaflowne-season-1",
+          "title": "Season 1",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "posterUrl": "https://it.chosun.com/news/photo/202012/2020122600401_1.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://it.chosun.com/news/photo/202012/2020122600401_1.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=118",
+          "fields": [
+            "episode_count",
+            "description",
+            "year"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://it.chosun.com/news/articleViewAmp.html?idxno=2020122600401",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Hitomi is transported from Earth to the war-torn world of Gaea, where her mysterious powers and the legendary Guymelef Escaflowne become central to a struggle that could decide the planet's fate.",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Mecha",
+        "Romance"
+      ],
+      "posterUrl": "https://it.chosun.com/news/photo/202012/2020122600401_1.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "revolutionary-girl-utena",
+      "title": "Revolutionary Girl Utena",
+      "kind": "anime",
+      "searchTerms": [
+        "Revolutionary Girl Utena",
+        "Shoujo Kakumei Utena"
+      ],
+      "meta": "Anime Series",
+      "year": 1997,
+      "episodes": 39,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://media.genicpress.com/2024/11/151695-1-0726ba39378d9e4ae5d8e9e5dc0790eb-1178x1640-1.jpeg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "revolutionary-girl-utena-season-1",
+          "title": "Season 1",
+          "episodeCount": 39,
+          "episodeStart": 1,
+          "posterUrl": "https://media.genicpress.com/2024/11/151695-1-0726ba39378d9e4ae5d8e9e5dc0790eb-1178x1640-1.jpeg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://media.genicpress.com/2024/11/151695-1-0726ba39378d9e4ae5d8e9e5dc0790eb-1178x1640-1.jpeg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/440",
+          "fields": [
+            "episode_count",
+            "description",
+            "genres"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://genicpress.com/1335503/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "After meeting a prince who inspires her to become one herself, Utena Tenjou enters Ohtori Academy and becomes entangled in a series of duels surrounding the mysterious Rose Bride.",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Psychological"
+      ],
+      "posterUrl": "https://media.genicpress.com/2024/11/151695-1-0726ba39378d9e4ae5d8e9e5dc0790eb-1178x1640-1.jpeg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "ghost-in-the-shell-stand-alone-complex",
+      "title": "Ghost in the Shell: Stand Alone Complex",
+      "kind": "anime",
+      "searchTerms": [
+        "Ghost in the Shell: Stand Alone Complex",
+        "Ghost in the Shell SAC",
+        "Stand Alone Complex"
+      ],
+      "meta": "Anime Series",
+      "year": 2002,
+      "episodes": 52,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://images.justwatch.com/poster/319547224/s718/ghost-in-the-shell-stand-alone-complex.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "ghost-in-the-shell-sac-season-1",
+          "title": "Stand Alone Complex",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/319547224/s718/ghost-in-the-shell-stand-alone-complex.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://images.justwatch.com/poster/319547224/s718/ghost-in-the-shell-stand-alone-complex.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "ghost-in-the-shell-sac-season-2",
+          "title": "2nd GIG",
+          "episodeCount": 26,
+          "episodeStart": 27,
+          "posterUrl": "https://images.justwatch.com/poster/319547224/s718/ghost-in-the-shell-stand-alone-complex.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://images.justwatch.com/poster/319547224/s718/ghost-in-the-shell-stand-alone-complex.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.justwatch.com/us/tv-show/ghost-in-the-shell-stand-alone-complex",
+          "fields": [
+            "poster",
+            "series_information"
+          ]
+        }
+      ],
+      "description": "In a near-future society shaped by cybernetic technology, Major Motoko Kusanagi and Public Security Section 9 investigate cybercrime, political conspiracies and threats to the boundary between human and machine.",
+      "genres": [
+        "Action",
+        "Crime",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "posterUrl": "https://images.justwatch.com/poster/319547224/s718/ghost-in-the-shell-stand-alone-complex.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "lupin-the-3rd-part-1",
+      "title": "Lupin the 3rd Part I",
+      "kind": "anime",
+      "searchTerms": [
+        "Lupin the 3rd Part I",
+        "Lupin III Part 1",
+        "Lupin the Third Part I"
+      ],
+      "meta": "Anime Series",
+      "year": 1971,
+      "episodes": 23,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://artworks.thetvdb.com/banners/v4/season/3123/posters/6164ba40a28c6.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "lupin-the-3rd-part-1-season-1",
+          "title": "Part I",
+          "episodeCount": 23,
+          "episodeStart": 1,
+          "posterUrl": "https://artworks.thetvdb.com/banners/v4/season/3123/posters/6164ba40a28c6.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://artworks.thetvdb.com/banners/v4/season/3123/posters/6164ba40a28c6.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://digitaldreamdoor.com/mobile/z-movies/greatest-anime-series-m.html",
+          "fields": [
+            "episode_count",
+            "series_information"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://thetvdb.com/series/lupin-iii/seasons/official/1",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Master thief Arsène Lupin III and his eccentric crew pull off daring heists while staying one step ahead of Inspector Zenigata in the original television series.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Crime"
+      ],
+      "posterUrl": "https://artworks.thetvdb.com/banners/v4/season/3123/posters/6164ba40a28c6.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "the-big-o",
+      "title": "The Big O",
+      "kind": "anime",
+      "searchTerms": [
+        "The Big O",
+        "Big O"
+      ],
+      "meta": "Anime Series",
+      "year": 1999,
+      "episodes": 26,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://media.senscritique.com/media/000006520015/source_big/The_Big_O.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "the-big-o-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://media.senscritique.com/media/000006520015/source_big/The_Big_O.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://media.senscritique.com/media/000006520015/source_big/The_Big_O.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "the-big-o-season-2",
+          "title": "Season 2",
+          "episodeCount": 13,
+          "episodeStart": 14,
+          "posterUrl": "https://media.senscritique.com/media/000006520015/source_big/The_Big_O.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://media.senscritique.com/media/000006520015/source_big/The_Big_O.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/news/latest/2024/10/11/the-big-o-anime-25th-anniversary-design-works-collection-book",
+          "fields": [
+            "episode_count",
+            "season_episode_ranges",
+            "series_information"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.senscritique.com/serie/the_big_o/3470",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "In the city of Paradigm, where residents have lost their memories of the past, negotiator Roger Smith pilots the giant machine Big O to confront mysteries and threats tied to the city's forgotten history.",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "posterUrl": "https://media.senscritique.com/media/000006520015/source_big/The_Big_O.jpg",
+      "releaseStatus": "completed"
     }
   ]
 }

@@ -13493,6 +13493,263 @@
       "posterUrl": "https://ogre.natalie.mu/media/news/comic/2015/0429/mushishi_ginko.jpg?imdensity=1&imwidth=750",
       "runtimeMinutes": 47,
       "franchiseId": "mushishi"
+    },
+    {
+      "id": "yu-yu-hakusho-the-movie",
+      "title": "Yu Yu Hakusho: The Movie",
+      "kind": "movie",
+      "searchTerms": [
+        "Yu Yu Hakusho: The Movie"
+      ],
+      "meta": "Anime Film",
+      "year": 1993,
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.imdb.com/title/tt1119171/mediaviewer/rm2969219585/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.imdb.com/title/tt1119171/",
+          "fields": [
+            "release_year",
+            "runtime_minutes",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.imdb.com/title/tt1119171/mediaviewer/rm2969219585/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Yusuke and his friends face a supernatural threat in this short theatrical adventure.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTExYThjZjktMTUxMi00ZmQwLWI5NWYtMzA4NTc5YTEyZTgxXkEyXkFqcGc%40._V1_.jpg",
+      "runtimeMinutes": 30,
+      "franchiseId": "yu-yu-hakusho"
+    },
+    {
+      "id": "yu-yu-hakusho-poltergeist-report",
+      "title": "Yu Yu Hakusho the Movie: Poltergeist Report",
+      "kind": "movie",
+      "searchTerms": [
+        "Yu Yu Hakusho the Movie: Poltergeist Report"
+      ],
+      "meta": "Anime Film",
+      "year": 1994,
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.anime.com/shows/yu-yu-hakusho-the-movie-poltergeist-report",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.justwatch.com/us/movie/yu-yu-hakusho-the-movie-poltergeist-report",
+          "fields": [
+            "release_year",
+            "runtime_minutes",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.anime.com/shows/yu-yu-hakusho-the-movie-poltergeist-report",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Yusuke and the Spirit Detectives investigate a mysterious invasion from the demon realm.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/8vdhUjgufFa7upmEPb4wsZn6w8q.jpg",
+      "runtimeMinutes": 93,
+      "franchiseId": "yu-yu-hakusho"
+    },
+    {
+      "id": "rurouni-kenshin-the-motion-picture",
+      "title": "Rurouni Kenshin: The Motion Picture",
+      "kind": "movie",
+      "searchTerms": [
+        "Rurouni Kenshin: The Motion Picture"
+      ],
+      "meta": "Anime Film",
+      "year": 1997,
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.wfcn.co/film/rurouni-kenshin-requiem-for-the-ishin-patriots-1997",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://mubi.com/en/us/films/rurouni-kenshin-requiem-for-the-ishin-patriots",
+          "fields": [
+            "release_year",
+            "runtime_minutes",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.wfcn.co/film/rurouni-kenshin-requiem-for-the-ishin-patriots-1997",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Kenshin and his companions confront a former government officer seeking revenge against the Meiji government.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/8QlyVQnnj7m7wb1Y93rpQxyalLV.jpg",
+      "runtimeMinutes": 90,
+      "franchiseId": "rurouni-kenshin-1996"
+    },
+    {
+      "id": "initial-d-third-stage",
+      "title": "Initial D Third Stage",
+      "kind": "movie",
+      "searchTerms": [
+        "Initial D Third Stage"
+      ],
+      "meta": "Anime Film",
+      "year": 2001,
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://anime.bicbai.ru/shkola/496-inicial-di-film-initial-d-third-stage-2001.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://tv.apple.com/jp/movie/initial-d-third-stage/umc.cmc.4rkcw4ynibt6200qmxa8r7qo2?l=en",
+          "fields": [
+            "release_year",
+            "runtime_minutes",
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/187/Initial-D-Third-Stage/",
+          "fields": [
+            "movie_format"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://anime.bicbai.ru/shkola/496-inicial-di-film-initial-d-third-stage-2001.html",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Takumi faces a new challenge as his racing future and personal relationships reach a turning point.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://anime.bicbai.ru/uploads/posts/2023-10/1698522834_ddsa.jpg",
+      "runtimeMinutes": 100,
+      "franchiseId": "initial-d"
+    },
+    {
+      "id": "escaflowne-the-movie",
+      "title": "Escaflowne",
+      "kind": "movie",
+      "searchTerms": [
+        "Escaflowne"
+      ],
+      "meta": "Anime Film",
+      "year": 2000,
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.tvtime.com/movie/db19a87d-c722-4c67-89ac-4d2332db349a",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://tv.apple.com/jp/movie/escaflowne-the-movie/umc.cmc.2j7obxlnzy34h0op5rxo0mx68?l=en",
+          "fields": [
+            "release_year",
+            "runtime_minutes",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.tvtime.com/movie/db19a87d-c722-4c67-89ac-4d2332db349a",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A reimagining of the Escaflowne story follows Hitomi as she is drawn into a conflict on Gaea.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://artworks.thetvdb.com/banners/v4/movie/17390/posters/652b84951a9e3.jpg",
+      "runtimeMinutes": 98,
+      "franchiseId": "vision-of-escaflowne"
     }
   ]
 }
