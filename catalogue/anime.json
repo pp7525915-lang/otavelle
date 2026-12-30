@@ -22599,6 +22599,912 @@
           ]
         }
       ]
+    },
+    {
+      "id": "bakuman",
+      "title": "Bakuman.",
+      "kind": "anime",
+      "searchTerms": [
+        "Bakuman."
+      ],
+      "meta": "Anime Series",
+      "year": 2010,
+      "episodes": 75,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.justwatch.com/us/tv-show/bakuman",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "bakuman-season-1",
+          "title": "Season 1",
+          "episodeCount": 25,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/315886048/s718/bakuman.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.justwatch.com/us/tv-show/bakuman",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "bakuman-season-2",
+          "title": "Season 2",
+          "episodeCount": 25,
+          "episodeStart": 26,
+          "posterUrl": "https://images.justwatch.com/poster/315886048/s718/bakuman.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.justwatch.com/us/tv-show/bakuman",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "bakuman-season-3",
+          "title": "Season 3",
+          "episodeCount": 25,
+          "episodeStart": 51,
+          "posterUrl": "https://images.justwatch.com/poster/315886048/s718/bakuman.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.justwatch.com/us/tv-show/bakuman",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.disneyplus.com/browse/entity-1227fee0-4b9c-4250-843a-0b6d7ea57d61",
+          "fields": [
+            "description",
+            "genres",
+            "season_count"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.justwatch.com/in/tv-show/bakuman",
+          "fields": [
+            "season_episode_ranges"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.justwatch.com/us/tv-show/bakuman",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Two classmates, artist Moritaka Mashiro and writer Akito Takagi, team up to pursue their dream of becoming successful manga creators.",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Slice of Life"
+      ],
+      "posterUrl": "https://images.justwatch.com/poster/315886048/s718/bakuman.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "land-of-the-lustrous",
+      "title": "Land of the Lustrous",
+      "kind": "anime",
+      "searchTerms": [
+        "Land of the Lustrous"
+      ],
+      "meta": "Anime Series",
+      "year": 2017,
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://spice.eplus.jp/articles/304465",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "land-of-the-lustrous-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://spice.eplus.jp/images/J4PfU2lLKYyyMOIYcKhiy1jIKl4Pyh3t3IpRcKhlg2kjcFgy2d6SErlMP8mOKZhJ",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://spice.eplus.jp/articles/304465",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/1425/houseki-no-kuni",
+          "fields": [
+            "description",
+            "genres",
+            "episode_count"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://spice.eplus.jp/articles/304465",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "In a distant future, immortal gemstone beings defend their world from the Lunarians. Phosphophyllite, the youngest and most fragile Gem, searches for a role of their own.",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "posterUrl": "https://spice.eplus.jp/images/J4PfU2lLKYyyMOIYcKhiy1jIKl4Pyh3t3IpRcKhlg2kjcFgy2d6SErlMP8mOKZhJ",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "bofuri",
+      "title": "BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense.",
+      "kind": "anime",
+      "searchTerms": [
+        "BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense."
+      ],
+      "meta": "Anime Series",
+      "year": 2020,
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.justwatch.com/fr/serie/bofuri-je-ne-suis-pas-venue-ici-pour-souffrir-alors-jai-tout-mis-en-defense/saison-1",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "bofuri-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/167576643/s718/saison-1.%7Bformat%7D",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.justwatch.com/fr/serie/bofuri-je-ne-suis-pas-venue-ici-pour-souffrir-alors-jai-tout-mis-en-defense/saison-1",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "bofuri-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 13,
+          "posterUrl": "https://images.justwatch.com/poster/167576643/s718/saison-1.%7Bformat%7D",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.justwatch.com/fr/serie/bofuri-je-ne-suis-pas-venue-ici-pour-souffrir-alors-jai-tout-mis-en-defense/saison-1",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://bofuri.jp/story/",
+          "fields": [
+            "description",
+            "season_episode_ranges"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.disneyplus.com/browse/entity-c4ae49ae-5f29-45b1-b886-2440457a3897",
+          "fields": [
+            "season_count"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.justwatch.com/fr/serie/bofuri-je-ne-suis-pas-venue-ici-pour-souffrir-alors-jai-tout-mis-en-defense/saison-1",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Maple enters a virtual reality game and puts every skill point into defense, turning an unconventional build into an unexpectedly powerful adventure.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "posterUrl": "https://images.justwatch.com/poster/167576643/s718/saison-1.%7Bformat%7D",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "great-teacher-onizuka",
+      "title": "Great Teacher Onizuka",
+      "kind": "anime",
+      "searchTerms": [
+        "Great Teacher Onizuka"
+      ],
+      "meta": "Anime Series",
+      "year": 1999,
+      "episodes": 43,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.netflix.com/in/title/80124041",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "great-teacher-onizuka-season-1",
+          "title": "Season 1",
+          "episodeCount": 43,
+          "episodeStart": 1,
+          "posterUrl": "https://cdn.myanimelist.net/images/anime/1130/134402l.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.netflix.com/in/title/80124041",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.netflix.com/in/title/80124041",
+          "fields": [
+            "description",
+            "genres"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.primevideo.com/detail/0N1TAH8K8HME5IS67UJJ0IVNR1",
+          "fields": [
+            "episode_count"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://cdn.myanimelist.net/images/anime/1130/134402l.jpg",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Eikichi Onizuka, a former biker, takes a teaching job and uses his unconventional methods to connect with a class of difficult students.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "School"
+      ],
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1130/134402l.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "a-certain-magical-index",
+      "title": "A Certain Magical Index",
+      "kind": "anime",
+      "searchTerms": [
+        "A Certain Magical Index"
+      ],
+      "meta": "Anime Series",
+      "year": 2008,
+      "episodes": 74,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.allocine.fr/series/ficheserie-24182/photos/detail/?cmediafile=21742268",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "a-certain-magical-index-season-1",
+          "title": "Season 1",
+          "episodeCount": 24,
+          "episodeStart": 1,
+          "posterUrl": "https://fr.web.img2.acsta.net/r_1280_720/pictures/20/07/02/13/29/4665798.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.allocine.fr/series/ficheserie-24182/photos/detail/?cmediafile=21742268",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "a-certain-magical-index-season-2",
+          "title": "Season 2",
+          "episodeCount": 24,
+          "episodeStart": 25,
+          "posterUrl": "https://fr.web.img2.acsta.net/r_1280_720/pictures/20/07/02/13/29/4665798.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.allocine.fr/series/ficheserie-24182/photos/detail/?cmediafile=21742268",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "a-certain-magical-index-season-3",
+          "title": "Season 3",
+          "episodeCount": 26,
+          "episodeStart": 49,
+          "posterUrl": "https://fr.web.img2.acsta.net/r_1280_720/pictures/20/07/02/13/29/4665798.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.allocine.fr/series/ficheserie-24182/photos/detail/?cmediafile=21742268",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://toaru-project.com/index_3/story/",
+          "fields": [
+            "description",
+            "season_3_episode_count"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/4654/toaru-majutsu-no-index",
+          "fields": [
+            "season_1_episode_count"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/8937/toaru-majutsu-no-index-ii",
+          "fields": [
+            "season_2_episode_count"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.allocine.fr/series/ficheserie-24182/photos/detail/?cmediafile=21742268",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "In Academy City, where students develop supernatural abilities, Touma Kamijou's right hand can negate any supernatural power—including miracles.",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "posterUrl": "https://fr.web.img2.acsta.net/r_1280_720/pictures/20/07/02/13/29/4665798.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "mushishi",
+      "title": "Mushi-Shi",
+      "kind": "anime",
+      "searchTerms": [
+        "Mushi-Shi"
+      ],
+      "meta": "Anime Series",
+      "year": 2005,
+      "episodes": 46,
+      "emoji": "✦",
+      "tone": "green",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.serializd.com/show/Mushi-Shi-26867",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "mushishi-season-1",
+          "title": "Season 1",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "posterUrl": "https://serializd-tmdb-images.b-cdn.net/t/p/w500/1EdA21TRBXJU5aBP4EHkOMF2tNx.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.serializd.com/show/Mushi-Shi-26867",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "mushishi-season-2",
+          "title": "Season 2",
+          "episodeCount": 20,
+          "episodeStart": 27,
+          "posterUrl": "https://serializd-tmdb-images.b-cdn.net/t/p/w500/1EdA21TRBXJU5aBP4EHkOMF2tNx.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.serializd.com/show/Mushi-Shi-26867",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.mushishi-anime.com/sp/story/",
+          "fields": [
+            "description",
+            "season_2_episode_count",
+            "specials"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://live.geyetv.com/series/26867",
+          "fields": [
+            "episode_count"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.serializd.com/show/Mushi-Shi-26867",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Ginko travels from place to place investigating mysterious lifeforms known as mushi and helping people affected by their unusual presence.",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "posterUrl": "https://serializd-tmdb-images.b-cdn.net/t/p/w500/1EdA21TRBXJU5aBP4EHkOMF2tNx.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "spice-and-wolf-merchant-meets-the-wise-wolf",
+      "title": "Spice and Wolf: Merchant Meets the Wise Wolf",
+      "kind": "anime",
+      "searchTerms": [
+        "Spice and Wolf: Merchant Meets the Wise Wolf"
+      ],
+      "meta": "Anime Series",
+      "year": 2024,
+      "episodes": 25,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.gonagaiworld.com/lanime-spice-and-wolf-merchant-meets-the-wise-wolf-rivela-una-nuova-immagine/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "spice-and-wolf-merchant-meets-the-wise-wolf-season-1",
+          "title": "Season 1",
+          "episodeCount": 25,
+          "episodeStart": 1,
+          "posterUrl": "https://mito-obj01.vhostingcloud.com/gonagaiworld/2024/03/spice-and-wolf-visual-aj2024.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.gonagaiworld.com/lanime-spice-and-wolf-merchant-meets-the-wise-wolf-rivela-una-nuova-immagine/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "spice-and-wolf-merchant-meets-the-wise-wolf-season-2",
+          "title": "Season 2",
+          "episodeStart": 26,
+          "posterUrl": "https://mito-obj01.vhostingcloud.com/gonagaiworld/2024/03/spice-and-wolf-visual-aj2024.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.gonagaiworld.com/lanime-spice-and-wolf-merchant-meets-the-wise-wolf-rivela-una-nuova-immagine/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://spice-and-wolf.com/index.html",
+          "fields": [
+            "description",
+            "season_1_episode_ranges",
+            "season_2_announcement"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.primevideo.com/detail/0RIEAZII8XU0DU5E283OD1C2E4",
+          "fields": [
+            "season_1_episode_count"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.gonagaiworld.com/lanime-spice-and-wolf-merchant-meets-the-wise-wolf-rivela-una-nuova-immagine/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Traveling merchant Kraft Lawrence meets Holo, a wise wolf deity, and the pair journey north while building a partnership through trade and trust.",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Romance"
+      ],
+      "posterUrl": "https://mito-obj01.vhostingcloud.com/gonagaiworld/2024/03/spice-and-wolf-visual-aj2024.jpg",
+      "releaseStatus": "upcoming"
+    },
+    {
+      "id": "natsume-book-of-friends",
+      "title": "Natsume's Book of Friends",
+      "kind": "anime",
+      "searchTerms": [
+        "Natsume's Book of Friends"
+      ],
+      "meta": "Anime Series",
+      "year": 2008,
+      "episodes": 86,
+      "emoji": "✦",
+      "tone": "green",
+      "essential": false,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.natsume-anime.jp/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "natsume-book-of-friends-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://www.natsume-anime.jp/wp-content/themes/natsume/assets/img/top/series7_main.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.natsume-anime.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "natsume-book-of-friends-season-2",
+          "title": "Season 2",
+          "episodeCount": 13,
+          "episodeStart": 14,
+          "posterUrl": "https://www.natsume-anime.jp/wp-content/themes/natsume/assets/img/top/series7_main.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.natsume-anime.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "natsume-book-of-friends-season-3",
+          "title": "Season 3",
+          "episodeCount": 13,
+          "episodeStart": 27,
+          "posterUrl": "https://www.natsume-anime.jp/wp-content/themes/natsume/assets/img/top/series7_main.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.natsume-anime.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "natsume-book-of-friends-season-4",
+          "title": "Season 4",
+          "episodeCount": 13,
+          "episodeStart": 40,
+          "posterUrl": "https://www.natsume-anime.jp/wp-content/themes/natsume/assets/img/top/series7_main.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.natsume-anime.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "natsume-book-of-friends-season-5",
+          "title": "Season 5",
+          "episodeCount": 11,
+          "episodeStart": 53,
+          "posterUrl": "https://www.natsume-anime.jp/wp-content/themes/natsume/assets/img/top/series7_main.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.natsume-anime.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "natsume-book-of-friends-season-6",
+          "title": "Season 6",
+          "episodeCount": 11,
+          "episodeStart": 64,
+          "posterUrl": "https://www.natsume-anime.jp/wp-content/themes/natsume/assets/img/top/series7_main.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.natsume-anime.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "natsume-book-of-friends-season-7",
+          "title": "Season 7",
+          "episodeCount": 12,
+          "episodeStart": 75,
+          "posterUrl": "https://www.natsume-anime.jp/wp-content/themes/natsume/assets/img/top/series7_main.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.natsume-anime.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.natsume-anime.jp/",
+          "fields": [
+            "description",
+            "season_7_poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://thetvdb.com/series/natsumes-book-of-friends",
+          "fields": [
+            "season_episode_ranges"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/166611",
+          "fields": [
+            "season_7_episode_count"
+          ]
+        }
+      ],
+      "description": "Takashi Natsume can see spirits and inherits his grandmother's Book of Friends, a collection of names he sets out to return to their owners.",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "posterUrl": "https://www.natsume-anime.jp/wp-content/themes/natsume/assets/img/top/series7_main.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "ping-pong-the-animation",
+      "title": "Ping Pong the Animation",
+      "kind": "anime",
+      "searchTerms": [
+        "Ping Pong the Animation"
+      ],
+      "meta": "Anime Series",
+      "year": 2014,
+      "episodes": 11,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://gnn.gamer.com.tw/detail.php?sn=96112",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "ping-pong-the-animation-season-1",
+          "title": "Season 1",
+          "episodeCount": 11,
+          "episodeStart": 1,
+          "posterUrl": "https://p2.bahamut.com.tw/B/2KU/34/0000982034.JPG",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://gnn.gamer.com.tw/detail.php?sn=96112",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/20607/ping-pong-the-animation",
+          "fields": [
+            "description",
+            "episode_count",
+            "genres"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://gnn.gamer.com.tw/detail.php?sn=96112",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Two childhood friends with very different approaches to table tennis test their ambitions, friendship and limits against the sport's strongest players.",
+      "genres": [
+        "Drama",
+        "Sports"
+      ],
+      "posterUrl": "https://p2.bahamut.com.tw/B/2KU/34/0000982034.JPG",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "planetes",
+      "title": "Planetes",
+      "kind": "anime",
+      "searchTerms": [
+        "Planetes"
+      ],
+      "meta": "Anime Series",
+      "year": 2003,
+      "episodes": 26,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.primevideo.com/-/fr/detail/Planetes/0T6I7V9R4C7GDWNYRG1OUGNAY8",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "planetes-season-1",
+          "title": "Season 1",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "posterUrl": "https://m.media-amazon.com/images/S/pv-target-images/31698022616b10c64ec2997017e34536656a0937c42a62830d022b004a5aabb4.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.primevideo.com/-/fr/detail/Planetes/0T6I7V9R4C7GDWNYRG1OUGNAY8",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=154",
+          "fields": [
+            "description",
+            "episode_count",
+            "year"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.primevideo.com/-/fr/detail/Planetes/0T6I7V9R4C7GDWNYRG1OUGNAY8",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "In 2075, a team of orbital debris collectors works to keep Earth's space lanes safe while its members pursue dreams that reach far beyond their daily jobs.",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Romance",
+        "Sci-Fi",
+        "Slice of Life"
+      ],
+      "posterUrl": "https://m.media-amazon.com/images/S/pv-target-images/31698022616b10c64ec2997017e34536656a0937c42a62830d022b004a5aabb4.jpg",
+      "releaseStatus": "completed"
     }
   ]
 }
