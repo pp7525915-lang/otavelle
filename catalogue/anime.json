@@ -23593,7 +23593,7 @@
         "status": "third_party_catalogue_image",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://pics.filmaffinity.com/Rurouni_Kenshin_Wandering_Samurai_TV_Series-989417219-large.jpg",
+        "sourceUrl": "https://m.media-amazon.com/images/M/MV5BNDFlZTJjYTYtMzMzZS00OGQ3LTg1OGUtZmNhNGY1ZWMzYjY0XkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
         "permissionEvidence": null
       },
       "verificationStatus": "partially_verified",
@@ -23603,12 +23603,12 @@
           "title": "TV Series",
           "episodeCount": 94,
           "episodeStart": 1,
-          "posterUrl": "https://pics.filmaffinity.com/Rurouni_Kenshin_Wandering_Samurai_TV_Series-989417219-large.jpg",
+          "posterUrl": "https://m.media-amazon.com/images/M/MV5BNDFlZTJjYTYtMzMzZS00OGQ3LTg1OGUtZmNhNGY1ZWMzYjY0XkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
           "artwork": {
             "status": "third_party_catalogue_image",
             "creator": null,
             "license": null,
-            "sourceUrl": "https://pics.filmaffinity.com/Rurouni_Kenshin_Wandering_Samurai_TV_Series-989417219-large.jpg",
+            "sourceUrl": "https://m.media-amazon.com/images/M/MV5BNDFlZTJjYTYtMzMzZS00OGQ3LTg1OGUtZmNhNGY1ZWMzYjY0XkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -23626,7 +23626,7 @@
         },
         {
           "type": "third_party",
-          "url": "https://www.filmaffinity.com/us/movieimage.php?imageId=989417219",
+          "url": "https://www.imdb.com/fr-ca/title/tt0182629/",
           "fields": [
             "poster"
           ]
@@ -23640,7 +23640,7 @@
         "Drama",
         "Romance"
       ],
-      "posterUrl": "https://pics.filmaffinity.com/Rurouni_Kenshin_Wandering_Samurai_TV_Series-989417219-large.jpg",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BNDFlZTJjYTYtMzMzZS00OGQ3LTg1OGUtZmNhNGY1ZWMzYjY0XkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
       "releaseStatus": "completed"
     },
     {
@@ -23959,7 +23959,7 @@
         "status": "third_party_catalogue_image",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://it.chosun.com/news/photo/202012/2020122600401_1.jpg",
+        "sourceUrl": "https://img.sunrise-inc.co.jp/images/datacard/118_main.jpg",
         "permissionEvidence": null
       },
       "verificationStatus": "partially_verified",
@@ -23969,12 +23969,12 @@
           "title": "Season 1",
           "episodeCount": 26,
           "episodeStart": 1,
-          "posterUrl": "https://it.chosun.com/news/photo/202012/2020122600401_1.jpg",
+          "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/118_main.jpg",
           "artwork": {
             "status": "third_party_catalogue_image",
             "creator": null,
             "license": null,
-            "sourceUrl": "https://it.chosun.com/news/photo/202012/2020122600401_1.jpg",
+            "sourceUrl": "https://img.sunrise-inc.co.jp/images/datacard/118_main.jpg",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -23991,8 +23991,8 @@
           ]
         },
         {
-          "type": "third_party",
-          "url": "https://it.chosun.com/news/articleViewAmp.html?idxno=2020122600401",
+          "type": "official",
+          "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=118",
           "fields": [
             "poster"
           ]
@@ -24006,7 +24006,7 @@
         "Mecha",
         "Romance"
       ],
-      "posterUrl": "https://it.chosun.com/news/photo/202012/2020122600401_1.jpg",
+      "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/118_main.jpg",
       "releaseStatus": "completed"
     },
     {
