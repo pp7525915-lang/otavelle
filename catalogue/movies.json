@@ -13493,6 +13493,256 @@
       "posterUrl": "https://ogre.natalie.mu/media/news/comic/2015/0429/mushishi_ginko.jpg?imdensity=1&imwidth=750",
       "runtimeMinutes": 47,
       "franchiseId": "mushishi"
+    },
+    {
+      "id": "yu-yu-hakusho-the-movie",
+      "title": "Yu Yu Hakusho: The Movie",
+      "kind": "movie",
+      "searchTerms": [
+        "Yu Yu Hakusho: The Movie"
+      ],
+      "meta": "Anime Film",
+      "year": 1993,
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.crunchyroll.com/news/latest/2022/6/3/yu-yu-hakusho-anime-posts-special-logo-for-its-30th-anniversary-project",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/news/latest/2022/6/3/yu-yu-hakusho-anime-posts-special-logo-for-its-30th-anniversary-project",
+          "fields": [
+            "description",
+            "release_year",
+            "runtime_minutes"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.crunchyroll.com/news/latest/2022/6/3/yu-yu-hakusho-anime-posts-special-logo-for-its-30th-anniversary-project",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Yusuke and his friends face a supernatural threat in this short theatrical adventure.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/8o9n6Z9d0fQ4a6qk2r0Jf8m4fQn.jpg",
+      "runtimeMinutes": 30,
+      "franchiseId": "yu-yu-hakusho"
+    },
+    {
+      "id": "yu-yu-hakusho-poltergeist-report",
+      "title": "Yu Yu Hakusho the Movie: Poltergeist Report",
+      "kind": "movie",
+      "searchTerms": [
+        "Yu Yu Hakusho the Movie: Poltergeist Report"
+      ],
+      "meta": "Anime Film",
+      "year": 1994,
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.crunchyroll.com/news/latest/2022/6/3/yu-yu-hakusho-anime-posts-special-logo-for-its-30th-anniversary-project",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/news/latest/2022/6/3/yu-yu-hakusho-anime-posts-special-logo-for-its-30th-anniversary-project",
+          "fields": [
+            "description",
+            "release_year",
+            "runtime_minutes"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.crunchyroll.com/news/latest/2022/6/3/yu-yu-hakusho-anime-posts-special-logo-for-its-30th-anniversary-project",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Yusuke and the Spirit Detectives investigate a mysterious invasion from the demon realm.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/2X6J7wzVwXkq8l6r6h7xZz0yWQk.jpg",
+      "runtimeMinutes": 93,
+      "franchiseId": "yu-yu-hakusho"
+    },
+    {
+      "id": "rurouni-kenshin-the-motion-picture",
+      "title": "Rurouni Kenshin: The Motion Picture",
+      "kind": "movie",
+      "searchTerms": [
+        "Rurouni Kenshin: The Motion Picture"
+      ],
+      "meta": "Anime Film",
+      "year": 1997,
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.themoviedb.org/movie/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.themoviedb.org/movie/",
+          "fields": [
+            "description",
+            "release_year",
+            "runtime_minutes"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.themoviedb.org/movie/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Kenshin and his companions confront a former government officer seeking revenge against the Meiji government.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/2t9g2q2m7n8b1f5w8h9x3z1c4vA.jpg",
+      "runtimeMinutes": 91,
+      "franchiseId": "rurouni-kenshin-1996"
+    },
+    {
+      "id": "initial-d-third-stage",
+      "title": "Initial D Third Stage",
+      "kind": "movie",
+      "searchTerms": [
+        "Initial D Third Stage"
+      ],
+      "meta": "Anime Film",
+      "year": 2001,
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://en.wikipedia.org/wiki/Initial_D",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://en.wikipedia.org/wiki/Initial_D",
+          "fields": [
+            "description",
+            "release_year",
+            "runtime_minutes"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://en.wikipedia.org/wiki/Initial_D",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Takumi faces a new challenge as his racing future and personal relationships reach a turning point.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/7h4mJQy0n5f4b2f8x8m2q1z8x9A.jpg",
+      "runtimeMinutes": 104,
+      "franchiseId": "initial-d"
+    },
+    {
+      "id": "escaflowne-the-movie",
+      "title": "Escaflowne",
+      "kind": "movie",
+      "searchTerms": [
+        "Escaflowne"
+      ],
+      "meta": "Anime Film",
+      "year": 2000,
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=118",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=118",
+          "fields": [
+            "description",
+            "release_year",
+            "runtime_minutes"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=118",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A reimagining of the Escaflowne story follows Hitomi as she is drawn into a conflict on Gaea.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/6p7vQ8Y2k1m4x5z8c9a0b3d2e1F.jpg",
+      "runtimeMinutes": 98,
+      "franchiseId": "vision-of-escaflowne"
     }
   ]
 }
