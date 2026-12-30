@@ -38,6 +38,13 @@
           "fields": [
             "poster"
           ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.cwfilms.jp/en/products/article/kiminona.html",
+          "fields": [
+            "runtime_minutes"
+          ]
         }
       ],
       "description": "High school students Taki and Mitsuha mysteriously begin switching bodies, forming a connection that reaches across distance and time.",
@@ -47,7 +54,8 @@
         "Fantasy",
         "Romance"
       ],
-      "posterUrl": "https://image.tmdb.org/t/p/original/q719jXXEzOoYaps6babgKnONONX.jpg"
+      "posterUrl": "https://image.tmdb.org/t/p/original/q719jXXEzOoYaps6babgKnONONX.jpg",
+      "runtimeMinutes": 107
     },
     {
       "id": "silent-voice",
@@ -85,6 +93,13 @@
           "fields": [
             "poster"
           ]
+        },
+        {
+          "type": "reference",
+          "url": "https://jfdb.jp/en/title/6474",
+          "fields": [
+            "runtime_minutes"
+          ]
         }
       ],
       "description": "After years of bullying a deaf classmate, Shoya Ishida grows up burdened by guilt and seeks out Shoko Nishimiya to make amends.",
@@ -93,7 +108,8 @@
         "Drama",
         "Coming-of-Age"
       ],
-      "posterUrl": "https://image.tmdb.org/t/p/original/tuFaWiqX0TXoWu7DGNcmX3UW7sT.jpg"
+      "posterUrl": "https://image.tmdb.org/t/p/original/tuFaWiqX0TXoWu7DGNcmX3UW7sT.jpg",
+      "runtimeMinutes": 129
     },
     {
       "id": "spirited-away",
@@ -131,6 +147,13 @@
           "fields": [
             "poster"
           ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.ghibli.jp/works/chihiro/",
+          "fields": [
+            "runtime_minutes"
+          ]
         }
       ],
       "description": "Ten-year-old Chihiro enters a mysterious spirit world and must find the courage to save her parents and return to the human world.",
@@ -140,7 +163,8 @@
         "Family",
         "Fantasy"
       ],
-      "posterUrl": "https://image.tmdb.org/t/p/original/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg"
+      "posterUrl": "https://image.tmdb.org/t/p/original/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg",
+      "runtimeMinutes": 125
     },
     {
       "id": "suzume",
@@ -178,6 +202,13 @@
           "fields": [
             "poster"
           ]
+        },
+        {
+          "type": "reference",
+          "url": "https://jfdb.jp/en/title/9760",
+          "fields": [
+            "runtime_minutes"
+          ]
         }
       ],
       "description": "Seventeen-year-old Suzume joins a mysterious young man on a journey across Japan to close doors that unleash disasters.",
@@ -187,7 +218,8 @@
         "Drama",
         "Fantasy"
       ],
-      "posterUrl": "https://image.tmdb.org/t/p/original/vIeu8WysZrTSFb2uhPViKjX9EcC.jpg"
+      "posterUrl": "https://image.tmdb.org/t/p/original/vIeu8WysZrTSFb2uhPViKjX9EcC.jpg",
+      "runtimeMinutes": 121
     },
     {
       "id": "local-movie-awhiskeraway",
@@ -225,6 +257,13 @@
           "fields": [
             "poster"
           ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.bbfc.co.uk/release/a-whisker-away-q29sbgvjdglvbjpwwc00otc2mzu",
+          "fields": [
+            "runtime_minutes"
+          ]
         }
       ],
       "description": "A lively girl nicknamed Muge uses a magical mask to transform into a cat and get closer to her classmate, but the boundary between her two lives begins to blur.",
@@ -234,7 +273,8 @@
         "Fantasy",
         "Romance"
       ],
-      "posterUrl": "https://www.impawards.com/intl/japan/2020/posters/nakitai_watashi_wa_neko_o_kaburu.jpg"
+      "posterUrl": "https://www.impawards.com/intl/japan/2020/posters/nakitai_watashi_wa_neko_o_kaburu.jpg",
+      "runtimeMinutes": 104
     },
     {
       "id": "local-movie-weatheringwithyou",
@@ -272,6 +312,13 @@
           "fields": [
             "poster"
           ]
+        },
+        {
+          "type": "reference",
+          "url": "https://jfdb.jp/en/title/9000",
+          "fields": [
+            "runtime_minutes"
+          ]
         }
       ],
       "description": "Runaway teenager Hodaka arrives in Tokyo and meets Hina, a girl with the extraordinary ability to clear the rain and bring out the sunshine.",
@@ -281,7 +328,8 @@
         "Fantasy",
         "Romance"
       ],
-      "posterUrl": "https://image.tmdb.org/t/p/original/qgrk7r1fV4IjuoeiGS5HOhXNdLJ.jpg"
+      "posterUrl": "https://image.tmdb.org/t/p/original/qgrk7r1fV4IjuoeiGS5HOhXNdLJ.jpg",
+      "runtimeMinutes": 114
     },
     {
       "id": "local-movie-theboyandtheheron",
@@ -319,6 +367,13 @@
           "fields": [
             "poster"
           ]
+        },
+        {
+          "type": "official",
+          "url": "https://gkids.com/films/the-boy-and-the-heron/home-video/",
+          "fields": [
+            "runtime_minutes"
+          ]
         }
       ],
       "description": "After his mother's death and his father's remarriage, young Mahito follows a mysterious grey heron into a strange world shared by the living and the dead.",
@@ -328,7 +383,8 @@
         "Drama",
         "Fantasy"
       ],
-      "posterUrl": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/303/2023/11/27191231/HERON_KeyArt_Digital_NoDubCast_2023-10-20-scaled.jpg"
+      "posterUrl": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/303/2023/11/27191231/HERON_KeyArt_Digital_NoDubCast_2023-10-20-scaled.jpg",
+      "runtimeMinutes": 124
     },
     {
       "id": "local-movie-princessmononoke",
@@ -366,6 +422,13 @@
           "fields": [
             "poster"
           ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.ghibli.jp/works/mononoke/",
+          "fields": [
+            "runtime_minutes"
+          ]
         }
       ],
       "description": "A young warrior named Ashitaka becomes caught between a mining settlement and the forest gods, while Princess San fights to protect the forest.",
@@ -374,7 +437,8 @@
         "Adventure",
         "Fantasy"
       ],
-      "posterUrl": "https://filmartgallery.com/cdn/shop/files/Princess-Mononoke-Vintage-Movie-Poster-Original_2f64d6c3_5000x.jpg?v=1771943820"
+      "posterUrl": "https://filmartgallery.com/cdn/shop/files/Princess-Mononoke-Vintage-Movie-Poster-Original_2f64d6c3_5000x.jpg?v=1771943820",
+      "runtimeMinutes": 133
     },
     {
       "id": "local-movie-howlsmovingcastle",
@@ -412,6 +476,13 @@
           "fields": [
             "poster"
           ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.ghibli.jp/works/howl/",
+          "fields": [
+            "runtime_minutes"
+          ]
         }
       ],
       "description": "Sophie, a young hat maker transformed by a witch's curse, finds refuge in the moving castle of the mysterious wizard Howl.",
@@ -422,7 +493,8 @@
         "Fantasy",
         "Romance"
       ],
-      "posterUrl": "https://www.ghibli.jp/images/howl.jpg"
+      "posterUrl": "https://www.ghibli.jp/images/howl.jpg",
+      "runtimeMinutes": 119
     },
     {
       "id": "local-movie-myneighbortotoro",
@@ -460,6 +532,13 @@
           "fields": [
             "poster"
           ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.ghibli.jp/works/totoro/",
+          "fields": [
+            "runtime_minutes"
+          ]
         }
       ],
       "description": "Sisters Satsuki and Mei move to the countryside and discover friendly forest spirits, including the gentle giant Totoro.",
@@ -468,7 +547,8 @@
         "Family",
         "Fantasy"
       ],
-      "posterUrl": "https://www.ghibli.jp/images/totoro.jpg"
+      "posterUrl": "https://www.ghibli.jp/images/totoro.jpg",
+      "runtimeMinutes": 86
     },
     {
       "id": "local-movie-thegardenofwords",
