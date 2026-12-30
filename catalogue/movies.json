@@ -13511,7 +13511,7 @@
         "status": "third_party_catalogue_image",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://www.crunchyroll.com/news/latest/2022/6/3/yu-yu-hakusho-anime-posts-special-logo-for-its-30th-anniversary-project",
+        "sourceUrl": "https://www.imdb.com/title/tt1119171/mediaviewer/rm2969219585/",
         "permissionEvidence": null
       },
       "verificationStatus": "partially_verified",
@@ -13519,16 +13519,16 @@
       "sources": [
         {
           "type": "reference",
-          "url": "https://www.crunchyroll.com/news/latest/2022/6/3/yu-yu-hakusho-anime-posts-special-logo-for-its-30th-anniversary-project",
+          "url": "https://www.imdb.com/title/tt1119171/",
           "fields": [
-            "description",
             "release_year",
-            "runtime_minutes"
+            "runtime_minutes",
+            "description"
           ]
         },
         {
           "type": "third_party",
-          "url": "https://www.crunchyroll.com/news/latest/2022/6/3/yu-yu-hakusho-anime-posts-special-logo-for-its-30th-anniversary-project",
+          "url": "https://www.imdb.com/title/tt1119171/mediaviewer/rm2969219585/",
           "fields": [
             "poster"
           ]
@@ -13540,7 +13540,7 @@
         "Action",
         "Adventure"
       ],
-      "posterUrl": "https://image.tmdb.org/t/p/w500/8o9n6Z9d0fQ4a6qk2r0Jf8m4fQn.jpg",
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTExYThjZjktMTUxMi00ZmQwLWI5NWYtMzA4NTc5YTEyZTgxXkEyXkFqcGc%40._V1_.jpg",
       "runtimeMinutes": 30,
       "franchiseId": "yu-yu-hakusho"
     },
@@ -13561,7 +13561,7 @@
         "status": "third_party_catalogue_image",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://www.crunchyroll.com/news/latest/2022/6/3/yu-yu-hakusho-anime-posts-special-logo-for-its-30th-anniversary-project",
+        "sourceUrl": "https://www.anime.com/shows/yu-yu-hakusho-the-movie-poltergeist-report",
         "permissionEvidence": null
       },
       "verificationStatus": "partially_verified",
@@ -13569,16 +13569,16 @@
       "sources": [
         {
           "type": "reference",
-          "url": "https://www.crunchyroll.com/news/latest/2022/6/3/yu-yu-hakusho-anime-posts-special-logo-for-its-30th-anniversary-project",
+          "url": "https://www.justwatch.com/us/movie/yu-yu-hakusho-the-movie-poltergeist-report",
           "fields": [
-            "description",
             "release_year",
-            "runtime_minutes"
+            "runtime_minutes",
+            "description"
           ]
         },
         {
           "type": "third_party",
-          "url": "https://www.crunchyroll.com/news/latest/2022/6/3/yu-yu-hakusho-anime-posts-special-logo-for-its-30th-anniversary-project",
+          "url": "https://www.anime.com/shows/yu-yu-hakusho-the-movie-poltergeist-report",
           "fields": [
             "poster"
           ]
@@ -13590,7 +13590,7 @@
         "Action",
         "Adventure"
       ],
-      "posterUrl": "https://image.tmdb.org/t/p/original/2X6J7wzVwXkq8l6r6h7xZz0yWQk.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/original/8vdhUjgufFa7upmEPb4wsZn6w8q.jpg",
       "runtimeMinutes": 93,
       "franchiseId": "yu-yu-hakusho"
     },
@@ -13611,7 +13611,7 @@
         "status": "third_party_catalogue_image",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://www.themoviedb.org/movie/",
+        "sourceUrl": "https://www.wfcn.co/film/rurouni-kenshin-requiem-for-the-ishin-patriots-1997",
         "permissionEvidence": null
       },
       "verificationStatus": "partially_verified",
@@ -13619,16 +13619,16 @@
       "sources": [
         {
           "type": "reference",
-          "url": "https://www.themoviedb.org/movie/",
+          "url": "https://mubi.com/en/us/films/rurouni-kenshin-requiem-for-the-ishin-patriots",
           "fields": [
-            "description",
             "release_year",
-            "runtime_minutes"
+            "runtime_minutes",
+            "description"
           ]
         },
         {
           "type": "third_party",
-          "url": "https://www.themoviedb.org/movie/",
+          "url": "https://www.wfcn.co/film/rurouni-kenshin-requiem-for-the-ishin-patriots-1997",
           "fields": [
             "poster"
           ]
@@ -13640,8 +13640,8 @@
         "Action",
         "Adventure"
       ],
-      "posterUrl": "https://image.tmdb.org/t/p/original/2t9g2q2m7n8b1f5w8h9x3z1c4vA.jpg",
-      "runtimeMinutes": 91,
+      "posterUrl": "https://image.tmdb.org/t/p/original/8QlyVQnnj7m7wb1Y93rpQxyalLV.jpg",
+      "runtimeMinutes": 90,
       "franchiseId": "rurouni-kenshin-1996"
     },
     {
@@ -13661,7 +13661,7 @@
         "status": "third_party_catalogue_image",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://en.wikipedia.org/wiki/Initial_D",
+        "sourceUrl": "https://anime.bicbai.ru/shkola/496-inicial-di-film-initial-d-third-stage-2001.html",
         "permissionEvidence": null
       },
       "verificationStatus": "partially_verified",
@@ -13669,16 +13669,23 @@
       "sources": [
         {
           "type": "reference",
-          "url": "https://en.wikipedia.org/wiki/Initial_D",
+          "url": "https://tv.apple.com/jp/movie/initial-d-third-stage/umc.cmc.4rkcw4ynibt6200qmxa8r7qo2?l=en",
           "fields": [
-            "description",
             "release_year",
-            "runtime_minutes"
+            "runtime_minutes",
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/187/Initial-D-Third-Stage/",
+          "fields": [
+            "movie_format"
           ]
         },
         {
           "type": "third_party",
-          "url": "https://en.wikipedia.org/wiki/Initial_D",
+          "url": "https://anime.bicbai.ru/shkola/496-inicial-di-film-initial-d-third-stage-2001.html",
           "fields": [
             "poster"
           ]
@@ -13690,8 +13697,8 @@
         "Action",
         "Adventure"
       ],
-      "posterUrl": "https://image.tmdb.org/t/p/original/7h4mJQy0n5f4b2f8x8m2q1z8x9A.jpg",
-      "runtimeMinutes": 104,
+      "posterUrl": "https://anime.bicbai.ru/uploads/posts/2023-10/1698522834_ddsa.jpg",
+      "runtimeMinutes": 100,
       "franchiseId": "initial-d"
     },
     {
@@ -13711,24 +13718,24 @@
         "status": "third_party_catalogue_image",
         "creator": null,
         "license": null,
-        "sourceUrl": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=118",
+        "sourceUrl": "https://www.tvtime.com/movie/db19a87d-c722-4c67-89ac-4d2332db349a",
         "permissionEvidence": null
       },
       "verificationStatus": "partially_verified",
       "seasons": [],
       "sources": [
         {
-          "type": "reference",
-          "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=118",
+          "type": "official",
+          "url": "https://tv.apple.com/jp/movie/escaflowne-the-movie/umc.cmc.2j7obxlnzy34h0op5rxo0mx68?l=en",
           "fields": [
-            "description",
             "release_year",
-            "runtime_minutes"
+            "runtime_minutes",
+            "description"
           ]
         },
         {
           "type": "third_party",
-          "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=118",
+          "url": "https://www.tvtime.com/movie/db19a87d-c722-4c67-89ac-4d2332db349a",
           "fields": [
             "poster"
           ]
@@ -13740,7 +13747,7 @@
         "Action",
         "Adventure"
       ],
-      "posterUrl": "https://image.tmdb.org/t/p/original/6p7vQ8Y2k1m4x5z8c9a0b3d2e1F.jpg",
+      "posterUrl": "https://artworks.thetvdb.com/banners/v4/movie/17390/posters/652b84951a9e3.jpg",
       "runtimeMinutes": 98,
       "franchiseId": "vision-of-escaflowne"
     }
