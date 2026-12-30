@@ -24358,11 +24358,11 @@
       "sources": [
         {
           "type": "reference",
-          "url": "https://watch.plex.tv/show/black-lagoon/season/1",
+          "url": "https://www.orderofanimes.com/guide/black-lagoon",
           "fields": [
-            "episode_count",
-            "season_episode_ranges",
-            "series_information"
+            "two_tv_seasons_episode_counts",
+            "five_ova_episodes",
+            "seven_omake_specials"
           ]
         },
         {
@@ -24422,12 +24422,10 @@
       ],
       "sources": [
         {
-          "type": "reference",
-          "url": "https://www.crunchyroll.com/news",
+          "type": "official",
+          "url": "https://www.youtube.com/watch?v=pjT_l2f6TbY",
           "fields": [
-            "episode_count",
-            "season_episode_ranges",
-            "series_information"
+            "51_episode_complete_series"
           ]
         },
         {
@@ -24556,9 +24554,7 @@
           "type": "reference",
           "url": "https://www.hidive.com/series/1291",
           "fields": [
-            "episode_count",
-            "season_episode_ranges",
-            "series_information"
+            "47_episode_series_listing"
           ]
         },
         {
@@ -24976,6 +24972,13 @@
           "fields": [
             "poster"
           ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.justwatch.com/in/tv-show/dorohedoro/season-2",
+          "fields": [
+            "season_2_episode_count"
+          ]
         }
       ],
       "description": "In the Hole, a man with a lizard head and no memories hunts the sorcerer responsible for his transformation alongside his fiercely loyal friend Nikaido.",
@@ -25376,6 +25379,66 @@
       "parentAnimeId": "dorohedoro",
       "relationType": "OVA",
       "posterUrl": "https://dorohedoro.net/sp/images/visual/kv2_sp.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "nana-recap-specials",
+      "title": "NANA Recap Specials",
+      "kind": "anime",
+      "searchTerms": [
+        "NANA Recap Specials",
+        "NANA recap episodes"
+      ],
+      "meta": "Anime Special",
+      "episodes": 3,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.sentaifilmworks.com/products/816726027777-nana-complete-collection-blu-ray",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "nana-recap-specials-episodes",
+          "title": "Recap Episodes",
+          "episodeCount": 3,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/grWU6IwaDoVR0UZHR5zPOIxqlkm.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.sentaifilmworks.com/products/816726027777-nana-complete-collection-blu-ray",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.sentaifilmworks.com/products/816726027777-nana-complete-collection-blu-ray",
+          "fields": [
+            "three_recap_episodes",
+            "47_tv_episodes"
+          ]
+        }
+      ],
+      "description": "Three recap episodes included as separate home-video extras, kept outside NANA's 47-episode television run.",
+      "genres": [
+        "Drama",
+        "Music",
+        "Romance"
+      ],
+      "parentAnimeId": "nana",
+      "relationType": "Special",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/grWU6IwaDoVR0UZHR5zPOIxqlkm.jpg",
       "releaseStatus": "completed"
     }
   ]
