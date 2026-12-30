@@ -14013,6 +14013,58 @@
       "posterUrl": "https://japanposter.co.uk/cdn/shop/files/IMG_4799.jpg?v=1709533070",
       "runtimeMinutes": 122,
       "franchiseId": "future-boy-conan"
+    },
+    {
+      "id": "chiikawa-the-movie-secret-of-mermaid-island",
+      "title": "Chiikawa the Movie: The Secret of the Mermaid Island",
+      "kind": "movie",
+      "searchTerms": [
+        "Chiikawa the Movie: The Secret of the Mermaid Island",
+        "Eiga Chiikawa: Ningyo no Shima no Himitsu"
+      ],
+      "meta": "Anime Film",
+      "year": 2026,
+      "episodes": null,
+      "emoji": "🎬",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.fujitv.com/movie/chiikawathemovie/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.fujitv.com/movie/chiikawathemovie/",
+          "fields": [
+            "description",
+            "release_date",
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.boxofficemojo.com/title/tt39026173/",
+          "fields": [
+            "runtime_minutes"
+          ]
+        }
+      ],
+      "description": "Chiikawa and friends travel to a mysterious island for a training camp, only to discover that a massive Siren has been abducting the island's residents.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "posterUrl": "https://www.fujitv.com/wp-content/uploads/2026/06/b564934371651d0d6f07ee7a2e1e9ebc-scaled.jpg",
+      "runtimeMinutes": 99,
+      "franchiseId": "chiikawa"
     }
   ]
 }
