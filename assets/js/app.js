@@ -155,11 +155,17 @@ function renderJourney(){
  const achievements=document.getElementById("journey-achievements-grid");
  if(achievements)achievements.innerHTML=[
   journeyAchievement("First steps","Track your first anime or movie.",tracked.length>=1,"✧"),
-  journeyAchievement("Episode explorer","Mark 10 episodes as watched.",episodes.watched>=10,"✦"),
-  journeyAchievement("Story finisher","Complete your first anime series.",completedAnime>=1,"◈"),
+  journeyAchievement("Growing collection","Track 10 anime or movies.",tracked.length>=10,"📚"),
+  journeyAchievement("Episode explorer","Watch 10 episodes.",episodes.watched>=10,"✦"),
+  journeyAchievement("Binge trail","Watch 50 episodes.",episodes.watched>=50,"🍿"),
+  journeyAchievement("Century club","Watch 100 episodes.",episodes.watched>=100,"💯"),
+  journeyAchievement("Marathon spirit","Watch 250 episodes.",episodes.watched>=250,"✺"),
+  journeyAchievement("Anime finisher","Complete your first anime series.",completedAnime>=1,"◈"),
+  journeyAchievement("Story collector","Complete 5 anime series.",completedAnime>=5,"📖"),
+  journeyAchievement("Anime veteran","Complete 10 anime series.",completedAnime>=10,"👑"),
   journeyAchievement("Movie night","Complete your first anime movie.",completedMovies>=1,"▣"),
-  journeyAchievement("A growing collection","Complete 5 anime or movies.",completed>=5,"★"),
-  journeyAchievement("Marathon spirit","Watch 100 episodes.",episodes.watched>=100,"✺")
+  journeyAchievement("Double feature","Complete 5 anime movies.",completedMovies>=5,"🎬"),
+  journeyAchievement("Film enthusiast","Complete 10 anime movies.",completedMovies>=10,"🌟")
  ].join("");
  renderUltimateAnimeTitles();
  const animeLibrary=appState.catalogue.filter(item=>item.kind==="anime"&&!isGroupedAnime(item)),movieLibrary=appState.catalogue.filter(item=>item.kind==="movie");
