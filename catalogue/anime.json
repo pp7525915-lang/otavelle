@@ -26288,6 +26288,741 @@
       ],
       "posterUrl": "https://www.manga-news.com/public/images/dvd/Ashita-no-Joe-anime-visual.webp",
       "releaseStatus": "completed"
+    },
+    {
+      "id": "nia-liston-merciless-maiden",
+      "title": "Nia Liston: The Merciless Maiden",
+      "kind": "anime",
+      "searchTerms": [
+        "Nia Liston",
+        "Kyouran Reijou Nia Liston"
+      ],
+      "meta": "Anime Series",
+      "year": 2026,
+      "episodes": 25,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party poster reference; usage rights not verified",
+        "sourceUrl": "https://animation.konami.net/en/news_2026_001.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "nia-liston-season-1",
+          "title": "Season 1",
+          "episodeCount": 25,
+          "episodeStart": 1,
+          "posterUrl": "https://s.animeanime.jp/imgs/p/64XVvff3mD9cFhi_PU1_DqGg_6ytrq_oqaqr/836069.jpg?zoom=spacing",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party poster reference; usage rights not verified",
+            "sourceUrl": "https://animation.konami.net/en/news_2026_001.html",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "airing"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://animation.konami.net/en/news_2026_001.html",
+          "fields": [
+            "anime_adaptation",
+            "studio",
+            "release_year"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/tv/17585-kyouran-reijou-nia-liston",
+          "fields": [
+            "episode_total",
+            "episode_runtime",
+            "genres",
+            "synonyms"
+          ]
+        }
+      ],
+      "description": "A legendary warrior awakens in the frail body of Nia Liston and sets out to regain her strength while searching for worthy opponents.",
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "posterUrl": "https://s.animeanime.jp/imgs/p/64XVvff3mD9cFhi_PU1_DqGg_6ytrq_oqaqr/836069.jpg?zoom=spacing",
+      "releaseStatus": "airing"
+    },
+    {
+      "id": "exiled-heavy-knight",
+      "title": "The Exiled Heavy Knight Knows How to Game the System",
+      "kind": "anime",
+      "searchTerms": [
+        "The Exiled Heavy Knight",
+        "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru"
+      ],
+      "meta": "Anime Series",
+      "year": 2026,
+      "episodes": 26,
+      "emoji": "✦",
+      "tone": "orange",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party poster reference; usage rights not verified",
+        "sourceUrl": "https://anilist.co/anime/180136/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "exiled-heavy-knight-season-1",
+          "title": "Season 1",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/bADzMfofNWYdxLnlqNuMkO6du34.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party poster reference; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/180136/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.crunchyroll.com/news/latest/2026/9/24/the-exiled-heavy-knight-knows-how-to-game-the-system-cour-2-anime-new-trailer-visual-theme-songs",
+          "fields": [
+            "release_status",
+            "cour_2",
+            "synopsis"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/180136/",
+          "fields": [
+            "episode_total",
+            "episode_runtime",
+            "genres"
+          ]
+        }
+      ],
+      "description": "Disowned after awakening the supposedly defective Heavy Knight class, Elymas uses memories of a game from his past life to prove the class's true strength.",
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/bADzMfofNWYdxLnlqNuMkO6du34.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "laid-off-cheat-granting-mage",
+      "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+      "kind": "anime",
+      "searchTerms": [
+        "Chii-Fuyo",
+        "The Laid-Off Cheat-Granting Mage",
+        "Tsuihou Sareta Cheat Fuyo Majutsushi"
+      ],
+      "meta": "Anime Series",
+      "year": 2026,
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "purple",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party poster reference; usage rights not verified",
+        "sourceUrl": "https://sh-anime.shochiku.co.jp/chiifuyo-anime/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "laid-off-cheat-mage-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/l1ypuYOFqNMNRm802JBP3hxozhc.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party poster reference; usage rights not verified",
+            "sourceUrl": "https://sh-anime.shochiku.co.jp/chiifuyo-anime/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://sh-anime.shochiku.co.jp/chiifuyo-anime/",
+          "fields": [
+            "series_information",
+            "studio"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/207329/",
+          "fields": [
+            "episode_total",
+            "episode_runtime",
+            "genres"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/news/latest/2026/12/22/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-anime-thug-arc-announcement",
+          "fields": [
+            "episode_12_release",
+            "next_arc_announcement"
+          ]
+        }
+      ],
+      "description": "After being expelled from his guild, enchanter Rein reclaims the enhancement points he invested in his former allies and begins a new life as an adventurer.",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/l1ypuYOFqNMNRm802JBP3hxozhc.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "a-wild-last-boss-appeared",
+      "title": "A Wild Last Boss Appeared!",
+      "kind": "anime",
+      "searchTerms": [
+        "A Wild Last Boss Appears!",
+        "Yasei no Last Boss ga Arawareta!"
+      ],
+      "meta": "Anime Series",
+      "year": 2025,
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "purple",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party poster reference; usage rights not verified",
+        "sourceUrl": "https://anilist.co/anime/180523/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "wild-last-boss-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/uLkimDmIWb4VdgFUuiMlS8wGi5S.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party poster reference; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/180523/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/180523/",
+          "fields": [
+            "episode_total",
+            "episode_runtime",
+            "genres",
+            "format"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.crunchyroll.com/news/latest/2026/9/11/a-wild-last-boss-appeared-season-2-anime-october-3-release-date-trailer",
+          "fields": [
+            "season_2_announcement",
+            "release_date"
+          ]
+        }
+      ],
+      "description": "An MMO player awakens as Lufas Maphaahl, the Black-Winged Tyrant, and discovers that the world she once ruled is now a very real place.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/uLkimDmIWb4VdgFUuiMlS8wGi5S.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "devils-crest",
+      "title": "Devils' Crest",
+      "kind": "anime",
+      "searchTerms": [
+        "Demons' Crest",
+        "Devils Crest",
+        "DemoKure"
+      ],
+      "meta": "Anime Series",
+      "year": 2026,
+      "episodes": 9,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party poster reference; usage rights not verified",
+        "sourceUrl": "https://www.primevideo.com/detail/0J35D20PPSSNACER7Z6BEAHQFW",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "devils-crest-season-1",
+          "title": "Season 1",
+          "episodeCount": 9,
+          "episodeStart": 1,
+          "posterUrl": "https://www.anime2you.de/media/2026/07/Devils-Crest-KV.jpeg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party poster reference; usage rights not verified",
+            "sourceUrl": "https://www.primevideo.com/detail/0J35D20PPSSNACER7Z6BEAHQFW",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "airing"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.primevideo.com/detail/0J35D20PPSSNACER7Z6BEAHQFW",
+          "fields": [
+            "anime_release_year",
+            "released_episode_count",
+            "synopsis"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/203275/",
+          "fields": [
+            "format",
+            "genres",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "When a new full-dive virtual reality game fuses with the real world, schoolchildren find themselves trapped in a deadly mixed-reality game.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://www.anime2you.de/media/2026/07/Devils-Crest-KV.jpeg",
+      "releaseStatus": "airing"
+    },
+    {
+      "id": "overgeared",
+      "title": "Overgeared",
+      "kind": "anime",
+      "searchTerms": [
+        "Tempal: Item no Chikara",
+        "Temppal",
+        "템빨"
+      ],
+      "meta": "Anime Series",
+      "year": 2026,
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party poster reference; usage rights not verified",
+        "sourceUrl": "https://anilist.co/anime/212888/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "overgeared-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2F94GLmulA9qVGsuo9kLpVKi01E2Z.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party poster reference; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/212888/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/212888/",
+          "fields": [
+            "episode_total",
+            "episode_runtime",
+            "genres",
+            "release_status"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.primevideo.com/detail/0OM51NYJOQAHUSP4OUREF9A440",
+          "fields": [
+            "episode_count",
+            "release_year",
+            "synopsis"
+          ]
+        }
+      ],
+      "description": "A struggling player in the VR game Satisfy discovers a legendary class and begins rebuilding his fortunes as a master blacksmith.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2F94GLmulA9qVGsuo9kLpVKi01E2Z.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "firefly-wedding",
+      "title": "Firefly Wedding",
+      "kind": "anime",
+      "searchTerms": [
+        "Hotaru no Yomeiri",
+        "Hotaru no Yomeiri"
+      ],
+      "meta": "Anime Series",
+      "year": 2026,
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party poster reference; usage rights not verified",
+        "sourceUrl": "https://anilist.co/anime/205909/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "firefly-wedding-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://cdn.beahero.gg/2026/09/Firefly-Wedding-anime-imagen-promocional.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party poster reference; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/205909/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.crunchyroll.com/hi/news/announcements/2026/10/6/firefly-wedding-anime-release-date-crunchyroll",
+          "fields": [
+            "premiere_date",
+            "streaming_regions"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/205909/",
+          "fields": [
+            "episode_total",
+            "episode_runtime",
+            "genres"
+          ]
+        }
+      ],
+      "description": "A noblewoman with little time left makes a desperate marriage proposal to the assassin sent to kill her, setting off a dangerous and obsessive romance.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "posterUrl": "https://cdn.beahero.gg/2026/09/Firefly-Wedding-anime-imagen-promocional.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "ramparts-of-ice",
+      "title": "The Ramparts of Ice",
+      "kind": "anime",
+      "searchTerms": [
+        "Koori no Jouheki",
+        "The Ramparts of Ice Season 2"
+      ],
+      "meta": "Anime Series",
+      "year": 2026,
+      "episodes": 14,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party poster reference; usage rights not verified",
+        "sourceUrl": "https://media.netflix.com/en/only-on-netflix/82031882",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "ramparts-of-ice-season-1",
+          "title": "Season 1",
+          "episodeCount": 14,
+          "episodeStart": 1,
+          "posterUrl": "https://www.anime2you.de/media/2026/03/The-Ramparts-of-Ice-KV.webp",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party poster reference; usage rights not verified",
+            "sourceUrl": "https://media.netflix.com/en/only-on-netflix/82031882",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://media.netflix.com/en/only-on-netflix/82031882",
+          "fields": [
+            "series_information",
+            "season_2_release"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/186497/",
+          "fields": [
+            "episode_total",
+            "episode_runtime",
+            "genres"
+          ]
+        }
+      ],
+      "description": "Four socially awkward high school students navigate friendship, loneliness and the complicated feelings that grow between them.",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Slice of Life"
+      ],
+      "posterUrl": "https://www.anime2you.de/media/2026/03/The-Ramparts-of-Ice-KV.webp",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "the-detective-is-already-dead",
+      "title": "The Detective Is Already Dead",
+      "kind": "anime",
+      "searchTerms": [
+        "Tantei wa Mou, Shindeiru.",
+        "Tanmoshi"
+      ],
+      "meta": "Anime Series",
+      "year": 2021,
+      "episodes": 25,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party poster reference; usage rights not verified",
+        "sourceUrl": "https://www.crunchyroll.com/news/latest/2026/10/5/the-detective-is-already-dead-season-2-anime-key-visual",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "detective-is-dead-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://picfiles.alphacoders.com/549/549980.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party poster reference; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/128712/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "detective-is-dead-season-2",
+          "title": "Season 2",
+          "episodeCount": 13,
+          "episodeStart": 13,
+          "posterUrl": "https://a.storyblok.com/f/178900/1064x1501/b1b2448b2a/the-detective-is-already-dead-season-2-key-visual.jpg/m/filters%3Aquality%2895%29format%28webp%29",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party poster reference; usage rights not verified",
+            "sourceUrl": "https://www.crunchyroll.com/news/latest/2026/10/5/the-detective-is-already-dead-season-2-anime-key-visual",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.crunchyroll.com/news/latest/2026/10/5/the-detective-is-already-dead-season-2-anime-key-visual",
+          "fields": [
+            "season_2_release",
+            "season_2_key_visual"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/128712/",
+          "fields": [
+            "season_1_episode_count",
+            "series_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/152677/",
+          "fields": [
+            "season_2_episode_count",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "After meeting the brilliant detective Siesta, Kimihiko's life becomes entangled in mysteries, conspiracies and the legacy she leaves behind.",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Mystery",
+        "Romance",
+        "Supernatural"
+      ],
+      "posterUrl": "https://a.storyblok.com/f/178900/1064x1501/b1b2448b2a/the-detective-is-already-dead-season-2-key-visual.jpg/m/filters%3Aquality%2895%29format%28webp%29",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "disney-twisted-wonderland-anime",
+      "title": "Disney Twisted-Wonderland: The Animation",
+      "kind": "anime",
+      "searchTerms": [
+        "Twisted Wonderland",
+        "Disney Twisted-Wonderland",
+        "Episode of Heartslabyul",
+        "Episode of Savanaclaw"
+      ],
+      "meta": "Anime Series",
+      "year": 2025,
+      "episodes": 16,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party poster reference; usage rights not verified",
+        "sourceUrl": "https://www.disneyplus.com/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "twisted-wonderland-season-1",
+          "title": "Episode of Heartslabyul",
+          "episodeCount": 8,
+          "episodeStart": 1,
+          "posterUrl": "https://i.postimg.cc/Gm32N2KB/twisted-wonderland-season-2-teaser.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party poster reference; usage rights not verified",
+            "sourceUrl": "https://www.disneyplus.com/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "twisted-wonderland-season-2",
+          "title": "Episode of Savanaclaw",
+          "episodeCount": 8,
+          "episodeStart": 9,
+          "posterUrl": "https://i.postimg.cc/Gm32N2KB/twisted-wonderland-season-2-teaser.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party poster reference; usage rights not verified",
+            "sourceUrl": "https://www.disneyplus.com/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "airing"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.disneyplus.com/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5",
+          "fields": [
+            "season_2_release",
+            "series_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/140291/",
+          "fields": [
+            "season_1_episode_count",
+            "format",
+            "genres"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://pon.works/news/disney-twisted-wonderland-animation-episode-of-savanaclaw-december-23-2026",
+          "fields": [
+            "season_2_episode_count",
+            "release_date"
+          ]
+        }
+      ],
+      "description": "A young man is transported to Night Raven College, a magical academy where students inspired by Disney villains navigate rivalries, mysteries and dorm life.",
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://i.postimg.cc/Gm32N2KB/twisted-wonderland-season-2-teaser.jpg",
+      "releaseStatus": "airing"
     }
   ]
 }
