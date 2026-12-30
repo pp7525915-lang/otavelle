@@ -24301,6 +24301,1082 @@
       ],
       "posterUrl": "https://media.senscritique.com/media/000006520015/source_big/The_Big_O.jpg",
       "releaseStatus": "completed"
+    },
+    {
+      "id": "black-lagoon",
+      "title": "Black Lagoon",
+      "kind": "anime",
+      "searchTerms": [
+        "Black Lagoon"
+      ],
+      "meta": "Anime Series",
+      "year": 2006,
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FjThqAXzp6DRhygk9ZMbtpil02Xf.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "black-lagoon-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FjThqAXzp6DRhygk9ZMbtpil02Xf.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FjThqAXzp6DRhygk9ZMbtpil02Xf.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "black-lagoon-season-2",
+          "title": "The Second Barrage",
+          "episodeCount": 12,
+          "episodeStart": 13,
+          "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FjThqAXzp6DRhygk9ZMbtpil02Xf.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FjThqAXzp6DRhygk9ZMbtpil02Xf.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://watch.plex.tv/show/black-lagoon/season/1",
+          "fields": [
+            "episode_count",
+            "season_episode_ranges",
+            "series_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FjThqAXzp6DRhygk9ZMbtpil02Xf.jpg",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A Japanese salaryman is pulled into the dangerous world of the Lagoon Company, a crew of smugglers operating from the lawless port city of Roanapur.",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FjThqAXzp6DRhygk9ZMbtpil02Xf.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "soul-eater",
+      "title": "Soul Eater",
+      "kind": "anime",
+      "searchTerms": [
+        "Soul Eater"
+      ],
+      "meta": "Anime Series",
+      "year": 2008,
+      "episodes": 51,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://images.justwatch.com/poster/210042613/s718/soul-eater.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "soul-eater-season-1",
+          "title": "Season 1",
+          "episodeCount": 51,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/210042613/s718/soul-eater.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://images.justwatch.com/poster/210042613/s718/soul-eater.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/news",
+          "fields": [
+            "episode_count",
+            "season_episode_ranges",
+            "series_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://images.justwatch.com/poster/210042613/s718/soul-eater.jpg",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "At Death Weapon Meister Academy, students train in pairs to collect corrupted souls and protect the world from emerging threats.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Supernatural"
+      ],
+      "posterUrl": "https://images.justwatch.com/poster/210042613/s718/soul-eater.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "kill-la-kill",
+      "title": "Kill la Kill",
+      "kind": "anime",
+      "searchTerms": [
+        "Kill la Kill"
+      ],
+      "meta": "Anime Series",
+      "year": 2013,
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.aniplex.co.jp/SYS/CONTENTS/keyvisual_kill-la-kill/w700",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "kill-la-kill-season-1",
+          "title": "Season 1",
+          "episodeCount": 24,
+          "episodeStart": 1,
+          "posterUrl": "https://www.aniplex.co.jp/SYS/CONTENTS/keyvisual_kill-la-kill/w700",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.aniplex.co.jp/SYS/CONTENTS/keyvisual_kill-la-kill/w700",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.killlakill.com/blu-ray_dvd/13.html",
+          "fields": [
+            "episode_count",
+            "series_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.aniplex.co.jp/SYS/CONTENTS/keyvisual_kill-la-kill/w700",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Ryuko Matoi arrives at Honnouji Academy seeking the truth behind her father's murder, challenging the school's powerful student council with a living uniform.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "posterUrl": "https://www.aniplex.co.jp/SYS/CONTENTS/keyvisual_kill-la-kill/w700",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "nana",
+      "title": "NANA",
+      "kind": "anime",
+      "searchTerms": [
+        "NANA"
+      ],
+      "meta": "Anime Series",
+      "year": 2006,
+      "episodes": 47,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://image.tmdb.org/t/p/w500/grWU6IwaDoVR0UZHR5zPOIxqlkm.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "nana-season-1",
+          "title": "Season 1",
+          "episodeCount": 47,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/grWU6IwaDoVR0UZHR5zPOIxqlkm.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://image.tmdb.org/t/p/w500/grWU6IwaDoVR0UZHR5zPOIxqlkm.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.hidive.com/series/1291",
+          "fields": [
+            "episode_count",
+            "season_episode_ranges",
+            "series_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://image.tmdb.org/t/p/w500/grWU6IwaDoVR0UZHR5zPOIxqlkm.jpg",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Two young women with the same name meet on a train to Tokyo and build intertwined lives while pursuing love, friendship, and musical ambition.",
+      "genres": [
+        "Drama",
+        "Music",
+        "Romance",
+        "Slice of Life"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/grWU6IwaDoVR0UZHR5zPOIxqlkm.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "beck-mongolian-chop-squad",
+      "title": "Beck: Mongolian Chop Squad",
+      "kind": "anime",
+      "searchTerms": [
+        "Beck: Mongolian Chop Squad"
+      ],
+      "meta": "Anime Series",
+      "year": 2004,
+      "episodes": 26,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://image.tmdb.org/t/p/original/szPOu8AjdWZ6h1tNs5pN9k3elgR.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "beck-season-1",
+          "title": "Season 1",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/szPOu8AjdWZ6h1tNs5pN9k3elgR.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://image.tmdb.org/t/p/original/szPOu8AjdWZ6h1tNs5pN9k3elgR.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://live.geyetv.com/series/43288",
+          "fields": [
+            "episode_count",
+            "season_episode_ranges",
+            "series_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://image.tmdb.org/t/p/original/szPOu8AjdWZ6h1tNs5pN9k3elgR.jpg",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A disillusioned teenager discovers a new direction in life after meeting a gifted guitarist and becoming part of an ambitious rock band.",
+      "genres": [
+        "Drama",
+        "Music",
+        "Slice of Life"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/szPOu8AjdWZ6h1tNs5pN9k3elgR.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "claymore",
+      "title": "Claymore",
+      "kind": "anime",
+      "searchTerms": [
+        "Claymore"
+      ],
+      "meta": "Anime Series",
+      "year": 2007,
+      "episodes": 26,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://image.tmdb.org/t/p/original/3lTz4MmrPuWZIUbvpWh5Xg3r1C1.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "claymore-season-1",
+          "title": "Season 1",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/3lTz4MmrPuWZIUbvpWh5Xg3r1C1.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://image.tmdb.org/t/p/original/3lTz4MmrPuWZIUbvpWh5Xg3r1C1.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.rottentomatoes.com/tv/claymore",
+          "fields": [
+            "episode_count",
+            "season_episode_ranges",
+            "series_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://image.tmdb.org/t/p/original/3lTz4MmrPuWZIUbvpWh5Xg3r1C1.jpg",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "In a world threatened by shape-shifting Yoma, a half-human warrior known as a Claymore hunts monsters while confronting the darkness within her order.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Dark Fantasy"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/3lTz4MmrPuWZIUbvpWh5Xg3r1C1.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "katanagatari",
+      "title": "Katanagatari",
+      "kind": "anime",
+      "searchTerms": [
+        "Katanagatari"
+      ],
+      "meta": "Anime Series",
+      "year": 2010,
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://image.tmdb.org/t/p/original/4q99zmHmEjEH4cZTcvPXnEQydsM.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "katanagatari-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/4q99zmHmEjEH4cZTcvPXnEQydsM.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://image.tmdb.org/t/p/original/4q99zmHmEjEH4cZTcvPXnEQydsM.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.fujitv.com/animation/katanagatari/",
+          "fields": [
+            "episode_count",
+            "season_episode_ranges",
+            "series_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://image.tmdb.org/t/p/original/4q99zmHmEjEH4cZTcvPXnEQydsM.jpg",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A strategist recruits an unconventional swordsman to travel across Japan and collect twelve legendary blades.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Historical"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/4q99zmHmEjEH4cZTcvPXnEQydsM.jpg",
+      "releaseStatus": "completed",
+      "episodeRuntimeMinutes": 50
+    },
+    {
+      "id": "shiki",
+      "title": "Shiki",
+      "kind": "anime",
+      "searchTerms": [
+        "Shiki"
+      ],
+      "meta": "Anime Series",
+      "year": 2010,
+      "episodes": 22,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fmetadata-static.plex.tv%2F9%2Fgracenote%2F9b8abb25cc511bc891575d591e1e8128.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "shiki-season-1",
+          "title": "Season 1",
+          "episodeCount": 22,
+          "episodeStart": 1,
+          "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fmetadata-static.plex.tv%2F9%2Fgracenote%2F9b8abb25cc511bc891575d591e1e8128.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fmetadata-static.plex.tv%2F9%2Fgracenote%2F9b8abb25cc511bc891575d591e1e8128.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://watch.plex.tv/show/shiki",
+          "fields": [
+            "episode_count",
+            "season_episode_ranges",
+            "series_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fmetadata-static.plex.tv%2F9%2Fgracenote%2F9b8abb25cc511bc891575d591e1e8128.jpg",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A series of mysterious deaths in an isolated village leads its doctor and a determined teenager to investigate a terrifying presence.",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Supernatural",
+        "Thriller"
+      ],
+      "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fmetadata-static.plex.tv%2F9%2Fgracenote%2F9b8abb25cc511bc891575d591e1e8128.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "another",
+      "title": "Another",
+      "kind": "anime",
+      "searchTerms": [
+        "Another"
+      ],
+      "meta": "Anime Series",
+      "year": 2012,
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://media.senscritique.com/media/000006505812/0/another.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "another-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://media.senscritique.com/media/000006505812/0/another.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://media.senscritique.com/media/000006505812/0/another.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.senscritique.com/serie/another/377965",
+          "fields": [
+            "episode_count",
+            "season_episode_ranges",
+            "series_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://media.senscritique.com/media/000006505812/0/another.jpg",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A transfer student enters a class shadowed by a decades-old tragedy and begins uncovering the deadly mystery surrounding one of his classmates.",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Supernatural"
+      ],
+      "posterUrl": "https://media.senscritique.com/media/000006505812/0/another.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "dorohedoro",
+      "title": "Dorohedoro",
+      "kind": "anime",
+      "searchTerms": [
+        "Dorohedoro"
+      ],
+      "meta": "Anime Series",
+      "year": 2020,
+      "episodes": 23,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://dorohedoro.net/sp/images/visual/kv2_sp.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "dorohedoro-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://dorohedoro.net/sp/images/visual/kv2_sp.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://dorohedoro.net/sp/images/visual/kv2_sp.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "dorohedoro-season-2",
+          "title": "Season 2",
+          "episodeCount": 11,
+          "episodeStart": 13,
+          "posterUrl": "https://dorohedoro.net/sp/images/visual/kv2_sp.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://dorohedoro.net/sp/images/visual/kv2_sp.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://dorohedoro.net/",
+          "fields": [
+            "official_season_1_episode_count",
+            "season_2_episode_count",
+            "series_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://dorohedoro.net/sp/images/visual/kv2_sp.jpg",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "In the Hole, a man with a lizard head and no memories hunts the sorcerer responsible for his transformation alongside his fiercely loyal friend Nikaido.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Dark Fantasy",
+        "Horror"
+      ],
+      "posterUrl": "https://dorohedoro.net/sp/images/visual/kv2_sp.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "black-lagoon-robertas-blood-trail",
+      "title": "Black Lagoon: Roberta's Blood Trail (OVA)",
+      "kind": "anime",
+      "searchTerms": [
+        "Black Lagoon: Roberta's Blood Trail (OVA)"
+      ],
+      "meta": "Anime OVA",
+      "episodes": 5,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FjThqAXzp6DRhygk9ZMbtpil02Xf.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "black-lagoon-robertas-blood-trail-episodes",
+          "title": "OVA Episodes",
+          "episodeCount": 5,
+          "episodeStart": 1,
+          "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FjThqAXzp6DRhygk9ZMbtpil02Xf.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FjThqAXzp6DRhygk9ZMbtpil02Xf.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.orderofanimes.com/guide/black-lagoon",
+          "fields": [
+            "extra_episode_count",
+            "release_format"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FjThqAXzp6DRhygk9ZMbtpil02Xf.jpg",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "The five-episode OVA sequel to The Second Barrage, following Roberta's pursuit of the soldiers responsible for her master's death.",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "parentAnimeId": "black-lagoon",
+      "relationType": "OVA",
+      "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FjThqAXzp6DRhygk9ZMbtpil02Xf.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "black-lagoon-omake",
+      "title": "Black Lagoon Omake (Special)",
+      "kind": "anime",
+      "searchTerms": [
+        "Black Lagoon Omake (Special)"
+      ],
+      "meta": "Anime Special",
+      "episodes": 7,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FjThqAXzp6DRhygk9ZMbtpil02Xf.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "black-lagoon-omake-episodes",
+          "title": "Special Episodes",
+          "episodeCount": 7,
+          "episodeStart": 1,
+          "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FjThqAXzp6DRhygk9ZMbtpil02Xf.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FjThqAXzp6DRhygk9ZMbtpil02Xf.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.orderofanimes.com/guide/black-lagoon",
+          "fields": [
+            "extra_episode_count",
+            "release_format"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FjThqAXzp6DRhygk9ZMbtpil02Xf.jpg",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Seven short comedy omake episodes featuring the Black Lagoon cast, kept separate from the main story.",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "parentAnimeId": "black-lagoon",
+      "relationType": "Special",
+      "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FjThqAXzp6DRhygk9ZMbtpil02Xf.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "kill-la-kill-episode-25-ova",
+      "title": "Kill la Kill: Episode 25 (OVA)",
+      "kind": "anime",
+      "searchTerms": [
+        "Kill la Kill: Episode 25 (OVA)"
+      ],
+      "meta": "Anime OVA",
+      "episodes": 1,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.aniplex.co.jp/SYS/CONTENTS/keyvisual_kill-la-kill/w700",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "kill-la-kill-episode-25-ova-episodes",
+          "title": "Special Episode",
+          "episodeCount": 1,
+          "episodeStart": 1,
+          "posterUrl": "https://www.aniplex.co.jp/SYS/CONTENTS/keyvisual_kill-la-kill/w700",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.aniplex.co.jp/SYS/CONTENTS/keyvisual_kill-la-kill/w700",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.killlakill.com/blu-ray_dvd/13.html",
+          "fields": [
+            "extra_episode_count",
+            "release_format"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.aniplex.co.jp/SYS/CONTENTS/keyvisual_kill-la-kill/w700",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "The unaired 25th episode, released as a bonus OVA after the 24-episode television series.",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "parentAnimeId": "kill-la-kill",
+      "relationType": "OVA",
+      "posterUrl": "https://www.aniplex.co.jp/SYS/CONTENTS/keyvisual_kill-la-kill/w700",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "shiki-specials",
+      "title": "Shiki Specials",
+      "kind": "anime",
+      "searchTerms": [
+        "Shiki Specials"
+      ],
+      "meta": "Anime Special",
+      "episodes": 2,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fmetadata-static.plex.tv%2F9%2Fgracenote%2F9b8abb25cc511bc891575d591e1e8128.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "shiki-specials-episodes",
+          "title": "Special Episodes",
+          "episodeCount": 2,
+          "episodeStart": 1,
+          "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fmetadata-static.plex.tv%2F9%2Fgracenote%2F9b8abb25cc511bc891575d591e1e8128.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fmetadata-static.plex.tv%2F9%2Fgracenote%2F9b8abb25cc511bc891575d591e1e8128.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/10083/Shiki-Specials",
+          "fields": [
+            "extra_episode_count",
+            "release_format"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fmetadata-static.plex.tv%2F9%2Fgracenote%2F9b8abb25cc511bc891575d591e1e8128.jpg",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Two unaired side-story episodes, numbered 20.5 and 21.5, placed separately from the 22 broadcast episodes.",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "parentAnimeId": "shiki",
+      "relationType": "Special",
+      "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fmetadata-static.plex.tv%2F9%2Fgracenote%2F9b8abb25cc511bc891575d591e1e8128.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "another-the-other-ova",
+      "title": "Another: The Other (OVA)",
+      "kind": "anime",
+      "searchTerms": [
+        "Another: The Other (OVA)"
+      ],
+      "meta": "Anime OVA",
+      "episodes": 1,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://media.senscritique.com/media/000006505812/0/another.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "another-the-other-ova-episodes",
+          "title": "Special Episode",
+          "episodeCount": 1,
+          "episodeStart": 1,
+          "posterUrl": "https://media.senscritique.com/media/000006505812/0/another.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://media.senscritique.com/media/000006505812/0/another.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.animefillerguide.com/anime/another/",
+          "fields": [
+            "extra_episode_count",
+            "release_format"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://media.senscritique.com/media/000006505812/0/another.jpg",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "The prequel OVA episode set before the television story, tracked separately from the 12-episode series.",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "parentAnimeId": "another",
+      "relationType": "OVA",
+      "posterUrl": "https://media.senscritique.com/media/000006505812/0/another.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "dorohedoro-ma-no-omake",
+      "title": "Dorohedoro: Ma no Omake (OVA)",
+      "kind": "anime",
+      "searchTerms": [
+        "Dorohedoro: Ma no Omake (OVA)"
+      ],
+      "meta": "Anime OVA",
+      "episodes": 1,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://dorohedoro.net/sp/images/visual/kv2_sp.jpg",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "dorohedoro-ma-no-omake-episodes",
+          "title": "Special Episode",
+          "episodeCount": 1,
+          "episodeStart": 1,
+          "posterUrl": "https://dorohedoro.net/sp/images/visual/kv2_sp.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://dorohedoro.net/sp/images/visual/kv2_sp.jpg",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/114622/",
+          "fields": [
+            "extra_episode_count",
+            "release_format"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://dorohedoro.net/sp/images/visual/kv2_sp.jpg",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A bonus OVA adapting six short Extra Evil omake segments; counted as one released episode, not six main-series episodes.",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "parentAnimeId": "dorohedoro",
+      "relationType": "OVA",
+      "posterUrl": "https://dorohedoro.net/sp/images/visual/kv2_sp.jpg",
+      "releaseStatus": "completed"
     }
   ]
 }
