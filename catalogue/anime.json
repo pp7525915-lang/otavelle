@@ -25440,6 +25440,75 @@
       "relationType": "Special",
       "posterUrl": "https://image.tmdb.org/t/p/w500/grWU6IwaDoVR0UZHR5zPOIxqlkm.jpg",
       "releaseStatus": "completed"
+    },
+    {
+      "id": "soul-eater-not",
+      "title": "Soul Eater NOT!",
+      "kind": "anime",
+      "searchTerms": [
+        "Soul Eater NOT!",
+        "Soul Eater NOT"
+      ],
+      "meta": "Anime Spin-off",
+      "year": 2014,
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": false,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://souleaternot.tv/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "soul-eater-not-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://www.souleaternot.tv/common/img/ogp-img.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://souleaternot.tv/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed",
+          "isExtra": true
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://souleaternot.tv/",
+          "fields": [
+            "series_information",
+            "poster"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tv-tokyo.co.jp/anime/souleaternot/story/index.html",
+          "fields": [
+            "episode_listing"
+          ]
+        }
+      ],
+      "description": "A side story set at Death Weapon Meister Academy, following Tsugumi Harudori and her friends in the less combat-focused NOT class.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "parentAnimeId": "soul-eater",
+      "relationType": "Spin-off",
+      "posterUrl": "https://www.souleaternot.tv/common/img/ogp-img.jpg",
+      "releaseStatus": "completed"
     }
   ]
 }
