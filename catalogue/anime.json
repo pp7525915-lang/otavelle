@@ -27023,6 +27023,662 @@
       ],
       "posterUrl": "https://pbs.twimg.com/media/GxksTS5aMAAYy3x?format=jpg&name=4096x4096",
       "releaseStatus": "airing"
+    },
+    {
+      "id": "spirit-circle",
+      "title": "Spirit Circle",
+      "kind": "anime",
+      "searchTerms": [
+        "Spirit Circle",
+        "スピリットサークル"
+      ],
+      "meta": "Anime Series",
+      "episodes": 18,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.spiritcircle.jp/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "spirit-circle-season-1",
+          "title": "Season 1",
+          "episodeCount": 18,
+          "episodeStart": 1,
+          "posterUrl": "https://www.spiritcircle.jp/assets/img/top/visual/visual1.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.spiritcircle.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "airing"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.spiritcircle.jp/",
+          "fields": [
+            "description",
+            "poster",
+            "season_episode_ranges"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://en.mantan-web.jp/e_article/20261204dog00m200103000a.html",
+          "fields": [
+            "episode_count",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "Fuuta Okeya discovers that his connection with transfer student Kouko Ishigami reaches across multiple past lives, drawing him into a journey through time to uncover the truth behind their shared fate.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Supernatural"
+      ],
+      "posterUrl": "https://www.spiritcircle.jp/assets/img/top/visual/visual1.jpg",
+      "releaseStatus": "airing"
+    },
+    {
+      "id": "seven-knights-marronnier-kingdom",
+      "title": "The Seven Knights of the Marronnier Kingdom",
+      "kind": "anime",
+      "searchTerms": [
+        "The Seven Knights of the Marronnier Kingdom",
+        "Marronnier Oukoku no Shichinin no Kishi"
+      ],
+      "meta": "Anime Series",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_image_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.primevideo.com/detail/0MWCE6QKWI8NTMW0R53A91T2HY",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "seven-knights-marronnier-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://berita.jepang.org/s/common/uploaded_files/1780304382-feabd35a4df860f5ca66a36024e8bcc4.jpeg",
+          "artwork": {
+            "status": "third_party_image_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.primevideo.com/detail/0MWCE6QKWI8NTMW0R53A91T2HY",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.primevideo.com/detail/0MWCE6QKWI8NTMW0R53A91T2HY",
+          "fields": [
+            "description",
+            "episode_count",
+            "release_year"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anime-crush.com/en-au/blogs/news/top-10-anime-of-the-week-fall-2026-week-14",
+          "fields": [
+            "current_trending_rank"
+          ]
+        }
+      ],
+      "description": "The seven sons of the Marronnier Kingdom's general set out as goodwill ambassadors to neighboring kingdoms, each carrying a unique gift and a shared dream of rescuing a princess.",
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "posterUrl": "https://berita.jepang.org/s/common/uploaded_files/1780304382-feabd35a4df860f5ca66a36024e8bcc4.jpeg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "chiikawa",
+      "title": "Chiikawa",
+      "kind": "anime",
+      "searchTerms": [
+        "Chiikawa",
+        "ちいかわ"
+      ],
+      "meta": "Anime Series",
+      "episodes": 382,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_image_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.natalie.mu/comic/news/469368",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.anime-chiikawa.jp/",
+          "fields": [
+            "description",
+            "series_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.chiikawafans.com/episodes/list",
+          "fields": [
+            "current_episode_total"
+          ]
+        }
+      ],
+      "description": "Chiikawa, Hachiware and Usagi navigate everyday adventures, small joys and unexpected challenges in a cute yet sometimes surprisingly tough world.",
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "Fantasy"
+      ],
+      "posterUrl": "https://ogre.natalie.mu/media/news/comic/2022/0314/chiikawa_keyvisual.jpg?imdensity=1&impolicy=hq&imwidth=1460",
+      "releaseStatus": "airing"
+    },
+    {
+      "id": "the-guy-she-was-interested-in-wasnt-a-guy-at-all",
+      "title": "The Guy She Was Interested In Wasn't a Guy at All",
+      "kind": "anime",
+      "searchTerms": [
+        "The Guy She Was Interested In Wasn't a Guy at All",
+        "Kininatteru Hito ga Otoko ja Nakatta"
+      ],
+      "meta": "Anime Series",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "green",
+      "essential": false,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://kinioto-anime.com/en/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "guy-she-was-interested-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://pbs.twimg.com/media/HMVU979WUAAiakc.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://kinioto-anime.com/en/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://kinioto-anime.com/en/",
+          "fields": [
+            "description",
+            "poster",
+            "release_date"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.anime.com/news/the-guy-she-was-interested-in-wasnt-a-guy-at-all-prime-video-japan-january-9-2027",
+          "fields": [
+            "episode_count",
+            "release_date"
+          ]
+        }
+      ],
+      "description": "Aya becomes fascinated by a mysterious employee at her favorite CD shop, unaware that the person behind the black clothes and piercings is her quiet classmate Mitsuki.",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Music"
+      ],
+      "posterUrl": "https://pbs.twimg.com/media/HMVU979WUAAiakc.jpg",
+      "releaseStatus": "upcoming"
+    },
+    {
+      "id": "sekiro-no-defeat",
+      "title": "Sekiro: No Defeat",
+      "kind": "anime",
+      "searchTerms": [
+        "Sekiro: No Defeat",
+        "SEKIRO: NO DEFEAT"
+      ],
+      "meta": "Anime Series",
+      "episodes": 8,
+      "emoji": "✦",
+      "tone": "red",
+      "essential": false,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://sekiro-anime.jp/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "sekiro-no-defeat-season-1",
+          "title": "Season 1",
+          "episodeCount": 8,
+          "episodeStart": 1,
+          "posterUrl": "https://sekiro-anime.jp/assets/top/t1/vis.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://sekiro-anime.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://sekiro-anime.jp/",
+          "fields": [
+            "description",
+            "poster",
+            "season_episode_ranges"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://sekiro-anime.jp/news.html",
+          "fields": [
+            "episode_count",
+            "release_date"
+          ]
+        }
+      ],
+      "description": "In a war-torn version of Sengoku-era Japan, the shinobi known as the Wolf fights to protect his young lord while facing relentless enemies and the cost of immortality.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://sekiro-anime.jp/assets/top/t1/vis.webp",
+      "releaseStatus": "upcoming"
+    },
+    {
+      "id": "marriagetoxin",
+      "title": "MARRIAGETOXIN",
+      "kind": "anime",
+      "searchTerms": [
+        "MARRIAGETOXIN",
+        "Marriage Toxin"
+      ],
+      "meta": "Anime Series",
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_image_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anime-japan.jp/activities/pwg/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "marriagetoxin-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://anime-japan.jp/img/activities/pwg/img_pwg_work-09-26.webp",
+          "artwork": {
+            "status": "third_party_image_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anime-japan.jp/activities/pwg/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "marriagetoxin-season-2",
+          "title": "Season 2",
+          "episodeCount": null,
+          "episodeStart": 14,
+          "posterUrl": "https://anime-japan.jp/img/activities/pwg/img_pwg_work-09-26.webp",
+          "artwork": {
+            "status": "third_party_image_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anime-japan.jp/activities/pwg/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.marriagetoxin-anime.com/en/",
+          "fields": [
+            "description",
+            "season_information",
+            "poster"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.primevideo.com/detail/0JNGMBJ9X813U3YB4PZNRPVOI5",
+          "fields": [
+            "episode_count"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.marriagetoxin-anime.com/en/",
+          "fields": [
+            "season_2_announcement"
+          ]
+        }
+      ],
+      "description": "Elite poison master Hikaru Gero has spent his life in the underworld, but when his sister is threatened, he teams up with marriage swindler Mei Kinosaki on his most difficult mission: finding a wife.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Romance"
+      ],
+      "posterUrl": "https://anime-japan.jp/img/activities/pwg/img_pwg_work-09-26.webp",
+      "releaseStatus": "upcoming"
+    },
+    {
+      "id": "now-that-we-draw",
+      "title": "Now That We Draw",
+      "kind": "anime",
+      "searchTerms": [
+        "Now That We Draw",
+        "Kakunaru Ue wa"
+      ],
+      "meta": "Anime Series",
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_image_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.anime2you.de/news/1053569/start-von-now-that-we-draw/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "now-that-we-draw-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://www.anime2you.de/media/2026/09/Now-That-We-Draw-KV.webp",
+          "artwork": {
+            "status": "third_party_image_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.anime2you.de/news/1053569/start-von-now-that-we-draw/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/news/latest/2026/9/24/now-that-we-draw-tv-anime-trailer-january-2027-premiere",
+          "fields": [
+            "description",
+            "release_date"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.asmik-ace.co.jp/wp-content/uploads/2026/06/catalogue-SS-2026V2-for-WEB_7M.pdf#page=16",
+          "fields": [
+            "episode_count",
+            "runtime_minutes"
+          ]
+        }
+      ],
+      "description": "Two aspiring manga artists who have both faced rejection agree to fake a relationship, discovering that real life is far messier—and more inspiring—than the romantic comedies they draw.",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "posterUrl": "https://www.anime2you.de/media/2026/09/Now-That-We-Draw-KV.webp",
+      "releaseStatus": "upcoming"
+    },
+    {
+      "id": "are-you-a-jirai-girl-chihara-san",
+      "title": "Are You a Jirai Girl, Chihara-san?",
+      "kind": "anime",
+      "searchTerms": [
+        "Are You a Jirai Girl, Chihara-san?",
+        "Are You a Landmine, Chihara-san?",
+        "Jirai nan desu ka? Chihara-san"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "red",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_image_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.anitrendz.com/news/2025/12/25/are-you-a-jirai-girl-chihara-san-gets-anime",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "jirai-girl-chihara-san-season-1",
+          "title": "Season 1",
+          "episodeCount": null,
+          "episodeStart": 1,
+          "posterUrl": "https://i0.wp.com/anitrendz.net/news/wp-content/uploads/2025/12/Are-You-A-Jirai-Girl-Chihara-san-teaser-visual-1-e1766669875641.jpg?fit=1413%2C796&ssl=1",
+          "artwork": {
+            "status": "third_party_image_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.anitrendz.com/news/2025/12/25/are-you-a-jirai-girl-chihara-san-gets-anime",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.kingrecords.co.jp/cs/t/t16028/",
+          "fields": [
+            "announcement"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/news/latest/2026/12/26/are-you-a-jirai-girl-chihara-san-anime-music-project-6th-music-video-sayonara-princess",
+          "fields": [
+            "description",
+            "release_date"
+          ]
+        }
+      ],
+      "description": "Kuroki finds himself seated beside Mai Chihara, a girl rumored to be a dangerous 'landmine' type, and gradually discovers the sweet and unusual person behind her intimidating reputation.",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "posterUrl": "https://i0.wp.com/anitrendz.net/news/wp-content/uploads/2025/12/Are-You-A-Jirai-Girl-Chihara-san-teaser-visual-1-e1766669875641.jpg?fit=1413%2C796&ssl=1",
+      "releaseStatus": "upcoming"
+    },
+    {
+      "id": "bride-of-the-barrier-master",
+      "title": "Bride of the Barrier Master",
+      "kind": "anime",
+      "searchTerms": [
+        "Bride of the Barrier Master",
+        "Kekkaishi no Ichirinka"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_image_reference",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://animecorner.me/bride-of-the-barrier-master-tv-anime-announced-with-visual-and-main-staff/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "bride-of-the-barrier-master-season-1",
+          "title": "Season 1",
+          "episodeCount": null,
+          "episodeStart": 1,
+          "posterUrl": "https://static.animecorner.me/2025/08/1755599236-21c8befb5442ea28dab4ca497f94f8e6.jpg",
+          "artwork": {
+            "status": "third_party_image_reference",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://animecorner.me/bride-of-the-barrier-master-tv-anime-announced-with-visual-and-main-staff/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/news/latest/2026/12/18/bride-of-the-barrier-master-anime-trailer-visual-additional-cast",
+          "fields": [
+            "description",
+            "release_date"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://nextanimeseason.com/bride-of-the-barrier-master-release-date/",
+          "fields": [
+            "episode_count_status"
+          ]
+        }
+      ],
+      "description": "Hana Ichise hides her true strength after being dismissed as weak by her family, until the powerful Saku Ichinomiya discovers her ability and changes her fate.",
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "posterUrl": "https://static.animecorner.me/2025/08/1755599236-21c8befb5442ea28dab4ca497f94f8e6.jpg",
+      "releaseStatus": "upcoming"
+    },
+    {
+      "id": "bless",
+      "title": "BLESS",
+      "kind": "anime",
+      "searchTerms": [
+        "BLESS",
+        "ブレス"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": false,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.fujitv.com/animation/bless/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "bless-season-1",
+          "title": "Season 1",
+          "episodeCount": null,
+          "episodeStart": 1,
+          "posterUrl": "https://www.fujitv.com/wp-content/uploads/2026/11/IMG_6135.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.fujitv.com/animation/bless/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.fujitv.com/animation/bless/",
+          "fields": [
+            "description",
+            "poster",
+            "release_date"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://animecorner.me/db/anime/bless",
+          "fields": [
+            "episode_count_status"
+          ]
+        }
+      ],
+      "description": "Aia dreams of becoming a makeup artist while Jun hopes to become a model; a school fashion contest brings them together and gives both the courage to pursue their ambitions.",
+      "genres": [
+        "Drama",
+        "Slice of Life"
+      ],
+      "posterUrl": "https://www.fujitv.com/wp-content/uploads/2026/11/IMG_6135.jpg",
+      "releaseStatus": "upcoming"
     }
   ]
 }
