@@ -155,7 +155,7 @@ function renderJourney(){
  const achievements=document.getElementById("journey-achievements-grid");
  if(achievements)achievements.innerHTML=[
   journeyAchievement("First steps","Track your first anime or movie.",tracked.length>=1,"✧"),
-  journeyAchievement("Growing collection","Track 10 anime or movies.",tracked.length>=10,"📚"),
+  journeyAchievement("Growing library","Track 10 anime or movies.",tracked.length>=10,"📚"),
   journeyAchievement("Episode explorer","Watch 10 episodes.",episodes.watched>=10,"✦"),
   journeyAchievement("Binge trail","Watch 50 episodes.",episodes.watched>=50,"🍿"),
   journeyAchievement("Century club","Watch 100 episodes.",episodes.watched>=100,"💯"),
@@ -165,7 +165,8 @@ function renderJourney(){
   journeyAchievement("Anime veteran","Complete 10 anime series.",completedAnime>=10,"👑"),
   journeyAchievement("Movie night","Complete your first anime movie.",completedMovies>=1,"▣"),
   journeyAchievement("Double feature","Complete 5 anime movies.",completedMovies>=5,"🎬"),
-  journeyAchievement("Film enthusiast","Complete 10 anime movies.",completedMovies>=10,"🌟")
+  journeyAchievement("Film enthusiast","Complete 10 anime movies.",completedMovies>=10,"🌟"),
+  journeyAchievement("A growing collection","Complete 5 anime or movies.",completed>=5,"★")
  ].join("");
  renderUltimateAnimeTitles();
  const animeLibrary=appState.catalogue.filter(item=>item.kind==="anime"&&!isGroupedAnime(item)),movieLibrary=appState.catalogue.filter(item=>item.kind==="movie");
