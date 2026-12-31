@@ -27350,10 +27350,10 @@
       "tone": "pink",
       "essential": false,
       "artwork": {
-        "status": "third_party_image_reference",
-        "creator": null,
-        "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://anime-japan.jp/activities/pwg/",
+        "status": "official_social_media_image_reference",
+        "creator": "MARRIAGETOXIN Project",
+        "license": "Official promotional artwork; usage rights not independently verified",
+        "sourceUrl": "https://x.com/marritoxi_PR/status/2000793010661986542/photo/1",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -27363,12 +27363,12 @@
           "title": "Season 1",
           "episodeCount": 13,
           "episodeStart": 1,
-          "posterUrl": "https://anime-japan.jp/img/activities/pwg/img_pwg_work-09-26.webp",
+          "posterUrl": "https://pbs.twimg.com/media/HG9bPY1aEAAkXPA?format=jpg&name=4096x4096",
           "artwork": {
-            "status": "third_party_image_reference",
-            "creator": null,
-            "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://anime-japan.jp/activities/pwg/",
+            "status": "official_social_media_image_reference",
+            "creator": "MARRIAGETOXIN Project",
+            "license": "Official promotional artwork; usage rights not independently verified",
+            "sourceUrl": "https://x.com/marritoxi_PR/status/2000793010661986542/photo/1",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -27378,12 +27378,12 @@
           "title": "Season 2",
           "episodeCount": null,
           "episodeStart": 14,
-          "posterUrl": "https://anime-japan.jp/img/activities/pwg/img_pwg_work-09-26.webp",
+          "posterUrl": "https://pbs.twimg.com/media/HG9bPY1aEAAkXPA?format=jpg&name=4096x4096",
           "artwork": {
-            "status": "third_party_image_reference",
-            "creator": null,
-            "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://anime-japan.jp/activities/pwg/",
+            "status": "official_social_media_image_reference",
+            "creator": "MARRIAGETOXIN Project",
+            "license": "Official promotional artwork; usage rights not independently verified",
+            "sourceUrl": "https://x.com/marritoxi_PR/status/2000793010661986542/photo/1",
             "permissionEvidence": null
           },
           "releaseStatus": "upcoming"
@@ -27420,7 +27420,7 @@
         "Comedy",
         "Romance"
       ],
-      "posterUrl": "https://anime-japan.jp/img/activities/pwg/img_pwg_work-09-26.webp",
+      "posterUrl": "https://pbs.twimg.com/media/HG9bPY1aEAAkXPA?format=jpg&name=4096x4096",
       "releaseStatus": "upcoming"
     },
     {
