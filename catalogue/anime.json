@@ -27679,6 +27679,694 @@
       ],
       "posterUrl": "https://www.fujitv.com/wp-content/uploads/2026/11/IMG_6135.jpg",
       "releaseStatus": "upcoming"
+    },
+    {
+      "id": "the-kept-man-of-the-princess-knight",
+      "title": "The Kept Man of the Princess Knight",
+      "kind": "anime",
+      "searchTerms": [
+        "The Kept Man of the Princess Knight",
+        "Himekishi-sama no Himo",
+        "姫騎士様のヒモ"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "⚔️",
+      "tone": "red",
+      "essential": false,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://himehimo.jp/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "the-kept-man-of-the-princess-knight-season-1",
+          "title": "Season 1",
+          "episodeCount": null,
+          "episodeStart": 1,
+          "posterUrl": "https://himehimo.jp/core_sys/images/main/home/kv02.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://himehimo.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://himehimo.jp/",
+          "fields": [
+            "description",
+            "poster",
+            "release_date"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://animenewswire.com/anime-series/the-kept-man-of-the-princess-knight/",
+          "fields": [
+            "premiere_date",
+            "studio",
+            "genres"
+          ]
+        }
+      ],
+      "description": "In a lawless dungeon city, the Crimson Princess Knight Arwin fights to reclaim her homeland while the seemingly useless Matthew hides secrets behind his carefree life.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://himehimo.jp/core_sys/images/main/home/kv02.jpg",
+      "releaseStatus": "upcoming"
+    },
+    {
+      "id": "sss-class-revival-hunter",
+      "title": "SSS-Class Revival Hunter",
+      "kind": "anime",
+      "searchTerms": [
+        "SSS-Class Revival Hunter",
+        "SSS級ハンター",
+        "Shishite Ikiru SSS-kyu Hunter"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "🔥",
+      "tone": "red",
+      "essential": false,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.fujitv.com/animation/sssclassrevivalhunter/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "sss-class-revival-hunter-season-1",
+          "title": "Season 1",
+          "episodeCount": null,
+          "episodeStart": 1,
+          "posterUrl": "https://www.fujitv.com/wp-content/uploads/2026/12/IMG_6137.jpeg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.fujitv.com/animation/sssclassrevivalhunter/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.fujitv.com/animation/sssclassrevivalhunter/",
+          "fields": [
+            "description",
+            "poster",
+            "release_date"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://sss-revival.com/news/index00070000.html",
+          "fields": [
+            "key_visual",
+            "trailer",
+            "opening_theme"
+          ]
+        }
+      ],
+      "description": "A weak F-rank Hunter gains an extraordinary skill that activates only when he dies, giving him a chance to challenge the tower and the powerful Hunters above him.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://www.fujitv.com/wp-content/uploads/2026/12/IMG_6137.jpeg",
+      "releaseStatus": "upcoming"
+    },
+    {
+      "id": "tales-of-matsurika-the-girl-who-never-forgets",
+      "title": "Tales of Matsurika: The Girl Who Never Forgets",
+      "kind": "anime",
+      "searchTerms": [
+        "Tales of Matsurika: The Girl Who Never Forgets",
+        "Matsurika Kanriden",
+        "茉莉花官吏伝"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "🌸",
+      "tone": "pink",
+      "essential": false,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://matsurika-anime.com/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "tales-of-matsurika-the-girl-who-never-forgets-season-1",
+          "title": "Season 1",
+          "episodeCount": null,
+          "episodeStart": 1,
+          "posterUrl": "https://matsurika-anime.com/assets/news/vis-k1.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://matsurika-anime.com/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://matsurika-anime.com/",
+          "fields": [
+            "description",
+            "poster",
+            "release_date"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.crunchyroll.com/news/latest/2026/12/13/matsurika-kanriden-anime-january-5-2027-release-date-main-trailer-key-visual-additional-cast",
+          "fields": [
+            "premiere_date",
+            "key_visual",
+            "cast"
+          ]
+        }
+      ],
+      "description": "Matsurika has an extraordinary memory that lets her recall anything she has read. When the emperor notices her gift, her quiet life as a palace attendant takes an unexpected turn.",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "posterUrl": "https://matsurika-anime.com/assets/news/vis-k1.webp",
+      "releaseStatus": "upcoming"
+    },
+    {
+      "id": "giant-ojosama",
+      "title": "Giant Ojosama",
+      "kind": "anime",
+      "searchTerms": [
+        "Giant Ojosama",
+        "Giant Ojo-sama",
+        "Giant Young Lady",
+        "ジャイアントお嬢様"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "🏙️",
+      "tone": "purple",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party poster reference; usage rights not verified",
+        "sourceUrl": "https://www.crunchyroll.com/news/latest/2026/12/3/giant-ojo-sama-anime-premiere-date-trailer-visual-theme-song-cast",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "giant-ojosama-season-1",
+          "title": "Season 1",
+          "episodeCount": null,
+          "episodeStart": 1,
+          "posterUrl": "https://a.storyblok.com/f/178900/847x1200/78c6cefbb3/giant-ojo-sama-teaser-visual.jpg/m/filters%3Aquality%2895%29format%28webp%29",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party poster reference; usage rights not verified",
+            "sourceUrl": "https://www.crunchyroll.com/news/latest/2026/12/3/giant-ojo-sama-anime-premiere-date-trailer-visual-theme-song-cast",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://giant-ojosama-anime.com/",
+          "fields": [
+            "series_information",
+            "poster",
+            "release_date"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://news.hidive.com/2026/11/17/giant-ojosama-equals-giant-sized-laughs-this-january-for-hidive-s-winter-2027-simulcast-season",
+          "fields": [
+            "description",
+            "streaming_regions"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.crunchyroll.com/news/latest/2026/12/3/giant-ojo-sama-anime-premiere-date-trailer-visual-theme-song-cast",
+          "fields": [
+            "premiere_date",
+            "key_visual"
+          ]
+        }
+      ],
+      "description": "Heiress Oriko Fujido tries to protect the town she loves after a giant monster appears. A mysterious drink turns her into a skyscraper-sized heroine, bringing both heroics and chaos.",
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "posterUrl": "https://a.storyblok.com/f/178900/847x1200/78c6cefbb3/giant-ojo-sama-teaser-visual.jpg/m/filters%3Aquality%2895%29format%28webp%29",
+      "releaseStatus": "upcoming"
+    },
+    {
+      "id": "hirayasumi",
+      "title": "Hirayasumi",
+      "kind": "anime",
+      "searchTerms": [
+        "Hirayasumi",
+        "ひらやすみ"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "🏡",
+      "tone": "green",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party poster reference; usage rights not verified",
+        "sourceUrl": "https://www.viz.com/press-releases/v/1006773",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "hirayasumi-season-1",
+          "title": "Season 1",
+          "episodeCount": null,
+          "episodeStart": 1,
+          "posterUrl": "https://www.crank-in.net/img/db/264094287166252_1200.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party poster reference; usage rights not verified",
+            "sourceUrl": "https://www.viz.com/press-releases/v/1006773",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://hirayasumi-anime.jp/en/",
+          "fields": [
+            "description",
+            "series_information"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.viz.com/press-releases/v/1006779",
+          "fields": [
+            "premiere_date",
+            "streaming_platform",
+            "key_visual"
+          ]
+        }
+      ],
+      "description": "Carefree 29-year-old Hiroto unexpectedly inherits a modest home after befriending an elderly neighbor. As his cousin and new friends gather around the house, their everyday worries and small joys intertwine.",
+      "genres": [
+        "Drama",
+        "Slice of Life"
+      ],
+      "posterUrl": "https://www.crank-in.net/img/db/264094287166252_1200.jpg",
+      "releaseStatus": "upcoming"
+    },
+    {
+      "id": "star-gate-xing-men",
+      "title": "Star Gate",
+      "kind": "anime",
+      "searchTerms": [
+        "Star Gate",
+        "Xing Men",
+        "Xingmen",
+        "星门",
+        "赤月临空"
+      ],
+      "meta": "Anime ONA",
+      "episodes": null,
+      "emoji": "🌌",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party poster reference; usage rights not verified",
+        "sourceUrl": "https://anilist.org/anime/ona/15374-xing-men",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "star-gate-xing-men-season-1",
+          "title": "Season 1",
+          "episodeCount": null,
+          "episodeStart": 1,
+          "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx168102-wtI0o8nmm6bn.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party poster reference; usage rights not verified",
+            "sourceUrl": "https://anilist.org/anime/ona/15374-xing-men",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "airing"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll",
+          "fields": [
+            "description",
+            "premiere_date",
+            "streaming_platform"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.org/anime/ona/15374-xing-men",
+          "fields": [
+            "format",
+            "genres",
+            "poster",
+            "release_date"
+          ]
+        }
+      ],
+      "description": "After investigating the suspicious death of his friend, Li Hao discovers that he has become the next target and joins forces with a powerful master to fight back.",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Mystery"
+      ],
+      "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx168102-wtI0o8nmm6bn.jpg",
+      "releaseStatus": "airing"
+    },
+    {
+      "id": "reincarnated-elf-living-legend",
+      "title": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+      "kind": "anime",
+      "searchTerms": [
+        "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+        "The Reincarnated Elf Left on a Journey to Master His Magic",
+        "Reincarnated Elf",
+        "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf",
+        "魔術を極めて旅に出た転生エルフ"
+      ],
+      "meta": "Anime Series",
+      "episodes": 12,
+      "emoji": "🍃",
+      "tone": "green",
+      "essential": false,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://tenseielf.asmik-ace.co.jp/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "reincarnated-elf-living-legend-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://tenseielf.asmik-ace.co.jp/assets/img/home/hero-img-1.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://tenseielf.asmik-ace.co.jp/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "airing"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://tenseielf.asmik-ace.co.jp/",
+          "fields": [
+            "description",
+            "poster",
+            "release_date"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://animecorner.me/db/anime/the-reincarnated-elf-left-on-a-journey-to-master-his-magic-and-with-his-extra-lifespan-became-a-living-legend",
+          "fields": [
+            "episode_total",
+            "genres",
+            "release_status"
+          ]
+        }
+      ],
+      "description": "Reborn as an elf with a thousand-year lifespan, Liese sets out to master magic and leave a meaningful legacy, meeting people whose lives are far shorter than his own.",
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://tenseielf.asmik-ace.co.jp/assets/img/home/hero-img-1.webp",
+      "releaseStatus": "airing"
+    },
+    {
+      "id": "historie",
+      "title": "HISTORIĒ",
+      "kind": "anime",
+      "searchTerms": [
+        "HISTORIĒ",
+        "Historie",
+        "Historié The Animation",
+        "ヒストリエ"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "🏛️",
+      "tone": "gold",
+      "essential": false,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://www.historie.info/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "historie-season-1",
+          "title": "Season 1",
+          "episodeCount": null,
+          "episodeStart": 1,
+          "posterUrl": "https://www.historie.info/assets/top/vis-3.webp?v2=",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.historie.info/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.historie.info/",
+          "fields": [
+            "description",
+            "poster",
+            "release_date"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.historie.info/news.html",
+          "fields": [
+            "premiere_date",
+            "episode_premiere_information"
+          ]
+        }
+      ],
+      "description": "Set in the fourth century BC, HISTORIĒ follows the gifted Eumenes on a journey that will shape his destiny and lead him toward becoming the secretary of Alexander the Great.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Historical"
+      ],
+      "posterUrl": "https://www.historie.info/assets/top/vis-3.webp?v2=",
+      "releaseStatus": "upcoming"
+    },
+    {
+      "id": "dengeki-daisy",
+      "title": "Dengeki Daisy",
+      "kind": "anime",
+      "searchTerms": [
+        "Dengeki Daisy",
+        "電撃デイジー"
+      ],
+      "meta": "Anime Series",
+      "episodes": null,
+      "emoji": "🌼",
+      "tone": "yellow",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party poster reference; usage rights not verified",
+        "sourceUrl": "https://gamebiz.jp/news/427414",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "partially_verified",
+      "seasons": [
+        {
+          "id": "dengeki-daisy-season-1",
+          "title": "Season 1",
+          "episodeCount": null,
+          "episodeStart": 1,
+          "posterUrl": "https://i3.gamebiz.jp/media/b43dfc31-24b4-4711-a8b0-c06b0981964a.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party poster reference; usage rights not verified",
+            "sourceUrl": "https://gamebiz.jp/news/427414",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://dengeki-daisy.com/en/",
+          "fields": [
+            "description",
+            "poster",
+            "release_date",
+            "broadcast_schedule"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.crunchyroll.com/news/latest/2026/9/19/dengeki-daisy-anime-january-2027-release-date-key-visual-main-trailer-additional-cast",
+          "fields": [
+            "two_cour_broadcast",
+            "key_visual",
+            "cast"
+          ]
+        }
+      ],
+      "description": "After her brother's death, Teru finds comfort in messages from a mysterious person called Daisy. Her life changes when she is forced to work for the sharp-tongued school custodian Kurosaki.",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Romance"
+      ],
+      "posterUrl": "https://i3.gamebiz.jp/media/b43dfc31-24b4-4711-a8b0-c06b0981964a.jpg",
+      "releaseStatus": "upcoming"
+    },
+    {
+      "id": "welcome-to-demon-school-iruma-kun-irumafia-edition",
+      "title": "Welcome to Demon School! Iruma-kun: IruMafia Edition",
+      "kind": "anime",
+      "searchTerms": [
+        "Welcome to Demon School! Iruma-kun: IruMafia Edition",
+        "IruMafia Edition",
+        "if Episode of Mafia",
+        "魔入りました！入間くん if Episode of 魔フィア"
+      ],
+      "meta": "Anime Series",
+      "episodes": 12,
+      "emoji": "😈",
+      "tone": "purple",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_poster_reference",
+        "creator": null,
+        "license": "Third-party poster reference; usage rights not verified",
+        "sourceUrl": "https://www.oricon-group.com/news/9457/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "welcome-to-demon-school-iruma-kun-irumafia-edition-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://www.oricon-group.com/upimg/detail/9000/9457/img660/iruma-kun-irumafia.jpg",
+          "artwork": {
+            "status": "third_party_poster_reference",
+            "creator": null,
+            "license": "Third-party poster reference; usage rights not verified",
+            "sourceUrl": "https://www.oricon-group.com/news/9457/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "upcoming"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.nhk-character.com/chara/irumafia/en/",
+          "fields": [
+            "description",
+            "poster",
+            "release_date"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.oricon-group.com/news/9457/",
+          "fields": [
+            "episode_total",
+            "premiere_date",
+            "key_visual"
+          ]
+        }
+      ],
+      "description": "In an alternate underworld, kindhearted Iruma is taken in by the head of the Babel crime family and begins a new life as a young mafia heir determined to protect his family.",
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "posterUrl": "https://www.oricon-group.com/upimg/detail/9000/9457/img660/iruma-kun-irumafia.jpg",
+      "releaseStatus": "upcoming"
     }
   ]
 }
