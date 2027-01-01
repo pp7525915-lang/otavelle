@@ -30480,7 +30480,7 @@
         "status": "third_party_catalogue_image",
         "creator": null,
         "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://fanart.tv/series/79060/wolfs-rain/",
+        "sourceUrl": "https://www.themoviedb.org/tv/34801-wolf-s-rain/images/posters",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -30490,7 +30490,7 @@
           "title": "Season 1",
           "episodeCount": 26,
           "episodeStart": 1,
-          "posterUrl": "https://images.fanart.tv/bigpreview/wolfs-rain-649967b2233cb.jpg",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/hq08XLuaZslknCZcSrNMaMY10tQ.jpg",
           "artwork": {
             "status": "third_party_catalogue_image",
             "creator": null,
@@ -30520,7 +30520,7 @@
         "Fantasy",
         "Science Fiction"
       ],
-      "posterUrl": "https://images.fanart.tv/bigpreview/wolfs-rain-649967b2233cb.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/hq08XLuaZslknCZcSrNMaMY10tQ.jpg",
       "releaseStatus": "completed"
     },
     {
