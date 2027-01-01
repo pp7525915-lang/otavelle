@@ -32573,6 +32573,644 @@
       ],
       "posterUrl": "https://media.senscritique.com/media/000020405288/0/la_loi_d_ueki.jpg",
       "releaseStatus": "completed"
+    },
+    {
+      "id": "saint-seiya",
+      "title": "Saint Seiya",
+      "kind": "anime",
+      "searchTerms": [
+        "Saint Seiya"
+      ],
+      "meta": "Anime Series",
+      "year": 1986,
+      "episodes": 114,
+      "emoji": "♈",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.imdb.com/title/tt0161952/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "saint-seiya-season-1",
+          "title": "TV Series",
+          "episodeCount": 114,
+          "episodeStart": 1,
+          "posterUrl": "https://m.media-amazon.com/images/M/MV5BMGQ2M2JjZTMtZGY3Ni00Mzg1LTllNDUtMzJhZDczN2Q0NzYwXkEyXkFqcGc%40._V1_.jpg",
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.toei-animation.com/catalog/saint-seiya/",
+          "fields": [
+            "year",
+            "episode_count",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.imdb.com/title/tt0161952/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Seiya and the Bronze Saints awaken the power of their sacred Cloths to defend Athena against gods and warriors who threaten the world.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts"
+      ],
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BMGQ2M2JjZTMtZGY3Ni00Mzg1LTllNDUtMzJhZDczN2Q0NzYwXkEyXkFqcGc%40._V1_.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "fist-of-the-north-star",
+      "title": "Fist of the North Star",
+      "kind": "anime",
+      "searchTerms": [
+        "Fist of the North Star"
+      ],
+      "meta": "Anime Series",
+      "year": 1984,
+      "episodes": 109,
+      "emoji": "☄️",
+      "tone": "red",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.justwatch.com/es/serie/el-puno-de-la-estrella-del-norte",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "fist-of-the-north-star-season-1",
+          "title": "TV Series",
+          "episodeCount": 109,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/184571501/s718/el-puno-de-la-estrella-del-norte.jpg",
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://en.wikipedia.org/wiki/Fist_of_the_North_Star",
+          "fields": [
+            "year",
+            "episode_count",
+            "description"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.youtube.com/watch?v=xp6rspO4uYY",
+          "fields": [
+            "series_identity",
+            "official_promotional_video"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.justwatch.com/es/serie/el-puno-de-la-estrella-del-norte",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "In a brutal wasteland left by nuclear war, martial artist Kenshiro travels through a lawless world, using Hokuto Shinken to protect the innocent and confront ruthless warlords.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Martial Arts",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://images.justwatch.com/poster/184571501/s718/el-puno-de-la-estrella-del-norte.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "captain-tsubasa-1983",
+      "title": "Captain Tsubasa (1983)",
+      "kind": "anime",
+      "searchTerms": [
+        "Captain Tsubasa (1983)"
+      ],
+      "meta": "Anime Series",
+      "year": 1983,
+      "episodes": 128,
+      "emoji": "⚽",
+      "tone": "green",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.justwatch.com/uk/tv-series/captain-tsubasa-1983",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "captain-tsubasa-1983-season-1",
+          "title": "TV Series",
+          "episodeCount": 128,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/55872076/s718/captain-tsubasa-1983.jpg",
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "url": "https://prtimes.jp/a/?c=2423&f=d2423-20140522-3752.pdf&r=89",
+          "fields": [
+            "year",
+            "episode_count",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.justwatch.com/uk/tv-series/captain-tsubasa-1983",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Young football prodigy Tsubasa Ozora dreams of winning the World Cup. With his friends and fierce rivals, he pushes his skills to the limit on the road to becoming a world-class player.",
+      "genres": [
+        "Sports",
+        "Drama"
+      ],
+      "posterUrl": "https://images.justwatch.com/poster/55872076/s718/captain-tsubasa-1983.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "yu-gi-oh-duel-monsters",
+      "title": "Yu-Gi-Oh! Duel Monsters",
+      "kind": "anime",
+      "searchTerms": [
+        "Yu-Gi-Oh! Duel Monsters"
+      ],
+      "meta": "Anime Series",
+      "year": 2000,
+      "episodes": 224,
+      "emoji": "🃏",
+      "tone": "purple",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.justwatch.com/br/serie/yu-gi-oh-duel-monsters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "yu-gi-oh-duel-monsters-season-1",
+          "title": "TV Series",
+          "episodeCount": 224,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/309558983/s718/yu-gi-oh-duel-monsters.jpg",
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://en.wikipedia.org/wiki/Yu-Gi-Oh!_Duel_Monsters",
+          "fields": [
+            "year",
+            "episode_count",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.justwatch.com/br/serie/yu-gi-oh-duel-monsters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "When Yugi solves the Millennium Puzzle, he awakens an ancient spirit within himself. Together, they face powerful rivals in high-stakes Duel Monsters battles where every card can change destiny.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://images.justwatch.com/poster/309558983/s718/yu-gi-oh-duel-monsters.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "digimon-tamers",
+      "title": "Digimon Tamers",
+      "kind": "anime",
+      "searchTerms": [
+        "Digimon Tamers"
+      ],
+      "meta": "Anime Series",
+      "year": 2001,
+      "episodes": 51,
+      "emoji": "🧬",
+      "tone": "cyan",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.werstreamt.es/serie/details/232294/digimon/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "digimon-tamers-season-1",
+          "title": "TV Series",
+          "episodeCount": 51,
+          "episodeStart": 1,
+          "posterUrl": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x1800/catalog/crunchyroll/f37d606c8ef828b29ce06251ae1ad414.jpg",
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.toei-animation-usa.com/digimon.html",
+          "fields": [
+            "year",
+            "episode_count",
+            "description"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://lineup.toei-anim.co.jp/en/tv/digimon_t/",
+          "fields": [
+            "episode_count",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.werstreamt.es/serie/details/232294/digimon/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Takato, Rika and Henry discover that Digimon are real. Joined by Guilmon, Renamon and Terriermon, the young Tamers must protect both worlds as digital threats begin crossing into reality.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x1800/catalog/crunchyroll/f37d606c8ef828b29ce06251ae1ad414.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "black-jack-2004",
+      "title": "Black Jack (2004)",
+      "kind": "anime",
+      "searchTerms": [
+        "Black Jack (2004)"
+      ],
+      "meta": "Anime Series",
+      "year": 2004,
+      "episodes": 61,
+      "emoji": "🩺",
+      "tone": "dark",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.imdb.com/title/tt35713755/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "black-jack-2004-season-1",
+          "title": "TV Series",
+          "episodeCount": 61,
+          "episodeStart": 1,
+          "posterUrl": "https://m.media-amazon.com/images/M/MV5BOGUwMDBmMjgtYjNmYi00ZjBlLThkNjUtMTUxYTNhNWZkNmJmXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://en.wikipedia.org/wiki/Black_Jack_(manga)",
+          "fields": [
+            "year",
+            "episode_count",
+            "description"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.youtube.com/watch?v=Xy16f4hkq54",
+          "fields": [
+            "series_identity",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.imdb.com/title/tt35713755/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Black Jack is a brilliant unlicensed surgeon who takes on extraordinary medical cases that others consider impossible. His skill, sharp instincts and complicated past challenge the limits of medicine.",
+      "genres": [
+        "Drama",
+        "Medical",
+        "Mystery"
+      ],
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BOGUwMDBmMjgtYjNmYi00ZjBlLThkNjUtMTUxYTNhNWZkNmJmXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "lupin-the-3rd-part-2",
+      "title": "Lupin the 3rd Part II",
+      "kind": "anime",
+      "searchTerms": [
+        "Lupin the 3rd Part II"
+      ],
+      "meta": "Anime Series",
+      "year": 1977,
+      "episodes": 155,
+      "emoji": "🎩",
+      "tone": "gold",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://thetvdb.com/series/lupin-iii/seasons/official/2",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "lupin-the-3rd-part-2-season-1",
+          "title": "TV Series",
+          "episodeCount": 155,
+          "episodeStart": 1,
+          "posterUrl": "https://artworks.thetvdb.com/banners/v4/season/489473/posters/6165eb3bb7b6a.jpg",
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.youtube.com/watch?v=LHkTFKdgayI",
+          "fields": [
+            "year",
+            "episode_count",
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://en.wikipedia.org/wiki/Lupin_the_3rd_Part_II",
+          "fields": [
+            "episode_count",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://thetvdb.com/series/lupin-iii/seasons/official/2",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Master thief Lupin III, sharpshooter Jigen, swordsman Goemon and the elusive Fujiko travel the globe chasing impossible heists while Inspector Zenigata stays hot on their trail.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Crime"
+      ],
+      "posterUrl": "https://artworks.thetvdb.com/banners/v4/season/489473/posters/6165eb3bb7b6a.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "the-kindaichi-case-files",
+      "title": "The Kindaichi Case Files",
+      "kind": "anime",
+      "searchTerms": [
+        "The Kindaichi Case Files"
+      ],
+      "meta": "Anime Series",
+      "year": 1997,
+      "episodes": 148,
+      "emoji": "🔎",
+      "tone": "navy",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://watch.plex.tv/show/the-file-of-young-kindaichi/season/3",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "the-kindaichi-case-files-season-1",
+          "title": "TV Series",
+          "episodeCount": 148,
+          "episodeStart": 1,
+          "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2F7aZTC9rQA2zqj1Q12QPLlKjyx6k.jpg",
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://en.wikipedia.org/wiki/The_Kindaichi_Case_Files",
+          "fields": [
+            "year",
+            "episode_count",
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://centipedia.org/articles/toei-animation",
+          "fields": [
+            "episode_count"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://watch.plex.tv/show/the-file-of-young-kindaichi/season/3",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "High-school student Hajime Kindaichi may seem laid-back, but he has the brilliant mind of his famous detective grandfather. He solves baffling murders and locked-room mysteries with his childhood friend Miyuki.",
+      "genres": [
+        "Mystery",
+        "Crime",
+        "Drama"
+      ],
+      "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2F7aZTC9rQA2zqj1Q12QPLlKjyx6k.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "zatch-bell",
+      "title": "Zatch Bell!",
+      "kind": "anime",
+      "searchTerms": [
+        "Zatch Bell!"
+      ],
+      "meta": "Anime Series",
+      "year": 2003,
+      "episodes": 150,
+      "emoji": "📖",
+      "tone": "yellow",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://site.yummyani.me/catalog/item/zlatovlasyy-gash-bell",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "zatch-bell-season-1",
+          "title": "TV Series",
+          "episodeCount": 150,
+          "episodeStart": 1,
+          "posterUrl": "https://static.yani.tv/posters/full/16739.jpg",
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://en.wikipedia.org/wiki/List_of_Zatch_Bell!_episodes",
+          "fields": [
+            "year",
+            "episode_count",
+            "description"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.toei-animation.com/",
+          "fields": [
+            "studio"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://site.yummyani.me/catalog/item/zlatovlasyy-gash-bell",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A mysterious Mamodo named Zatch Bell arrives in the human world and teams up with Kiyo Takamine. Together they enter a fierce battle among Mamodo pairs to decide who will become king of their world.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "posterUrl": "https://static.yani.tv/posters/full/16739.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "eyeshield-21",
+      "title": "Eyeshield 21",
+      "kind": "anime",
+      "searchTerms": [
+        "Eyeshield 21"
+      ],
+      "meta": "Anime Series",
+      "year": 2005,
+      "episodes": 145,
+      "emoji": "🏈",
+      "tone": "green",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.themoviedb.org/tv/31736-eyeshield-21/images/posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "eyeshield-21-season-1",
+          "title": "TV Series",
+          "episodeCount": 145,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/18sRa5Ap3UKxDksbdSnkacL6aCj.jpg",
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://animegraphs.com/most-episodes",
+          "fields": [
+            "year",
+            "episode_count"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.wikidata.org/wiki/Q734663",
+          "fields": [
+            "episode_count"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.themoviedb.org/tv/31736-eyeshield-21/images/posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Timid Sena Kobayakawa is pushed into joining the Deimon Devil Bats, where his incredible running speed makes him the mysterious masked running back Eyeshield 21. The team fights to reach the Christmas Bowl.",
+      "genres": [
+        "Sports",
+        "Comedy",
+        "Drama"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/18sRa5Ap3UKxDksbdSnkacL6aCj.jpg",
+      "releaseStatus": "completed"
     }
   ]
 }
