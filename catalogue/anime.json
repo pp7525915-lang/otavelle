@@ -30402,6 +30402,603 @@
       ],
       "posterUrl": "https://image.tmdb.org/t/p/w500/cQ6YiBTUlsKGm2mWa7mE9eZnlS2.jpg",
       "releaseStatus": "completed"
+    },
+    {
+      "id": "ergo-proxy",
+      "title": "Ergo Proxy",
+      "kind": "anime",
+      "searchTerms": [
+        "Ergo Proxy"
+      ],
+      "meta": "Anime Series",
+      "year": 2006,
+      "episodes": 23,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://live.geyetv.com/series/1097",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "ergo-proxy-season-1",
+          "title": "Season 1",
+          "episodeCount": 23,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/tHcce6PKnhNBneSMbadI4jynHpY.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://live.geyetv.com/series/1097",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "third_party",
+          "url": "https://live.geyetv.com/series/1097",
+          "fields": [
+            "description",
+            "episode_count",
+            "season_episode_counts",
+            "poster"
+          ]
+        }
+      ],
+      "description": "In the sealed city of Romdo, inspector Re-l Meyer investigates attacks on androids and uncovers the mysterious Proxies, drawing her and Vincent Law into a journey across a devastated world.",
+      "genres": [
+        "Adventure",
+        "Mystery",
+        "Psychological",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/tHcce6PKnhNBneSMbadI4jynHpY.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "wolfs-rain",
+      "title": "Wolf's Rain",
+      "kind": "anime",
+      "searchTerms": [
+        "Wolf's Rain"
+      ],
+      "meta": "Anime Series",
+      "year": 2003,
+      "episodes": 26,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://fanart.tv/series/79060/wolfs-rain/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "wolfs-rain-season-1",
+          "title": "Season 1",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "posterUrl": "https://images.fanart.tv/bigpreview/wolfs-rain-649967b2233cb.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://fanart.tv/series/79060/wolfs-rain/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "third_party",
+          "url": "https://fanart.tv/series/79060/wolfs-rain/",
+          "fields": [
+            "description",
+            "episode_count",
+            "season_episode_counts",
+            "poster"
+          ]
+        }
+      ],
+      "description": "In a dying world, four wolves disguised as humans follow the scent of the Lunar Flower in search of Paradise, joined by the mysterious flower maiden Cheza.",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://images.fanart.tv/bigpreview/wolfs-rain-649967b2233cb.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "flcl",
+      "title": "FLCL",
+      "kind": "anime",
+      "searchTerms": [
+        "FLCL"
+      ],
+      "meta": "Anime Series",
+      "year": 2000,
+      "episodes": 6,
+      "emoji": "✦",
+      "tone": "violet",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://live.geyetv.com/series/5895",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "flcl-season-1",
+          "title": "Original Series",
+          "episodeCount": 6,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/FkgA8CcmiLJGVCRYRQ2g2UfVtF.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://live.geyetv.com/series/5895",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "third_party",
+          "url": "https://live.geyetv.com/series/5895",
+          "fields": [
+            "description",
+            "episode_count",
+            "season_episode_counts",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Ordinary teenager Naota's life spirals into surreal chaos after the eccentric Haruko crashes into him, awakening strange forces and turning his quiet town upside down.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/FkgA8CcmiLJGVCRYRQ2g2UfVtF.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "elfen-lied",
+      "title": "Elfen Lied",
+      "kind": "anime",
+      "searchTerms": [
+        "Elfen Lied"
+      ],
+      "meta": "Anime Series",
+      "year": 2004,
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://live.geyetv.com/series/42671",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "elfen-lied-season-1",
+          "title": "TV Series",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/mYakikF9MYpiRRQKnXQD6ubRHwr.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://live.geyetv.com/series/42671",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "third_party",
+          "url": "https://live.geyetv.com/series/42671",
+          "fields": [
+            "description",
+            "episode_count",
+            "season_episode_counts",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Lucy, a young Diclonius with invisible telekinetic arms, escapes a research facility and is taken in by two cousins, while the truth of her past threatens their fragile peace.",
+      "genres": [
+        "Action",
+        "Drama",
+        "Horror",
+        "Supernatural"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/mYakikF9MYpiRRQKnXQD6ubRHwr.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "rahxephon",
+      "title": "RahXephon",
+      "kind": "anime",
+      "searchTerms": [
+        "RahXephon"
+      ],
+      "meta": "Anime Series",
+      "year": 2002,
+      "episodes": 26,
+      "emoji": "✦",
+      "tone": "red",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://live.geyetv.com/series/13375",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "rahxephon-season-1",
+          "title": "TV Series",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/sQhAs3I1nqZusc5y7s0KiaFmju3.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://live.geyetv.com/series/13375",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "third_party",
+          "url": "https://live.geyetv.com/series/13375",
+          "fields": [
+            "description",
+            "episode_count",
+            "season_episode_counts",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Ayato Kamina's sheltered life in Tokyo Jupiter ends when an invasion reveals a world beyond his city and a mysterious giant instrument chooses him as its pilot.",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/sQhAs3I1nqZusc5y7s0KiaFmju3.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "black-cat",
+      "title": "Black Cat",
+      "kind": "anime",
+      "searchTerms": [
+        "Black Cat"
+      ],
+      "meta": "Anime Series",
+      "year": 2005,
+      "episodes": 23,
+      "emoji": "✦",
+      "tone": "orange",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://live.geyetv.com/series/34065",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "black-cat-season-1",
+          "title": "TV Series",
+          "episodeCount": 23,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/1GpXrmDmQmRrsXLbMY8y0YaxHLL.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://live.geyetv.com/series/34065",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "third_party",
+          "url": "https://live.geyetv.com/series/34065",
+          "fields": [
+            "description",
+            "episode_count",
+            "season_episode_counts",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Former assassin Train Heartnet leaves the secretive Chronos organization and becomes a sweeper alongside Sven and Eve, facing enemies from his past.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/1GpXrmDmQmRrsXLbMY8y0YaxHLL.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "btooom",
+      "title": "BTOOOM!",
+      "kind": "anime",
+      "searchTerms": [
+        "BTOOOM!"
+      ],
+      "meta": "Anime Series",
+      "year": 2012,
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "teal",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.showgate.jp/eng/pdf/81_btooom.pdf",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "btooom-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/306966580/s718/sezon-1.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.showgate.jp/eng/pdf/81_btooom.pdf",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "third_party",
+          "url": "https://www.showgate.jp/eng/pdf/81_btooom.pdf",
+          "fields": [
+            "description",
+            "episode_count",
+            "season_episode_counts",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Top online player Ryota Sakamoto wakes on a remote island and discovers he must survive a deadly real-life version of his favourite combat game.",
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Suspense"
+      ],
+      "posterUrl": "https://images.justwatch.com/poster/306966580/s718/sezon-1.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "gungrave",
+      "title": "Gungrave",
+      "kind": "anime",
+      "searchTerms": [
+        "Gungrave"
+      ],
+      "meta": "Anime Series",
+      "year": 2003,
+      "episodes": 26,
+      "emoji": "✦",
+      "tone": "green",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://live.geyetv.com/series/5894",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "gungrave-season-1",
+          "title": "TV Series",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/vNyTJQQ5xccH79PwqKYHs4xWVNR.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://live.geyetv.com/series/5894",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "third_party",
+          "url": "https://live.geyetv.com/series/5894",
+          "fields": [
+            "description",
+            "episode_count",
+            "season_episode_counts",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Once inseparable friends in a powerful mafia syndicate, Brandon Heat and Harry MacDowel follow diverging paths that lead to betrayal, death and a quest for revenge.",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/vNyTJQQ5xccH79PwqKYHs4xWVNR.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "witch-hunter-robin",
+      "title": "Witch Hunter Robin",
+      "kind": "anime",
+      "searchTerms": [
+        "Witch Hunter Robin"
+      ],
+      "meta": "Anime Series",
+      "year": 2002,
+      "episodes": 26,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=2",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "witch-hunter-robin-season-1",
+          "title": "Season 1",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/uqsoTTEzLVKUacVR9cqtjqEYEAb.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=2",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "third_party",
+          "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=2",
+          "fields": [
+            "description",
+            "episode_count",
+            "season_episode_counts",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Young craft user Robin Sena joins STN-J, a secret team tasked with tracking witches, and gradually uncovers unsettling truths about the organization and her own powers.",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mystery",
+        "Supernatural"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/uqsoTTEzLVKUacVR9cqtjqEYEAb.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "rod-the-tv",
+      "title": "R.O.D -THE TV-",
+      "kind": "anime",
+      "searchTerms": [
+        "R.O.D -THE TV-"
+      ],
+      "meta": "Anime Series",
+      "year": 2003,
+      "episodes": 26,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://live.geyetv.com/series/27647",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "rod-the-tv-season-1",
+          "title": "Season 1",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/d0oPRXZznnP3B9sovtlbaxU6veK.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://live.geyetv.com/series/27647",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "third_party",
+          "url": "https://live.geyetv.com/series/27647",
+          "fields": [
+            "description",
+            "episode_count",
+            "season_episode_counts",
+            "poster"
+          ]
+        }
+      ],
+      "description": "When novelist Nenene Sumiregawa is assigned three unusual bodyguards with paper-manipulating powers, their search for her missing friend Yomiko draws them into a global conspiracy.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/d0oPRXZznnP3B9sovtlbaxU6veK.jpg",
+      "releaseStatus": "completed"
     }
   ]
 }
