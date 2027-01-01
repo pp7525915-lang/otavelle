@@ -29262,10 +29262,10 @@
       "tone": "red",
       "essential": false,
       "artwork": {
-        "status": "third_party_catalogue_image",
+        "status": "official_promotional_artwork",
         "creator": null,
-        "license": "Third-party artwork; usage rights not verified",
-        "sourceUrl": "https://www.impawards.com/tv/kengan_ashura.html",
+        "license": "Official Netflix promotional artwork; usage terms remain with the rights holder",
+        "sourceUrl": "https://about.netflix.com/news/kengan-ashura-season-2-part-2-asset-debut",
         "permissionEvidence": null
       },
       "verificationStatus": "verified",
@@ -29275,12 +29275,12 @@
           "title": "Season 1",
           "episodeCount": 24,
           "episodeStart": 1,
-          "posterUrl": "https://www.impawards.com/tv/posters/kengan_ashura_ver2_xlg.jpg",
+          "posterUrl": "https://images.ctfassets.net/4cd45et68cgf/4JMzAJu8zyTIjDf2CCFpPZ/be4fdaaa85bd2e926958386f5637b377/en_gb_kas2_main_main_s2_part_2_vertical_27x40_rgb_pre_1.jpg",
           "artwork": {
-            "status": "third_party_catalogue_image",
+            "status": "official_promotional_artwork",
             "creator": null,
-            "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://www.impawards.com/tv/kengan_ashura.html",
+            "license": "Official Netflix promotional artwork; usage terms remain with the rights holder",
+            "sourceUrl": "https://about.netflix.com/news/kengan-ashura-season-2-part-2-asset-debut",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -29290,12 +29290,12 @@
           "title": "Season 2 — Part 1",
           "episodeCount": 12,
           "episodeStart": 25,
-          "posterUrl": "https://www.impawards.com/tv/posters/kengan_ashura_ver2_xlg.jpg",
+          "posterUrl": "https://images.ctfassets.net/4cd45et68cgf/4JMzAJu8zyTIjDf2CCFpPZ/be4fdaaa85bd2e926958386f5637b377/en_gb_kas2_main_main_s2_part_2_vertical_27x40_rgb_pre_1.jpg",
           "artwork": {
-            "status": "third_party_catalogue_image",
+            "status": "official_promotional_artwork",
             "creator": null,
-            "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://www.impawards.com/tv/kengan_ashura.html",
+            "license": "Official Netflix promotional artwork; usage terms remain with the rights holder",
+            "sourceUrl": "https://about.netflix.com/news/kengan-ashura-season-2-part-2-asset-debut",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -29305,12 +29305,12 @@
           "title": "Season 2 — Part 2",
           "episodeCount": 16,
           "episodeStart": 37,
-          "posterUrl": "https://www.impawards.com/tv/posters/kengan_ashura_ver2_xlg.jpg",
+          "posterUrl": "https://images.ctfassets.net/4cd45et68cgf/4JMzAJu8zyTIjDf2CCFpPZ/be4fdaaa85bd2e926958386f5637b377/en_gb_kas2_main_main_s2_part_2_vertical_27x40_rgb_pre_1.jpg",
           "artwork": {
-            "status": "third_party_catalogue_image",
+            "status": "official_promotional_artwork",
             "creator": null,
-            "license": "Third-party artwork; usage rights not verified",
-            "sourceUrl": "https://www.impawards.com/tv/kengan_ashura.html",
+            "license": "Official Netflix promotional artwork; usage terms remain with the rights holder",
+            "sourceUrl": "https://about.netflix.com/news/kengan-ashura-season-2-part-2-asset-debut",
             "permissionEvidence": null
           },
           "releaseStatus": "completed"
@@ -29341,7 +29341,7 @@
         "Martial Arts",
         "Sports"
       ],
-      "posterUrl": "https://www.impawards.com/tv/posters/kengan_ashura_ver2_xlg.jpg",
+      "posterUrl": "https://images.ctfassets.net/4cd45et68cgf/4JMzAJu8zyTIjDf2CCFpPZ/be4fdaaa85bd2e926958386f5637b377/en_gb_kas2_main_main_s2_part_2_vertical_27x40_rgb_pre_1.jpg",
       "releaseStatus": "completed"
     },
     {
