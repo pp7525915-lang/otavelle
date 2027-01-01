@@ -29639,6 +29639,769 @@
       ],
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BODVjODVhNjgtZWZkNy00ODViLTgwMGYtZmU0ZTNkZTI3N2M5XkEyXkFqcGc%40._V1_.jpg",
       "releaseStatus": "completed"
+    },
+    {
+      "id": "clannad",
+      "title": "Clannad",
+      "kind": "anime",
+      "searchTerms": [
+        "Clannad"
+      ],
+      "meta": "Anime Series",
+      "year": 2007,
+      "episodes": 44,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://live.geyetv.com/series/24835",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "clannad-season-1",
+          "title": "Season 1",
+          "episodeCount": 22,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/2Js34XrgobWACykMn3kAmHSYmOf.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://live.geyetv.com/series/24835",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "clannad-season-2",
+          "title": "Season 2",
+          "episodeCount": 22,
+          "episodeStart": 23,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/2Js34XrgobWACykMn3kAmHSYmOf.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://live.geyetv.com/series/24835",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.tbs.co.jp/clannad/",
+          "fields": [
+            "description",
+            "series_information",
+            "episode_count",
+            "season_episode_counts"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://live.geyetv.com/series/24835",
+          "fields": [
+            "episode_count",
+            "season_episode_counts",
+            "poster"
+          ]
+        }
+      ],
+      "description": "High school student Tomoya Okazaki meets Nagisa Furukawa, and their friendship gradually changes the direction of both their lives.",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Slice of Life"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/2Js34XrgobWACykMn3kAmHSYmOf.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "anohana",
+      "title": "Anohana: The Flower We Saw That Day",
+      "kind": "anime",
+      "searchTerms": [
+        "Anohana: The Flower We Saw That Day"
+      ],
+      "meta": "Anime Series",
+      "year": 2011,
+      "episodes": 11,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://live.geyetv.com/series/39434",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "anohana-season-1",
+          "title": "Season 1",
+          "episodeCount": 11,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/2tgOAvOttp7rak3r2U5vIAaeyDt.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://live.geyetv.com/series/39434",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.anohana.jp/",
+          "fields": [
+            "description",
+            "series_information",
+            "episode_count",
+            "season_episode_counts"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://live.geyetv.com/series/39434",
+          "fields": [
+            "episode_count",
+            "season_episode_counts",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Years after childhood friends drift apart following a tragedy, the sudden return of a lost friend brings their shared memories and unresolved feelings to the surface.",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Supernatural"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/2tgOAvOttp7rak3r2U5vIAaeyDt.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "charlotte",
+      "title": "Charlotte",
+      "kind": "anime",
+      "searchTerms": [
+        "Charlotte"
+      ],
+      "meta": "Anime Series",
+      "year": 2015,
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "violet",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://live.geyetv.com/series/63145",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "charlotte-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/udiCs1RBGfda1z52cBxu8j9JNmP.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://live.geyetv.com/series/63145",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://charlotte-anime.jp/",
+          "fields": [
+            "description",
+            "series_information",
+            "episode_count",
+            "season_episode_counts"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://live.geyetv.com/series/63145",
+          "fields": [
+            "episode_count",
+            "season_episode_counts",
+            "poster"
+          ]
+        }
+      ],
+      "description": "A teenager who secretly uses his temporary body-swapping ability is drawn into a student group that protects young people with unusual powers.",
+      "genres": [
+        "Drama",
+        "Science Fiction",
+        "Supernatural"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/udiCs1RBGfda1z52cBxu8j9JNmP.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "eureka-seven",
+      "title": "Eureka Seven",
+      "kind": "anime",
+      "searchTerms": [
+        "Eureka Seven"
+      ],
+      "meta": "Anime Series",
+      "year": 2005,
+      "episodes": 50,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://live.geyetv.com/series/889",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "eureka-seven-season-1",
+          "title": "Season 1",
+          "episodeCount": 50,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/5Hq9bEoRasVUmIOmtY8HJHqB6FH.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://live.geyetv.com/series/889",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://eureka-seven.jp/",
+          "fields": [
+            "description",
+            "series_information",
+            "episode_count",
+            "season_episode_counts"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://live.geyetv.com/series/889",
+          "fields": [
+            "episode_count",
+            "season_episode_counts",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Restless teenager Renton Thurston joins the renegade Gekkostate crew and discovers a larger world alongside the mysterious pilot Eureka.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Mecha",
+        "Romance",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/5Hq9bEoRasVUmIOmtY8HJHqB6FH.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "beastars",
+      "title": "BEASTARS",
+      "kind": "anime",
+      "searchTerms": [
+        "BEASTARS"
+      ],
+      "meta": "Anime Series",
+      "year": 2019,
+      "episodes": 48,
+      "emoji": "✦",
+      "tone": "orange",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://live.geyetv.com/series/90937",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "beastars-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/Ac60Pi9UsVirPE8vt2lrVckR2tr.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://live.geyetv.com/series/90937",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "beastars-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 13,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/Ac60Pi9UsVirPE8vt2lrVckR2tr.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://live.geyetv.com/series/90937",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "beastars-season-3",
+          "title": "Season 3",
+          "episodeCount": 24,
+          "episodeStart": 25,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/Ac60Pi9UsVirPE8vt2lrVckR2tr.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://live.geyetv.com/series/90937",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://bst-animation.com/",
+          "fields": [
+            "description",
+            "series_information",
+            "episode_count",
+            "season_episode_counts"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://live.geyetv.com/series/90937",
+          "fields": [
+            "episode_count",
+            "season_episode_counts",
+            "poster"
+          ]
+        }
+      ],
+      "description": "In a society where carnivores and herbivores live side by side, gray wolf Legoshi struggles with his instincts while a murder shakes his school.",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Romance"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/Ac60Pi9UsVirPE8vt2lrVckR2tr.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "bna-brand-new-animal",
+      "title": "BNA: Brand New Animal",
+      "kind": "anime",
+      "searchTerms": [
+        "BNA: Brand New Animal"
+      ],
+      "meta": "Anime Series",
+      "year": 2020,
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://live.geyetv.com/series/92592",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "bna-brand-new-animal-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/fwFYXaQz0mrY8v1HDky2wJsYa7t.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://live.geyetv.com/series/92592",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://bna-anime.com/",
+          "fields": [
+            "description",
+            "series_information",
+            "episode_count",
+            "season_episode_counts"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://live.geyetv.com/series/92592",
+          "fields": [
+            "episode_count",
+            "season_episode_counts",
+            "poster"
+          ]
+        }
+      ],
+      "description": "After suddenly transforming into a beastman, Michiru seeks refuge in Anima-City and teams up with wolf beastman Shirou to uncover the truth.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/fwFYXaQz0mrY8v1HDky2wJsYa7t.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "k-project",
+      "title": "K",
+      "kind": "anime",
+      "searchTerms": [
+        "K"
+      ],
+      "meta": "Anime Series",
+      "year": 2012,
+      "episodes": 26,
+      "emoji": "✦",
+      "tone": "violet",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://live.geyetv.com/series/45799",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "k-project-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/52eQfCm8yGEQHNZefyHr6uIysqt.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://live.geyetv.com/series/45799",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "k-project-season-2",
+          "title": "Season 2",
+          "episodeCount": 13,
+          "episodeStart": 14,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/52eQfCm8yGEQHNZefyHr6uIysqt.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://live.geyetv.com/series/45799",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://goraproject.com/en/works/k-the-anime-series/",
+          "fields": [
+            "description",
+            "series_information",
+            "episode_count",
+            "season_episode_counts"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://live.geyetv.com/series/45799",
+          "fields": [
+            "episode_count",
+            "season_episode_counts",
+            "poster"
+          ]
+        }
+      ],
+      "description": "A teenager with missing memories becomes the target of powerful clans and their Kings while trying to prove his innocence.",
+      "genres": [
+        "Action",
+        "Mystery",
+        "Supernatural"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/52eQfCm8yGEQHNZefyHr6uIysqt.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "yuri-on-ice",
+      "title": "Yuri!!! on ICE",
+      "kind": "anime",
+      "searchTerms": [
+        "Yuri!!! on ICE"
+      ],
+      "meta": "Anime Series",
+      "year": 2016,
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://live.geyetv.com/series/68129",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "yuri-on-ice-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/oxenakJNCj06JrWHENjvwaWGcSz.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://live.geyetv.com/series/68129",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://yurionice.com/",
+          "fields": [
+            "description",
+            "series_information",
+            "episode_count",
+            "season_episode_counts"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://live.geyetv.com/series/68129",
+          "fields": [
+            "episode_count",
+            "season_episode_counts",
+            "poster"
+          ]
+        }
+      ],
+      "description": "After a difficult season, figure skater Yuri Katsuki gets a new chance when champion Victor Nikiforov offers to coach him.",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Sports"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/oxenakJNCj06JrWHENjvwaWGcSz.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "darker-than-black",
+      "title": "Darker than Black",
+      "kind": "anime",
+      "searchTerms": [
+        "Darker than Black"
+      ],
+      "meta": "Anime Series",
+      "year": 2007,
+      "episodes": 37,
+      "emoji": "✦",
+      "tone": "dark",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://live.geyetv.com/series/31718",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "darker-than-black-season-1",
+          "title": "Season 1",
+          "episodeCount": 25,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/mPvVMKMsQGCV6dlLAtCKT9CsSWN.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://live.geyetv.com/series/31718",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "darker-than-black-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 26,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/mPvVMKMsQGCV6dlLAtCKT9CsSWN.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://live.geyetv.com/series/31718",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.d-black.net/",
+          "fields": [
+            "description",
+            "series_information",
+            "episode_count",
+            "season_episode_counts"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://live.geyetv.com/series/31718",
+          "fields": [
+            "episode_count",
+            "season_episode_counts",
+            "poster"
+          ]
+        }
+      ],
+      "description": "When supernatural powers emerge after mysterious anomalies alter the world, contractor Hei carries out covert missions while searching for answers.",
+      "genres": [
+        "Action",
+        "Mystery",
+        "Science Fiction",
+        "Supernatural"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/mPvVMKMsQGCV6dlLAtCKT9CsSWN.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "paranoia-agent",
+      "title": "Paranoia Agent",
+      "kind": "anime",
+      "searchTerms": [
+        "Paranoia Agent"
+      ],
+      "meta": "Anime Series",
+      "year": 2004,
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "red",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://live.geyetv.com/series/9343",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "paranoia-agent-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/cQ6YiBTUlsKGm2mWa7mE9eZnlS2.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://live.geyetv.com/series/9343",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.madhouse.co.jp/works/2004-2003/works_tv_mousou.html",
+          "fields": [
+            "description",
+            "series_information",
+            "episode_count",
+            "season_episode_counts"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://live.geyetv.com/series/9343",
+          "fields": [
+            "episode_count",
+            "season_episode_counts",
+            "poster"
+          ]
+        }
+      ],
+      "description": "A series of mysterious street attacks draws two detectives into an unsettling investigation that exposes the fears and secrets of its victims.",
+      "genres": [
+        "Mystery",
+        "Psychological",
+        "Supernatural",
+        "Thriller"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/cQ6YiBTUlsKGm2mWa7mE9eZnlS2.jpg",
+      "releaseStatus": "completed"
     }
   ]
 }
