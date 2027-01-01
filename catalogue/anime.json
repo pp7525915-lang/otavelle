@@ -28809,6 +28809,836 @@
       ],
       "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/276_main.jpg",
       "releaseStatus": "completed"
+    },
+    {
+      "id": "kakegurui",
+      "title": "Kakegurui",
+      "kind": "anime",
+      "searchTerms": [
+        "Kakegurui"
+      ],
+      "meta": "Anime Series",
+      "year": 2017,
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "red",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.justwatch.com/tr/tv-sovu/kakegurui/sezon-1",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "kakegurui-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/305254030/s718/sezon-1.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.justwatch.com/tr/tv-sovu/kakegurui/sezon-1",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "kakegurui-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 13,
+          "posterUrl": "https://images.justwatch.com/poster/305254030/s718/sezon-1.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.justwatch.com/tr/tv-sovu/kakegurui/sezon-1",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://kakegurui-anime.com/",
+          "fields": [
+            "description",
+            "series_information",
+            "episode_count",
+            "season_episode_counts"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.justwatch.com/tr/tv-sovu/kakegurui/sezon-1",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "At Hyakkaou Private Academy, students are ranked by gambling skill until transfer student Yumeko Jabami arrives and turns the school's high-stakes games upside down.",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological",
+        "Thriller"
+      ],
+      "posterUrl": "https://images.justwatch.com/poster/305254030/s718/sezon-1.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "goblin-slayer",
+      "title": "Goblin Slayer",
+      "kind": "anime",
+      "searchTerms": [
+        "Goblin Slayer"
+      ],
+      "meta": "Anime Series",
+      "year": 2018,
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.rottentomatoes.com/tv/goblin_slayer/s01",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "goblin-slayer-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p16216620_b_v8_aa.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.rottentomatoes.com/tv/goblin_slayer/s01",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "goblin-slayer-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 13,
+          "posterUrl": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p16216620_b_v8_aa.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.rottentomatoes.com/tv/goblin_slayer/s01",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://goblinslayer.jp/",
+          "fields": [
+            "description",
+            "series_information",
+            "episode_count",
+            "season_episode_counts"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.rottentomatoes.com/tv/goblin_slayer/s01",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A young priestess joins an adventuring party and is rescued by the silver-ranked Goblin Slayer, a warrior devoted to hunting goblins with relentless precision.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Dark Fantasy"
+      ],
+      "posterUrl": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p16216620_b_v8_aa.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "log-horizon",
+      "title": "Log Horizon",
+      "kind": "anime",
+      "searchTerms": [
+        "Log Horizon"
+      ],
+      "meta": "Anime Series",
+      "year": 2013,
+      "episodes": 62,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.themoviedb.org/tv/60846-rogu-horaizun/images/posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "log-horizon-season-1",
+          "title": "Season 1",
+          "episodeCount": 25,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/3x09erY31CBWl9S0Ia52owNlMFO.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.themoviedb.org/tv/60846-rogu-horaizun/images/posters",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "log-horizon-season-2",
+          "title": "Season 2",
+          "episodeCount": 25,
+          "episodeStart": 26,
+          "posterUrl": "https://image.tmdb.org/t/p/original/3x09erY31CBWl9S0Ia52owNlMFO.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.themoviedb.org/tv/60846-rogu-horaizun/images/posters",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "log-horizon-season-3",
+          "title": "Season 3",
+          "episodeCount": 12,
+          "episodeStart": 51,
+          "posterUrl": "https://image.tmdb.org/t/p/original/3x09erY31CBWl9S0Ia52owNlMFO.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.themoviedb.org/tv/60846-rogu-horaizun/images/posters",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.satelight.co.jp/en/works/log-horizon/",
+          "fields": [
+            "description",
+            "series_information",
+            "episode_count",
+            "season_episode_counts"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.themoviedb.org/tv/60846-rogu-horaizun/images/posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "When thousands of players become trapped inside the online game Elder Tale, strategist Shiroe and his companions work to build a functioning society in the game world.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/3x09erY31CBWl9S0Ia52owNlMFO.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "arifureta",
+      "title": "Arifureta: From Commonplace to World's Strongest",
+      "kind": "anime",
+      "searchTerms": [
+        "Arifureta: From Commonplace to World's Strongest"
+      ],
+      "meta": "Anime Series",
+      "year": 2019,
+      "episodes": 41,
+      "emoji": "✦",
+      "tone": "purple",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.sensacine.com.mx/series/serie-29302/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "arifureta-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://mx.web.img3.acsta.net/pictures/21/12/02/15/45/5076690.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.sensacine.com.mx/series/serie-29302/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "arifureta-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 14,
+          "posterUrl": "https://mx.web.img3.acsta.net/pictures/21/12/02/15/45/5076690.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.sensacine.com.mx/series/serie-29302/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "arifureta-season-3",
+          "title": "Season 3",
+          "episodeCount": 16,
+          "episodeStart": 26,
+          "posterUrl": "https://mx.web.img3.acsta.net/pictures/21/12/02/15/45/5076690.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.sensacine.com.mx/series/serie-29302/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://arifureta.com/",
+          "fields": [
+            "description",
+            "series_information",
+            "episode_count",
+            "season_episode_counts"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.sensacine.com.mx/series/serie-29302/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "After his class is summoned to another world, ordinary student Hajime Nagumo is betrayed and left in a deadly dungeon, where he fights to survive and become stronger.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Isekai"
+      ],
+      "posterUrl": "https://mx.web.img3.acsta.net/pictures/21/12/02/15/45/5076690.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "misfit-demon-king-academy",
+      "title": "The Misfit of Demon King Academy",
+      "kind": "anime",
+      "searchTerms": [
+        "The Misfit of Demon King Academy"
+      ],
+      "meta": "Anime Series",
+      "year": 2020,
+      "episodes": 37,
+      "emoji": "✦",
+      "tone": "violet",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.imdb.com/title/tt12432936/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "misfit-demon-king-academy-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://m.media-amazon.com/images/M/MV5BYmIzZTEyNWEtOGJmNS00MjJlLWI4MTctM2JjMTllNDZmYmM4XkEyXkFqcGc%40._V1_.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.imdb.com/title/tt12432936/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "misfit-demon-king-academy-season-2",
+          "title": "Season 2",
+          "episodeCount": 24,
+          "episodeStart": 14,
+          "posterUrl": "https://m.media-amazon.com/images/M/MV5BYmIzZTEyNWEtOGJmNS00MjJlLWI4MTctM2JjMTllNDZmYmM4XkEyXkFqcGc%40._V1_.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.imdb.com/title/tt12432936/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://demonkingacademy-anime.com/",
+          "fields": [
+            "description",
+            "series_information",
+            "episode_count",
+            "season_episode_counts"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.imdb.com/title/tt12432936/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "After reincarnating two thousand years later, the once-feared Demon King Anos Voldigoad enrols in an academy that fails to recognise his overwhelming power.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BYmIzZTEyNWEtOGJmNS00MjJlLWI4MTctM2JjMTllNDZmYmM4XkEyXkFqcGc%40._V1_.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "kengan-ashura",
+      "title": "Kengan Ashura",
+      "kind": "anime",
+      "searchTerms": [
+        "Kengan Ashura"
+      ],
+      "meta": "Anime Series",
+      "year": 2019,
+      "episodes": 52,
+      "emoji": "✦",
+      "tone": "red",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.impawards.com/tv/kengan_ashura.html",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "kengan-ashura-season-1",
+          "title": "Season 1",
+          "episodeCount": 24,
+          "episodeStart": 1,
+          "posterUrl": "https://www.impawards.com/tv/posters/kengan_ashura_ver2_xlg.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.impawards.com/tv/kengan_ashura.html",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "kengan-ashura-season-2",
+          "title": "Season 2 — Part 1",
+          "episodeCount": 12,
+          "episodeStart": 25,
+          "posterUrl": "https://www.impawards.com/tv/posters/kengan_ashura_ver2_xlg.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.impawards.com/tv/kengan_ashura.html",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "kengan-ashura-season-3",
+          "title": "Season 2 — Part 2",
+          "episodeCount": 16,
+          "episodeStart": 37,
+          "posterUrl": "https://www.impawards.com/tv/posters/kengan_ashura_ver2_xlg.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.impawards.com/tv/kengan_ashura.html",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://kengan.net/",
+          "fields": [
+            "description",
+            "series_information",
+            "episode_count",
+            "season_episode_counts"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.impawards.com/tv/kengan_ashura.html",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "In a hidden world where corporations settle disputes through gladiatorial matches, fighter Ohma Tokita enters brutal battles for victory and the chance to reach the top.",
+      "genres": [
+        "Action",
+        "Martial Arts",
+        "Sports"
+      ],
+      "posterUrl": "https://www.impawards.com/tv/posters/kengan_ashura_ver2_xlg.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "baki-2018",
+      "title": "BAKI",
+      "kind": "anime",
+      "searchTerms": [
+        "BAKI"
+      ],
+      "meta": "Anime Series",
+      "year": 2018,
+      "episodes": 39,
+      "emoji": "✦",
+      "tone": "orange",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.crank-in.net/news/74540/1",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "baki-2018-season-1",
+          "title": "Season 1",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "posterUrl": "https://www.crank-in.net/img/db/1384495_1200.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.crank-in.net/news/74540/1",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "baki-2018-season-2",
+          "title": "Season 2",
+          "episodeCount": 13,
+          "episodeStart": 27,
+          "posterUrl": "https://www.crank-in.net/img/db/1384495_1200.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.crank-in.net/news/74540/1",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://tmsanime.com/baki-series",
+          "fields": [
+            "description",
+            "series_information",
+            "episode_count",
+            "season_episode_counts"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.crank-in.net/news/74540/1",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Martial artist Baki Hanma trains to surpass his father, the world's strongest fighter, while facing a succession of dangerous opponents.",
+      "genres": [
+        "Action",
+        "Martial Arts",
+        "Sports"
+      ],
+      "posterUrl": "https://www.crank-in.net/img/db/1384495_1200.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "asterisk-war",
+      "title": "The Asterisk War",
+      "kind": "anime",
+      "searchTerms": [
+        "The Asterisk War"
+      ],
+      "meta": "Anime Series",
+      "year": 2015,
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.imdb.com/title/tt5095466/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "asterisk-war-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://m.media-amazon.com/images/M/MV5BOTY1M2ZlYzctN2ZmOS00ZGM3LTk5ZmUtMWEzMjI4NDAyNDBmXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.imdb.com/title/tt5095466/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "asterisk-war-season-2",
+          "title": "Season 2",
+          "episodeCount": 12,
+          "episodeStart": 13,
+          "posterUrl": "https://m.media-amazon.com/images/M/MV5BOTY1M2ZlYzctN2ZmOS00ZGM3LTk5ZmUtMWEzMjI4NDAyNDBmXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.imdb.com/title/tt5095466/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://asterisk-war.com/",
+          "fields": [
+            "description",
+            "series_information",
+            "episode_count",
+            "season_episode_counts"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.imdb.com/title/tt5095466/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "In a city of battle academies, student Ayato Amagiri enters the Star Warrior Festivals while pursuing a personal goal and uncovering the forces behind the academy's conflicts.",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Romance",
+        "Science Fiction"
+      ],
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BOTY1M2ZlYzctN2ZmOS00ZGM3LTk5ZmUtMWEzMjI4NDAyNDBmXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "chivalry-of-a-failed-knight",
+      "title": "Chivalry of a Failed Knight",
+      "kind": "anime",
+      "searchTerms": [
+        "Chivalry of a Failed Knight"
+      ],
+      "meta": "Anime Series",
+      "year": 2015,
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.themoviedb.org/tv/67154-rakudai-kishi-no-cavalry/images/posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "chivalry-of-a-failed-knight-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/nEeLLbhlKRLC98dK6HUow7p4dNL.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.themoviedb.org/tv/67154-rakudai-kishi-no-cavalry/images/posters",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.showgate.jp/eng/pdf/138_chivalry.pdf",
+          "fields": [
+            "description",
+            "series_information",
+            "episode_count",
+            "season_episode_counts"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.themoviedb.org/tv/67154-rakudai-kishi-no-cavalry/images/posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "At a school for magical knights, low-ranked Ikki Kurogane challenges expectations and proves his worth through skill, determination and hard-fought duels.",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Romance"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/nEeLLbhlKRLC98dK6HUow7p4dNL.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "the-god-of-high-school",
+      "title": "The God of High School",
+      "kind": "anime",
+      "searchTerms": [
+        "The God of High School"
+      ],
+      "meta": "Anime Series",
+      "year": 2020,
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.imdb.com/title/tt12227418/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "the-god-of-high-school-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://m.media-amazon.com/images/M/MV5BODVjODVhNjgtZWZkNy00ODViLTgwMGYtZmU0ZTNkZTI3N2M5XkEyXkFqcGc%40._V1_.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.imdb.com/title/tt12227418/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://sola-ent.com/works/the-god-of-high-school/",
+          "fields": [
+            "description",
+            "series_information",
+            "episode_count",
+            "season_episode_counts"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.imdb.com/title/tt12227418/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Martial artist Jin Mori is invited to a tournament where high school fighters compete using extraordinary abilities, each pursuing a wish of their own.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Martial Arts"
+      ],
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BODVjODVhNjgtZWZkNy00ODViLTgwMGYtZmU0ZTNkZTI3N2M5XkEyXkFqcGc%40._V1_.jpg",
+      "releaseStatus": "completed"
     }
   ]
 }
