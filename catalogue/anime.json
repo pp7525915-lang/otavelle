@@ -31777,6 +31777,802 @@
       ],
       "posterUrl": "https://cdn.myanimelist.net/images/anime/1787/142800l.jpg",
       "releaseStatus": "completed"
+    },
+    {
+      "id": "inuyasha-2000",
+      "title": "Inuyasha",
+      "kind": "anime",
+      "searchTerms": [
+        "Inuyasha",
+        "InuYasha",
+        "犬夜叉"
+      ],
+      "meta": "Anime Series",
+      "year": 2000,
+      "episodes": 167,
+      "emoji": "⛩️",
+      "tone": "red",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.crunchyroll.com/series/G6DKW52DR/inuyasha",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "inuyasha-2000-tv",
+          "title": "Original TV Series",
+          "episodeCount": 167,
+          "episodeStart": 1,
+          "posterUrl": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit%3Dcontain%2Cformat%3Dauto%2Cquality%3D85%2Cwidth%3D480%2Cheight%3D720/catalog/crunchyroll/b10e6b431af06943d946c3dc943ceb53.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.crunchyroll.com/series/G6DKW52DR/inuyasha",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official_catalogue",
+          "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=29",
+          "fields": [
+            "year",
+            "episode_count",
+            "description"
+          ]
+        },
+        {
+          "type": "official_catalogue",
+          "url": "https://ytvcontents.com/en/program/inuyasha",
+          "fields": [
+            "episode_count",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.crunchyroll.com/series/G6DKW52DR/inuyasha",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A modern schoolgirl is pulled into Japan's feudal era, where she joins the half-demon Inuyasha on a quest to recover the shattered Shikon Jewel and confront the enemies drawn to its power.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Romance"
+      ],
+      "posterUrl": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit%3Dcontain%2Cformat%3Dauto%2Cquality%3D85%2Cwidth%3D480%2Cheight%3D720/catalog/crunchyroll/b10e6b431af06943d946c3dc943ceb53.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "cardcaptor-sakura",
+      "title": "Cardcaptor Sakura",
+      "kind": "anime",
+      "searchTerms": [
+        "Cardcaptor Sakura",
+        "Card Captor Sakura",
+        "Cardcaptors",
+        "カードキャプターさくら"
+      ],
+      "meta": "Anime Series",
+      "year": 1998,
+      "episodes": 70,
+      "emoji": "🌸",
+      "tone": "pink",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.themoviedb.org/tv/35790-cardcaptor-sakura/images/posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "cardcaptor-sakura-season-1",
+          "title": "Clow Card Arc",
+          "episodeCount": 35,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/6lFmxDMJqD8MIdiaqMxWl1ogm7U.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.themoviedb.org/tv/35790-cardcaptor-sakura/images/posters",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "cardcaptor-sakura-season-2",
+          "title": "Sakura Card Arc",
+          "episodeCount": 11,
+          "episodeStart": 36,
+          "posterUrl": "https://image.tmdb.org/t/p/original/6lFmxDMJqD8MIdiaqMxWl1ogm7U.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.themoviedb.org/tv/35790-cardcaptor-sakura/images/posters",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "cardcaptor-sakura-season-3",
+          "title": "Final Arc",
+          "episodeCount": 24,
+          "episodeStart": 47,
+          "posterUrl": "https://image.tmdb.org/t/p/original/6lFmxDMJqD8MIdiaqMxWl1ogm7U.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.themoviedb.org/tv/35790-cardcaptor-sakura/images/posters",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official_publisher",
+          "url": "https://nisamerica.com/pressreleases/CardCaptor_announcement_20140430pb.pdf",
+          "fields": [
+            "episode_count",
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/232/",
+          "fields": [
+            "year",
+            "episode_count",
+            "genres"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.themoviedb.org/tv/35790-cardcaptor-sakura/images/posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Sakura Kinomoto accidentally releases a set of magical Clow Cards and is chosen to retrieve them before their powers bring danger to the world, with help from her friends and the guardian Kero.",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Magical Girl",
+        "Romance"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/6lFmxDMJqD8MIdiaqMxWl1ogm7U.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "sailor-moon-1992",
+      "title": "Sailor Moon",
+      "kind": "anime",
+      "searchTerms": [
+        "Sailor Moon",
+        "Pretty Guardian Sailor Moon",
+        "Bishoujo Senshi Sailor Moon",
+        "美少女戦士セーラームーン"
+      ],
+      "meta": "Anime Series",
+      "year": 1992,
+      "episodes": 200,
+      "emoji": "🌙",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://japanesegallery.com/anime_and_manga/original-sailor-moon-anime-poster-JGKP941F",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "sailor-moon-1992-season-1",
+          "title": "Sailor Moon",
+          "episodeCount": 46,
+          "episodeStart": 1,
+          "posterUrl": "https://japanesegallery.com/pub/media/catalog/product/cache/396e9b786a9f10b2fddd4ef24bac9a10/j/g/jgkp941.jpg",
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "sailor-moon-1992-season-2",
+          "title": "Sailor Moon R",
+          "episodeCount": 43,
+          "episodeStart": 47,
+          "posterUrl": "https://japanesegallery.com/pub/media/catalog/product/cache/396e9b786a9f10b2fddd4ef24bac9a10/j/g/jgkp941.jpg",
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "sailor-moon-1992-season-3",
+          "title": "Sailor Moon S",
+          "episodeCount": 38,
+          "episodeStart": 90,
+          "posterUrl": "https://japanesegallery.com/pub/media/catalog/product/cache/396e9b786a9f10b2fddd4ef24bac9a10/j/g/jgkp941.jpg",
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "sailor-moon-1992-season-4",
+          "title": "Sailor Moon SuperS",
+          "episodeCount": 39,
+          "episodeStart": 128,
+          "posterUrl": "https://japanesegallery.com/pub/media/catalog/product/cache/396e9b786a9f10b2fddd4ef24bac9a10/j/g/jgkp941.jpg",
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "sailor-moon-1992-season-5",
+          "title": "Sailor Stars",
+          "episodeCount": 34,
+          "episodeStart": 167,
+          "posterUrl": "https://japanesegallery.com/pub/media/catalog/product/cache/396e9b786a9f10b2fddd4ef24bac9a10/j/g/jgkp941.jpg",
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "sailor-moon-1992-supers-tv-special",
+          "title": "SuperS TV Special",
+          "episodeCount": 1,
+          "episodeStart": 201,
+          "posterUrl": "https://japanesegallery.com/pub/media/catalog/product/cache/396e9b786a9f10b2fddd4ef24bac9a10/j/g/jgkp941.jpg",
+          "isExtra": true,
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official_catalogue",
+          "url": "https://www.toei-animation.com/catalog/sailor-moon/",
+          "fields": [
+            "year",
+            "episode_count",
+            "season_breakdown",
+            "description"
+          ]
+        },
+        {
+          "type": "official_catalogue",
+          "url": "https://www.toei-animation-usa.com/sailor-moon.html",
+          "fields": [
+            "episode_count",
+            "season_breakdown",
+            "special_episode"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://japanesegallery.com/anime_and_manga/original-sailor-moon-anime-poster-JGKP941F",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Usagi Tsukino discovers that she is Sailor Moon, a guardian chosen to protect Earth. Alongside fellow Sailor Guardians, she faces threats that grow from local dangers into battles for the fate of the universe.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Magical Girl",
+        "Romance"
+      ],
+      "posterUrl": "https://japanesegallery.com/pub/media/catalog/product/cache/396e9b786a9f10b2fddd4ef24bac9a10/j/g/jgkp941.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "hikaru-no-go",
+      "title": "Hikaru no Go",
+      "kind": "anime",
+      "searchTerms": [
+        "Hikaru no Go",
+        "棋魂"
+      ],
+      "meta": "Anime Series",
+      "year": 2001,
+      "episodes": 75,
+      "emoji": "♟️",
+      "tone": "gold",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.themoviedb.org/tv/30982-hikaru-no-go/images/posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "hikaru-no-go-season-1",
+          "title": "TV Series",
+          "episodeCount": 75,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/9RBMWxESF9GPzSMnVuM5inHITPi.jpg",
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official_studio",
+          "url": "https://en.pierrot.jp/archive/2000/tv00_07.html",
+          "fields": [
+            "year",
+            "episode_count",
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/135/",
+          "fields": [
+            "episode_count",
+            "genres"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.themoviedb.org/tv/30982-hikaru-no-go/images/posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "After discovering a haunted Go board, young Hikaru Shindo meets the spirit of master player Sai and is drawn into the competitive world of Go, where a new passion and rivalry reshape his life.",
+      "genres": [
+        "Drama",
+        "Sports",
+        "Coming-of-Age"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/9RBMWxESF9GPzSMnVuM5inHITPi.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "prince-of-tennis",
+      "title": "The Prince of Tennis",
+      "kind": "anime",
+      "searchTerms": [
+        "The Prince of Tennis",
+        "Prince of Tennis",
+        "Tennis no Oujisama",
+        "テニスの王子様"
+      ],
+      "meta": "Anime Series",
+      "year": 2001,
+      "episodes": 178,
+      "emoji": "🎾",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.themoviedb.org/tv/3473-prince-of-tennis/images/posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "prince-of-tennis-tv",
+          "title": "Original TV Series",
+          "episodeCount": 178,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/pYQFmrXms3xxqkF2a1vnnTCNOOj.jpg",
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/22/",
+          "fields": [
+            "year",
+            "episode_count",
+            "genres"
+          ]
+        },
+        {
+          "type": "official_channel",
+          "url": "https://www.youtube.com/@shonentv",
+          "fields": [
+            "official_episode_release"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.themoviedb.org/tv/3473-prince-of-tennis/images/posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Tennis prodigy Ryoma Echizen joins Seishun Academy's formidable tennis team, where fierce rivalries, demanding matches and new teammates push him to develop a style of play that is truly his own.",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sports"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/pYQFmrXms3xxqkF2a1vnnTCNOOj.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "outlaw-star",
+      "title": "Outlaw Star",
+      "kind": "anime",
+      "searchTerms": [
+        "Outlaw Star",
+        "Seihou Bukyou Outlaw Star",
+        "星方武侠アウトロースター"
+      ],
+      "meta": "Anime Series",
+      "year": 1998,
+      "episodes": 26,
+      "emoji": "🚀",
+      "tone": "orange",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=94",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "outlaw-star-season-1",
+          "title": "TV Series",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/2Pyvw86FoPzhPxQyMhEU5ReIocK.jpg",
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official_catalogue",
+          "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=94",
+          "fields": [
+            "year",
+            "episode_count",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.themoviedb.org/tv/2128-outlaw-star/images/posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Outlaw Gene Starwind and his young partner Jim take possession of an advanced spaceship and set out across the galaxy, facing pirates, assassins and strange powers while chasing the legendary Galactic Leyline.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Science Fiction",
+        "Space"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/2Pyvw86FoPzhPxQyMhEU5ReIocK.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "slayers",
+      "title": "Slayers",
+      "kind": "anime",
+      "searchTerms": [
+        "Slayers",
+        "The Slayers",
+        "スレイヤーズ"
+      ],
+      "meta": "Anime Series",
+      "year": 1995,
+      "episodes": 104,
+      "emoji": "🔥",
+      "tone": "violet",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.cinemaclock.com/films/slayers-1995",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "slayers-season-1",
+          "title": "Slayers",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "posterUrl": "https://www.cinemaclock.com/images/posters/1000x1500/37/slayers-tv-i-movie-poster.jpg",
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "slayers-season-2",
+          "title": "Slayers NEXT",
+          "episodeCount": 26,
+          "episodeStart": 27,
+          "posterUrl": "https://www.cinemaclock.com/images/posters/1000x1500/37/slayers-tv-i-movie-poster.jpg",
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "slayers-season-3",
+          "title": "Slayers TRY",
+          "episodeCount": 26,
+          "episodeStart": 53,
+          "posterUrl": "https://www.cinemaclock.com/images/posters/1000x1500/37/slayers-tv-i-movie-poster.jpg",
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "slayers-season-4",
+          "title": "Slayers REVOLUTION",
+          "episodeCount": 13,
+          "episodeStart": 79,
+          "posterUrl": "https://www.cinemaclock.com/images/posters/1000x1500/37/slayers-tv-i-movie-poster.jpg",
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "slayers-season-5",
+          "title": "Slayers Evolution-R",
+          "episodeCount": 13,
+          "episodeStart": 92,
+          "posterUrl": "https://www.cinemaclock.com/images/posters/1000x1500/37/slayers-tv-i-movie-poster.jpg",
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://en.wikipedia.org/wiki/Slayers",
+          "fields": [
+            "year",
+            "episode_count",
+            "season_breakdown"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/534/",
+          "fields": [
+            "year",
+            "episode_count",
+            "genres"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.cinemaclock.com/films/slayers-1995",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Lina Inverse is a powerful young sorceress with a talent for trouble, treasure and spectacular magic. Joined by an unlikely band of companions, she journeys through a fantasy world full of monsters, rival mages and comic chaos.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "posterUrl": "https://www.cinemaclock.com/images/posters/1000x1500/37/slayers-tv-i-movie-poster.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "rave-master",
+      "title": "Rave Master",
+      "kind": "anime",
+      "searchTerms": [
+        "Rave Master",
+        "Groove Adventure Rave",
+        "Rave",
+        "レイヴ"
+      ],
+      "meta": "Anime Series",
+      "year": 2001,
+      "episodes": 51,
+      "emoji": "✨",
+      "tone": "cyan",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.anime.com/shows/rave-master",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "rave-master-season-1",
+          "title": "TV Series",
+          "episodeCount": 51,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/eGKx06UAZz5fG0WbsJAjhGjR8SZ.jpg",
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/246/",
+          "fields": [
+            "year",
+            "episode_count",
+            "genres"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.anime.com/shows/rave-master",
+          "fields": [
+            "description",
+            "poster"
+          ]
+        }
+      ],
+      "description": "Haru Glory inherits the title of Rave Master and sets out with Ellie, Plue and new allies to recover the sacred Rave Stones before the destructive Dark Brings plunge the world into chaos.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/eGKx06UAZz5fG0WbsJAjhGjR8SZ.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "getbackers",
+      "title": "GetBackers",
+      "kind": "anime",
+      "searchTerms": [
+        "GetBackers",
+        "Gettobakkāzu Dakkan'ya",
+        "ゲットバッカーズ"
+      ],
+      "meta": "Anime Series",
+      "year": 2002,
+      "episodes": 49,
+      "emoji": "⚡",
+      "tone": "dark",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.roku.com/whats-on/tv-shows/get-backers?id=0dfa75bd52db51c6aba7f0baf116571a",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "getbackers-season-1",
+          "title": "TV Series",
+          "episodeCount": 49,
+          "episodeStart": 1,
+          "posterUrl": "https://images.sr.roku.com/idType/roku/context/global/id/0dfa75bd52db51c6aba7f0baf116571a/rokuFeed/assets/c7cb26e201c95f5ea95ded51a87732d6.jpg/magic/396x0/filters%3Aquality%2870%29",
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/132/",
+          "fields": [
+            "year",
+            "episode_count",
+            "genres",
+            "description"
+          ]
+        },
+        {
+          "type": "editorial",
+          "url": "https://www.crunchyroll.com/news/latest/2012/2/1/sentai-filmworks-licenses-get-backers-anime",
+          "fields": [
+            "episode_count",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.roku.com/whats-on/tv-shows/get-backers?id=0dfa75bd52db51c6aba7f0baf116571a",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Ban Mido and Ginji Amano run the GetBackers, a recovery service that retrieves anything lost or stolen. Their extraordinary abilities help, but every job pulls the duo deeper into dangerous mysteries and their own pasts.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Mystery",
+        "Supernatural"
+      ],
+      "posterUrl": "https://images.sr.roku.com/idType/roku/context/global/id/0dfa75bd52db51c6aba7f0baf116571a/rokuFeed/assets/c7cb26e201c95f5ea95ded51a87732d6.jpg/magic/396x0/filters%3Aquality%2870%29",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "law-of-ueki",
+      "title": "The Law of Ueki",
+      "kind": "anime",
+      "searchTerms": [
+        "The Law of Ueki",
+        "Ueki no Housoku",
+        "うえきの法則"
+      ],
+      "meta": "Anime Series",
+      "year": 2005,
+      "episodes": 51,
+      "emoji": "🌳",
+      "tone": "green",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.senscritique.com/serie/la_loi_d_ueki/19011431",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "law-of-ueki-season-1",
+          "title": "TV Series",
+          "episodeCount": 51,
+          "episodeStart": 1,
+          "posterUrl": "https://media.senscritique.com/media/000020405288/0/la_loi_d_ueki.jpg",
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/479/",
+          "fields": [
+            "year",
+            "episode_count",
+            "genres",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.senscritique.com/serie/la_loi_d_ueki/19011431",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Kousuke Ueki is chosen to compete in a supernatural tournament where students receive unusual powers and fight for the chance to become the next ruler of the Celestial World. His ability: turning trash into trees.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Supernatural"
+      ],
+      "posterUrl": "https://media.senscritique.com/media/000020405288/0/la_loi_d_ueki.jpg",
+      "releaseStatus": "completed"
     }
   ]
 }
