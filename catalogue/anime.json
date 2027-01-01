@@ -30999,6 +30999,784 @@
       ],
       "posterUrl": "https://image.tmdb.org/t/p/w500/d0oPRXZznnP3B9sovtlbaxU6veK.jpg",
       "releaseStatus": "completed"
+    },
+    {
+      "id": "haibane-renmei",
+      "title": "Haibane Renmei",
+      "kind": "anime",
+      "searchTerms": [
+        "Haibane Renmei"
+      ],
+      "meta": "Anime Series",
+      "year": 2002,
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "sage",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.justwatch.com/de/Serie/Haibane-Renmei",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "haibane-renmei-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://images.justwatch.com/poster/245254535/s718/Haibane-Renmei.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.justwatch.com/de/Serie/Haibane-Renmei",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/387/",
+          "fields": [
+            "year",
+            "episode_count",
+            "genres"
+          ]
+        },
+        {
+          "type": "official_editorial",
+          "url": "https://www.crunchyroll.com/news/features/2018/1/10/haibane-renmei-flies-toward-redemption-on-ash-colored-wings",
+          "fields": [
+            "series_information",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.justwatch.com/de/Serie/Haibane-Renmei",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A girl named Rakka awakens from a cocoon in a quiet walled town, where winged beings called Haibane search for meaning, belonging and the truth about their world.",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Psychological",
+        "Slice of Life"
+      ],
+      "posterUrl": "https://images.justwatch.com/poster/245254535/s718/Haibane-Renmei.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "digimon-adventure-1999",
+      "title": "Digimon Adventure",
+      "kind": "anime",
+      "searchTerms": [
+        "Digimon Adventure"
+      ],
+      "meta": "Anime Series",
+      "year": 1999,
+      "episodes": 54,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": "Toei Animation",
+        "license": null,
+        "sourceUrl": "https://www.toei-anim.co.jp/digimon_selection/vote/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "digimon-adventure-1999-season-1",
+          "title": "Season 1",
+          "episodeCount": 54,
+          "episodeStart": 1,
+          "posterUrl": "https://www.toei-anim.co.jp/digimon_selection/vote/assets/img/img_dejimon-adventure.webp",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": "Toei Animation",
+            "license": null,
+            "sourceUrl": "https://www.toei-anim.co.jp/digimon_selection/vote/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://lineup.toei-anim.co.jp/en/tv/dejimon/",
+          "fields": [
+            "year",
+            "episode_count",
+            "description"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.toei-anim.co.jp/digimon_selection/vote/",
+          "fields": [
+            "poster",
+            "series_information"
+          ]
+        }
+      ],
+      "description": "Seven children are transported to the Digital World, where they meet partner Digimon and fight to survive while searching for a way home.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "posterUrl": "https://www.toei-anim.co.jp/digimon_selection/vote/assets/img/img_dejimon-adventure.webp",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "zoids-chaotic-century",
+      "title": "Zoids: Chaotic Century",
+      "kind": "anime",
+      "searchTerms": [
+        "Zoids: Chaotic Century"
+      ],
+      "meta": "Anime Series",
+      "year": 1999,
+      "episodes": 67,
+      "emoji": "✦",
+      "tone": "orange",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://theposterdb.com/posters/27580",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "zoids-chaotic-century-season-1",
+          "title": "Chaotic Century",
+          "episodeCount": 34,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/aVGuBvoBr9ujme4uUkAIRYk5vlt.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://theposterdb.com/posters/27580",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "zoids-chaotic-century-season-2",
+          "title": "Guardian Force",
+          "episodeCount": 33,
+          "episodeStart": 35,
+          "posterUrl": "https://image.tmdb.org/t/p/original/aVGuBvoBr9ujme4uUkAIRYk5vlt.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://theposterdb.com/posters/27580",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.takaratomy.co.jp/english/product_release/pdf/p240724_en.pdf",
+          "fields": [
+            "year",
+            "series_information",
+            "story_parts"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://orderofanime.com/guide/zoids",
+          "fields": [
+            "episode_count",
+            "season_episode_ranges"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://theposterdb.com/posters/27580",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "On Planet Zi, Van discovers an ancient Organoid and a mysterious girl, drawing them into the conflict between rival empires and the powerful Zoids they command.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Mecha",
+        "Sci-Fi"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/aVGuBvoBr9ujme4uUkAIRYk5vlt.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "moribito-guardian-of-the-spirit",
+      "title": "Moribito: Guardian of the Spirit",
+      "kind": "anime",
+      "searchTerms": [
+        "Moribito: Guardian of the Spirit"
+      ],
+      "meta": "Anime Series",
+      "year": 2007,
+      "episodes": 26,
+      "emoji": "✦",
+      "tone": "teal",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://theposterdb.com/posters/52283",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "moribito-guardian-of-the-spirit-season-1",
+          "title": "Season 1",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/1AfvVo4mtAfmn7kjdpk3rlFgdm7.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://theposterdb.com/posters/52283",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.production-ig.com/contents/works/03_/000570.html",
+          "fields": [
+            "year",
+            "episode_count",
+            "studio"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://uehashi.com/en/book/television/",
+          "fields": [
+            "series_information",
+            "episode_count"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://theposterdb.com/posters/52283",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "A skilled spear-wielding bodyguard named Balsa is hired to protect Prince Chagum, whose mysterious connection to a water spirit places him in danger.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/1AfvVo4mtAfmn7kjdpk3rlFgdm7.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "azumanga-daioh",
+      "title": "Azumanga Daioh",
+      "kind": "anime",
+      "searchTerms": [
+        "Azumanga Daioh"
+      ],
+      "meta": "Anime Series",
+      "year": 2002,
+      "episodes": 26,
+      "emoji": "✦",
+      "tone": "pink",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://watch.plex.tv/show/azumanga-daioh",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "azumanga-daioh-season-1",
+          "title": "Season 1",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/seJ2d49SQeG8QGzTVszwYVhlhJp.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://watch.plex.tv/show/azumanga-daioh",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://live.geyetv.com/series/12143",
+          "fields": [
+            "year",
+            "episode_count",
+            "description",
+            "genres"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://animenewswire.com/anime-series/azumanga-daioh/",
+          "fields": [
+            "year",
+            "episode_count",
+            "studio"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://watch.plex.tv/show/azumanga-daioh",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Six high-school classmates with wildly different personalities share the small surprises, friendships and everyday chaos of school life.",
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "School"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/seJ2d49SQeG8QGzTVszwYVhlhJp.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "kinos-journey-2003",
+      "title": "Kino's Journey",
+      "kind": "anime",
+      "searchTerms": [
+        "Kino's Journey"
+      ],
+      "meta": "Anime Series",
+      "year": 2003,
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://thetvdb.com/series/kinos-journey-the-beautiful-world",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "kinos-journey-2003-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://artworks.thetvdb.com/banners/posters/79179-7.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://thetvdb.com/series/kinos-journey-the-beautiful-world",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "kinos-journey-2003-ova",
+          "title": "OVA – The Tower Country",
+          "episodeCount": 1,
+          "episodeStart": 14,
+          "isExtra": true,
+          "posterUrl": "https://artworks.thetvdb.com/banners/posters/79179-7.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://thetvdb.com/series/kinos-journey-the-beautiful-world",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.sentaifilmworks.com/products/816726024677-kinos-journey-complete-collection-sd-blu-ray",
+          "fields": [
+            "episode_count",
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://en.wikipedia.org/wiki/Kino%27s_Journey",
+          "fields": [
+            "year",
+            "episode_count",
+            "separate_ova"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://thetvdb.com/series/kinos-journey-the-beautiful-world",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Kino and the talking motorcycle Hermes travel from country to country, spending only a short time in each place and discovering the beauty and contradictions of the world.",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Philosophical"
+      ],
+      "posterUrl": "https://artworks.thetvdb.com/banners/posters/79179-7.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "crest-of-the-stars",
+      "title": "Crest of the Stars",
+      "kind": "anime",
+      "searchTerms": [
+        "Crest of the Stars"
+      ],
+      "meta": "Anime Series",
+      "year": 1999,
+      "episodes": 13,
+      "emoji": "✦",
+      "tone": "indigo",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://watch.plex.tv/show/crest-of-the-stars",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "crest-of-the-stars-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/vyt6rXxdXwhnotx8chfc0g9psAx.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://watch.plex.tv/show/crest-of-the-stars",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=92",
+          "fields": [
+            "year",
+            "episode_count",
+            "description",
+            "poster_visual"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://watch.plex.tv/show/crest-of-the-stars",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "After the Abh Empire takes over his home planet, Jinto is drawn into a new life among the stars and forms an unlikely bond with the proud young Abh princess Lafiel.",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/vyt6rXxdXwhnotx8chfc0g9psAx.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "gankutsuou",
+      "title": "Gankutsuou: The Count of Monte Cristo",
+      "kind": "anime",
+      "searchTerms": [
+        "Gankutsuou: The Count of Monte Cristo"
+      ],
+      "meta": "Anime Series",
+      "year": 2004,
+      "episodes": 24,
+      "emoji": "✦",
+      "tone": "violet",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.themoviedb.org/tv/9543-gankutsuou-the-count-of-monte-cristo/images/posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "gankutsuou-season-1",
+          "title": "Season 1",
+          "episodeCount": 24,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/kN8Xa7MmB3RS6zyfLnfsbpBgNeM.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.themoviedb.org/tv/9543-gankutsuou-the-count-of-monte-cristo/images/posters",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anica.jp/anime/3036/gankutsuou",
+          "fields": [
+            "year",
+            "episode_count",
+            "description",
+            "genres"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://live.geyetv.com/series/9543",
+          "fields": [
+            "episode_count",
+            "runtime"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.themoviedb.org/tv/9543-gankutsuou-the-count-of-monte-cristo/images/posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "In a lavish futuristic Paris, young Albert becomes fascinated by the enigmatic Count of Monte Cristo, unaware that the Count's return is driven by a carefully planned revenge.",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/kN8Xa7MmB3RS6zyfLnfsbpBgNeM.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "gunparade-march",
+      "title": "Gunparade March",
+      "kind": "anime",
+      "searchTerms": [
+        "Gunparade March"
+      ],
+      "meta": "Anime Series",
+      "year": 2003,
+      "episodes": 12,
+      "emoji": "✦",
+      "tone": "red",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.animeclick.it/anime/87/gunparade-march",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "gunparade-march-season-1",
+          "title": "Season 1",
+          "episodeCount": 12,
+          "episodeStart": 1,
+          "posterUrl": "https://www.animeclick.it/immagini/anime/Gunparade_March/cover/Gunparade_March-cover.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.animeclick.it/anime/87/gunparade-march",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/266/",
+          "fields": [
+            "year",
+            "episode_count",
+            "genres"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.cdjapan.co.jp/anime/essentials/gunparade/index.html",
+          "fields": [
+            "year",
+            "series_information"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.animeclick.it/anime/87/gunparade-march",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "In an alternate history where alien creatures have devastated humanity, a group of high-school recruits in Unit 5121 pilots humanoid weapons to defend what remains.",
+      "genres": [
+        "Drama",
+        "Mecha",
+        "Romance",
+        "Sci-Fi",
+        "Slice of Life"
+      ],
+      "posterUrl": "https://www.animeclick.it/immagini/anime/Gunparade_March/cover/Gunparade_March-cover.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "irresponsible-captain-tylor",
+      "title": "The Irresponsible Captain Tylor",
+      "kind": "anime",
+      "searchTerms": [
+        "The Irresponsible Captain Tylor"
+      ],
+      "meta": "Anime Series",
+      "year": 1993,
+      "episodes": 26,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://anilist.co/anime/569/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "irresponsible-captain-tylor-season-1",
+          "title": "TV Series",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "posterUrl": "https://cdn.myanimelist.net/images/anime/1787/142800l.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/569/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "irresponsible-captain-tylor-ova",
+          "title": "OVA",
+          "episodeCount": 10,
+          "episodeStart": 27,
+          "isExtra": true,
+          "posterUrl": "https://cdn.myanimelist.net/images/anime/1787/142800l.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://anilist.co/anime/569/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/569/",
+          "fields": [
+            "year",
+            "episode_count",
+            "genres",
+            "description"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.primevideo.com/detail/0NZ7Z4ILT6X0EVAABVWYG4VAXF",
+          "fields": [
+            "episode_count",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://cdn.myanimelist.net/images/anime/1787/142800l.jpg",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Laid-back recruit Justy Ueki Tylor unexpectedly becomes captain of the misfit spaceship Soyokaze and faces the Raalgon Empire with a mixture of luck, charm and unconventional thinking.",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Military",
+        "Sci-Fi"
+      ],
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1787/142800l.jpg",
+      "releaseStatus": "completed"
     }
   ]
 }
