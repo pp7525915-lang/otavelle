@@ -28367,6 +28367,448 @@
       ],
       "posterUrl": "https://www.oricon-group.com/upimg/detail/9000/9457/img660/iruma-kun-irumafia.jpg",
       "releaseStatus": "upcoming"
+    },
+    {
+      "id": "katekyo-hitman-reborn",
+      "title": "Katekyo Hitman Reborn!",
+      "kind": "anime",
+      "searchTerms": [
+        "Katekyo Hitman Reborn!",
+        "Katekyou Hitman REBORN!",
+        "REBORN!"
+      ],
+      "meta": "Anime Series",
+      "year": 2006,
+      "episodes": 203,
+      "emoji": "✦",
+      "tone": "orange",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://watch.plex.tv/show/katekyo-hitman-reborn",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "katekyo-hitman-reborn-season-1",
+          "title": "Season 1",
+          "episodeCount": 203,
+          "episodeStart": 1,
+          "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FvkCP3AoSyISIFAd1trwMBGTq86n.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://watch.plex.tv/show/katekyo-hitman-reborn",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.youtube.com/watch?v=-uqLbcCgKdo",
+          "fields": [
+            "description",
+            "original_series_information"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://anilist.co/anime/1604",
+          "fields": [
+            "episode_count",
+            "year",
+            "format"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://watch.plex.tv/show/katekyo-hitman-reborn",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Tsunayoshi Sawada is an ordinary, underachieving student whose life changes when the infant hitman Reborn arrives to train him as the next head of the Vongola family.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Supernatural"
+      ],
+      "posterUrl": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FvkCP3AoSyISIFAd1trwMBGTq86n.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "the-twelve-kingdoms",
+      "title": "The Twelve Kingdoms",
+      "kind": "anime",
+      "searchTerms": [
+        "The Twelve Kingdoms",
+        "Juuni Kokuki"
+      ],
+      "meta": "Anime Series",
+      "year": 2002,
+      "episodes": 45,
+      "emoji": "✦",
+      "tone": "gold",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.themoviedb.org/tv/42729-the-twelve-kingdoms/images/posters",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "the-twelve-kingdoms-season-1",
+          "title": "Season 1",
+          "episodeCount": 45,
+          "episodeStart": 1,
+          "posterUrl": "https://image.tmdb.org/t/p/original/qDovHMoR5RiaQQMcCh97MWq25Ux.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.themoviedb.org/tv/42729-the-twelve-kingdoms/images/posters",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://en.pierrot.jp/archive/2000/tv00_11.html",
+          "fields": [
+            "description",
+            "episode_count",
+            "year",
+            "genres"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.themoviedb.org/tv/42729-the-twelve-kingdoms/images/posters",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "Yoko Nakajima is transported to a vast world of kingdoms, where she must confront danger, betrayal and her own fears while discovering her destiny.",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Drama"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/original/qDovHMoR5RiaQQMcCh97MWq25Ux.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "megalobox",
+      "title": "MEGALOBOX",
+      "kind": "anime",
+      "searchTerms": [
+        "MEGALOBOX",
+        "Megalobox"
+      ],
+      "meta": "Anime Series",
+      "year": 2018,
+      "episodes": 26,
+      "emoji": "✦",
+      "tone": "red",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.imdb.com/title/tt7965802/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "megalobox-season-1",
+          "title": "Season 1",
+          "episodeCount": 13,
+          "episodeStart": 1,
+          "posterUrl": "https://m.media-amazon.com/images/M/MV5BODQwZGFkODktZDk4MS00MTY2LWIzOTgtNTc5YjM4YTAxMjcwXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.imdb.com/title/tt7965802/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "megalobox-season-2",
+          "title": "Nomad: Megalo Box 2",
+          "episodeCount": 13,
+          "episodeStart": 14,
+          "posterUrl": "https://m.media-amazon.com/images/M/MV5BODQwZGFkODktZDk4MS00MTY2LWIzOTgtNTc5YjM4YTAxMjcwXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.imdb.com/title/tt7965802/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://tmsanime.com/project/megalobox/",
+          "fields": [
+            "description",
+            "season_1_episode_count"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.tms-e.co.jp/global/alltitles/2020s/entry-25757.html",
+          "fields": [
+            "season_2_episode_count",
+            "description"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.imdb.com/title/tt7965802/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "In a future where boxing is enhanced by powered gear, an underground fighter known as JNK.DOG gets a chance to challenge the reigning champion and fight his way to the top.",
+      "genres": [
+        "Action",
+        "Drama",
+        "Sports",
+        "Sci-Fi"
+      ],
+      "posterUrl": "https://m.media-amazon.com/images/M/MV5BODQwZGFkODktZDk4MS00MTY2LWIzOTgtNTc5YjM4YTAxMjcwXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "higurashi-when-they-cry",
+      "title": "Higurashi: When They Cry",
+      "kind": "anime",
+      "searchTerms": [
+        "Higurashi: When They Cry",
+        "When They Cry",
+        "Higurashi no Naku Koro ni"
+      ],
+      "meta": "Anime Series",
+      "year": 2006,
+      "episodes": 89,
+      "emoji": "✦",
+      "tone": "purple",
+      "essential": false,
+      "artwork": {
+        "status": "third_party_catalogue_image",
+        "creator": null,
+        "license": "Third-party artwork; usage rights not verified",
+        "sourceUrl": "https://www.allocine.fr/series/ficheserie-8695/saison-17442/",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "higurashi-season-1",
+          "title": "When They Cry",
+          "episodeCount": 26,
+          "episodeStart": 1,
+          "posterUrl": "https://fr.web.img6.acsta.net/pictures/20/08/26/13/19/0471714.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.allocine.fr/series/ficheserie-8695/saison-17442/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "higurashi-kai",
+          "title": "When They Cry: Kai",
+          "episodeCount": 24,
+          "episodeStart": 27,
+          "posterUrl": "https://fr.web.img6.acsta.net/pictures/20/08/26/13/19/0471714.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.allocine.fr/series/ficheserie-8695/saison-17442/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "higurashi-gou",
+          "title": "Higurashi: When They Cry – Gou",
+          "episodeCount": 24,
+          "episodeStart": 51,
+          "posterUrl": "https://fr.web.img6.acsta.net/pictures/20/08/26/13/19/0471714.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.allocine.fr/series/ficheserie-8695/saison-17442/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "higurashi-sotsu",
+          "title": "Higurashi: When They Cry – Sotsu",
+          "episodeCount": 15,
+          "episodeStart": 75,
+          "posterUrl": "https://fr.web.img6.acsta.net/pictures/20/08/26/13/19/0471714.jpg",
+          "artwork": {
+            "status": "third_party_catalogue_image",
+            "creator": null,
+            "license": "Third-party artwork; usage rights not verified",
+            "sourceUrl": "https://www.allocine.fr/series/ficheserie-8695/saison-17442/",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "reference",
+          "url": "https://animecorner.me/now-is-the-perfect-time-to-watch-higurashi/",
+          "fields": [
+            "main_story_season_episode_counts",
+            "watch_order"
+          ]
+        },
+        {
+          "type": "reference",
+          "url": "https://www.disneyplus.com/browse/entity-927d390b-bfe8-4358-9e2b-de1b2f11b6c1",
+          "fields": [
+            "description",
+            "release_information"
+          ]
+        },
+        {
+          "type": "third_party",
+          "url": "https://www.allocine.fr/series/ficheserie-8695/saison-17442/",
+          "fields": [
+            "poster"
+          ]
+        }
+      ],
+      "description": "In the quiet village of Hinamizawa, Keiichi Maebara settles into a new life with his classmates, but the annual festival and the village’s buried secrets reveal a terrifying cycle of mystery and violence.",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Thriller"
+      ],
+      "posterUrl": "https://fr.web.img6.acsta.net/pictures/20/08/26/13/19/0471714.jpg",
+      "releaseStatus": "completed"
+    },
+    {
+      "id": "mobile-suit-gundam-00",
+      "title": "Mobile Suit Gundam 00",
+      "kind": "anime",
+      "searchTerms": [
+        "Mobile Suit Gundam 00",
+        "Gundam 00"
+      ],
+      "meta": "Anime Series",
+      "year": 2007,
+      "episodes": 50,
+      "emoji": "✦",
+      "tone": "blue",
+      "essential": false,
+      "artwork": {
+        "status": "official_site_image_link",
+        "creator": null,
+        "license": null,
+        "sourceUrl": "https://en.gundam-official.com/series/00",
+        "permissionEvidence": null
+      },
+      "verificationStatus": "verified",
+      "seasons": [
+        {
+          "id": "mobile-suit-gundam-00-season-1",
+          "title": "1st Season",
+          "episodeCount": 25,
+          "episodeStart": 1,
+          "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/276_main.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=276",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        },
+        {
+          "id": "mobile-suit-gundam-00-season-2",
+          "title": "2nd Season",
+          "episodeCount": 25,
+          "episodeStart": 26,
+          "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/277_main.jpg",
+          "artwork": {
+            "status": "official_site_image_link",
+            "creator": null,
+            "license": null,
+            "sourceUrl": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=277",
+            "permissionEvidence": null
+          },
+          "releaseStatus": "completed"
+        }
+      ],
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://en.gundam-official.com/series/00",
+          "fields": [
+            "description",
+            "season_episode_counts"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=276",
+          "fields": [
+            "season_1_poster",
+            "episode_count"
+          ]
+        },
+        {
+          "type": "official",
+          "url": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=277",
+          "fields": [
+            "season_2_poster",
+            "episode_count"
+          ]
+        }
+      ],
+      "description": "In a world divided by competing power blocs, the private organization Celestial Being deploys advanced mobile suits and intervenes in conflicts with the goal of eradicating war.",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Sci-Fi"
+      ],
+      "posterUrl": "https://img.sunrise-inc.co.jp/images/datacard/276_main.jpg",
+      "releaseStatus": "completed"
     }
   ]
 }
